@@ -14,21 +14,21 @@
 - `../../review/trimmed_3d_browser_hd_v2/report.json`：Canvas/WebGL 下完整画布与带裁切元数据的图集具有相同角色注册、脚底、碰撞和武器坐标。Canvas 像素一致；WebGL 存在极少量 1/255 的纹理坐标量化差异。
 - `../../review/clarity_display_after_hd_verified/report.json`：56 项显示检查通过，覆盖 file/HTTP、DPR 1/1.25/2、训练场/正式任务、窗口缩放、真实鼠标与设备密度变化。
 - 同目录 `text_density.json`：8 项高分屏提示文字检查通过；`comparison.png` 是同动作、同帧、同显示尺寸的真实浏览器前后对照。
-- `tools/test_pack_3d_hd.py` 6 项打包测试；角色与运行规则 16 项单元测试通过，runtime 生成配置同步检查通过。
+- `tools/test/test_pack_3d_hd.py` 6 项打包测试；角色与运行规则 16 项单元测试通过，runtime 生成配置同步检查通过。
 
 ## 重建
 
 在项目根目录，用 Blender Python 执行：
 
 ```
-tools/silverwolf_3d_library.py -- --mode all --frame-size 768 --output references/silverwolf/model3d/animation_hd_v1
-tools/silverwolf_3d_library.py -- --mode stops --frame-size 768 --output references/silverwolf/model3d/animation_hd_v1
+tools/blender/silverwolf_3d_library.py -- --mode all --frame-size 768 --output references/silverwolf/model3d/animation_hd_v1
+tools/blender/silverwolf_3d_library.py -- --mode stops --frame-size 768 --output references/silverwolf/model3d/animation_hd_v1
 ```
 
 可使用 `--directions` 或 `--actions` 分组；`--resume` 只适用于姿势和渲染参数均未改变的中断续跑。
 
-完成后，用含 Pillow 的宿主 Python 执行 `tools/pack_3d_hd.py --complete`。打包器只有在全部帧通过后才生成本目录的候选 `manifest.json`，不会直接覆盖游戏的当前清单。将通过审核的候选同步为 `public/assets/data/silverwolf_3d_actions.json` 及同名 JS 后，执行 `node tools/build_runtime_config.cjs` 与 `--check`。
+完成后，用含 Pillow 的宿主 Python 执行 `tools/build/pack_3d_hd.py --complete`。打包器只有在全部帧通过后才生成本目录的候选 `manifest.json`，不会直接覆盖游戏的当前清单。将通过审核的候选同步为 `public/assets/data/silverwolf_3d_actions.json` 及同名 JS 后，执行 `node tools/build/build_runtime_config.cjs` 与 `--check`。
 
-打包器支持以已经发布的高清清单重建，缩放不会重复减半。`tools/build_3d_manifest.py` 也保留已发布的高清布局。
+打包器支持以已经发布的高清清单重建，缩放不会重复减半。`tools/build/build_3d_manifest.py` 也保留已发布的高清布局。
 
 原生帧源保留在 `frames/`，可编辑骨骼动作工程仍是 `../animation_v2/silverwolf_all_actions.blend`。模型署名及使用限制沿用源模型；没有外部发布。

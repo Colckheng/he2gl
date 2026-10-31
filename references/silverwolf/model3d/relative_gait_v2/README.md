@@ -6,7 +6,7 @@
 
 同一Q版模型、正交镜头3.5、原点(0.5,0.7)、显示缩放0.5463414634146342。半步0.27模型单位、接触比例0.28、移动315世界像素/秒；屏幕纵向逆投影按30°俯角补偿。周期只依屏幕移动方向，身体转向不改变同一路径的物理步频。
 
-侧移使用垂直于局部移动的恒定前后错位，摆动段抬脚；支撑段仍为抵消角色位移的直线轨迹。参数和分类见tools/relative_gait_contract.py。
+侧移使用垂直于局部移动的恒定前后错位，摆动段抬脚；支撑段仍为抵消角色位移的直线轨迹。参数和分类见tools/blender/relative_gait_contract.py。
 
 ## 文件
 
@@ -21,11 +21,11 @@
 从项目根目录运行：
 
 ```powershell
-& 'D:\Steam\steamapps\common\Blender\blender.exe' --background --threads 4 --python tools/build_relative_gait_library.py -- --mode probe
-& 'D:\Steam\steamapps\common\Blender\blender.exe' --background --threads 4 --python tools/build_relative_gait_library.py -- --mode all
-& 'C:\Users\hengxing\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe' tools/pack_relative_gait_library.py --publish
-& 'C:\Users\hengxing\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe' tools/validate_relative_gait_library.py
-node tools/test_relative_runtime_browser.cjs --out references/silverwolf/review/NEW_RELATIVE_CHECK
+& 'D:\Steam\steamapps\common\Blender\blender.exe' --background --threads 4 --python tools/build/build_relative_gait_library.py -- --mode probe
+& 'D:\Steam\steamapps\common\Blender\blender.exe' --background --threads 4 --python tools/build/build_relative_gait_library.py -- --mode all
+& 'C:\Users\hengxing\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe' tools/build/pack_relative_gait_library.py --publish
+& 'C:\Users\hengxing\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe' tools/audit/validate_relative_gait_library.py
+node tools/test/test_relative_runtime_browser.cjs --out references/silverwolf/review/NEW_RELATIVE_CHECK
 ```
 
 all导出跑步/跑射/收步、保存工程并重开验证。render、stops、build、audit可单独执行；--bodies接受逗号分隔朝向。中断后--resume根据来源指纹复用已完成帧，修改源后不可混用。打包不带--publish时仅更新已完成图集与候选报告；只有192组全部完整才可发布清单。正式原47动作清单不会被覆盖。
