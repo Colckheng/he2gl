@@ -37,11 +37,11 @@
 ## 复验与保全
 
 ```powershell
-node tools/test_training_challenge_browser.cjs references/environment/training_v1/challenge_NEW
-node tools/test_training_session_browser.cjs references/environment/training_v1/challenge_free_NEW
-node tools/test_training_environment_browser.cjs references/environment/training_v1/challenge_environment_NEW
-node tools/test_3d_mission_browser.cjs references/silverwolf/review/mission_challenge_NEW
-node --test tools/test_training_session.cjs tools/test_runtime_rules.cjs tools/test_aim_input.cjs tools/test_combat_feedback.cjs tools/test_character_3d.cjs tools/test_action_timeline.cjs
+node tools/test/test_training_challenge_browser.cjs references/environment/training_v1/challenge_NEW
+node tools/test/test_training_session_browser.cjs references/environment/training_v1/challenge_free_NEW
+node tools/test/test_training_environment_browser.cjs references/environment/training_v1/challenge_environment_NEW
+node tools/test/test_3d_mission_browser.cjs references/silverwolf/review/mission_challenge_NEW
+node --test tools/test/test_training_session.cjs tools/test/test_runtime_rules.cjs tools/test/test_aim_input.cjs tools/test/test_combat_feedback.cjs tools/test/test_character_3d.cjs tools/test/test_action_timeline.cjs
 ```
 
 使用新输出目录，脚本不会覆盖现有证据。修改前文件在`references/environment/training_v1/challenge_20261015_before/`，最终文件指纹在`challenge_final_20261015_hashes.json`。项目目录没有Git元数据，未创建Git提交。

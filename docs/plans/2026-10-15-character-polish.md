@@ -160,11 +160,11 @@
 | --- | --- | --- |
 | `references/silverwolf/model3d/animation_v2/silverwolf_all_actions.blend` | 已保存动作工程 | 保留；候选工程另存，记录是否为权威制作源 |
 | `references/silverwolf/model3d/relative_gait_v2/silverwolf_relative_gaits.blend` | 相对步态工程 | 同上，需核对body/face/root/weapon通道 |
-| `tools/silverwolf_3d_library.py` | 当前从比例工程载入并程序生成姿态，重置相关骨骼/形态键 | 手工改动作工程不保证自动进入重建；先确定脚本参数或工程烘焙谁是权威 |
-| `tools/silverwolf_3d_gestures.py`、`silverwolf_3d_props.py` | 特殊动作姿态与武器制作 | 按受影响动作修改，记录共享依赖 |
-| `tools/build_relative_gait_library.py` | 输出固定指向relative_gait_v2 | 制作前先增加明确候选输出支持，核查导入脚本的写入副作用 |
-| `tools/relative_gait_contract.py` | 相对移动参数与映射 | 修改需重新检查步频、脚底和运行时兼容 |
-| `tools/pack_3d_hd.py`、`pack_relative_gait_library.py` | 图集与清单生成；后者存在发布模式 | 验证候选输出/清单路径，未经阶段E不发布 |
+| `tools/blender/silverwolf_3d_library.py` | 当前从比例工程载入并程序生成姿态，重置相关骨骼/形态键 | 手工改动作工程不保证自动进入重建；先确定脚本参数或工程烘焙谁是权威 |
+| `tools/blender/silverwolf_3d_gestures.py`、`silverwolf_3d_props.py` | 特殊动作姿态与武器制作 | 按受影响动作修改，记录共享依赖 |
+| `tools/build/build_relative_gait_library.py` | 输出固定指向relative_gait_v2 | 制作前先增加明确候选输出支持，核查导入脚本的写入副作用 |
+| `tools/blender/relative_gait_contract.py` | 相对移动参数与映射 | 修改需重新检查步频、脚底和运行时兼容 |
+| `tools/build/pack_3d_hd.py`、`pack_relative_gait_library.py` | 图集与清单生成；后者存在发布模式 | 验证候选输出/清单路径，未经阶段E不发布 |
 | `public/character-3d.js`、`public/game.js` | 采样、缓存、动作选择、枪口与阴影 | 仅按明确样板需求调整；共享两入口一并回归 |
 
 每项动作选择可复现的权威来源：如果脚本生成就把精修写入可版本化参数/曲线；如果工程手工烘焙就提供读取该工程的导出路径。不能一边手改工程一边运行重置姿态脚本，然后宣称工程精修已导出。
@@ -198,12 +198,12 @@ references/silverwolf/review/character_polish_<日期>_<批次>/
 
 | 修改范围 | 可复用检查入口 |
 | --- | --- |
-| 原动作/打包/采样 | `tools/test_pack_3d_hd.py`、`test_character_3d.cjs`、`test_3d_actions_browser.cjs` |
-| 相对步态/收步 | `tools/validate_relative_gait_library.py`、`test_relative_clips.cjs`、`test_relative_runtime_browser.cjs` |
-| 锚点/瞄准/发射 | `tools/test_shot_runtime_browser.cjs`及对应规则检查 |
-| 注册/裁切/显示 | `tools/test_trimmed_3d_browser.cjs`、`check_3d_display.cjs` |
-| 受击/死亡/反馈 | `tools/test_feedback_runtime_browser.cjs`、`test_3d_mission_browser.cjs`、`test_drone_training_browser.cjs` |
-| 整合 | `tools/test_relay_gameplay.cjs`、受影响训练流程、`build_runtime_config.cjs --check` |
+| 原动作/打包/采样 | `tools/test/test_pack_3d_hd.py`、`test_character_3d.cjs`、`test_3d_actions_browser.cjs` |
+| 相对步态/收步 | `tools/audit/validate_relative_gait_library.py`、`test_relative_clips.cjs`、`test_relative_runtime_browser.cjs` |
+| 锚点/瞄准/发射 | `tools/test/test_shot_runtime_browser.cjs`及对应规则检查 |
+| 注册/裁切/显示 | `tools/test/test_trimmed_3d_browser.cjs`、`check_3d_display.cjs` |
+| 受击/死亡/反馈 | `tools/test/test_feedback_runtime_browser.cjs`、`test_3d_mission_browser.cjs`、`test_drone_training_browser.cjs` |
+| 整合 | `tools/test/test_relay_gameplay.cjs`、受影响训练流程、`build_runtime_config.cjs --check` |
 
 如现有检查使用旧帧数或旧资源名，先判断它验证的是产品契约还是实现细节，再调整；不能为让测试通过而放宽关键断言。新测试仅覆盖新增的状态分支、锚点或恢复风险；姿态审美通过实际视频和评审记录验收。
 

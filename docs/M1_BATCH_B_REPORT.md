@@ -40,7 +40,7 @@
 
 | 检查 | 结果 | 证据 |
 | --- | --- | --- |
-| 纯输入规则 | 8项通过 | tools/test_aim_input.cjs |
+| 纯输入规则 | 8项通过 | tools/test/test_aim_input.cjs |
 | 真实键鼠输入 | 45项通过 | [输入报告](../references/silverwolf/review/m1_batch_b_input_20260927/report.json) |
 | 正式任务回归 | 16项通过，file及HTTP入口 | [任务报告](../references/silverwolf/review/m1_batch_b_input_mission_20260927/report.json) |
 | 步态样板页 | 27项通过 | [浏览器报告](../references/silverwolf/model3d/relative_gait_v1/review_check.json) |

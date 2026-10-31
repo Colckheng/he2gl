@@ -19,8 +19,8 @@
 | public/game.js | 统一发射、特效、冷却、动作事件记录及训练场碰撞 |
 | public/relay-scene.js | 发射前掩体检查、正式弹体寿命与伤害 |
 | public/action-rules.js、public/relay-rules.js | 共用线段/圆碰撞，保留正式掩体与任务规则 |
-| tools/test_aim_input.cjs | 17项输入/发射规则，含偏移枪口、背后/重合、无效数据 |
-| tools/test_shot_runtime_browser.cjs | 创建瞬间采集子弹和特效；真实键鼠验证两个入口 |
+| tools/test/test_aim_input.cjs | 17项输入/发射规则，含偏移枪口、背后/重合、无效数据 |
+| tools/test/test_shot_runtime_browser.cjs | 创建瞬间采集子弹和特效；真实键鼠验证两个入口 |
 
 | 验证 | 结果与证据 |
 | --- | --- |
@@ -36,7 +36,7 @@
 
 专项v1的HTTP正式入口有两项因定长墙钟等待内样本不足而失败，已采到的弹道/特效误差正常。测试改为等待自然游戏时钟推进，并卸载已测页面，避免旧Phaser场景继续渲染；未修改游戏时钟或控制器。v2完整重跑通过，v1及早期测试夹具错误记录保留。
 
-复验入口：`node tools/test_shot_runtime_browser.cjs --out references/silverwolf/review/NEW_SHOT_CHECK`；任务回归使用`node tools/test_3d_mission_browser.cjs references/silverwolf/review/NEW_MISSION_CHECK`。使用新目录，避免覆盖已有证据。
+复验入口：`node tools/test/test_shot_runtime_browser.cjs --out references/silverwolf/review/NEW_SHOT_CHECK`；任务回归使用`node tools/test/test_3d_mission_browser.cjs references/silverwolf/review/NEW_MISSION_CHECK`。使用新目录，避免覆盖已有证据。
 
 ## 范围与限制
 

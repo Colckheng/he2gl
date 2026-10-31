@@ -40,17 +40,17 @@
 
 ## 制作源与复现
 
-权威制作入口为`tools/probe_character_polish.py`中的参数及左腕调整，调用原制作工具的probe模式。生成本次v2资源时的脚本快照位于`references/silverwolf/model3d/character_polish_v2/source_snapshot/`，可与报告哈希核对。
+权威制作入口为`tools/audit/probe_character_polish.py`中的参数及左腕调整，调用原制作工具的probe模式。生成本次v2资源时的脚本快照位于`references/silverwolf/model3d/character_polish_v2/source_snapshot/`，可与报告哈希核对。
 
 之后给当前工具增加了新输出目录参数和已有目录拒绝覆盖检查。复现应选新的目录名，例如：
 
 ```powershell
-& 'D:\Steam\steamapps\common\Blender\blender.exe' --background --threads 4 --python tools/probe_character_polish.py -- --output character_polish_reproduction_01
+& 'D:\Steam\steamapps\common\Blender\blender.exe' --background --threads 4 --python tools/audit/probe_character_polish.py -- --output character_polish_reproduction_01
 ```
 
 输出只能是model3d下新的直接子目录。脚本不支持覆写已有目录；旧源模型位于比例工程中，路径由既有工具约定。生成的工程目前用于查看与编辑静态姿态；若手工修改，必须同步权威参数或另建工程烘焙导出路径，不能认为重跑脚本会自动保留手工变化。
 
-`tools/review_character_posture.cjs`负责隔离浏览器截图；`tools/build_character_posture_review.py`负责固定裁切对照板与HTML。二者本批路径固定，新增采集批次须使用新证据目录。对照板为统一裁切/缩放，没有逐姿势归一化。
+`tools/audit/review_character_posture.cjs`负责隔离浏览器截图；`tools/audit/build_character_posture_review.py`负责固定裁切对照板与HTML。二者本批路径固定，新增采集批次须使用新证据目录。对照板为统一裁切/缩放，没有逐姿势归一化。
 
 ## 判断与下一步
 

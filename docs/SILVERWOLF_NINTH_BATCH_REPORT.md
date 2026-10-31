@@ -31,8 +31,8 @@
 
 - [八方向动态与静态对照](../references/silverwolf/review/registration_comparison_20260913_v1/README.md)：左右同相位，固定比例，无程序摆动；2 秒循环 GIF 是离线身体审查，不是实战录像。
 - 初始未标注 / 坐标 / 初始标注表保存在 registration_20260913_before、registration_20260913_landmarks、registration_20260913_marked；修正四个腰侧落点后的最终标注在 registration_20260913_before_final。接入后表在 registration_20260913_after。
-- 人工标注：tools/character_registration_landmarks_20260913.json。目标偏移是人工校准，不是自动骨架识别；按定义对齐后的腰部水平离散为零，不代表整个人物姿态无跳动。
-- `node tools/install_body_registration.cjs` 默认只核验，`--install` 仅机械写配置；已有不同校准会拒绝覆盖。`node tools/build_runtime_config.cjs --check` 同时校验当前源图 hash 与派生配置。
+- 人工标注：tools/data/character_registration_landmarks_20260913.json。目标偏移是人工校准，不是自动骨架识别；按定义对齐后的腰部水平离散为零，不代表整个人物姿态无跳动。
+- `node tools/build/install_body_registration.cjs` 默认只核验，`--install` 仅机械写配置；已有不同校准会拒绝覆盖。`node tools/build/build_runtime_config.cjs --check` 同时校验当前源图 hash 与派生配置。
 
 ## 失败记录与范围限制
 
@@ -49,6 +49,6 @@
 
 - [v14 可玩快照与完整基线](../references/silverwolf/review/polish_runtime_20260913_v14/README.md)：244 个冻结文件哈希完整，当前 public 的 161 个文件与快照相同。报告、总计划及本批清单在测试结束后补记收尾结果；冻结副本保留当时尚待收尾的文档，不回写旧快照。
 - 上一版 public 的全部 142 张 PNG 字节不变，无新增或删除 PNG；运行配置除新增 `runBodyRegistrations` 之外与 v13 深度一致，避免误改速度、时间线、站姿、武器或碰撞参数。
-- [22 项最终一致性核对](../references/silverwolf/review/registration_20260913_after/closeout.json)全部通过：六组专项源码 hash、完整快照、当前运行目录、源图/标注/对照 hash 及保存的单测日志。复验命令：`node tools/verify_body_registration_package.cjs NEW_JSON_FILE`。
+- [22 项最终一致性核对](../references/silverwolf/review/registration_20260913_after/closeout.json)全部通过：六组专项源码 hash、完整快照、当前运行目录、源图/标注/对照 hash 及保存的单测日志。复验命令：`node tools/audit/verify_body_registration_package.cjs NEW_JSON_FILE`。
 - [新覆盖矩阵](../references/silverwolf/review/registration_coverage_20260913_v1/README.md)仍为 880 格 / 26 格实操观测；完整视觉状态保持 pending。
 - 原图、失败探查、v1/v2 测试、旧版本复现、截图、GIF、视频、配置和历史日志全部保留。没有递归清理或删除；无 Git 元数据，未创建提交。回看旧版本请打开旧快照，不覆盖当前工作区。

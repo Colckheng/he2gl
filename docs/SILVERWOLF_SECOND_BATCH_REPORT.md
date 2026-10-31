@@ -9,7 +9,7 @@
 - **一致的模拟时间**：业务计时不再依赖跨场景暂停仍增长的绝对时间。进行中的装填、蓄力、冲刺和复活保留剩余时间；靶子受击缩放和残影从独立 tween 改为随模拟时间更新。
 - **面板生命周期**：DOM 监听集中在 `public/action-lab.js`，使用统一解绑；方向选项在重建前清空。退出时清理面板按键，防止延迟换弹/死亡/切枪。
 - **固定动作脚本回放**：REPLAY 执行默认脚本，以 1000/60 ms 固定步长计算并停在末尾；EXPORT JSON 导出脚本与逐步角色、枪口、弹道、靶子、特效状态。随机源独立、固定种子，输入校验发生在改变场景之前。
-- **浏览器专项回归**：新增 `tools/test_action_lab_browser.cjs`，记录源码 hash、测试脚本 hash、失败详情、暂停截图及回放 JSON；拒绝覆盖历史目录。
+- **浏览器专项回归**：新增 `tools/test/test_action_lab_browser.cjs`，记录源码 hash、测试脚本 hash、失败详情、暂停截图及回放 JSON；拒绝覆盖历史目录。
 
 ## 验证结果
 
@@ -17,9 +17,9 @@
 | --- | --- | --- |
 | Action Lab 专项 | file/HTTP 共 42 项通过，无浏览器错误 | [专项报告](../references/silverwolf/review/polish_lab_20260906_v4/report.json) |
 | 固定回放 | 每次 130 步；重复执行完全一致，file/HTTP 记录也完全一致 | [file 回放](../references/silverwolf/review/polish_lab_20260906_v4/file_replay.json)、[HTTP 回放](../references/silverwolf/review/polish_lab_20260906_v4/http_replay.json) |
-| Node 规则/配置/回放 | 9 项通过 | `node --test tools/test_runtime_rules.cjs tools/test_replay_rules.cjs` |
+| Node 规则/配置/回放 | 9 项通过 | `node --test tools/test/test_runtime_rules.cjs tools/test/test_replay_rules.cjs` |
 | Python 审查工具 | 5 项通过 | `python -m unittest discover -s tools -p test_audit_package.py -v` |
-| 配置生成一致性 | 通过 | `node tools/build_runtime_config.cjs --check` |
+| 配置生成一致性 | 通过 | `node tools/build/build_runtime_config.cjs --check` |
 | 八方向与 47 动作完整回归 | file/HTTP 共 82 项全部通过，无浏览器错误 | [新版快照与回归](../references/silverwolf/review/polish_runtime_20260906_v4/README.md) |
 
 专项验证包含实战子弹/特效/镜头/动作时钟冻结、预览可命中自己的靶、LIVE 即时恢复、暂停后无漂移、16.667ms 单步、死亡/复活隔离、装填/冲刺恢复、12 次进出、3 次实战场景重启、按钮只绑定一次、焦点键不泄漏及慢速 AUTO。
@@ -62,10 +62,10 @@ window.silverWolfActionDemo.replay({
 从项目根目录复现，输出目录必须尚不存在：
 
 ```powershell
-node tools/build_runtime_config.cjs --check
-node --test tools/test_runtime_rules.cjs tools/test_replay_rules.cjs
-node tools/test_action_lab_browser.cjs --out references/silverwolf/review/lab_NEW_VERSION
-node tools/capture_silverwolf_baseline.cjs --out references/silverwolf/review/runtime_NEW_VERSION --verify
+node tools/build/build_runtime_config.cjs --check
+node --test tools/test/test_runtime_rules.cjs tools/test/test_replay_rules.cjs
+node tools/test/test_action_lab_browser.cjs --out references/silverwolf/review/lab_NEW_VERSION
+node tools/harness/capture_silverwolf_baseline.cjs --out references/silverwolf/review/runtime_NEW_VERSION --verify
 ```
 
 本机系统 `python` 启动入口不可用，实际 Python 测试改用 Codex 提供的独立 Python 运行时执行，5 项通过，没有修改系统安装。

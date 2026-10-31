@@ -96,23 +96,23 @@ v11 包含实战八方向 VFR 录像：file 采集均值约 21.9fps、HTTP 约 2
 
 第一次完整 v10 基线中，file 协议两项失败：复活检查时动作仍受保护，随后的切手枪输入因此被拒绝。浏览器并行负载下，Phaser 的帧间隔平滑/限制使固定墙钟等待不保证模拟时间已走完；这不能直接判成复活规则错误。
 
-只调整 `tools/capture_silverwolf_baseline.cjs`：增加模拟时间/锁定已用时间证据，先等待可观测的复活完成、切枪就绪，再输入下一操作；每次最多等待 5 秒，超时仍失败。没有缩短动作、去掉保护锁或放宽事件时间断言。独立重采 v11 后 82 项全部通过；事件专项另有 46 项精确时序验证。原 v10 的失败基线保留。
+只调整 `tools/harness/capture_silverwolf_baseline.cjs`：增加模拟时间/锁定已用时间证据，先等待可观测的复活完成、切枪就绪，再输入下一操作；每次最多等待 5 秒，超时仍失败。没有缩短动作、去掉保护锁或放宽事件时间断言。独立重采 v11 后 82 项全部通过；事件专项另有 46 项精确时序验证。原 v10 的失败基线保留。
 
 ## 复验入口与后续
 
 在项目根目录执行；所有输出必须使用新的不存在目录，工具拒绝覆盖已有审查资料。
 
 ```powershell
-node tools/build_runtime_config.cjs --check
-node --test tools/test_runtime_rules.cjs tools/test_replay_rules.cjs tools/test_action_timeline.cjs tools/test_body_animation.cjs tools/test_lab_motion.cjs
-python tools/test_audit_package.py
-python tools/test_prepare_idle_sprite.py
-python tools/test_idle_pose_review.py
-node tools/test_lab_motion_browser.cjs --public-dir references/silverwolf/review/polish_runtime_20260910_v11/snapshot/public --out NEW_TRAVEL_DIRECTORY
-node tools/test_action_events_browser.cjs --out NEW_EVENTS_DIRECTORY
-node tools/test_action_lab_browser.cjs --out NEW_LAB_DIRECTORY
-node tools/test_motion_review_browser.cjs --out NEW_MOTION_DIRECTORY
-node tools/capture_silverwolf_baseline.cjs --out NEW_BASELINE_DIRECTORY --verify
+node tools/build/build_runtime_config.cjs --check
+node --test tools/test/test_runtime_rules.cjs tools/test/test_replay_rules.cjs tools/test/test_action_timeline.cjs tools/test/test_body_animation.cjs tools/test/test_lab_motion.cjs
+python tools/test/test_audit_package.py
+python tools/test/test_prepare_idle_sprite.py
+python tools/test/test_idle_pose_review.py
+node tools/test/test_lab_motion_browser.cjs --public-dir references/silverwolf/review/polish_runtime_20260910_v11/snapshot/public --out NEW_TRAVEL_DIRECTORY
+node tools/test/test_action_events_browser.cjs --out NEW_EVENTS_DIRECTORY
+node tools/test/test_action_lab_browser.cjs --out NEW_LAB_DIRECTORY
+node tools/test/test_motion_review_browser.cjs --out NEW_MOTION_DIRECTORY
+node tools/harness/capture_silverwolf_baseline.cjs --out NEW_BASELINE_DIRECTORY --verify
 ```
 
 Python 环境需要 Pillow；本批使用桌面捆绑的 Python 运行时。浏览器脚本使用本地隔离 Chrome；视频基线需要 ffmpeg/ffprobe。

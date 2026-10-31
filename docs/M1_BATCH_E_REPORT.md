@@ -21,8 +21,8 @@
 | public/game.js | 共用反馈事件、训练场反馈、受击动作与清理 |
 | public/relay-scene.js | 真实伤害反馈、无人机命中/击杀和安全轻推 |
 | public/relay-ui.js | 包含设置控件的暂停菜单键盘焦点 |
-| tools/test_combat_feedback.cjs | 手势解锁、声音上限、静音/生命周期及存储降级 |
-| tools/test_feedback_runtime_browser.cjs | 实际键鼠、伤害/击退夹具和设置回归 |
+| tools/test/test_combat_feedback.cjs | 手势解锁、声音上限、静音/生命周期及存储降级 |
+| tools/test/test_feedback_runtime_browser.cjs | 实际键鼠、伤害/击退夹具和设置回归 |
 
 | 验证 | 结果 |
 | --- | --- |
@@ -37,7 +37,7 @@
 
 首轮及debug采集在重开时被测试观察器读取已销毁人物的异常中断；已让观察器随场景退出清理，并保护角色未建立的帧。运行代码未因该测试异常改变，最终v2完整重跑通过，失败记录保留。
 
-复验：`node --test tools/test_combat_feedback.cjs`；`node tools/test_feedback_runtime_browser.cjs --out references/silverwolf/review/NEW_FEEDBACK_CHECK`。使用新目录保留历史证据。
+复验：`node --test tools/test/test_combat_feedback.cjs`；`node tools/test/test_feedback_runtime_browser.cjs --out references/silverwolf/review/NEW_FEEDBACK_CHECK`。使用新目录保留历史证据。
 
 ## 验收边界与下一步
 

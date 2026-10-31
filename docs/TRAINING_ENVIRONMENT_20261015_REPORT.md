@@ -22,9 +22,9 @@ resizeDisplay现在先检查Text仍属于场景且仍持有帧源。暂停中的
 | Node规则与资源 | 54项通过，0失败 | 执行命令见下方；结果记录于本次任务工具输出 |
 
 ```powershell
-node tools/test_training_environment_browser.cjs references/environment/training_v1/review_20261015_fixed
-node tools/test_3d_mission_browser.cjs references/silverwolf/review/mission_20261015_environment_fix
-node --test tools/test_character_3d.cjs tools/test_runtime_rules.cjs tools/test_aim_input.cjs tools/test_combat_feedback.cjs
+node tools/test/test_training_environment_browser.cjs references/environment/training_v1/review_20261015_fixed
+node tools/test/test_3d_mission_browser.cjs references/silverwolf/review/mission_20261015_environment_fix
+node --test tools/test/test_character_3d.cjs tools/test/test_runtime_rules.cjs tools/test/test_aim_input.cjs tools/test/test_combat_feedback.cjs
 ```
 
 浏览器脚本拒绝覆盖已有证据，复验需换新输出目录。检查使用项目现有headless Chromium/CDP工具、真实键鼠输入，并明确记录位置、目标及预载夹具。覆盖模块加载、脚底碰撞、冲刺防穿透、绕障、前后遮挡、掩体挡弹、枪口预检查、固定靶复位、实验室隔离及显示密度；正式任务覆盖移动、射击、冲刺、碰撞、死亡与重开。浏览器密度模拟不等于物理显示器切换或完整设备认证。

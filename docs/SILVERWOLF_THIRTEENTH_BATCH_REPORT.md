@@ -51,7 +51,7 @@
 - [预览、透明图及全部检查入口](../references/silverwolf/review/right_run_alpha_review_20260914_v1/README.md)
 - [旧/新跑步同相位 GIF](../references/silverwolf/review/right_run_alpha_review_20260914_v1/run_comparison.gif)
 - [站/起/跑/收深浅背景 GIF](../references/silverwolf/review/right_run_alpha_review_20260914_v1/transition.gif)
-- [本批遮罩配方](../tools/right_run_masks_20260914_v1.json)
+- [本批遮罩配方](../tools/data/right_run_masks_20260914_v1.json)
 - [机器检查报告与命令日志](../references/silverwolf/review/right_run_alpha_review_20260914_v1/report.json)
 
 下一步先处理动作跨度：以这四张作为尚未验收的关键姿态，检查交替支撑、补蹬离/腾空过渡，并按松键所在相位设计落脚收步；无法从原图得到的姿态继续定向生图。同时复核旧站/起/收的发圈负空间与衣饰一致性。只有小样达到连贯要求后，再生成版本化运行资源、接入隔离审查并做真实走停/碰撞回归。

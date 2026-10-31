@@ -59,14 +59,14 @@
 
 ## 制作源与复现
 
-- `tools/build_character_aim_study.py`：手部接触参数、姿态时序、渲染、四通道烘焙与重开检查；输出目录必须全新。
-- `tools/build_character_aim_review.py`：候选图集、四视角WebP与HTML，不发布public资源。
-- `tools/check_character_aim_study.cjs`：file/HTTP预览检查、隔离Phaser场景的帧注册与播放检查。
-- `tools/inspect_character_grip.py`：上一批候选的只读骨骼/武器空间诊断。
+- `tools/audit/build_character_aim_study.py`：手部接触参数、姿态时序、渲染、四通道烘焙与重开检查；输出目录必须全新。
+- `tools/audit/build_character_aim_review.py`：候选图集、四视角WebP与HTML，不发布public资源。
+- `tools/audit/check_character_aim_study.cjs`：file/HTTP预览检查、隔离Phaser场景的帧注册与播放检查。
+- `tools/audit/inspect_character_grip.py`：上一批候选的只读骨骼/武器空间诊断。
 - 本次权威制作脚本快照保留在`references/silverwolf/model3d/character_aim_study_v1/source_snapshot/`，报告记录哈希。
 
 ```powershell
-& 'D:\Steam\steamapps\common\Blender\blender.exe' --background --threads 4 --python tools/build_character_aim_study.py -- --output character_aim_reproduction_01
+& 'D:\Steam\steamapps\common\Blender\blender.exe' --background --threads 4 --python tools/audit/build_character_aim_study.py -- --output character_aim_reproduction_01
 ```
 
 `--probe`只渲染各方向低位和瞄准两帧，但仍保存完整时间线。原probe目录与完整study目录均保留。预览/浏览器工具目前指定本批路径，新批次须明确改为新的源与输出路径，不能覆盖既有检查记录。

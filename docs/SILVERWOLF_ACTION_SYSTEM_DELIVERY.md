@@ -53,8 +53,8 @@ Completed checks:
 
 ```text
 node --check public/game.js
-node tools/cdp_game_smoke.cjs
-node tools/cdp_action_system_smoke.cjs
+node tools/test/cdp_game_smoke.cjs
+node tools/test/cdp_action_system_smoke.cjs
 ```
 
 Runtime results:

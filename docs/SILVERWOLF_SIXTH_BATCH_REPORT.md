@@ -34,7 +34,7 @@
 | 原 idle/run、实战/实验室、注册/碰撞、真实键盘移动停止 | 44 / 44 通过 | [专项 JSON](../references/silverwolf/review/polish_motion_20260908_v9/report.json) |
 | Node 规则 / 时间线 / 回放 / 身体采样 | 24 / 24 通过 | 四个现有单元测试文件 |
 | Python 原审查 / 限定准备 / 新候选审查 | 6 + 4 + 6 全部通过 | 三个工具测试文件 |
-| 运行配置生成一致性 | 通过 | `node tools/build_runtime_config.cjs --check` |
+| 运行配置生成一致性 | 通过 | `node tools/build/build_runtime_config.cjs --check` |
 | 运行文件不变校验 | 123 个 public 文件均与 v8 相同 | 新审查测试报告 publicIntegrity：新增/删除/改变均 0 |
 
 本轮共 **78 项浏览器检查、40 项工具测试通过**。正常页面无浏览器错误；故意缺一张候选的故障夹具验证可见错误及控件禁用，预期错误单独记录。新页面 JS 和浏览器检查脚本的语法检查通过。
@@ -49,14 +49,14 @@
 `C:/Users/hengxing/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe`。
 
 ```powershell
-python tools/test_idle_pose_review.py
-python tools/build_idle_pose_review.py public/assets/sprites/silverwolf/idle/silverwolf_idle_down_right_00_v1.png references/silverwolf/review/idle_breath_candidate_20260908_v1/inhale.png references/silverwolf/review/idle_breath_candidate_20260908_v2/inhale.png references/silverwolf/review/idle_breath_candidate_20260908_v3/inhale.png --out references/silverwolf/review/idle_review_NEW
-node tools/test_idle_pose_review_browser.cjs --source references/silverwolf/review/idle_review_NEW --out references/silverwolf/review/idle_checks_NEW
-node tools/test_motion_review_browser.cjs --out references/silverwolf/review/motion_NEW
-node tools/build_runtime_config.cjs --check
-node --test tools/test_runtime_rules.cjs tools/test_replay_rules.cjs tools/test_action_timeline.cjs tools/test_body_animation.cjs
-python tools/test_audit_package.py
-python tools/test_prepare_idle_sprite.py
+python tools/test/test_idle_pose_review.py
+python tools/audit/build_idle_pose_review.py public/assets/sprites/silverwolf/idle/silverwolf_idle_down_right_00_v1.png references/silverwolf/review/idle_breath_candidate_20260908_v1/inhale.png references/silverwolf/review/idle_breath_candidate_20260908_v2/inhale.png references/silverwolf/review/idle_breath_candidate_20260908_v3/inhale.png --out references/silverwolf/review/idle_review_NEW
+node tools/test/test_idle_pose_review_browser.cjs --source references/silverwolf/review/idle_review_NEW --out references/silverwolf/review/idle_checks_NEW
+node tools/test/test_motion_review_browser.cjs --out references/silverwolf/review/motion_NEW
+node tools/build/build_runtime_config.cjs --check
+node --test tools/test/test_runtime_rules.cjs tools/test/test_replay_rules.cjs tools/test/test_action_timeline.cjs tools/test/test_body_animation.cjs
+python tools/test/test_audit_package.py
+python tools/test/test_prepare_idle_sprite.py
 ```
 
 ## 后续与技能影响

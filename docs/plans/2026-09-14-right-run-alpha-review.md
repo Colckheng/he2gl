@@ -2,7 +2,7 @@
 
 上轮末尾明确询问：“是否允许仅对这四张做限定背景 alpha 遮罩，保留人物 RGB、原图和参数，不直接替换游戏素材？”用户随后回复“继续”。本轮按该范围执行，不扩大到七个生成输出或其他人物图。
 
-范围为 tools/right_run_selected_20260914_v1.json 的 selected 四张：contact_a、passing_a、passing_b 为 20260914 修正版，contact_b 为 20260913 首轮版本。旧 selection 文件中的未授权状态是当时记录，保留不改；本文件记录后续确认。
+范围为 tools/data/right_run_selected_20260914_v1.json 的 selected 四张：contact_a、passing_a、passing_b 为 20260914 修正版，contact_b 为 20260913 首轮版本。旧 selection 文件中的未授权状态是当时记录，保留不改；本文件记录后续确认。
 
 ## 处理约束
 

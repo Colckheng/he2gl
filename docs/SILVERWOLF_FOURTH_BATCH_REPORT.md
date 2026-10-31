@@ -30,7 +30,7 @@
 | 隔离 / 暂停 / 回放 | file/HTTP 46 项通过 | [实验室报告](../references/silverwolf/review/polish_lab_20260908_v7/report.json) |
 | 视觉对照与实战接线 | file/HTTP 24 项通过 | [对照报告](../references/silverwolf/review/polish_motion_20260908_v7/report.json) |
 | Node 规则 / 时间线 / 回放 / 身体采样 | 21 项通过 | 四个单元测试文件 |
-| Python 素材审查 | 6 项通过 | `tools/test_audit_package.py` |
+| Python 素材审查 | 6 项通过 | `tools/test/test_audit_package.py` |
 
 合计 **198 项浏览器检查、27 项工具测试通过**，两种协议无浏览器运行异常。新增测试包含：完整循环无叠加、仅指定动作/方向生效、实战与实验室一致、原版选帧/混合公式不变、负相位与循环接缝、审查页暂停与步进。配置生成检查和 game.js 语法检查通过。
 
@@ -43,12 +43,12 @@
 从项目根目录运行，输出必须是新目录：
 
 ```powershell
-node tools/build_runtime_config.cjs --check
-node --test tools/test_runtime_rules.cjs tools/test_replay_rules.cjs tools/test_action_timeline.cjs tools/test_body_animation.cjs
-node tools/test_motion_review_browser.cjs --out references/silverwolf/review/motion_NEW --video
-node tools/test_action_events_browser.cjs --out references/silverwolf/review/events_NEW
-node tools/test_action_lab_browser.cjs --out references/silverwolf/review/lab_NEW
-node tools/capture_silverwolf_baseline.cjs --out references/silverwolf/review/runtime_NEW --verify
+node tools/build/build_runtime_config.cjs --check
+node --test tools/test/test_runtime_rules.cjs tools/test/test_replay_rules.cjs tools/test/test_action_timeline.cjs tools/test/test_body_animation.cjs
+node tools/test/test_motion_review_browser.cjs --out references/silverwolf/review/motion_NEW --video
+node tools/test/test_action_events_browser.cjs --out references/silverwolf/review/events_NEW
+node tools/test/test_action_lab_browser.cjs --out references/silverwolf/review/lab_NEW
+node tools/harness/capture_silverwolf_baseline.cjs --out references/silverwolf/review/runtime_NEW --verify
 ```
 
 移除配置中的 `bodyAnimationProfiles.run_unarmed.down_right` 并重新运行配置生成器，可恢复旧混合；原素材和之前所有审查包保留。Python 审查工具已同步使用徒手 run 方向配置，避免 GIF 仍显示旧混合。新增 alpha 检查工具只读源图片，拒绝覆盖已有输出 JSON。

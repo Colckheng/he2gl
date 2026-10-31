@@ -49,8 +49,8 @@
 
 ## 复现与进度
 
-`node tools/capture_relative_movement.cjs NEW_OUTPUT_DIRECTORY` 使用现有Chromium/CDP与ffmpeg，拒绝覆盖旧输出。只在片段之间设置位置/镜头、通过真实UI收起遮挡按键说明；不改控制器、动作相位、模拟速度或资源。先前被UI覆盖层拦住的采集保留在 `relative_movement_baseline_20260927_ui_guard_attempt/`，不计入完成结果。
+`node tools/external/capture_relative_movement.cjs NEW_OUTPUT_DIRECTORY` 使用现有Chromium/CDP与ffmpeg，拒绝覆盖旧输出。只在片段之间设置位置/镜头、通过真实UI收起遮挡按键说明；不改控制器、动作相位、模拟速度或资源。先前被UI覆盖层拦住的采集保留在 `relative_movement_baseline_20260927_ui_guard_attempt/`，不计入完成结果。
 
-`tools/probe_relative_gait.py` 在Blender中读取并测量当前骨骼，不保存或修改工程。`tools/build_relative_movement_review.py` 将已完成的采集与骨骼数据整理为本地审查页。
+`tools/audit/probe_relative_gait.py` 在Blender中读取并测量当前骨骼，不保存或修改工程。`tools/audit/build_relative_movement_review.py` 将已完成的采集与骨骼数据整理为本地审查页。
 
 M1-01已完成基线交付；M1-02规则已制定，运行修正及边界验收尚未完成。下一批进入M1-03四类步态小样；M1-02的输入修正可与小样并行，最终由M1-04接入验证。此报告不宣称发现的问题已被修复。

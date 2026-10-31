@@ -46,12 +46,12 @@
 ## 复验
 
 ```powershell
-node tools/test_drone_training_browser.cjs references/environment/training_v1/drone_NEW
-node tools/test_training_environment_browser.cjs references/environment/training_v1/drone_environment_NEW
-node tools/test_training_session_browser.cjs references/environment/training_v1/drone_free_NEW
-node tools/test_training_challenge_browser.cjs references/environment/training_v1/drone_challenge_NEW
-node tools/test_relay_gameplay.cjs references/silverwolf/review/relay_drone_NEW
-node --test tools/test_drone_training.cjs tools/test_relay_rules.cjs tools/test_training_session.cjs tools/test_runtime_rules.cjs tools/test_aim_input.cjs tools/test_combat_feedback.cjs tools/test_character_3d.cjs tools/test_action_timeline.cjs
+node tools/test/test_drone_training_browser.cjs references/environment/training_v1/drone_NEW
+node tools/test/test_training_environment_browser.cjs references/environment/training_v1/drone_environment_NEW
+node tools/test/test_training_session_browser.cjs references/environment/training_v1/drone_free_NEW
+node tools/test/test_training_challenge_browser.cjs references/environment/training_v1/drone_challenge_NEW
+node tools/test/test_relay_gameplay.cjs references/silverwolf/review/relay_drone_NEW
+node --test tools/test/test_drone_training.cjs tools/test/test_relay_rules.cjs tools/test/test_training_session.cjs tools/test/test_runtime_rules.cjs tools/test/test_aim_input.cjs tools/test/test_combat_feedback.cjs tools/test/test_character_3d.cjs tools/test/test_action_timeline.cjs
 ```
 
 输出路径需为新目录，避免覆盖证据。

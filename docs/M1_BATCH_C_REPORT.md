@@ -29,7 +29,7 @@
 | 资源衔接 | 2,944项通过，含收步首末像素/锚点及跨身体朝向同一步幅 | [衔接验证](../references/silverwolf/model3d/relative_gait_v2/integration_asset_validation.json) |
 | 真实键鼠组合 | 训练场64组、正式任务64组；共647项断言通过 | [最终证据索引](../references/silverwolf/review/m1_batch_c_20260930/report.json) |
 | 正式任务回归 | file和HTTP共16项通过 | [任务回归](../references/silverwolf/review/m1_batch_c_mission_20260930_v2/report.json) |
-| 单元检查 | 11项既有角色、8项瞄准及2项相对步态选择通过 | tools/test_character_3d.cjs、test_aim_input.cjs、test_relative_clips.cjs |
+| 单元检查 | 11项既有角色、8项瞄准及2项相对步态选择通过 | tools/test/test_character_3d.cjs、test_aim_input.cjs、test_relative_clips.cjs |
 
 键鼠组合检查包含跑步/跑射选择、实际位移相位、固定缩放/原点/碰撞、收步、快速重启、开火打断、转瞄准及正式地图撞墙。两入口观测到缓存最多32张，无运行错误或资源错误。
 

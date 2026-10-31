@@ -45,14 +45,14 @@
 从项目根目录运行，输出目录必须是新目录：
 
 ```powershell
-node tools/build_runtime_config.cjs --check
-node --test tools/test_runtime_rules.cjs tools/test_replay_rules.cjs tools/test_action_timeline.cjs tools/test_body_animation.cjs
-python tools/test_audit_package.py
-python tools/test_prepare_idle_sprite.py
-node tools/test_motion_review_browser.cjs --out references/silverwolf/review/motion_NEW
-node tools/test_action_events_browser.cjs --out references/silverwolf/review/events_NEW
-node tools/test_action_lab_browser.cjs --out references/silverwolf/review/lab_NEW
-node tools/capture_silverwolf_baseline.cjs --out references/silverwolf/review/runtime_NEW --verify
+node tools/build/build_runtime_config.cjs --check
+node --test tools/test/test_runtime_rules.cjs tools/test/test_replay_rules.cjs tools/test/test_action_timeline.cjs tools/test/test_body_animation.cjs
+python tools/test/test_audit_package.py
+python tools/test/test_prepare_idle_sprite.py
+node tools/test/test_motion_review_browser.cjs --out references/silverwolf/review/motion_NEW
+node tools/test/test_action_events_browser.cjs --out references/silverwolf/review/events_NEW
+node tools/test/test_action_lab_browser.cjs --out references/silverwolf/review/lab_NEW
+node tools/harness/capture_silverwolf_baseline.cjs --out references/silverwolf/review/runtime_NEW --verify
 ```
 
 Python 需要 Pillow。本轮实际使用 Codex 配置的 Python 运行时；图片处理脚本只接受已有真透明 RGBA，不对不透明棋盘格做算法抠图。

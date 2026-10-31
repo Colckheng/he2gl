@@ -60,11 +60,11 @@
 在项目根目录执行：
 
 ```powershell
-node tools/build_runtime_config.cjs
-node tools/build_runtime_config.cjs --check
-node --test tools/test_runtime_rules.cjs
+node tools/build/build_runtime_config.cjs
+node tools/build/build_runtime_config.cjs --check
+node --test tools/test/test_runtime_rules.cjs
 python -m unittest discover -s tools -p test_audit_package.py -v
-node tools/capture_silverwolf_baseline.cjs --verify
+node tools/harness/capture_silverwolf_baseline.cjs --verify
 ```
 
 最后一条命令自动创建新的日期目录，不会覆盖已有审查。浏览器自动检测本机 Chrome/Edge，可通过 SILVERWOLF_BROWSER 环境变量指定可执行文件。需要 Node 22+；Python 审查工具需要 Pillow；ffmpeg 用于生成录像。
@@ -72,8 +72,8 @@ node tools/capture_silverwolf_baseline.cjs --verify
 使用新捕获目录建立审查包与矩阵（将 CAPTURE_PATH 替换为捕获工具打印的路径，OUTPUT_PATH 必须尚不存在）：
 
 ```powershell
-python tools/build_silverwolf_audit_package.py --public-dir CAPTURE_PATH/snapshot/public --runtime-dir CAPTURE_PATH/runtime --out OUTPUT_PATH
-node tools/build_action_coverage.cjs CAPTURE_PATH MATRIX_OUTPUT_PATH
+python tools/audit/build_silverwolf_audit_package.py --public-dir CAPTURE_PATH/snapshot/public --runtime-dir CAPTURE_PATH/runtime --out OUTPUT_PATH
+node tools/build/build_action_coverage.cjs CAPTURE_PATH MATRIX_OUTPUT_PATH
 ```
 
 ## 下一批

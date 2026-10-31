@@ -93,8 +93,8 @@
 
 1. 在现有模型与骨架上修改目标动作，保留可编辑源与变更范围。
 2. 先导出少量同视角样板，在实际世界尺寸和位移中检查比例、脚步、握枪与方向。
-3. 原47动作用tools/silverwolf_3d_library.py导出，见 [高清重建说明](../references/silverwolf/model3d/animation_hd_v1/README.md)；相对步态用tools/build_relative_gait_library.py，见 [相对步态重建](../references/silverwolf/model3d/relative_gait_v2/README.md)。
-4. 原动作用tools/pack_3d_hd.py；相对步态用tools/pack_relative_gait_library.py检查原生帧、透明留白、布局与锚点，生成独立候选清单。
+3. 原47动作用tools/blender/silverwolf_3d_library.py导出，见 [高清重建说明](../references/silverwolf/model3d/animation_hd_v1/README.md)；相对步态用tools/build/build_relative_gait_library.py，见 [相对步态重建](../references/silverwolf/model3d/relative_gait_v2/README.md)。
+4. 原动作用tools/build/pack_3d_hd.py；相对步态用tools/build/pack_relative_gait_library.py检查原生帧、透明留白、布局与锚点，生成独立候选清单。
 5. 完整性与相关视觉检查通过后同步游戏清单，生成并检查运行配置。
 6. 验证受影响输入与任务路径，保存真实截图、结果与限制；出现新问题再扩大检查范围。
 7. 更新状态、路线任务与批次记录。旧版本和失败报告保留，不覆盖为通过结果。

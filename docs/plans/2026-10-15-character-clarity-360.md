@@ -53,7 +53,7 @@
 - [运行采样与绕行方向](../../references/silverwolf/review/character_render_audit_20261015/runtime_v2.json)
 - [清晰度对照图](../../references/silverwolf/review/character_render_audit_20261015/clarity_evidence.png)：实际显示裁切统一按最近邻放大2倍，仅用于检查像素；右侧为原生跑步帧。
 - [采样摘要](../../references/silverwolf/review/character_render_audit_20261015/summary.json)
-- 核查脚本：`tools/audit_character_render_source.py`、`tools/audit_character_runtime_clarity.cjs`。本次未修改public玩法或角色资源。
+- 核查脚本：`tools/audit/audit_character_render_source.py`、`tools/audit/audit_character_runtime_clarity.cjs`。本次未修改public玩法或角色资源。
 
 ## 3. 路线比较与建议
 

@@ -65,11 +65,11 @@ window.silverWolfActionDemo.getEvents();
 从项目根目录复现，输出目录必须为新目录：
 
 ```powershell
-node tools/build_runtime_config.cjs --check
-node --test tools/test_runtime_rules.cjs tools/test_replay_rules.cjs tools/test_action_timeline.cjs
-node tools/test_action_events_browser.cjs --out references/silverwolf/review/events_NEW_VERSION
-node tools/test_action_lab_browser.cjs --out references/silverwolf/review/lab_NEW_VERSION
-node tools/capture_silverwolf_baseline.cjs --out references/silverwolf/review/runtime_NEW_VERSION --verify
+node tools/build/build_runtime_config.cjs --check
+node --test tools/test/test_runtime_rules.cjs tools/test/test_replay_rules.cjs tools/test/test_action_timeline.cjs
+node tools/test/test_action_events_browser.cjs --out references/silverwolf/review/events_NEW_VERSION
+node tools/test/test_action_lab_browser.cjs --out references/silverwolf/review/lab_NEW_VERSION
+node tools/harness/capture_silverwolf_baseline.cjs --out references/silverwolf/review/runtime_NEW_VERSION --verify
 ```
 
 ## 边界与下一步

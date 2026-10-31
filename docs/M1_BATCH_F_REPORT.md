@@ -28,11 +28,11 @@
 修改前运行文件保存在`references/environment/training_v1/session_20261015_before/`。本目录没有Git元数据，未提交Git提交。
 
 ```powershell
-node tools/test_training_session_browser.cjs references/environment/training_v1/session_rules_NEW
-node tools/test_training_environment_browser.cjs references/environment/training_v1/session_environment_NEW
-node tools/test_3d_mission_browser.cjs references/silverwolf/review/mission_session_NEW
-node tools/test_shot_runtime_browser.cjs --entry index --out references/silverwolf/review/shot_session_NEW
-node --test tools/test_training_session.cjs tools/test_runtime_rules.cjs tools/test_aim_input.cjs tools/test_combat_feedback.cjs tools/test_character_3d.cjs tools/test_action_timeline.cjs
+node tools/test/test_training_session_browser.cjs references/environment/training_v1/session_rules_NEW
+node tools/test/test_training_environment_browser.cjs references/environment/training_v1/session_environment_NEW
+node tools/test/test_3d_mission_browser.cjs references/silverwolf/review/mission_session_NEW
+node tools/test/test_shot_runtime_browser.cjs --entry index --out references/silverwolf/review/shot_session_NEW
+node --test tools/test/test_training_session.cjs tools/test/test_runtime_rules.cjs tools/test/test_aim_input.cjs tools/test/test_combat_feedback.cjs tools/test/test_character_3d.cjs tools/test/test_action_timeline.cjs
 ```
 
 输出目录应使用新名称，避免覆盖证据。

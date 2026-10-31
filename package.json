@@ -5,8 +5,8 @@
   "description": "银狼 · 霓虹中继站：Phaser 2.5D 动作射击原型与实时 3D 对比样板",
   "scripts": {
     "serve": "node tools/serve_realtime.cjs",
-    "test": "node --test tools/test_action_timeline.cjs tools/test_aim_input.cjs tools/test_body_animation.cjs tools/test_character_3d.cjs tools/test_combat_feedback.cjs tools/test_drone_training.cjs tools/test_input_sequence_rules.cjs tools/test_lab_motion.cjs tools/test_relative_clips.cjs tools/test_relay_rules.cjs tools/test_replay_rules.cjs tools/test_runtime_rules.cjs tools/test_training_session.cjs",
-    "test:browser:realtime": "node tools/test_realtime_comparison_browser.cjs"
+    "test": "node --test tools/test/test_action_timeline.cjs tools/test/test_aim_input.cjs tools/test/test_body_animation.cjs tools/test/test_character_3d.cjs tools/test/test_combat_feedback.cjs tools/test/test_drone_training.cjs tools/test/test_input_sequence_rules.cjs tools/test/test_lab_motion.cjs tools/test/test_relative_clips.cjs tools/test/test_relay_rules.cjs tools/test/test_replay_rules.cjs tools/test/test_runtime_rules.cjs tools/test/test_training_session.cjs",
+    "test:browser:realtime": "node tools/test/test_realtime_comparison_browser.cjs"
   },
   "engines": {
     "node": ">=20"

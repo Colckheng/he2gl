@@ -23,7 +23,7 @@
 - [深色背景检查](../references/silverwolf/review/right_stance_mask_inspect_20260913_v1/dark.png) / [浅色背景检查](../references/silverwolf/review/right_stance_mask_inspect_20260913_v1/light.png)
 - [站跑硬切 GIF](../references/silverwolf/review/right_stance_transition_20260913_v1/stand_run_compare.gif) / [静态对照](../references/silverwolf/review/right_stance_transition_20260913_v1/stand_run_compare.png)
 - 内置生图提示词：[v1 姿态编辑](../references/silverwolf/review/right_stance_20260913_v1/prompt.md)、[v2 透明修正](../references/silverwolf/review/right_stance_20260913_v2/prompt.md)。原输出、输入副本、尺寸/alpha/hash 均在对应目录。
-- 限定遮罩配方：tools/right_stance_masks_20260913_v1.json；九个人物检查点、多处独立背景种子和保护多边形均记录。原 RGB、遮罩、输出与处理工具 hash 保存在小样包。
+- 限定遮罩配方：tools/data/right_stance_masks_20260913_v1.json；九个人物检查点、多处独立背景种子和保护多边形均记录。原 RGB、遮罩、输出与处理工具 hash 保存在小样包。
 - 仅用于预览的人工鞋底参考点为 (669,1182)、(863,1158)，不等于自动脚底接触检测。绘制时完整画布统一映射后，参考均值落到既有 +48 阴影参考面；原点并未写入运行配置。
 
 ## 本次验证
@@ -37,7 +37,7 @@
 
 路径前缀均为 references/silverwolf/review/。本批没有修改运行文件，未重跑或重复计入第九批的 408 项浏览器检查，也未创建虚假的新可玩版本。所有数值通过都不能代替动态、美术与用户试玩验收。
 
-复验：`node tools/verify_right_stance_package.cjs NEW_JSON_FILE`；像素与工具回归：`python -m unittest discover -s tools -p 'test_*.py'`。所有输出命令使用新目录/新文件，不覆盖旧证据。
+复验：`node tools/audit/verify_right_stance_package.cjs NEW_JSON_FILE`；像素与工具回归：`python -m unittest discover -s tools -p 'test_*.py'`。所有输出命令使用新目录/新文件，不覆盖旧证据。
 
 ## 保留的失败
 

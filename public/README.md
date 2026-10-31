@@ -97,23 +97,23 @@
 | `references/silverwolf/model3d/animation_v2/silverwolf_all_actions.blend` | 可编辑骨骼动作工程 |
 | `references/silverwolf/model3d/animation_hd_v1/` | 高清原生帧、候选清单与校验报告 |
 | `references/silverwolf/model3d/relative_gait_v2/` | 相对步态Blender工程、原生帧、来源指纹与验证报告 |
-| `tools/silverwolf_3d_library.py`、`tools/silverwolf_3d_gestures.py`、`tools/silverwolf_3d_props.py` | Blender 动作、手势、武器与渲染脚本 |
-| `tools/pack_3d_hd.py` | 高清验证与打包，生成候选清单 |
-| `tools/relative_gait_contract.py`、`tools/build_relative_gait_library.py` | 相对步态参数、骨骼动作、原生渲染与工程验证 |
-| `tools/pack_relative_gait_library.py`、`tools/validate_relative_gait_library.py` | 独立步态打包、完整发布与注册/收步验证 |
+| `tools/blender/silverwolf_3d_library.py`、`tools/blender/silverwolf_3d_gestures.py`、`tools/blender/silverwolf_3d_props.py` | Blender 动作、手势、武器与渲染脚本 |
+| `tools/build/pack_3d_hd.py` | 高清验证与打包，生成候选清单 |
+| `tools/blender/relative_gait_contract.py`、`tools/build/build_relative_gait_library.py` | 相对步态参数、骨骼动作、原生渲染与工程验证 |
+| `tools/build/pack_relative_gait_library.py`、`tools/audit/validate_relative_gait_library.py` | 独立步态打包、完整发布与注册/收步验证 |
 | `public/realtime-review.html`、`public/realtime-review.js` | 实时 3D 对比样板页：GLB 加载、偏航/相对步态映射、2D 对照与遮挡探针 |
 | `references/silverwolf/model3d/realtime_v1/` | 实时样板 GLB、可编辑工程与导出报告 |
-| `tools/serve_realtime.cjs`、`tools/test_realtime_comparison_browser.cjs` | 本地 HTTP 入口与五道门浏览器验证 |
+| `tools/serve_realtime.cjs`、`tools/test/test_realtime_comparison_browser.cjs` | 本地 HTTP 入口与五道门浏览器验证 |
 
-在项目根目录执行 `node tools/build_runtime_config.cjs` 同步生成运行配置，再执行 `node tools/build_runtime_config.cjs --check` 检查。角色重建参数和候选清单接入步骤以高清资源文档为准；`animation_v2` 的 384 版流程与旧打包器仅用于旧版资源，不能覆盖当前高清清单。
+在项目根目录执行 `node tools/build/build_runtime_config.cjs` 同步生成运行配置，再执行 `node tools/build/build_runtime_config.cjs --check` 检查。角色重建参数和候选清单接入步骤以高清资源文档为准；`animation_v2` 的 384 版流程与旧打包器仅用于旧版资源，不能覆盖当前高清清单。
 
-按修改范围选择现有验证：`tools/test_character_3d.cjs`检查采样与注册，`tools/test_pack_3d_hd.py`检查打包，`tools/test_locomotion_runtime_browser.cjs`检查原移动回归，`tools/test_relative_clips.cjs`及`tools/test_relative_runtime_browser.cjs`检查相对步态，`tools/test_shot_runtime_browser.cjs`检查发射瞬间、冷却和伤害，`tools/test_3d_mission_browser.cjs`检查任务行为，`tools/check_3d_display.cjs`检查显示密度。当前射击结果见[批次D报告](../docs/M1_BATCH_D_REPORT.md)，相对步态证据见批次C报告；旧显示与打包回归保留在高清资源文档中。
+按修改范围选择现有验证：`tools/test/test_character_3d.cjs`检查采样与注册，`tools/test/test_pack_3d_hd.py`检查打包，`tools/test/test_locomotion_runtime_browser.cjs`检查原移动回归，`tools/test/test_relative_clips.cjs`及`tools/test/test_relative_runtime_browser.cjs`检查相对步态，`tools/test/test_shot_runtime_browser.cjs`检查发射瞬间、冷却和伤害，`tools/test/test_3d_mission_browser.cjs`检查任务行为，`tools/audit/check_3d_display.cjs`检查显示密度。当前射击结果见[批次D报告](../docs/M1_BATCH_D_REPORT.md)，相对步态证据见批次C报告；旧显示与打包回归保留在高清资源文档中。
 
 ## 当前边界与下一步
 
 M1批次B的身体方向迟滞、近身瞄准保护、首发方向与切页/UI输入释放继续有效。批次C已把相对步态接入两入口的步枪实战：各64组组合、合计647项断言及16项正式任务回归通过。详见 [批次C报告](../docs/M1_BATCH_C_REPORT.md)。手枪与近战仍沿用原步态；完整网格穿插、最终美术及长局性能尚未验收。
 
-批次D已统一发射方向与冷却；[批次E](../docs/M1_BATCH_E_REPORT.md)新增声音、命中/受击动作与可调反馈，相关验证使用`tools/test_combat_feedback.cjs`及`tools/test_feedback_runtime_browser.cjs`。下一步整理动作优先级和取消规则，再打磨完整任务节奏；音色和密集交战观感仍需实际试玩。具体顺序以长期路线图为准。
+批次D已统一发射方向与冷却；[批次E](../docs/M1_BATCH_E_REPORT.md)新增声音、命中/受击动作与可调反馈，相关验证使用`tools/test/test_combat_feedback.cjs`及`tools/test/test_feedback_runtime_browser.cjs`。下一步整理动作优先级和取消规则，再打磨完整任务节奏；音色和密集交战观感仍需实际试玩。具体顺序以长期路线图为准。
 
 47 个动作的覆盖、自动检查通过与高清升级，不能替代逐动作美术验收或整局体验验收。技能、弹药与成长体系、完整教程和设置、存档、平台适配及发布准备仍需按路线图推进。人物模型的署名与使用限制沿用源模型资料，发布范围尚未完成确认。
 

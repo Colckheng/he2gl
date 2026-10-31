@@ -17,7 +17,7 @@
 
 首轮新四帧在固定中性原点下的眼点位置更集中，旧四帧则使用当前各自运行原点。该诊断是人工近似标记，原始点误差约旧图 ±4 px、新图 ±6 px，不是自动骨架或视觉验收。首轮结果也不能未经复核直接当作三张修正版的精确测量。
 
-参数与原始数据：tools/right_run_landmarks_20260913_v1.json；输出见 [首轮标记报告](../references/silverwolf/review/right_run_rebuild_raw_review_20260913_v1/report.json)。
+参数与原始数据：tools/data/right_run_landmarks_20260913_v1.json；输出见 [首轮标记报告](../references/silverwolf/review/right_run_rebuild_raw_review_20260913_v1/report.json)。
 
 ## 当前状态与剩余问题
 

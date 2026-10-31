@@ -35,8 +35,8 @@ Python 首轮 49 通过、1 失败：新测试把已检查的背景楔形区下�
 
 ```powershell
 & 'C:/Users/hengxing/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe' -m unittest discover -s tools -p 'test_*.py'
-node --test tools/test_runtime_rules.cjs tools/test_replay_rules.cjs tools/test_action_timeline.cjs tools/test_body_animation.cjs tools/test_lab_motion.cjs tools/test_input_sequence_rules.cjs
-node tools/build_runtime_config.cjs --check
+node --test tools/test/test_runtime_rules.cjs tools/test/test_replay_rules.cjs tools/test/test_action_timeline.cjs tools/test/test_body_animation.cjs tools/test/test_lab_motion.cjs tools/test/test_input_sequence_rules.cjs
+node tools/build/build_runtime_config.cjs --check
 ```
 
 ## 下一步与停点

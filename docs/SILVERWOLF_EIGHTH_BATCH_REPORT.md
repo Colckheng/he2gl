@@ -29,7 +29,7 @@
 
 ## 美术与来源审查
 
-- 最终修复图、逐帧四列联系表、来源副本、背景遮罩和报告：[素材恢复包](../references/silverwolf/review/player_asset_restore_20260913_v2/README.md)。配方为 tools/character_masks_20260913_v4.json。
+- 最终修复图、逐帧四列联系表、来源副本、背景遮罩和报告：[素材恢复包](../references/silverwolf/review/player_asset_restore_20260913_v2/README.md)。配方为 tools/data/character_masks_20260913_v4.json。
 - 脚本保留源图 RGB，只改选中背景 alpha；跑步只做整数平移，未遮罩像素逐点等于源 RGBA。站姿从原图单元裁出，采用记录的固定等比缩放，不按轮廓拉伸。
 - 旧的 106 张 public PNG 全部与 v11 相同。新版新增 36 张，不覆盖源图或旧运行图；所有失败候选也保留。
 - 28 张跑步图累计有 198,830 个源非透明像素较受损版本恢复了 alpha。这是像素一致性计数，不是人工逐像素语义标注，也不能证明每一根细白边都已精修。
@@ -49,7 +49,7 @@
 - [最终完整基线与可玩快照](../references/silverwolf/review/polish_runtime_20260913_v13/README.md)含 file/HTTP 八向录像与 snapshot_manifest.json。235 个快照文件验证一致，当前 public 的 161 个文件与该快照一致。录像为基于 CDP 时间戳的可变帧率记录，不是 60fps 性能证明。
 - v12 的 82 项同样通过；之后更新 public/README 与工具说明，再冻结、复跑 v13。两次基线不重复计入本批 348 项，旧快照完整保留。报告本身在最终检查后补记归档信息，不改变运行文件。
 - [覆盖矩阵](../references/silverwolf/review/player_feedback_coverage_20260913_v2/README.md)仍为 880 格 / 26 格实际输入观测，仅更新站姿素材来源；没有把其他未测格子标成通过。
-- [最终一致性核对](../references/silverwolf/review/player_experience_20260913_v1/closeout.json)核验专项源码 hash、冻结版本、当前 public、保存的工具测试日志与素材核验报告。复验：`node tools/verify_player_feedback_package.cjs NEW_JSON_FILE`。
+- [最终一致性核对](../references/silverwolf/review/player_experience_20260913_v1/closeout.json)核验专项源码 hash、冻结版本、当前 public、保存的工具测试日志与素材核验报告。复验：`node tools/audit/verify_player_feedback_package.cjs NEW_JSON_FILE`。
 - 无 Git 元数据，不创建虚假提交。需要回退时在新目录打开旧快照，不覆盖当前工作区。
 
 ## 接下来
