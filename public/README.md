@@ -1,6 +1,8 @@
 # 银狼 · 霓虹中继站与动作训练场
 
-最后同步：2026-10-15。
+最后同步：2026-10-31。
+
+2026-10-31 新增实时 3D 对比样板 `realtime-review.html`：加载 `realtime_v1/silverwolf.glb`，验证连续 360° 鼠标跟随、8 方向相对步态、遮挡与枪口锚点，并与 2D 图集同屏对照。该页需本地 HTTP，不替换正式资源；结果见[对比判决](../docs/plans/2026-10-31-realtime-comparison.md)。
 
 训练场可走范围已扩大到2560×960，面积为原来的3倍，人物尺寸与镜头倍率保持。支持自由练习、60秒射击挑战和1～3架无人机对练，含暂停、结束、完整重试及成绩，见[批次H](../docs/M1_BATCH_H_REPORT.md)。
 
@@ -14,8 +16,9 @@
 | --- | --- | --- |
 | [index.html](index.html) | 正式任务原型「霓虹中继站」 | 接入中央终端、抵御无人机、完成上传并撤离，含胜负结算与重开 |
 | [training.html](training.html) | 自由训练与动作实验室 | 武器切换、靶子、47 个动作的八方向预览、慢放与单步 |
+| [realtime-review.html](realtime-review.html) | 实时 3D 对比样板（实验页） | GLB 角色、连续 360° 瞄准、8 方向相对步态、2D 同屏对照；需本地 HTTP |
 
-两个页面均可直接在浏览器打开本地文件，也支持通过本地 HTTP 服务访问。它们默认使用当前 3D 高清角色资源，旧链接中的 `?sample=chibi3d` 不再是必要条件。首次打开等待角色资源载入；更新资源后刷新页面。
+前两个页面均可直接在浏览器打开本地文件，也支持通过本地 HTTP 服务访问。实时 3D 样板因 ES Module 与 GLB 加载限制必须走 HTTP：在项目根目录运行 `node tools/serve_realtime.cjs`（或 `npm run serve`），访问 `http://127.0.0.1:8420/public/realtime-review.html`。它们默认使用当前 3D 高清角色资源，旧链接中的 `?sample=chibi3d` 不再是必要条件。首次打开等待角色资源载入；更新资源后刷新页面。
 
 ## 正式任务操作
 
@@ -98,6 +101,9 @@
 | `tools/pack_3d_hd.py` | 高清验证与打包，生成候选清单 |
 | `tools/relative_gait_contract.py`、`tools/build_relative_gait_library.py` | 相对步态参数、骨骼动作、原生渲染与工程验证 |
 | `tools/pack_relative_gait_library.py`、`tools/validate_relative_gait_library.py` | 独立步态打包、完整发布与注册/收步验证 |
+| `public/realtime-review.html`、`public/realtime-review.js` | 实时 3D 对比样板页：GLB 加载、偏航/相对步态映射、2D 对照与遮挡探针 |
+| `references/silverwolf/model3d/realtime_v1/` | 实时样板 GLB、可编辑工程与导出报告 |
+| `tools/serve_realtime.cjs`、`tools/test_realtime_comparison_browser.cjs` | 本地 HTTP 入口与五道门浏览器验证 |
 
 在项目根目录执行 `node tools/build_runtime_config.cjs` 同步生成运行配置，再执行 `node tools/build_runtime_config.cjs --check` 检查。角色重建参数和候选清单接入步骤以高清资源文档为准；`animation_v2` 的 384 版流程与旧打包器仅用于旧版资源，不能覆盖当前高清清单。
 

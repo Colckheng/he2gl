@@ -1,0 +1,396 @@
+{
+  "scope": "Realtime GLB prototype gates A-E; real CDP input, automated alignment and occlusion checks",
+  "protocols": [
+    {
+      "protocol": "http",
+      "url": "http://127.0.0.1:41109/public/realtime-review.html",
+      "checks": [
+        {
+          "id": "page_boots_without_browser_errors",
+          "pass": true,
+          "evidence": []
+        },
+        {
+          "id": "single_baked_animation_matches_export_report",
+          "pass": true,
+          "evidence": {
+            "animations": [
+              {
+                "name": "银狼_arm",
+                "duration": 9.333333015441895,
+                "tracks": 1464
+              }
+            ],
+            "reportSource": {
+              "name": "银狼_arm",
+              "duration": 9.333333015441895,
+              "tracks": 1464
+            }
+          }
+        },
+        {
+          "id": "nine_named_subclips_sliced_from_timeline",
+          "pass": true,
+          "evidence": [
+            {
+              "name": "idle",
+              "duration": 1
+            },
+            {
+              "name": "run_0",
+              "duration": 1
+            },
+            {
+              "name": "run_1",
+              "duration": 1
+            },
+            {
+              "name": "run_2",
+              "duration": 1
+            },
+            {
+              "name": "run_3",
+              "duration": 1
+            },
+            {
+              "name": "run_4",
+              "duration": 1
+            },
+            {
+              "name": "run_5",
+              "duration": 1
+            },
+            {
+              "name": "run_6",
+              "duration": 1
+            },
+            {
+              "name": "run_7",
+              "duration": 1
+            }
+          ]
+        },
+        {
+          "id": "skeleton_and_weapon_anchors_preserved",
+          "pass": true,
+          "evidence": {
+            "joints": 488,
+            "muzzle": true,
+            "barrel": true
+          }
+        },
+        {
+          "id": "character_bbox_is_plausible",
+          "pass": true,
+          "evidence": {
+            "width": 1.162858164060372,
+            "height": 1.7159301280564407,
+            "depth": 0.9322417759831888
+          }
+        },
+        {
+          "id": "all_38_materials_converted_to_toon",
+          "pass": true,
+          "evidence": [
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial"
+          ]
+        },
+        {
+          "id": "body_materials_keep_base_color_textures",
+          "pass": true,
+          "evidence": {
+            "textured": 33,
+            "texturedImages": [
+              null
+            ]
+          }
+        },
+        {
+          "id": "five_source_texture_images_only",
+          "pass": true,
+          "evidence": [
+            "头发 2048x2048",
+            "衣服 2048x2048",
+            "外套 2048x2048",
+            "脸 1024x1024",
+            "表情 1181x1181"
+          ]
+        },
+        {
+          "id": "hidden_dagger_not_drawn",
+          "pass": true
+        },
+        {
+          "id": "idle_clip_active_on_boot",
+          "pass": true,
+          "evidence": "idle"
+        },
+        {
+          "id": "aim_yaw_is_continuous_not_eight_sector_quantized",
+          "pass": true,
+          "evidence": [
+            86.04708149096206,
+            56.855213940942065,
+            36.883380614362466,
+            23.79545522231001,
+            14.392471781166932,
+            6.8164762637536,
+            0,
+            353.1835237362464,
+            345.60752821883307,
+            336.20454934214507,
+            323.11661938563753,
+            303.14479020258057,
+            273.95291850903794,
+            242.98165471586606,
+            220.4457316095595,
+            205.75942594554712,
+            195.44056205786856,
+            187.27639904633241,
+            180,
+            172.72360095366753,
+            164.55943794213147,
+            154.24056921511794,
+            139.55426839044048,
+            117.01834162120514
+          ]
+        },
+        {
+          "id": "pointer_up_aims_north",
+          "pass": true,
+          "evidence": 180
+        },
+        {
+          "id": "pointer_right_aims_east",
+          "pass": true,
+          "evidence": 88.0211860472034
+        },
+        {
+          "id": "pointer_down_aims_south",
+          "pass": true,
+          "evidence": 0
+        },
+        {
+          "id": "pointer_left_aims_west",
+          "pass": true,
+          "evidence": 271.9788139527966
+        },
+        {
+          "id": "forward_while_facing_north_plays_run_0",
+          "pass": true,
+          "evidence": {
+            "before": {
+              "ready": true,
+              "clip": "idle",
+              "aimDeg": 180,
+              "bodyYawDeg": 180,
+              "position": {
+                "x": 0,
+                "z": 0
+              },
+              "pointerWorld": {
+                "x": 0,
+                "z": -2.2957527297081146
+              },
+              "muzzle": {
+                "x": 0.12999986112117773,
+                "y": 0.9339999556541443,
+                "z": -0.49699999392032623
+              },
+              "fps": 299.752559782856,
+              "render": {
+                "calls": 57,
+                "triangles": 32544,
+                "textures": 7,
+                "geometries": 57
+              },
+              "compare": false,
+              "errors": []
+            },
+            "walking": {
+              "ready": true,
+              "clip": "run_0",
+              "aimDeg": 180,
+              "bodyYawDeg": 180,
+              "position": {
+                "x": 0,
+                "z": -0.9891650816194155
+              },
+              "pointerWorld": {
+                "x": 0,
+                "z": -3.0799242331129864
+              },
+              "muzzle": {
+                "x": 0.12999986112117773,
+                "y": 0.9339999556541443,
+                "z": -1.4861650755397418
+              },
+              "fps": 299.89688610588604,
+              "render": {
+                "calls": 57,
+                "triangles": 32544,
+                "textures": 7,
+                "geometries": 57
+              },
+              "compare": false,
+              "errors": []
+            }
+          }
+        },
+        {
+          "id": "aim_target_does_not_snap_while_walking",
+          "pass": true,
+          "evidence": 180
+        },
+        {
+          "id": "east_walk_while_facing_north_plays_left_strafe_run_6",
+          "pass": true,
+          "evidence": {
+            "ready": true,
+            "clip": "run_6",
+            "aimDeg": 184.92816389784736,
+            "bodyYawDeg": 184.92816389784736,
+            "position": {
+              "x": 0.836747587994803,
+              "z": -0.9945445225708728
+            },
+            "pointerWorld": {
+              "x": 0.633706776950609,
+              "z": -3.2869236298760947
+            },
+            "muzzle": {
+              "x": 0.923571250182627,
+              "y": 0.9339999556541443,
+              "z": -1.5008750564443736
+            },
+            "fps": 300.2457090746249,
+            "render": {
+              "calls": 57,
+              "triangles": 32544,
+              "textures": 7,
+              "geometries": 57
+            },
+            "compare": false,
+            "errors": []
+          }
+        },
+        {
+          "id": "idle_returns_after_keys_released",
+          "pass": true,
+          "evidence": "idle"
+        },
+        {
+          "id": "muzzle_marker_follows_animation",
+          "pass": true,
+          "evidence": {
+            "spread": 0.001486385795389289,
+            "sample": {
+              "x": 0.9652609599116383,
+              "y": 0.9339999556541443,
+              "z": -1.4919309629639488
+            }
+          }
+        },
+        {
+          "id": "cover_blocks_camera_to_character_ray",
+          "pass": true,
+          "evidence": {
+            "blocked": true,
+            "occluderDistance": 3.3520689441420006,
+            "characterDistance": 5.067080944895397
+          }
+        },
+        {
+          "id": "side_by_side_heights_align_within_2px",
+          "pass": true,
+          "evidence": {
+            "modelHeightPx": 439.4930368624209,
+            "spriteBBoxHeight": 763,
+            "spriteDisplayHeightPx": 439.49296744791667,
+            "spriteLoaded": true
+          }
+        },
+        {
+          "id": "no_browser_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "fixtures": [
+        {
+          "kind": "aim-north-then-walk"
+        },
+        {
+          "kind": "occluder-line-up",
+          "x": 1.6301336216536186,
+          "z": -0.6177348461003186
+        }
+      ],
+      "errors": []
+    },
+    {
+      "protocol": "file",
+      "url": "file:///D:/github/he2gl/public/realtime-review.html",
+      "checks": [
+        {
+          "id": "file_protocol_shows_http_requirement",
+          "pass": true
+        }
+      ],
+      "fixtures": [],
+      "errors": [
+        {
+          "kind": "network",
+          "requestId": "25888.3",
+          "timestamp": 9056.193828,
+          "type": "Script",
+          "errorText": "net::ERR_FAILED",
+          "canceled": false,
+          "corsErrorStatus": {
+            "corsError": "CorsDisabledScheme",
+            "failedParameter": ""
+          }
+        }
+      ],
+      "expectedFailure": "ES module / GLB cannot load from file://"
+    }
+  ],
+  "failed": []
+}

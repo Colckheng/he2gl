@@ -1,0 +1,42 @@
+{
+  "scope": "Realtime GLB prototype gates A-E; real CDP input, automated alignment and occlusion checks",
+  "protocols": [
+    {
+      "protocol": "http",
+      "url": "http://127.0.0.1:47858/public/realtime-review.html",
+      "checks": [],
+      "fixtures": [],
+      "errors": [],
+      "failure": "Error: Timeout: window.realtimeReview&&window.realtimeReview.ready===true\n    at Object.wait (D:\\github\\he2gl\\tools\\check_relay_scene.cjs:10:9)\n    at async main (D:\\github\\he2gl\\tools\\test_realtime_comparison_browser.cjs:41:7)"
+    },
+    {
+      "protocol": "file",
+      "url": "file:///D:/github/he2gl/public/realtime-review.html",
+      "checks": [
+        {
+          "id": "file_protocol_shows_http_requirement",
+          "pass": true
+        }
+      ],
+      "fixtures": [],
+      "errors": [
+        {
+          "kind": "network",
+          "requestId": "33892.3",
+          "timestamp": 8927.266872,
+          "type": "Script",
+          "errorText": "net::ERR_FAILED",
+          "canceled": false,
+          "corsErrorStatus": {
+            "corsError": "CorsDisabledScheme",
+            "failedParameter": ""
+          }
+        }
+      ],
+      "expectedFailure": "ES module / GLB cannot load from file://"
+    }
+  ],
+  "failed": [
+    "http:failure:Error: Timeout: window.realtimeReview&&window.realtimeReview.ready===true"
+  ]
+}

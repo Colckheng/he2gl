@@ -1,0 +1,172 @@
+{
+  "scope": "Realtime GLB prototype gates A-E; real CDP input, automated alignment and occlusion checks",
+  "protocols": [
+    {
+      "protocol": "http",
+      "url": "http://127.0.0.1:54271/public/realtime-review.html",
+      "checks": [
+        {
+          "id": "page_boots_without_browser_errors",
+          "pass": true,
+          "evidence": []
+        },
+        {
+          "id": "single_baked_animation_matches_export_report",
+          "pass": true,
+          "evidence": {
+            "animations": [
+              {
+                "name": "银狼_arm",
+                "duration": 9.333333015441895,
+                "tracks": 1464
+              }
+            ],
+            "reportSource": {
+              "name": "银狼_arm",
+              "duration": 9.333333015441895,
+              "tracks": 1464
+            }
+          }
+        },
+        {
+          "id": "nine_named_subclips_sliced_from_timeline",
+          "pass": true,
+          "evidence": [
+            {
+              "name": "idle",
+              "duration": 1
+            },
+            {
+              "name": "run_0",
+              "duration": 1
+            },
+            {
+              "name": "run_1",
+              "duration": 1
+            },
+            {
+              "name": "run_2",
+              "duration": 1
+            },
+            {
+              "name": "run_3",
+              "duration": 1
+            },
+            {
+              "name": "run_4",
+              "duration": 1
+            },
+            {
+              "name": "run_5",
+              "duration": 1
+            },
+            {
+              "name": "run_6",
+              "duration": 1
+            },
+            {
+              "name": "run_7",
+              "duration": 1
+            }
+          ]
+        },
+        {
+          "id": "skeleton_and_weapon_anchors_preserved",
+          "pass": true,
+          "evidence": {
+            "joints": 488,
+            "muzzle": true,
+            "barrel": true
+          }
+        },
+        {
+          "id": "character_bbox_is_plausible",
+          "pass": true,
+          "evidence": {
+            "width": 1.162858164060372,
+            "height": 1.7159301280564407,
+            "depth": 0.9322417759831888
+          }
+        },
+        {
+          "id": "all_38_materials_converted_to_toon",
+          "pass": false,
+          "evidence": [
+            "MeshBasicMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial",
+            "MeshToonMaterial"
+          ]
+        }
+      ],
+      "fixtures": [],
+      "errors": [],
+      "failure": "Error: all_38_materials_converted_to_toon\n    at check (D:\\github\\he2gl\\tools\\test_realtime_comparison_browser.cjs:30:24)\n    at main (D:\\github\\he2gl\\tools\\test_realtime_comparison_browser.cjs:63:7)"
+    },
+    {
+      "protocol": "file",
+      "url": "file:///D:/github/he2gl/public/realtime-review.html",
+      "checks": [
+        {
+          "id": "file_protocol_shows_http_requirement",
+          "pass": true
+        }
+      ],
+      "fixtures": [],
+      "errors": [
+        {
+          "kind": "network",
+          "requestId": "10576.3",
+          "timestamp": 9026.184542,
+          "type": "Script",
+          "errorText": "net::ERR_FAILED",
+          "canceled": false,
+          "corsErrorStatus": {
+            "corsError": "CorsDisabledScheme",
+            "failedParameter": ""
+          }
+        }
+      ],
+      "expectedFailure": "ES module / GLB cannot load from file://"
+    }
+  ],
+  "failed": [
+    "http:all_38_materials_converted_to_toon",
+    "http:failure:Error: all_38_materials_converted_to_toon"
+  ]
+}

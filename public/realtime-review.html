@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>银狼 实时 3D 对比样板 · He2GL</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./realtime-review.css">
+  <script type="importmap">
+    {"imports":{"three":"./vendor/three-r184/build/three.module.js","three/addons/":"./vendor/three-r184/examples/jsm/"}}
+  </script>
+  <script>
+    if (location.protocol === 'file:') {
+      document.addEventListener('DOMContentLoaded', function () {
+        var notice = document.getElementById('realtime-notice');
+        document.getElementById('notice-title').textContent = '需要本地 HTTP';
+        document.getElementById('notice-text').textContent =
+          'GLB 与 ES Module 无法通过 file:// 加载。请在项目根目录运行 node tools/serve_realtime.cjs，' +
+          '然后打开 http://127.0.0.1:8420/public/realtime-review.html';
+        notice.hidden = false;
+      });
+    }
+  </script>
+</head>
+<body>
+  <main id="realtime-root" aria-label="实时 3D 银狼样板：WASD 移动，鼠标 360 度瞄准"></main>
+  <section id="compare-panel" hidden>
+    <div class="compare-card">
+      <header><span class="compare-tag">2D 图集 · 当前方案</span><strong id="compare-label">idle_armed_primary / right</strong></header>
+      <canvas id="compare-sprite" width="768" height="768"></canvas>
+      <footer><span>可见高度已按 3D 模型自动对齐</span><output id="compare-metric">–</output></footer>
+    </div>
+  </section>
+  <header id="realtime-hud">
+    <div class="hud-title"><span class="hud-mark">✦</span><div><small>REALTIME COMPARISON / PROTOTYPE</small><strong>银狼 · 连续 360° 样板</strong></div></div>
+    <dl class="hud-grid">
+      <div><dt>动作</dt><dd id="hud-clip">–</dd></div>
+      <div><dt>瞄准角</dt><dd id="hud-aim">–</dd></div>
+      <div><dt>身体朝向</dt><dd id="hud-body">–</dd></div>
+      <div><dt>脚底位置</dt><dd id="hud-pos">–</dd></div>
+      <div><dt>FPS</dt><dd id="hud-fps">–</dd></div>
+      <div><dt>Draw / Tris</dt><dd id="hud-render">–</dd></div>
+    </dl>
+    <div class="hud-assets" id="hud-assets">加载中…</div>
+    <div class="hud-actions">
+      <button id="toggle-compare" type="button">2D 对照 (C)</button>
+      <button id="reset" type="button">重置 (R)</button>
+      <a href="./index.html">正式任务 ↗</a><a href="./training.html">训练场 ↗</a>
+    </div>
+  </header>
+  <section id="realtime-notice" hidden><div class="notice-card"><strong id="notice-title">提示</strong><p id="notice-text"></p></div></section>
+  <footer id="realtime-keys">
+    <span><kbd>WASD</kbd> 世界方向移动</span><span><kbd>鼠标</kbd> 连续 360° 瞄准</span>
+    <span><kbd>C</kbd> 2D 对照</span><span><kbd>R</kbd> 重置</span>
+    <span class="keys-note">原型页：不替换正式游戏资源</span>
+  </footer>
+  <script type="module" src="./realtime-review.js"></script>
+</body>
+</html>
