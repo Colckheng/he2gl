@@ -1,0 +1,15 @@
+{
+  "method": "manual visual landmarks; approximate, not automatic skeleton truth",
+  "note": "Crown excludes ponytail/ornament. Waist is the visible mid-waist skin above belt. Sole is a visible reference, NOT proof of contact. Approximate source-pixel uncertainty: old +/-4, new +/-6. No image transformation is authorized by these measurements.",
+  "rows": [
+    {"id":"neutral","group":"neutral","source":"references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png","crown":[761,199],"chin":[858,513],"eye":[842,439],"waist":[765,706],"sole":[863,1170]},
+    {"id":"old_0","group":"old","frame":0,"source":"public/assets/sprites/silverwolf/run/silverwolf_run_right_00_restored_v1.png","crown":[552,129],"chin":[602,326],"eye":[587,276],"waist":[492,455],"sole":[658,690]},
+    {"id":"old_1","group":"old","frame":1,"source":"public/assets/sprites/silverwolf/run/silverwolf_run_right_01_restored_v1.png","crown":[516,125],"chin":[565,326],"eye":[552,276],"waist":[482,456],"sole":[612,695]},
+    {"id":"old_2","group":"old","frame":2,"source":"public/assets/sprites/silverwolf/run/silverwolf_run_right_02_restored_v1.png","crown":[487,147],"chin":[535,347],"eye":[521,293],"waist":[445,473],"sole":[571,715]},
+    {"id":"old_3","group":"old","frame":3,"source":"public/assets/sprites/silverwolf/run/silverwolf_run_right_03_restored_v1.png","crown":[394,128],"chin":[435,332],"eye":[423,279],"waist":[354,455],"sole":[225,687]},
+    {"id":"contact_a","group":"new","source":"references/silverwolf/review/right_run_rebuild_20260913_v1/contact_a/candidate.png","crown":[760,197],"chin":[851,514],"eye":[839,440],"waist":[725,700],"sole":[866,1179]},
+    {"id":"passing_a","group":"new","source":"references/silverwolf/review/right_run_rebuild_20260913_v1/passing_a/candidate.png","crown":[744,190],"chin":[837,500],"eye":[827,422],"waist":[715,684],"sole":[748,1183]},
+    {"id":"contact_b","group":"new","source":"references/silverwolf/review/right_run_rebuild_20260913_v1/contact_b/candidate.png","crown":[755,198],"chin":[850,515],"eye":[837,439],"waist":[725,700],"sole":[866,1178]},
+    {"id":"passing_b","group":"new","source":"references/silverwolf/review/right_run_rebuild_20260913_v1/passing_b/candidate.png","crown":[759,198],"chin":[854,515],"eye":[841,438],"waist":[740,690],"sole":[690,1190]}
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "blender": "5.2.2 LTS",
+  "resolution": [
+    768,
+    768
+  ],
+  "projection": "orthographic",
+  "ortho_scale": 2.049999952316284,
+  "camera_elevation_degrees": 30,
+  "root_pixel": [
+    384.0,
+    689.9999942779541
+  ],
+  "model_object_scale": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "armature_scale": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "proportions": "original; unchanged",
+  "animation": "none; relaxed static pose",
+  "source_license": "source/星穹铁道——银狼/使用规则.txt"
+}

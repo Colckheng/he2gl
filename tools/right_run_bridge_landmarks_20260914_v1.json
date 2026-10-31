@@ -1,0 +1,14 @@
+{
+  "method": "Manually inspected image coordinates, not automatic skeleton or contact truth",
+  "uncertaintySourcePx": 10,
+  "sourceSize": 1254,
+  "groundReferenceSourceY": 1170,
+  "groundReferenceOrigin": "Mean of the old neutral sole reference points 1182 and 1158; no new per-pose ground snapping",
+  "rows": [
+    {"id":"passing_a","source":"references/silverwolf/review/right_run_inbetweens_20260914_v1/inputs/passing_a.png","eye":[830,425],"waist":[720,683],"nearSole":[775,1184],"farSole":[619,1058],"newlyGenerated":false},
+    {"id":"push_off_near","source":"references/silverwolf/review/right_run_inbetweens_20260914_v1/push_off_near/candidate.png","eye":[834,426],"waist":[724,678],"nearSole":[416,1177],"nearHeel":[331,1060],"farSole":[811,1051],"newlyGenerated":true},
+    {"id":"flight_far_lead","source":"references/silverwolf/review/right_run_inbetweens_20260914_v1/flight_far_lead/candidate.png","eye":[834,422],"waist":[716,668],"nearSole":[320,970],"farSole":[1005,1110],"newlyGenerated":true},
+    {"id":"contact_b","source":"references/silverwolf/review/right_run_inbetweens_20260914_v1/inputs/contact_b.png","eye":[837,439],"waist":[725,700],"nearSole":[347,1024],"farSole":[928,1175],"newlyGenerated":false}
+  ],
+  "limitations": "Sole marks are approximate visible boot-bottom references and cannot prove planted feet, sliding, force, collision or motion quality. RGB checkerboards remain in new sources. Do not authorize any image transformation from these marks."
+}

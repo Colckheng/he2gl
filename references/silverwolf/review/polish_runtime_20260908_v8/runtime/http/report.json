@@ -1,0 +1,6170 @@
+{
+  "protocol": "http",
+  "url": "http://127.0.0.1:2132/index.html",
+  "checks": [
+    {
+      "id": "page_and_controls",
+      "pass": true,
+      "detail": 47
+    },
+    {
+      "id": "all_runtime_textures_loaded",
+      "pass": true,
+      "detail": 38
+    },
+    {
+      "id": "movement_right",
+      "pass": true,
+      "detail": {
+        "action": "run_armed_primary",
+        "bodyDirection": "right",
+        "velocity": {
+          "x": 315,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": "standing_fire_right",
+      "pass": true,
+      "detail": "shoot_stand_primary"
+    },
+    {
+      "id": "moving_fire_right",
+      "pass": true,
+      "detail": "shoot_run_primary"
+    },
+    {
+      "id": "movement_up_right",
+      "pass": true,
+      "detail": {
+        "action": "run_armed_primary",
+        "bodyDirection": "up_right",
+        "velocity": {
+          "x": 222.73863607376245,
+          "y": -222.73863607376245
+        }
+      }
+    },
+    {
+      "id": "standing_fire_up_right",
+      "pass": true,
+      "detail": "shoot_stand_primary"
+    },
+    {
+      "id": "moving_fire_up_right",
+      "pass": true,
+      "detail": "shoot_run_primary"
+    },
+    {
+      "id": "movement_up",
+      "pass": true,
+      "detail": {
+        "action": "run_armed_primary",
+        "bodyDirection": "up",
+        "velocity": {
+          "x": 0,
+          "y": -315
+        }
+      }
+    },
+    {
+      "id": "standing_fire_up",
+      "pass": true,
+      "detail": "shoot_stand_primary"
+    },
+    {
+      "id": "moving_fire_up",
+      "pass": true,
+      "detail": "shoot_run_primary"
+    },
+    {
+      "id": "movement_up_left",
+      "pass": true,
+      "detail": {
+        "action": "run_armed_primary",
+        "bodyDirection": "up_left",
+        "velocity": {
+          "x": -222.73863607376245,
+          "y": -222.73863607376245
+        }
+      }
+    },
+    {
+      "id": "standing_fire_up_left",
+      "pass": true,
+      "detail": "shoot_stand_primary"
+    },
+    {
+      "id": "moving_fire_up_left",
+      "pass": true,
+      "detail": "shoot_run_primary"
+    },
+    {
+      "id": "movement_left",
+      "pass": true,
+      "detail": {
+        "action": "run_armed_primary",
+        "bodyDirection": "left",
+        "velocity": {
+          "x": -315,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": "standing_fire_left",
+      "pass": true,
+      "detail": "shoot_stand_primary"
+    },
+    {
+      "id": "moving_fire_left",
+      "pass": true,
+      "detail": "shoot_run_primary"
+    },
+    {
+      "id": "movement_down_left",
+      "pass": true,
+      "detail": {
+        "action": "run_armed_primary",
+        "bodyDirection": "down_left",
+        "velocity": {
+          "x": -222.73863607376245,
+          "y": 222.73863607376245
+        }
+      }
+    },
+    {
+      "id": "standing_fire_down_left",
+      "pass": true,
+      "detail": "shoot_stand_primary"
+    },
+    {
+      "id": "moving_fire_down_left",
+      "pass": true,
+      "detail": "shoot_run_primary"
+    },
+    {
+      "id": "movement_down",
+      "pass": true,
+      "detail": {
+        "action": "run_armed_primary",
+        "bodyDirection": "down",
+        "velocity": {
+          "x": 0,
+          "y": 315
+        }
+      }
+    },
+    {
+      "id": "standing_fire_down",
+      "pass": true,
+      "detail": "shoot_stand_primary"
+    },
+    {
+      "id": "moving_fire_down",
+      "pass": true,
+      "detail": "shoot_run_primary"
+    },
+    {
+      "id": "movement_down_right",
+      "pass": true,
+      "detail": {
+        "action": "run_armed_primary",
+        "bodyDirection": "down_right",
+        "velocity": {
+          "x": 222.73863607376245,
+          "y": 222.73863607376245
+        }
+      }
+    },
+    {
+      "id": "standing_fire_down_right",
+      "pass": true,
+      "detail": "shoot_stand_primary"
+    },
+    {
+      "id": "moving_fire_down_right",
+      "pass": true,
+      "detail": "shoot_run_primary"
+    },
+    {
+      "id": "all_registered_ids_resolve",
+      "pass": true,
+      "detail": 47
+    },
+    {
+      "id": "preview_run_clock_advances",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "preview_pause_freezes_body",
+      "pass": true,
+      "detail": {
+        "before": 116.67999999999992,
+        "after": 116.67999999999992
+      }
+    },
+    {
+      "id": "preview_step_is_one_sixtieth_second",
+      "pass": true,
+      "detail": 16.666666666666657
+    },
+    {
+      "id": "preview_direction_is_fixed",
+      "pass": true,
+      "detail": "down_right"
+    },
+    {
+      "id": "preview_stop_restores_stance",
+      "pass": true,
+      "detail": "primary"
+    },
+    {
+      "id": "lab_focus_blocks_game_input",
+      "pass": true,
+      "detail": {
+        "bullets": 0,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": "space_mouse_body_aim_equivalence",
+      "pass": true,
+      "detail": {
+        "space": "right",
+        "mouse": "right"
+      }
+    },
+    {
+      "id": "hit_priority_above_reload",
+      "pass": true,
+      "detail": "hit_light"
+    },
+    {
+      "id": "death_rejects_weapon_switch",
+      "pass": true,
+      "detail": {
+        "before": "compact_rifle",
+        "after": "compact_rifle"
+      }
+    },
+    {
+      "id": "revive_restores_control",
+      "pass": true,
+      "detail": "idle_unarmed"
+    },
+    {
+      "id": "pistol_fire",
+      "pass": true,
+      "detail": "shoot_stand_secondary"
+    },
+    {
+      "id": "melee_action_starts",
+      "pass": true,
+      "detail": "melee_slash_1"
+    },
+    {
+      "id": "visual_muzzle_matches_socket_3px",
+      "pass": true,
+      "detail": {
+        "maxPx": 2.5421149729252077e-13,
+        "note": "Measured against existing weapon muzzle metadata transformed with the actual rendered sprite; art landmark accuracy still needs review."
+      }
+    },
+    {
+      "id": "no_runtime_errors",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "observations": [
+    {
+      "scenario": "space_vs_mouse",
+      "space": {
+        "action": "shoot_stand_primary",
+        "movement": "idle",
+        "stance": "primary",
+        "direction": "right",
+        "runPhase": 0,
+        "actionPhase": 405.29333333333255,
+        "texture": "run_right_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 2,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": -0.005530000000000257,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1391.9905182317618,
+          "y": 837.0211047744135
+        },
+        "visualMuzzle": {
+          "x": 1391.9905182317618,
+          "y": 837.0211047744135
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "mouse": {
+        "action": "shoot_stand_primary",
+        "movement": "idle",
+        "stance": "primary",
+        "direction": "right",
+        "runPhase": 0,
+        "actionPhase": 623.7166666666674,
+        "texture": "run_right_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 4,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": -0.0030689473684208934,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1392.3109317487326,
+          "y": 837.1629650716945
+        },
+        "visualMuzzle": {
+          "x": 1392.3109317487326,
+          "y": 837.1629650716945
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 1,
+          "y": 0
+        }
+      }
+    },
+    {
+      "scenario": "hit_then_reload",
+      "state": {
+        "action": "hit_light",
+        "movement": "idle",
+        "stance": "primary",
+        "direction": "right",
+        "runPhase": 0,
+        "actionPhase": 93.31000000000004,
+        "texture": "run_right_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 95,
+        "dead": false,
+        "hits": 0,
+        "bullets": 5,
+        "lock": "hit_light",
+        "weapon": "compact_rifle",
+        "weaponAngle": 0,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1392.71,
+          "y": 837.34
+        },
+        "visualMuzzle": {
+          "x": 1392.71,
+          "y": 837.34
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 1,
+          "y": 0
+        }
+      }
+    },
+    {
+      "scenario": "weapons",
+      "pistol": {
+        "action": "shoot_stand_secondary",
+        "movement": "idle",
+        "stance": "secondary",
+        "direction": "right",
+        "runPhase": 0,
+        "actionPhase": 615.0600000000006,
+        "texture": "run_right_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 2,
+        "lock": null,
+        "weapon": "tactical_pistol",
+        "weaponAngle": -0.041834210526316085,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1381.0332238124279,
+          "y": 828.8370179574648
+        },
+        "visualMuzzle": {
+          "x": 1381.0332238124279,
+          "y": 828.8370179574648
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "melee": {
+        "action": "melee_slash_1",
+        "movement": "idle",
+        "stance": "melee",
+        "direction": "right",
+        "runPhase": 0,
+        "actionPhase": 170.0599999999999,
+        "texture": "run_right_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": "melee_slash_1",
+        "weapon": "combat_knife",
+        "weaponAngle": 1.241178530808309,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1367.3807141931247,
+          "y": 929.1166167688972
+        },
+        "visualMuzzle": {
+          "x": 1367.3807141931245,
+          "y": 929.1166167688973
+        },
+        "muzzleError": 2.5421149729252077e-13,
+        "front": true,
+        "aim": {
+          "x": 1,
+          "y": 0
+        }
+      }
+    }
+  ],
+  "directions": [
+    {
+      "direction": "right",
+      "running": {
+        "action": "run_armed_primary",
+        "movement": "run",
+        "stance": "primary",
+        "direction": "right",
+        "runPhase": 230.34333333333342,
+        "actionPhase": 460.10666666666685,
+        "texture": "run_right_1",
+        "blend": 0.4813400493940478,
+        "x": 1368.25,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": 0,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 315,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1461.96,
+          "y": 838.1535115308793
+        },
+        "visualMuzzle": {
+          "x": 1461.96,
+          "y": 838.1535115308793
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "standingFire": {
+        "action": "shoot_stand_primary",
+        "movement": "idle",
+        "stance": "primary",
+        "direction": "right",
+        "runPhase": 347.37666666666695,
+        "actionPhase": 752.7866666666671,
+        "texture": "run_right_0",
+        "blend": 0,
+        "x": 1410.25,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 2,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": -0.026507894736841564,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1499.4951869851775,
+          "y": 835.8159101141064
+        },
+        "visualMuzzle": {
+          "x": 1499.4951869851775,
+          "y": 835.8159101141064
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "movingFire": {
+        "action": "shoot_run_primary",
+        "movement": "run",
+        "stance": "primary",
+        "direction": "right",
+        "runPhase": 589.7066666666669,
+        "actionPhase": 1089.9966666666671,
+        "texture": "run_right_0",
+        "blend": 0.2620731247174085,
+        "x": 1483.75,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 4,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": 0,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 315,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1571.21,
+          "y": 838.7761278600406
+        },
+        "visualMuzzle": {
+          "x": 1571.21,
+          "y": 838.7761278600406
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 1,
+          "y": 0
+        }
+      }
+    },
+    {
+      "direction": "up_right",
+      "running": {
+        "action": "run_armed_primary",
+        "movement": "run",
+        "stance": "primary",
+        "direction": "up_right",
+        "runPhase": 260.6933333329609,
+        "actionPhase": 490.95999999962737,
+        "texture": "run_up_right_2",
+        "blend": 0,
+        "x": 1355.6846590184398,
+        "y": 844.3153409815602,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": -0.7853981633974492,
+        "weaponDepth": 9,
+        "playerDepth": 10,
+        "handDepth": 11.5,
+        "velocity": {
+          "x": 222.73863607376245,
+          "y": -222.73863607376245
+        },
+        "muzzle": {
+          "x": 1410.9591122119912,
+          "y": 729.7549837998091
+        },
+        "visualMuzzle": {
+          "x": 1410.959112211991,
+          "y": 729.754983799809
+        },
+        "muzzleError": 2.5421149729252077e-13,
+        "front": false,
+        "aim": {
+          "x": 0.7071067811865475,
+          "y": -0.7071067811865475
+        }
+      },
+      "standingFire": {
+        "action": "shoot_stand_primary",
+        "movement": "idle",
+        "stance": "primary",
+        "direction": "up_right",
+        "runPhase": 367.21999999962736,
+        "actionPhase": 778.7499999996274,
+        "texture": "run_up_right_0",
+        "blend": 0,
+        "x": 1383.2085226258157,
+        "y": 822.0414773741843,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 2,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": -0.6743334429441923,
+        "weaponDepth": 9,
+        "playerDepth": 10,
+        "handDepth": 11.5,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1444.2371368552172,
+          "y": 716.2641434625929
+        },
+        "visualMuzzle": {
+          "x": 1444.237136855217,
+          "y": 716.2641434625929
+        },
+        "muzzleError": 2.2737367544323206e-13,
+        "front": false,
+        "aim": {
+          "x": 0.7954163759809312,
+          "y": -0.6060633538016977
+        }
+      },
+      "movingFire": {
+        "action": "shoot_run_primary",
+        "movement": "run",
+        "stance": "primary",
+        "direction": "up_right",
+        "runPhase": 616.476666666294,
+        "actionPhase": 1130.63333333296,
+        "texture": "run_up_right_0",
+        "blend": 0.5348214606997965,
+        "x": 1435.1808710430262,
+        "y": 770.0691289569738,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 5,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": -0.6791770534911521,
+        "weaponDepth": 9,
+        "playerDepth": 10,
+        "handDepth": 11.5,
+        "velocity": {
+          "x": 222.73863607376245,
+          "y": -222.73863607376245
+        },
+        "muzzle": {
+          "x": 1496.0899269223935,
+          "y": 663.8783022526102
+        },
+        "visualMuzzle": {
+          "x": 1496.0899269223937,
+          "y": 663.8783022526101
+        },
+        "muzzleError": 2.5421149729252077e-13,
+        "front": false,
+        "aim": {
+          "x": 0.7962194459523616,
+          "y": -0.6050079287805361
+        }
+      }
+    },
+    {
+      "direction": "up",
+      "running": {
+        "action": "run_armed_primary",
+        "movement": "run",
+        "stance": "primary",
+        "direction": "up",
+        "runPhase": 253.67333333296102,
+        "actionPhase": 414.95333333296065,
+        "texture": "run_up_2",
+        "blend": 0,
+        "x": 1300,
+        "y": 826.5,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": -1.5707963267948966,
+        "weaponDepth": 9,
+        "playerDepth": 10,
+        "handDepth": 11.5,
+        "velocity": {
+          "x": 0,
+          "y": -315
+        },
+        "muzzle": {
+          "x": 1284.1441676396037,
+          "y": 700.2454821128684
+        },
+        "visualMuzzle": {
+          "x": 1284.1441676396037,
+          "y": 700.2454821128684
+        },
+        "muzzleError": 0,
+        "front": false,
+        "aim": {
+          "x": 0,
+          "y": -1
+        }
+      },
+      "standingFire": {
+        "action": "shoot_stand_primary",
+        "movement": "idle",
+        "stance": "primary",
+        "direction": "up",
+        "runPhase": 347.6733333329608,
+        "actionPhase": 701.9433333329605,
+        "texture": "run_up_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 795,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 2,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": -1.594417028549282,
+        "weaponDepth": 9,
+        "playerDepth": 10,
+        "handDepth": 11.5,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1282.9813445049567,
+          "y": 673.375473105021
+        },
+        "visualMuzzle": {
+          "x": 1282.9813445049567,
+          "y": 673.375473105021
+        },
+        "muzzleError": 0,
+        "front": false,
+        "aim": {
+          "x": 0,
+          "y": -1
+        }
+      },
+      "movingFire": {
+        "action": "shoot_run_primary",
+        "movement": "run",
+        "stance": "primary",
+        "direction": "up",
+        "runPhase": 591.6666666662944,
+        "actionPhase": 1056.809999999627,
+        "texture": "run_up_0",
+        "blend": 0.2872186455269043,
+        "x": 1300,
+        "y": 721.5,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 5,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": -1.5977401864440193,
+        "weaponDepth": 9,
+        "playerDepth": 10,
+        "handDepth": 11.5,
+        "velocity": {
+          "x": 0,
+          "y": -315
+        },
+        "muzzle": {
+          "x": 1283.8844039775772,
+          "y": 604.8435061773262
+        },
+        "visualMuzzle": {
+          "x": 1283.8844039775772,
+          "y": 604.8435061773262
+        },
+        "muzzleError": 0,
+        "front": false,
+        "aim": {
+          "x": 0,
+          "y": -1
+        }
+      }
+    },
+    {
+      "direction": "up_left",
+      "running": {
+        "action": "run_armed_primary",
+        "movement": "run",
+        "stance": "primary",
+        "direction": "up_left",
+        "runPhase": 253.86000000055876,
+        "actionPhase": 468.370000000559,
+        "texture": "run_up_left_2",
+        "blend": 0,
+        "x": 1244.3153409815602,
+        "y": 844.3153409815602,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": -2.356194490192345,
+        "weaponDepth": 9,
+        "playerDepth": 10,
+        "handDepth": 11.5,
+        "velocity": {
+          "x": -222.73863607376245,
+          "y": -222.73863607376245
+        },
+        "muzzle": {
+          "x": 1170.2581455254701,
+          "y": 755.7534469291978
+        },
+        "visualMuzzle": {
+          "x": 1170.2581455254701,
+          "y": 755.7534469291978
+        },
+        "muzzleError": 0,
+        "front": false,
+        "aim": {
+          "x": -0.7071067811865475,
+          "y": -0.7071067811865475
+        }
+      },
+      "standingFire": {
+        "action": "shoot_stand_primary",
+        "movement": "idle",
+        "stance": "primary",
+        "direction": "up_left",
+        "runPhase": 373.5300000005588,
+        "actionPhase": 767.503333333892,
+        "texture": "run_up_left_0",
+        "blend": 0,
+        "x": 1218.329166772955,
+        "y": 818.329166772955,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 2,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": -2.506098560581342,
+        "weaponDepth": 9,
+        "playerDepth": 10,
+        "handDepth": 11.5,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1137.0695528501524,
+          "y": 739.0889150975115
+        },
+        "visualMuzzle": {
+          "x": 1137.0695528501524,
+          "y": 739.0889150975115
+        },
+        "muzzleError": 0,
+        "front": false,
+        "aim": {
+          "x": -0.7904556799884066,
+          "y": -0.6125192388603528
+        }
+      },
+      "movingFire": {
+        "action": "shoot_run_primary",
+        "movement": "run",
+        "stance": "primary",
+        "direction": "up_left",
+        "runPhase": 614.1900000005592,
+        "actionPhase": 1117.983333333893,
+        "texture": "run_up_left_0",
+        "blend": 0.5227036324290196,
+        "x": 1166.3568183557445,
+        "y": 766.3568183557445,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 5,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": -2.5211308246448283,
+        "weaponDepth": 9,
+        "playerDepth": 10,
+        "handDepth": 11.5,
+        "velocity": {
+          "x": -222.73863607376245,
+          "y": -222.73863607376245
+        },
+        "muzzle": {
+          "x": 1089.1666539320254,
+          "y": 689.7001879959487
+        },
+        "visualMuzzle": {
+          "x": 1089.1666539320254,
+          "y": 689.7001879959487
+        },
+        "muzzleError": 0,
+        "front": false,
+        "aim": {
+          "x": -0.7978385114357809,
+          "y": -0.6028712214643667
+        }
+      }
+    },
+    {
+      "direction": "left",
+      "running": {
+        "action": "run_armed_primary",
+        "movement": "run",
+        "stance": "primary",
+        "direction": "left",
+        "runPhase": 267.7900000003724,
+        "actionPhase": 434.97666666703924,
+        "texture": "run_left_2",
+        "blend": 0,
+        "x": 1216,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": -3.141592653589793,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": -315,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1128.54,
+          "y": 868.915925635299
+        },
+        "visualMuzzle": {
+          "x": 1128.54,
+          "y": 868.915925635299
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": -1,
+          "y": 0
+        }
+      },
+      "standingFire": {
+        "action": "shoot_stand_primary",
+        "movement": "idle",
+        "stance": "primary",
+        "direction": "left",
+        "runPhase": 350.8966666670391,
+        "actionPhase": 716.1133333337059,
+        "texture": "run_left_0",
+        "blend": 0,
+        "x": 1189.75,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 2,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": 3.126933179905583,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1098.9511283900117,
+          "y": 869.5042852875938
+        },
+        "visualMuzzle": {
+          "x": 1098.9511283900117,
+          "y": 869.5042852875938
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": -1,
+          "y": 0
+        }
+      },
+      "movingFire": {
+        "action": "shoot_run_primary",
+        "movement": "run",
+        "stance": "primary",
+        "direction": "left",
+        "runPhase": 612.0533333337056,
+        "actionPhase": 1067.8100000003728,
+        "texture": "run_left_0",
+        "blend": 0.5086188573821929,
+        "x": 1105.75,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 5,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": 3.123661600958215,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": -315,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1020.6293256825184,
+          "y": 868.2024433609456
+        },
+        "visualMuzzle": {
+          "x": 1020.6293256825184,
+          "y": 868.2024433609456
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": -1,
+          "y": 0
+        }
+      }
+    },
+    {
+      "direction": "down_left",
+      "running": {
+        "action": "run_armed_primary",
+        "movement": "run",
+        "stance": "primary",
+        "direction": "down_left",
+        "runPhase": 247.37333333351933,
+        "actionPhase": 406.9533333335194,
+        "texture": "run_down_left_2",
+        "blend": 0,
+        "x": 1248.0276515827895,
+        "y": 957.2223484172105,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": 2.356194490192344,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": -222.73863607376245,
+          "y": 222.73863607376245
+        },
+        "muzzle": {
+          "x": 1196.3323405723752,
+          "y": 972.8569417567486
+        },
+        "visualMuzzle": {
+          "x": 1196.3323405723754,
+          "y": 972.8569417567487
+        },
+        "muzzleError": 2.5421149729252077e-13,
+        "front": true,
+        "aim": {
+          "x": -0.7071067811865475,
+          "y": 0.7071067811865475
+        }
+      },
+      "standingFire": {
+        "action": "shoot_stand_primary",
+        "movement": "idle",
+        "stance": "primary",
+        "direction": "down_left",
+        "runPhase": 358.8333333335192,
+        "actionPhase": 700.2233333335191,
+        "texture": "run_down_left_0",
+        "blend": 0,
+        "x": 1222.0414773741843,
+        "y": 983.2085226258157,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 2,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": 2.457463135065357,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1161.5513666076045,
+          "y": 995.618624890637
+        },
+        "visualMuzzle": {
+          "x": 1161.5513666076045,
+          "y": 995.618624890637
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": -0.7883099480266094,
+          "y": 0.6152783320110374
+        }
+      },
+      "movingFire": {
+        "action": "shoot_run_primary",
+        "movement": "run",
+        "stance": "primary",
+        "direction": "down_left",
+        "runPhase": 607.4233333335197,
+        "actionPhase": 1058.2100000001865,
+        "texture": "run_down_left_0",
+        "blend": 0.47011734897254676,
+        "x": 1170.0691289569738,
+        "y": 1035.1808710430262,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 5,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": 2.4748908544850003,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": -222.73863607376245,
+          "y": 222.73863607376245
+        },
+        "muzzle": {
+          "x": 1108.1258984456206,
+          "y": 1046.1625510311321
+        },
+        "visualMuzzle": {
+          "x": 1108.1258984456206,
+          "y": 1046.162551031132
+        },
+        "muzzleError": 2.2737367544323206e-13,
+        "front": true,
+        "aim": {
+          "x": -0.802131770988588,
+          "y": 0.597147068962673
+        }
+      }
+    },
+    {
+      "direction": "down",
+      "running": {
+        "action": "run_armed_primary",
+        "movement": "run",
+        "stance": "primary",
+        "direction": "down",
+        "runPhase": 258.5399999996278,
+        "actionPhase": 503.79999999962786,
+        "texture": "run_down_2",
+        "blend": 0,
+        "x": 1300,
+        "y": 978.75,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 315
+        },
+        "muzzle": {
+          "x": 1315.9243440278065,
+          "y": 1003.8165033282519
+        },
+        "visualMuzzle": {
+          "x": 1315.9243440278065,
+          "y": 1003.8165033282519
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "standingFire": {
+        "action": "shoot_stand_primary",
+        "movement": "idle",
+        "stance": "primary",
+        "direction": "down",
+        "runPhase": 348.88999999962795,
+        "actionPhase": 787.9333333329614,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 1010.25,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 2,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": 1.5515549232861243,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1316.7674540548492,
+          "y": 1038.448997966422
+        },
+        "visualMuzzle": {
+          "x": 1316.7674540548494,
+          "y": 1038.448997966422
+        },
+        "muzzleError": 2.2737367544323206e-13,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "movingFire": {
+        "action": "shoot_run_primary",
+        "movement": "run",
+        "stance": "primary",
+        "direction": "down",
+        "runPhase": 622.1733333329615,
+        "actionPhase": 1150.8233333329617,
+        "texture": "run_down_0",
+        "blend": 0.5498146320793975,
+        "x": 1300,
+        "y": 1094.25,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 5,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": 1.5540958004791072,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 315
+        },
+        "muzzle": {
+          "x": 1315.5675686347215,
+          "y": 1117.8188317099389
+        },
+        "visualMuzzle": {
+          "x": 1315.5675686347215,
+          "y": 1117.8188317099389
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      }
+    },
+    {
+      "direction": "down_right",
+      "running": {
+        "action": "run_armed_primary",
+        "movement": "run",
+        "stance": "primary",
+        "direction": "down_right",
+        "runPhase": 261.9533333335197,
+        "actionPhase": 432.89000000018643,
+        "texture": "run_down_right_3",
+        "blend": 0,
+        "x": 1351.9723484172105,
+        "y": 957.2223484172105,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": 0.7853981633974492,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 222.73863607376245,
+          "y": 222.73863607376245
+        },
+        "muzzle": {
+          "x": 1428.8219667718424,
+          "y": 953.5845659116239
+        },
+        "visualMuzzle": {
+          "x": 1428.8219667718422,
+          "y": 953.584565911624
+        },
+        "muzzleError": 2.5421149729252077e-13,
+        "front": true,
+        "aim": {
+          "x": 0.7071067811865475,
+          "y": 0.7071067811865475
+        }
+      },
+      "standingFire": {
+        "action": "shoot_stand_primary",
+        "movement": "idle",
+        "stance": "primary",
+        "direction": "down_right",
+        "runPhase": 355.3600000001864,
+        "actionPhase": 722.7566666668528,
+        "texture": "run_down_right_0",
+        "blend": 0,
+        "x": 1374.2462120245864,
+        "y": 979.4962120245864,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 2,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": 0.6429070141544226,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1456.1212176355173,
+          "y": 965.7220824160247
+        },
+        "visualMuzzle": {
+          "x": 1456.1212176355173,
+          "y": 965.7220824160247
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0.7910516356876528,
+          "y": 0.6117493846959627
+        }
+      },
+      "movingFire": {
+        "action": "shoot_run_primary",
+        "movement": "run",
+        "stance": "primary",
+        "direction": "down_right",
+        "runPhase": 633.2166666668531,
+        "actionPhase": 1094.2033333335194,
+        "texture": "run_down_right_1",
+        "blend": 0.5038931144359456,
+        "x": 1433.6431816442555,
+        "y": 1038.8931816442555,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 5,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": 0.6327776123818296,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 222.73863607376245,
+          "y": 222.73863607376245
+        },
+        "muzzle": {
+          "x": 1516.6724078580703,
+          "y": 1026.3719908387004
+        },
+        "visualMuzzle": {
+          "x": 1516.6724078580703,
+          "y": 1026.3719908387004
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0.7989871716084641,
+          "y": 0.601348068596804
+        }
+      }
+    }
+  ],
+  "actions": [
+    {
+      "id": "idle_unarmed",
+      "tier": "P0",
+      "stance": "unarmed",
+      "mode": "idle",
+      "cycleMs": 1200,
+      "loop": true,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "idle_unarmed",
+        "movement": "idle",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 97.01333333333338,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": 0,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      },
+      "later": {
+        "action": "idle_unarmed",
+        "movement": "idle",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 341.90666666666664,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": 0,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      }
+    },
+    {
+      "id": "run_unarmed",
+      "tier": "P0",
+      "stance": "unarmed",
+      "mode": "run",
+      "cycleMs": 480,
+      "loop": true,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "run_unarmed",
+        "movement": "run",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 86.67000000000004,
+        "actionPhase": 86.67000000000004,
+        "texture": "run_down_0",
+        "blend": 0.02398691124949403,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": 0,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      },
+      "later": {
+        "action": "run_unarmed",
+        "movement": "run",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 336.6799999999996,
+        "actionPhase": 336.6799999999996,
+        "texture": "run_down_2",
+        "blend": 0.10633844950393395,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": 0,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      },
+      "previewRunClockAdvances": true
+    },
+    {
+      "id": "idle_armed_primary",
+      "tier": "P0",
+      "stance": "primary",
+      "mode": "idle",
+      "cycleMs": 1200,
+      "loop": true,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "idle_armed_primary",
+        "movement": "idle",
+        "stance": "primary",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 96.68000000000004,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1315.66,
+          "y": 930.71
+        },
+        "visualMuzzle": {
+          "x": 1315.66,
+          "y": 930.71
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "later": {
+        "action": "idle_armed_primary",
+        "movement": "idle",
+        "stance": "primary",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 348.70000000000005,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1315.66,
+          "y": 930.71
+        },
+        "visualMuzzle": {
+          "x": 1315.66,
+          "y": 930.71
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "run_armed_primary",
+      "tier": "P0",
+      "stance": "primary",
+      "mode": "run",
+      "cycleMs": 480,
+      "loop": true,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "run_armed_primary",
+        "movement": "run",
+        "stance": "primary",
+        "direction": "down",
+        "runPhase": 100.31999999999998,
+        "actionPhase": 100.31999999999998,
+        "texture": "run_down_0",
+        "blend": 0.1462564553375423,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1314.5962983634613,
+          "y": 932.3505455440128
+        },
+        "visualMuzzle": {
+          "x": 1314.5962983634613,
+          "y": 932.3505455440128
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "later": {
+        "action": "run_armed_primary",
+        "movement": "run",
+        "stance": "primary",
+        "direction": "down",
+        "runPhase": 350.9800000000005,
+        "actionPhase": 350.9800000000005,
+        "texture": "run_down_2",
+        "blend": 0.27840992232273215,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1316.7523414168752,
+          "y": 930.0141408025919
+        },
+        "visualMuzzle": {
+          "x": 1316.7523414168752,
+          "y": 930.0141408025919
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "previewRunClockAdvances": true
+    },
+    {
+      "id": "shoot_stand_primary",
+      "tier": "P0",
+      "stance": "primary",
+      "mode": "shoot",
+      "cycleMs": 360,
+      "loop": true,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "shoot_stand_primary",
+        "movement": "idle",
+        "stance": "primary",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 84.00000000000004,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 1,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": 1.5655168531106867,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1315.9644587670932,
+          "y": 930.023151136125
+        },
+        "visualMuzzle": {
+          "x": 1315.9644587670932,
+          "y": 930.023151136125
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "later": {
+        "action": "shoot_stand_primary",
+        "movement": "idle",
+        "stance": "primary",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 336.64999999999986,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 3,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1315.66,
+          "y": 930.71
+        },
+        "visualMuzzle": {
+          "x": 1315.66,
+          "y": 930.71
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "shoot_run_primary",
+      "tier": "P0",
+      "stance": "primary",
+      "mode": "shoot_run",
+      "cycleMs": 480,
+      "loop": true,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "shoot_run_primary",
+        "movement": "run",
+        "stance": "primary",
+        "direction": "down",
+        "runPhase": 86.70000000000002,
+        "actionPhase": 86.70000000000002,
+        "texture": "run_down_0",
+        "blend": 0.024156745296022183,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 1,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": 1.5665079057422648,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1314.910198709522,
+          "y": 932.1473357878851
+        },
+        "visualMuzzle": {
+          "x": 1314.910198709522,
+          "y": 932.1473357878851
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "later": {
+        "action": "shoot_run_primary",
+        "movement": "run",
+        "stance": "primary",
+        "direction": "down",
+        "runPhase": 325.0100000000002,
+        "actionPhase": 325.0100000000002,
+        "texture": "run_down_2",
+        "blend": 0.015446231936601489,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 3,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": 1.5658852741633176,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1316.9298505533516,
+          "y": 930.1022862525691
+        },
+        "visualMuzzle": {
+          "x": 1316.9298505533516,
+          "y": 930.1022862525691
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "previewRunClockAdvances": true
+    },
+    {
+      "id": "switch_to_primary",
+      "tier": "P0",
+      "stance": "primary",
+      "mode": "switch",
+      "cycleMs": 280,
+      "loop": false,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "switch_to_primary",
+        "movement": "idle",
+        "stance": "primary",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 97.33999999999988,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": 2.36965454504149,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1244.717194232087,
+          "y": 924.4755179039805
+        },
+        "visualMuzzle": {
+          "x": 1244.717194232087,
+          "y": 924.4755179039805
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "later": {
+        "action": "switch_to_primary",
+        "movement": "idle",
+        "stance": "primary",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 347.3400000000005,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1315.66,
+          "y": 930.71
+        },
+        "visualMuzzle": {
+          "x": 1315.66,
+          "y": 930.71
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "idle_armed_secondary",
+      "tier": "P1",
+      "stance": "secondary",
+      "mode": "idle",
+      "cycleMs": 1200,
+      "loop": true,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "idle_armed_secondary",
+        "movement": "idle",
+        "stance": "secondary",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 86.68999999999998,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "tactical_pistol",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1322.1,
+          "y": 922.79
+        },
+        "visualMuzzle": {
+          "x": 1322.1,
+          "y": 922.79
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "later": {
+        "action": "idle_armed_secondary",
+        "movement": "idle",
+        "stance": "secondary",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 330.0300000000003,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "tactical_pistol",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1322.1,
+          "y": 922.79
+        },
+        "visualMuzzle": {
+          "x": 1322.1,
+          "y": 922.79
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "run_armed_secondary",
+      "tier": "P1",
+      "stance": "secondary",
+      "mode": "run",
+      "cycleMs": 480,
+      "loop": true,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "run_armed_secondary",
+        "movement": "run",
+        "stance": "secondary",
+        "direction": "down",
+        "runPhase": 89.96999999999996,
+        "actionPhase": 89.96999999999996,
+        "texture": "run_down_0",
+        "blend": 0.04574275239546819,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "tactical_pistol",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1321.0838978999695,
+          "y": 924.7099605004294
+        },
+        "visualMuzzle": {
+          "x": 1321.0838978999695,
+          "y": 924.7099605004294
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "later": {
+        "action": "run_armed_secondary",
+        "movement": "run",
+        "stance": "secondary",
+        "direction": "down",
+        "runPhase": 339.98000000000036,
+        "actionPhase": 339.98000000000036,
+        "texture": "run_down_2",
+        "blend": 0.14236449771214008,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "tactical_pistol",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1323.1624438379724,
+          "y": 922.4405893956658
+        },
+        "visualMuzzle": {
+          "x": 1323.1624438379724,
+          "y": 922.4405893956658
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "previewRunClockAdvances": true
+    },
+    {
+      "id": "shoot_stand_secondary",
+      "tier": "P1",
+      "stance": "secondary",
+      "mode": "shoot",
+      "cycleMs": 360,
+      "loop": true,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "shoot_stand_secondary",
+        "movement": "idle",
+        "stance": "secondary",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 86.67000000000004,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 1,
+        "lock": null,
+        "weapon": "tactical_pistol",
+        "weaponAngle": 1.5615910636370014,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1322.5573872439504,
+          "y": 921.9707728372872
+        },
+        "visualMuzzle": {
+          "x": 1322.5573872439504,
+          "y": 921.9707728372872
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "later": {
+        "action": "shoot_stand_secondary",
+        "movement": "idle",
+        "stance": "secondary",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 333.3300000000002,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 2,
+        "lock": null,
+        "weapon": "tactical_pistol",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1322.1,
+          "y": 922.79
+        },
+        "visualMuzzle": {
+          "x": 1322.1,
+          "y": 922.79
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "shoot_run_secondary",
+      "tier": "P1",
+      "stance": "secondary",
+      "mode": "shoot_run",
+      "cycleMs": 480,
+      "loop": true,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "shoot_run_secondary",
+        "movement": "run",
+        "stance": "secondary",
+        "direction": "down",
+        "runPhase": 90.02999999999992,
+        "actionPhase": 90.02999999999992,
+        "texture": "run_down_0",
+        "blend": 0.046192964517562475,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 1,
+        "lock": null,
+        "weapon": "tactical_pistol",
+        "weaponAngle": 1.564235800479107,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1321.4097379514276,
+          "y": 924.1250900615037
+        },
+        "visualMuzzle": {
+          "x": 1321.4097379514276,
+          "y": 924.1250900615037
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "later": {
+        "action": "shoot_run_secondary",
+        "movement": "run",
+        "stance": "secondary",
+        "direction": "down",
+        "runPhase": 336.69000000000017,
+        "actionPhase": 336.69000000000017,
+        "texture": "run_down_2",
+        "blend": 0.10644233493184617,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 2,
+        "lock": null,
+        "weapon": "tactical_pistol",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1323.149189626783,
+          "y": 922.5349987192136
+        },
+        "visualMuzzle": {
+          "x": 1323.149189626783,
+          "y": 922.5349987192136
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "previewRunClockAdvances": true
+    },
+    {
+      "id": "reload_primary",
+      "tier": "P1",
+      "stance": "primary",
+      "mode": "reload",
+      "cycleMs": 760,
+      "loop": false,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "reload_primary",
+        "movement": "idle",
+        "stance": "primary",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 86.64000000000003,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": 1.788127605313477,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1297.9404523906928,
+          "y": 932.7291300652269
+        },
+        "visualMuzzle": {
+          "x": 1297.9404523906928,
+          "y": 932.7291300652269
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "later": {
+        "action": "reload_primary",
+        "movement": "idle",
+        "stance": "primary",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 333.3500000000001,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": 2.1793044400173223,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1266.1189764625701,
+          "y": 929.3031015536534
+        },
+        "visualMuzzle": {
+          "x": 1266.1189764625701,
+          "y": 929.3031015536534
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "switch_to_secondary",
+      "tier": "P1",
+      "stance": "secondary",
+      "mode": "switch",
+      "cycleMs": 240,
+      "loop": false,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "switch_to_secondary",
+        "movement": "idle",
+        "stance": "secondary",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 89.97000000000008,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "tactical_pistol",
+        "weaponAngle": 2.4021525904560814,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1252.2410627432992,
+          "y": 922.8806985390496
+        },
+        "visualMuzzle": {
+          "x": 1252.2410627432992,
+          "y": 922.8806985390496
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "later": {
+        "action": "switch_to_secondary",
+        "movement": "idle",
+        "stance": "secondary",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 336.67000000000047,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "tactical_pistol",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1322.1,
+          "y": 922.79
+        },
+        "visualMuzzle": {
+          "x": 1322.1,
+          "y": 922.79
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "switch_to_melee",
+      "tier": "P1",
+      "stance": "melee",
+      "mode": "switch",
+      "cycleMs": 240,
+      "loop": false,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "switch_to_melee",
+        "movement": "idle",
+        "stance": "melee",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 89.9800000000001,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 2.725520469998978,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1201.097815590634,
+          "y": 911.8321978756761
+        },
+        "visualMuzzle": {
+          "x": 1201.0978155906341,
+          "y": 911.8321978756761
+        },
+        "muzzleError": 2.2737367544323206e-13,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "later": {
+        "action": "switch_to_melee",
+        "movement": "idle",
+        "stance": "melee",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 340.0000000000002,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1306,
+          "y": 955.5
+        },
+        "visualMuzzle": {
+          "x": 1306,
+          "y": 955.5
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "idle_armed_melee",
+      "tier": "P1",
+      "stance": "melee",
+      "mode": "idle",
+      "cycleMs": 1200,
+      "loop": true,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "idle_armed_melee",
+        "movement": "idle",
+        "stance": "melee",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 86.64999999999998,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.8519320008140632,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1282.8750752580997,
+          "y": 953.925811411343
+        },
+        "visualMuzzle": {
+          "x": 1282.8750752580997,
+          "y": 953.925811411343
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "later": {
+        "action": "idle_armed_melee",
+        "movement": "idle",
+        "stance": "melee",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 336.64000000000027,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 2.5352715453828694,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1235.6247154967218,
+          "y": 924.9429758978247
+        },
+        "visualMuzzle": {
+          "x": 1235.6247154967218,
+          "y": 924.9429758978247
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "run_armed_melee",
+      "tier": "P1",
+      "stance": "melee",
+      "mode": "run",
+      "cycleMs": 480,
+      "loop": true,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "run_armed_melee",
+        "movement": "run",
+        "stance": "melee",
+        "direction": "down",
+        "runPhase": 90.02000000000005,
+        "actionPhase": 90.02000000000005,
+        "texture": "run_down_0",
+        "blend": 0.046117800555079885,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 2.2653951610164675,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1250.7871107186418,
+          "y": 942.1448406123374
+        },
+        "visualMuzzle": {
+          "x": 1250.7871107186415,
+          "y": 942.1448406123374
+        },
+        "muzzleError": 2.2737367544323206e-13,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "later": {
+        "action": "run_armed_melee",
+        "movement": "run",
+        "stance": "melee",
+        "direction": "down",
+        "runPhase": 336.6800000000003,
+        "actionPhase": 336.6800000000003,
+        "texture": "run_down_2",
+        "blend": 0.10633844950394138,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 2.578787576414296,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1234.4751653720114,
+          "y": 921.838607650914
+        },
+        "visualMuzzle": {
+          "x": 1234.4751653720114,
+          "y": 921.838607650914
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "previewRunClockAdvances": true
+    },
+    {
+      "id": "melee_ready",
+      "tier": "P1",
+      "stance": "melee",
+      "mode": "melee_ready",
+      "cycleMs": 1200,
+      "loop": true,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "melee_ready",
+        "movement": "idle",
+        "stance": "melee",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 93.35000000000008,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.8732516174289167,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1281.1537903959227,
+          "y": 953.5423514901271
+        },
+        "visualMuzzle": {
+          "x": 1281.1537903959227,
+          "y": 953.5423514901271
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "later": {
+        "action": "melee_ready",
+        "movement": "idle",
+        "stance": "melee",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 340.01000000000045,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 2.542249372744843,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1235.2638365318583,
+          "y": 924.4925153728773
+        },
+        "visualMuzzle": {
+          "x": 1235.263836531858,
+          "y": 924.4925153728772
+        },
+        "muzzleError": 2.5421149729252077e-13,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "melee_slash_1",
+      "tier": "P1",
+      "stance": "melee",
+      "mode": "melee",
+      "cycleMs": 310,
+      "loop": false,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "melee_slash_1",
+        "movement": "idle",
+        "stance": "melee",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 89.99999999999989,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 2.559265997967019,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1234.3970224377156,
+          "y": 923.38352245489
+        },
+        "visualMuzzle": {
+          "x": 1234.3970224377156,
+          "y": 923.38352245489
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "later": {
+        "action": "melee_slash_1",
+        "movement": "idle",
+        "stance": "melee",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 336.6900000000004,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1306,
+          "y": 955.5
+        },
+        "visualMuzzle": {
+          "x": 1306,
+          "y": 955.5
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "dash",
+      "tier": "P1",
+      "stance": "any",
+      "mode": "dash",
+      "cycleMs": 250,
+      "loop": false,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "dash",
+        "movement": "idle",
+        "stance": "melee",
+        "direction": "down",
+        "runPhase": 86.99999999999991,
+        "actionPhase": 86.99999999999991,
+        "texture": "run_down_0",
+        "blend": 0.02588450589849049,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1305.0010425087924,
+          "y": 957.4885277552801
+        },
+        "visualMuzzle": {
+          "x": 1305.0010425087924,
+          "y": 957.4885277552801
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "later": {
+        "action": "dash",
+        "movement": "idle",
+        "stance": "melee",
+        "direction": "down",
+        "runPhase": 333.6999999999999,
+        "actionPhase": 333.6999999999999,
+        "texture": "run_down_2",
+        "blend": 0.07704343712592418,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1307.0354557066057,
+          "y": 955.3260259912894
+        },
+        "visualMuzzle": {
+          "x": 1307.0354557066057,
+          "y": 955.3260259912894
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "hit_light",
+      "tier": "P1",
+      "stance": "any",
+      "mode": "hit",
+      "cycleMs": 210,
+      "loop": false,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "hit_light",
+        "movement": "idle",
+        "stance": "melee",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 92.32,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1306,
+          "y": 955.5
+        },
+        "visualMuzzle": {
+          "x": 1306,
+          "y": 955.5
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "later": {
+        "action": "hit_light",
+        "movement": "idle",
+        "stance": "melee",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 335.9700000000006,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1306,
+          "y": 955.5
+        },
+        "visualMuzzle": {
+          "x": 1306,
+          "y": 955.5
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "reload_secondary",
+      "tier": "P2",
+      "stance": "secondary",
+      "mode": "reload",
+      "cycleMs": 600,
+      "loop": false,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "reload_secondary",
+        "movement": "idle",
+        "stance": "secondary",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 87.37999999999982,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "tactical_pistol",
+        "weaponAngle": 1.844665877131824,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1301.6260730032623,
+          "y": 926.9115432804931
+        },
+        "visualMuzzle": {
+          "x": 1301.6260730032623,
+          "y": 926.9115432804931
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "later": {
+        "action": "reload_secondary",
+        "movement": "idle",
+        "stance": "secondary",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 334.04999999999984,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "tactical_pistol",
+        "weaponAngle": 2.1809688392053914,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1275.8038371710234,
+          "y": 926.4688492253559
+        },
+        "visualMuzzle": {
+          "x": 1275.8038371710234,
+          "y": 926.4688492253559
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "charged_shot_primary",
+      "tier": "P2",
+      "stance": "primary",
+      "mode": "charge",
+      "cycleMs": 800,
+      "loop": false,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "charged_shot_primary",
+        "movement": "idle",
+        "stance": "primary",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 82.65999999999994,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1318.5304104700285,
+          "y": 930.71
+        },
+        "visualMuzzle": {
+          "x": 1318.5304104700285,
+          "y": 930.71
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "later": {
+        "action": "charged_shot_primary",
+        "movement": "idle",
+        "stance": "primary",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 334.17,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1324.3609388418909,
+          "y": 930.71
+        },
+        "visualMuzzle": {
+          "x": 1324.3609388418909,
+          "y": 930.71
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "aim_hold_primary",
+      "tier": "P2",
+      "stance": "primary",
+      "mode": "aim",
+      "cycleMs": 1200,
+      "loop": true,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "aim_hold_primary",
+        "movement": "idle",
+        "stance": "primary",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 92.43999999999997,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1315.66,
+          "y": 930.71
+        },
+        "visualMuzzle": {
+          "x": 1315.66,
+          "y": 930.71
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "later": {
+        "action": "aim_hold_primary",
+        "movement": "idle",
+        "stance": "primary",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 335.7699999999998,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "compact_rifle",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1315.66,
+          "y": 930.71
+        },
+        "visualMuzzle": {
+          "x": 1315.66,
+          "y": 930.71
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "aim_hold_secondary",
+      "tier": "P2",
+      "stance": "secondary",
+      "mode": "aim",
+      "cycleMs": 1200,
+      "loop": true,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "aim_hold_secondary",
+        "movement": "idle",
+        "stance": "secondary",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 90,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "tactical_pistol",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1322.1,
+          "y": 922.79
+        },
+        "visualMuzzle": {
+          "x": 1322.1,
+          "y": 922.79
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "later": {
+        "action": "aim_hold_secondary",
+        "movement": "idle",
+        "stance": "secondary",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 336.6900000000001,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "tactical_pistol",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1322.1,
+          "y": 922.79
+        },
+        "visualMuzzle": {
+          "x": 1322.1,
+          "y": 922.79
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "melee_slash_2",
+      "tier": "P2",
+      "stance": "melee",
+      "mode": "melee",
+      "cycleMs": 350,
+      "loop": false,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "melee_slash_2",
+        "movement": "idle",
+        "stance": "melee",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 83.33999999999995,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 2.4210670796380747,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1241.9633049944237,
+          "y": 931.940580526745
+        },
+        "visualMuzzle": {
+          "x": 1241.9633049944237,
+          "y": 931.940580526745
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "later": {
+        "action": "melee_slash_2",
+        "movement": "idle",
+        "stance": "melee",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 336.67000000000013,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.7200019750151903,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1293.6694929336632,
+          "y": 955.4752973943293
+        },
+        "visualMuzzle": {
+          "x": 1293.6694929336632,
+          "y": 955.4752973943293
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "melee_dash_slash",
+      "tier": "P2",
+      "stance": "melee",
+      "mode": "melee_dash",
+      "cycleMs": 420,
+      "loop": false,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "melee_dash_slash",
+        "movement": "idle",
+        "stance": "melee",
+        "direction": "down",
+        "runPhase": 89.98999999999997,
+        "actionPhase": 89.98999999999997,
+        "texture": "run_down_0",
+        "blend": 0.045892617229380595,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 2.3500854758654413,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1245.2734215759265,
+          "y": 937.8277187958751
+        },
+        "visualMuzzle": {
+          "x": 1245.2734215759265,
+          "y": 937.8277187958751
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "later": {
+        "action": "melee_dash_slash",
+        "movement": "idle",
+        "stance": "melee",
+        "direction": "down",
+        "runPhase": 336.68,
+        "actionPhase": 336.68,
+        "texture": "run_down_2",
+        "blend": 0.10633844950393921,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 2.300374692091591,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1250.531060221359,
+          "y": 938.2446896056399
+        },
+        "visualMuzzle": {
+          "x": 1250.531060221359,
+          "y": 938.2446896056398
+        },
+        "muzzleError": 1.1368683772161603e-13,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "hit_heavy",
+      "tier": "P2",
+      "stance": "any",
+      "mode": "hit_heavy",
+      "cycleMs": 390,
+      "loop": false,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "hit_heavy",
+        "movement": "idle",
+        "stance": "melee",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 90.00000000000018,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1306,
+          "y": 955.5
+        },
+        "visualMuzzle": {
+          "x": 1306,
+          "y": 955.5
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "later": {
+        "action": "hit_heavy",
+        "movement": "idle",
+        "stance": "melee",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 340.02000000000015,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1306,
+          "y": 955.5
+        },
+        "visualMuzzle": {
+          "x": 1306,
+          "y": 955.5
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "knockback",
+      "tier": "P2",
+      "stance": "any",
+      "mode": "knockback",
+      "cycleMs": 440,
+      "loop": false,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "knockback",
+        "movement": "idle",
+        "stance": "melee",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 86.64999999999999,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1306,
+          "y": 955.5
+        },
+        "visualMuzzle": {
+          "x": 1306,
+          "y": 955.5
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "later": {
+        "action": "knockback",
+        "movement": "idle",
+        "stance": "melee",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 336.6500000000003,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1306,
+          "y": 955.5
+        },
+        "visualMuzzle": {
+          "x": 1306,
+          "y": 955.5
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "skill_cast_short",
+      "tier": "P2",
+      "stance": "any",
+      "mode": "skill",
+      "cycleMs": 640,
+      "loop": false,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "skill_cast_short",
+        "movement": "idle",
+        "stance": "melee",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 90.0199999999999,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1306,
+          "y": 955.5
+        },
+        "visualMuzzle": {
+          "x": 1306,
+          "y": 955.5
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "later": {
+        "action": "skill_cast_short",
+        "movement": "idle",
+        "stance": "melee",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 336.68999999999966,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1306,
+          "y": 955.5
+        },
+        "visualMuzzle": {
+          "x": 1306,
+          "y": 955.5
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "hack_interact",
+      "tier": "P2",
+      "stance": "any",
+      "mode": "hack",
+      "cycleMs": 840,
+      "loop": false,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "hack_interact",
+        "movement": "idle",
+        "stance": "melee",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 81.34000000000033,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1306,
+          "y": 955.5
+        },
+        "visualMuzzle": {
+          "x": 1306,
+          "y": 955.5
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "later": {
+        "action": "hack_interact",
+        "movement": "idle",
+        "stance": "melee",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 334.01000000000045,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1306,
+          "y": 955.5
+        },
+        "visualMuzzle": {
+          "x": 1306,
+          "y": 955.5
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "interact",
+      "tier": "P2",
+      "stance": "any",
+      "mode": "interact",
+      "cycleMs": 440,
+      "loop": false,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "interact",
+        "movement": "idle",
+        "stance": "melee",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 89.30999999999966,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1306,
+          "y": 955.5
+        },
+        "visualMuzzle": {
+          "x": 1306,
+          "y": 955.5
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "later": {
+        "action": "interact",
+        "movement": "idle",
+        "stance": "melee",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 334.97999999999973,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1306,
+          "y": 955.5
+        },
+        "visualMuzzle": {
+          "x": 1306,
+          "y": 955.5
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "pickup",
+      "tier": "P2",
+      "stance": "any",
+      "mode": "pickup",
+      "cycleMs": 460,
+      "loop": false,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "pickup",
+        "movement": "idle",
+        "stance": "melee",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 93.35999999999983,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1306,
+          "y": 955.5
+        },
+        "visualMuzzle": {
+          "x": 1306,
+          "y": 955.5
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "later": {
+        "action": "pickup",
+        "movement": "idle",
+        "stance": "melee",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 342.36,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": {
+          "x": 1306,
+          "y": 955.5
+        },
+        "visualMuzzle": {
+          "x": 1306,
+          "y": 955.5
+        },
+        "muzzleError": 0,
+        "front": true,
+        "aim": {
+          "x": 0,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "holster_weapon",
+      "tier": "P2",
+      "stance": "unarmed",
+      "mode": "switch",
+      "cycleMs": 280,
+      "loop": false,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "holster_weapon",
+        "movement": "idle",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 88.32000000000026,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      },
+      "later": {
+        "action": "holster_weapon",
+        "movement": "idle",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 340.65,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      }
+    },
+    {
+      "id": "stop_skid",
+      "tier": "P3",
+      "stance": "any",
+      "mode": "skid",
+      "cycleMs": 240,
+      "loop": false,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "stop_skid",
+        "movement": "idle",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 90.00999999999986,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      },
+      "later": {
+        "action": "stop_skid",
+        "movement": "idle",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 333.3499999999999,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      }
+    },
+    {
+      "id": "turn_in_place",
+      "tier": "P3",
+      "stance": "any",
+      "mode": "turn",
+      "cycleMs": 180,
+      "loop": false,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "turn_in_place",
+        "movement": "idle",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 89.99999999999997,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      },
+      "later": {
+        "action": "turn_in_place",
+        "movement": "idle",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 339.99,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      }
+    },
+    {
+      "id": "stun_loop",
+      "tier": "P3",
+      "stance": "any",
+      "mode": "stun",
+      "cycleMs": 600,
+      "loop": true,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "stun_loop",
+        "movement": "idle",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 89.99000000000032,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      },
+      "later": {
+        "action": "stun_loop",
+        "movement": "idle",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 336.6699999999999,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      }
+    },
+    {
+      "id": "downed",
+      "tier": "P3",
+      "stance": "any",
+      "mode": "downed",
+      "cycleMs": 680,
+      "loop": false,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "downed",
+        "movement": "idle",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 90.04000000000013,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      },
+      "later": {
+        "action": "downed",
+        "movement": "idle",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 336.68000000000006,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      }
+    },
+    {
+      "id": "death",
+      "tier": "P3",
+      "stance": "unarmed",
+      "mode": "death",
+      "cycleMs": 900,
+      "loop": true,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "death",
+        "movement": "idle",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 86.65999999999985,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      },
+      "later": {
+        "action": "death",
+        "movement": "idle",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 336.65999999999985,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      }
+    },
+    {
+      "id": "revive",
+      "tier": "P3",
+      "stance": "unarmed",
+      "mode": "revive",
+      "cycleMs": 720,
+      "loop": false,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "revive",
+        "movement": "idle",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 90.02000000000007,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      },
+      "later": {
+        "action": "revive",
+        "movement": "idle",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 336.67,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      }
+    },
+    {
+      "id": "skill_cast_long",
+      "tier": "P3",
+      "stance": "any",
+      "mode": "skill_long",
+      "cycleMs": 980,
+      "loop": false,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "skill_cast_long",
+        "movement": "idle",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 90.01000000000003,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      },
+      "later": {
+        "action": "skill_cast_long",
+        "movement": "idle",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 336.6599999999999,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      }
+    },
+    {
+      "id": "ultimate_start",
+      "tier": "P3",
+      "stance": "any",
+      "mode": "ultimate_start",
+      "cycleMs": 860,
+      "loop": false,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "ultimate_start",
+        "movement": "idle",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 89.97999999999995,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      },
+      "later": {
+        "action": "ultimate_start",
+        "movement": "idle",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 339.99999999999994,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      }
+    },
+    {
+      "id": "ultimate_loop",
+      "tier": "P3",
+      "stance": "any",
+      "mode": "ultimate_loop",
+      "cycleMs": 900,
+      "loop": true,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "ultimate_loop",
+        "movement": "idle",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 93.36000000000003,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      },
+      "later": {
+        "action": "ultimate_loop",
+        "movement": "idle",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 343.3700000000001,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      }
+    },
+    {
+      "id": "ultimate_end",
+      "tier": "P3",
+      "stance": "any",
+      "mode": "ultimate_end",
+      "cycleMs": 600,
+      "loop": false,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "ultimate_end",
+        "movement": "idle",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 84.99999999999982,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      },
+      "later": {
+        "action": "ultimate_end",
+        "movement": "idle",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 340.01,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      }
+    },
+    {
+      "id": "taunt",
+      "tier": "P3",
+      "stance": "any",
+      "mode": "taunt",
+      "cycleMs": 820,
+      "loop": false,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "taunt",
+        "movement": "idle",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 86.63000000000011,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      },
+      "later": {
+        "action": "taunt",
+        "movement": "idle",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 336.65,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      }
+    },
+    {
+      "id": "victory",
+      "tier": "P3",
+      "stance": "any",
+      "mode": "victory",
+      "cycleMs": 900,
+      "loop": false,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "victory",
+        "movement": "idle",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 86.66000000000021,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      },
+      "later": {
+        "action": "victory",
+        "movement": "idle",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 336.6500000000002,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      }
+    },
+    {
+      "id": "open_chest",
+      "tier": "P3",
+      "stance": "any",
+      "mode": "open_chest",
+      "cycleMs": 820,
+      "loop": false,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "open_chest",
+        "movement": "idle",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 86.67000000000009,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      },
+      "later": {
+        "action": "open_chest",
+        "movement": "idle",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 333.32999999999987,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      }
+    },
+    {
+      "id": "use_terminal",
+      "tier": "P3",
+      "stance": "any",
+      "mode": "terminal",
+      "cycleMs": 900,
+      "loop": true,
+      "registered": true,
+      "resolves": true,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false,
+      "start": {
+        "action": "use_terminal",
+        "movement": "idle",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 90.00999999999986,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      },
+      "later": {
+        "action": "use_terminal",
+        "movement": "idle",
+        "stance": "unarmed",
+        "direction": "down",
+        "runPhase": 0,
+        "actionPhase": 336.69000000000057,
+        "texture": "run_down_0",
+        "blend": 0,
+        "x": 1300,
+        "y": 900,
+        "hp": 100,
+        "dead": false,
+        "hits": 0,
+        "bullets": 0,
+        "lock": null,
+        "weapon": "combat_knife",
+        "weaponAngle": 1.5707963267948966,
+        "weaponDepth": 12,
+        "playerDepth": 10,
+        "handDepth": 13,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "muzzle": null,
+        "visualMuzzle": null,
+        "muzzleError": null,
+        "aim": null
+      }
+    }
+  ],
+  "inventory": {
+    "canvas": true,
+    "optionCount": 47,
+    "actions": {
+      "idle_unarmed": {
+        "stance": "unarmed",
+        "loop": true,
+        "cycle": 1200,
+        "mode": "idle",
+        "tier": "P0",
+        "reviewFrames": 60,
+        "priority": 10
+      },
+      "run_unarmed": {
+        "stance": "unarmed",
+        "loop": true,
+        "cycle": 480,
+        "mode": "run",
+        "tier": "P0",
+        "reviewFrames": 60,
+        "priority": 10
+      },
+      "idle_armed_primary": {
+        "stance": "primary",
+        "loop": true,
+        "cycle": 1200,
+        "mode": "idle",
+        "tier": "P0",
+        "reviewFrames": 60,
+        "priority": 10
+      },
+      "run_armed_primary": {
+        "stance": "primary",
+        "loop": true,
+        "cycle": 480,
+        "mode": "run",
+        "tier": "P0",
+        "reviewFrames": 60,
+        "priority": 10
+      },
+      "shoot_stand_primary": {
+        "stance": "primary",
+        "loop": true,
+        "cycle": 360,
+        "mode": "shoot",
+        "tier": "P0",
+        "reviewFrames": 60,
+        "priority": 30
+      },
+      "shoot_run_primary": {
+        "stance": "primary",
+        "loop": true,
+        "cycle": 480,
+        "mode": "shoot_run",
+        "tier": "P0",
+        "reviewFrames": 60,
+        "priority": 30
+      },
+      "switch_to_primary": {
+        "stance": "primary",
+        "loop": false,
+        "cycle": 280,
+        "mode": "switch",
+        "tier": "P0",
+        "reviewFrames": 18,
+        "priority": 40
+      },
+      "idle_armed_secondary": {
+        "stance": "secondary",
+        "loop": true,
+        "cycle": 1200,
+        "mode": "idle",
+        "tier": "P1",
+        "reviewFrames": 60,
+        "priority": 10
+      },
+      "run_armed_secondary": {
+        "stance": "secondary",
+        "loop": true,
+        "cycle": 480,
+        "mode": "run",
+        "tier": "P1",
+        "reviewFrames": 60,
+        "priority": 10
+      },
+      "shoot_stand_secondary": {
+        "stance": "secondary",
+        "loop": true,
+        "cycle": 360,
+        "mode": "shoot",
+        "tier": "P1",
+        "reviewFrames": 60,
+        "priority": 30
+      },
+      "shoot_run_secondary": {
+        "stance": "secondary",
+        "loop": true,
+        "cycle": 480,
+        "mode": "shoot_run",
+        "tier": "P1",
+        "reviewFrames": 60,
+        "priority": 30
+      },
+      "reload_primary": {
+        "stance": "primary",
+        "loop": false,
+        "cycle": 760,
+        "mode": "reload",
+        "tier": "P1",
+        "reviewFrames": 36,
+        "priority": 50
+      },
+      "switch_to_secondary": {
+        "stance": "secondary",
+        "loop": false,
+        "cycle": 240,
+        "mode": "switch",
+        "tier": "P1",
+        "reviewFrames": 18,
+        "priority": 40
+      },
+      "switch_to_melee": {
+        "stance": "melee",
+        "loop": false,
+        "cycle": 240,
+        "mode": "switch",
+        "tier": "P1",
+        "reviewFrames": 18,
+        "priority": 40
+      },
+      "idle_armed_melee": {
+        "stance": "melee",
+        "loop": true,
+        "cycle": 1200,
+        "mode": "idle",
+        "tier": "P1",
+        "reviewFrames": 60,
+        "priority": 10
+      },
+      "run_armed_melee": {
+        "stance": "melee",
+        "loop": true,
+        "cycle": 480,
+        "mode": "run",
+        "tier": "P1",
+        "reviewFrames": 60,
+        "priority": 10
+      },
+      "melee_ready": {
+        "stance": "melee",
+        "loop": true,
+        "cycle": 1200,
+        "mode": "melee_ready",
+        "tier": "P1",
+        "reviewFrames": 60,
+        "priority": 60
+      },
+      "melee_slash_1": {
+        "meleeWindow": {
+          "startMs": 90,
+          "endMs": 190
+        },
+        "stance": "melee",
+        "loop": false,
+        "cycle": 310,
+        "mode": "melee",
+        "tier": "P1",
+        "reviewFrames": 20,
+        "priority": 60
+      },
+      "dash": {
+        "stance": "any",
+        "loop": false,
+        "cycle": 250,
+        "mode": "dash",
+        "tier": "P1",
+        "reviewFrames": 18,
+        "priority": 20
+      },
+      "hit_light": {
+        "stance": "any",
+        "loop": false,
+        "cycle": 210,
+        "mode": "hit",
+        "tier": "P1",
+        "reviewFrames": 12,
+        "priority": 80
+      },
+      "reload_secondary": {
+        "stance": "secondary",
+        "loop": false,
+        "cycle": 600,
+        "mode": "reload",
+        "tier": "P2",
+        "reviewFrames": 30,
+        "priority": 50
+      },
+      "charged_shot_primary": {
+        "events": [
+          {
+            "type": "fire",
+            "atMs": 800
+          }
+        ],
+        "stance": "primary",
+        "loop": false,
+        "cycle": 800,
+        "mode": "charge",
+        "tier": "P2",
+        "reviewFrames": 60,
+        "priority": 70
+      },
+      "aim_hold_primary": {
+        "stance": "primary",
+        "loop": true,
+        "cycle": 1200,
+        "mode": "aim",
+        "tier": "P2",
+        "reviewFrames": 60,
+        "priority": 10
+      },
+      "aim_hold_secondary": {
+        "stance": "secondary",
+        "loop": true,
+        "cycle": 1200,
+        "mode": "aim",
+        "tier": "P2",
+        "reviewFrames": 60,
+        "priority": 10
+      },
+      "melee_slash_2": {
+        "meleeWindow": {
+          "startMs": 100,
+          "endMs": 220
+        },
+        "stance": "melee",
+        "loop": false,
+        "cycle": 350,
+        "mode": "melee",
+        "tier": "P2",
+        "reviewFrames": 22,
+        "priority": 60
+      },
+      "melee_dash_slash": {
+        "meleeWindow": {
+          "startMs": 120,
+          "endMs": 280
+        },
+        "stance": "melee",
+        "loop": false,
+        "cycle": 420,
+        "mode": "melee_dash",
+        "tier": "P2",
+        "reviewFrames": 26,
+        "priority": 60
+      },
+      "hit_heavy": {
+        "stance": "any",
+        "loop": false,
+        "cycle": 390,
+        "mode": "hit_heavy",
+        "tier": "P2",
+        "reviewFrames": 18,
+        "priority": 80
+      },
+      "knockback": {
+        "stance": "any",
+        "loop": false,
+        "cycle": 440,
+        "mode": "knockback",
+        "tier": "P2",
+        "reviewFrames": 22,
+        "priority": 80
+      },
+      "skill_cast_short": {
+        "stance": "any",
+        "loop": false,
+        "cycle": 640,
+        "mode": "skill",
+        "tier": "P2",
+        "reviewFrames": 40,
+        "priority": 70
+      },
+      "hack_interact": {
+        "stance": "any",
+        "loop": false,
+        "cycle": 840,
+        "mode": "hack",
+        "tier": "P2",
+        "reviewFrames": 40,
+        "priority": 70
+      },
+      "interact": {
+        "stance": "any",
+        "loop": false,
+        "cycle": 440,
+        "mode": "interact",
+        "tier": "P2",
+        "reviewFrames": 30,
+        "priority": 10
+      },
+      "pickup": {
+        "stance": "any",
+        "loop": false,
+        "cycle": 460,
+        "mode": "pickup",
+        "tier": "P2",
+        "reviewFrames": 30,
+        "priority": 10
+      },
+      "holster_weapon": {
+        "stance": "unarmed",
+        "loop": false,
+        "cycle": 280,
+        "mode": "switch",
+        "tier": "P2",
+        "reviewFrames": 18,
+        "priority": 40
+      },
+      "stop_skid": {
+        "stance": "any",
+        "loop": false,
+        "cycle": 240,
+        "mode": "skid",
+        "tier": "P3",
+        "reviewFrames": 12,
+        "priority": 10
+      },
+      "turn_in_place": {
+        "stance": "any",
+        "loop": false,
+        "cycle": 180,
+        "mode": "turn",
+        "tier": "P3",
+        "reviewFrames": 12,
+        "priority": 10
+      },
+      "stun_loop": {
+        "stance": "any",
+        "loop": true,
+        "cycle": 600,
+        "mode": "stun",
+        "tier": "P3",
+        "reviewFrames": 60,
+        "priority": 80
+      },
+      "downed": {
+        "stance": "any",
+        "loop": false,
+        "cycle": 680,
+        "mode": "downed",
+        "tier": "P3",
+        "reviewFrames": 40,
+        "priority": 80
+      },
+      "death": {
+        "stance": "unarmed",
+        "loop": true,
+        "cycle": 900,
+        "mode": "death",
+        "tier": "P3",
+        "reviewFrames": 60,
+        "priority": 90
+      },
+      "revive": {
+        "events": [
+          {
+            "type": "revive",
+            "atMs": 720
+          }
+        ],
+        "stance": "unarmed",
+        "loop": false,
+        "cycle": 720,
+        "mode": "revive",
+        "tier": "P3",
+        "reviewFrames": 60,
+        "priority": 110
+      },
+      "skill_cast_long": {
+        "stance": "any",
+        "loop": false,
+        "cycle": 980,
+        "mode": "skill_long",
+        "tier": "P3",
+        "reviewFrames": 60,
+        "priority": 70
+      },
+      "ultimate_start": {
+        "stance": "any",
+        "loop": false,
+        "cycle": 860,
+        "mode": "ultimate_start",
+        "tier": "P3",
+        "reviewFrames": 60,
+        "priority": 70
+      },
+      "ultimate_loop": {
+        "stance": "any",
+        "loop": true,
+        "cycle": 900,
+        "mode": "ultimate_loop",
+        "tier": "P3",
+        "reviewFrames": 60,
+        "priority": 70
+      },
+      "ultimate_end": {
+        "stance": "any",
+        "loop": false,
+        "cycle": 600,
+        "mode": "ultimate_end",
+        "tier": "P3",
+        "reviewFrames": 60,
+        "priority": 70
+      },
+      "taunt": {
+        "stance": "any",
+        "loop": false,
+        "cycle": 820,
+        "mode": "taunt",
+        "tier": "P3",
+        "reviewFrames": 60,
+        "priority": 10
+      },
+      "victory": {
+        "stance": "any",
+        "loop": false,
+        "cycle": 900,
+        "mode": "victory",
+        "tier": "P3",
+        "reviewFrames": 60,
+        "priority": 10
+      },
+      "open_chest": {
+        "stance": "any",
+        "loop": false,
+        "cycle": 820,
+        "mode": "open_chest",
+        "tier": "P3",
+        "reviewFrames": 40,
+        "priority": 10
+      },
+      "use_terminal": {
+        "stance": "any",
+        "loop": true,
+        "cycle": 900,
+        "mode": "terminal",
+        "tier": "P3",
+        "reviewFrames": 60,
+        "priority": 10
+      }
+    },
+    "directions": [
+      "right",
+      "up_right",
+      "up",
+      "up_left",
+      "left",
+      "down_left",
+      "down",
+      "down_right"
+    ],
+    "variants": {
+      "run": {
+        "default": {
+          "count": 4,
+          "version": "v1"
+        },
+        "down_right": {
+          "count": 6,
+          "version": "v2"
+        }
+      }
+    },
+    "fpsTarget": 120,
+    "renderType": 2,
+    "phaser": "3.90.0",
+    "staticBodyPoses": {
+      "idle_unarmed": {
+        "down_right": {
+          "texture": "idle_unarmed_down_right_0",
+          "path": "assets/sprites/silverwolf/idle/silverwolf_idle_down_right_00_v1.png",
+          "sha256": "17221cb698116909e3bf00c7afc63b0074b47d264cb40055592e1a043acff266",
+          "origin": {
+            "x": 0.60546875,
+            "y": 0.7
+          },
+          "stage": "single-neutral-base",
+          "visualAccepted": false,
+          "registrationNote": "Whole 768 canvas unchanged. Manual sole-center estimate x=465; origin compensates +81 source px, collider offset compensates equally. No auto bbox alignment.",
+          "note": "One independent planted standing pose. Static base only: no breathing keyframes or accepted idle/run transition."
+        }
+      }
+    },
+    "textures": [
+      {
+        "key": "run_right_0",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_right_00_v1.png",
+        "loaded": true
+      },
+      {
+        "key": "run_right_1",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_right_01_v1.png",
+        "loaded": true
+      },
+      {
+        "key": "run_right_2",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_right_02_v1.png",
+        "loaded": true
+      },
+      {
+        "key": "run_right_3",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_right_03_v1.png",
+        "loaded": true
+      },
+      {
+        "key": "run_up_right_0",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_up_right_00_v1.png",
+        "loaded": true
+      },
+      {
+        "key": "run_up_right_1",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_up_right_01_v1.png",
+        "loaded": true
+      },
+      {
+        "key": "run_up_right_2",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_up_right_02_v1.png",
+        "loaded": true
+      },
+      {
+        "key": "run_up_right_3",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_up_right_03_v1.png",
+        "loaded": true
+      },
+      {
+        "key": "run_up_0",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_up_00_v1.png",
+        "loaded": true
+      },
+      {
+        "key": "run_up_1",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_up_01_v1.png",
+        "loaded": true
+      },
+      {
+        "key": "run_up_2",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_up_02_v1.png",
+        "loaded": true
+      },
+      {
+        "key": "run_up_3",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_up_03_v1.png",
+        "loaded": true
+      },
+      {
+        "key": "run_up_left_0",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_up_left_00_v1.png",
+        "loaded": true
+      },
+      {
+        "key": "run_up_left_1",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_up_left_01_v1.png",
+        "loaded": true
+      },
+      {
+        "key": "run_up_left_2",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_up_left_02_v1.png",
+        "loaded": true
+      },
+      {
+        "key": "run_up_left_3",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_up_left_03_v1.png",
+        "loaded": true
+      },
+      {
+        "key": "run_left_0",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_left_00_v1.png",
+        "loaded": true
+      },
+      {
+        "key": "run_left_1",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_left_01_v1.png",
+        "loaded": true
+      },
+      {
+        "key": "run_left_2",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_left_02_v1.png",
+        "loaded": true
+      },
+      {
+        "key": "run_left_3",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_left_03_v1.png",
+        "loaded": true
+      },
+      {
+        "key": "run_down_left_0",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_down_left_00_v1.png",
+        "loaded": true
+      },
+      {
+        "key": "run_down_left_1",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_down_left_01_v1.png",
+        "loaded": true
+      },
+      {
+        "key": "run_down_left_2",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_down_left_02_v1.png",
+        "loaded": true
+      },
+      {
+        "key": "run_down_left_3",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_down_left_03_v1.png",
+        "loaded": true
+      },
+      {
+        "key": "run_down_0",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_down_00_v1.png",
+        "loaded": true
+      },
+      {
+        "key": "run_down_1",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_down_01_v1.png",
+        "loaded": true
+      },
+      {
+        "key": "run_down_2",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_down_02_v1.png",
+        "loaded": true
+      },
+      {
+        "key": "run_down_3",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_down_03_v1.png",
+        "loaded": true
+      },
+      {
+        "key": "run_down_right_0",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_down_right_00_v2.png",
+        "loaded": true
+      },
+      {
+        "key": "run_down_right_1",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_down_right_01_v2.png",
+        "loaded": true
+      },
+      {
+        "key": "run_down_right_2",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_down_right_02_v2.png",
+        "loaded": true
+      },
+      {
+        "key": "run_down_right_3",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_down_right_03_v2.png",
+        "loaded": true
+      },
+      {
+        "key": "run_down_right_4",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_down_right_04_v2.png",
+        "loaded": true
+      },
+      {
+        "key": "run_down_right_5",
+        "path": "assets/sprites/silverwolf/run/silverwolf_run_down_right_05_v2.png",
+        "loaded": true
+      },
+      {
+        "key": "weapon_compact_rifle",
+        "path": "assets/sprites/weapons/universal_set_v1/universal_primary_compact_rifle_right_v1.png",
+        "loaded": true
+      },
+      {
+        "key": "weapon_tactical_pistol",
+        "path": "assets/sprites/weapons/universal_set_v1/universal_secondary_tactical_pistol_right_v1.png",
+        "loaded": true
+      },
+      {
+        "key": "weapon_combat_knife",
+        "path": "assets/sprites/weapons/universal_set_v1/universal_melee_combat_knife_right_v1.png",
+        "loaded": true
+      },
+      {
+        "key": "idle_unarmed_down_right_0",
+        "path": "assets/sprites/silverwolf/idle/silverwolf_idle_down_right_00_v1.png",
+        "loaded": true
+      }
+    ]
+  },
+  "video": {
+    "encoded": true,
+    "error": null,
+    "frames": 484,
+    "durationSeconds": 16.6298189163208,
+    "meanCaptureFps": 29.04421283421043,
+    "note": "Variable-frame-rate capture preserves CDP timestamps. Not a 60fps acceptance video or device performance benchmark."
+  },
+  "errors": []
+}

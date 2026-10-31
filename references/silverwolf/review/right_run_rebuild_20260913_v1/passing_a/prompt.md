@@ -1,0 +1,9 @@
+Use case: stylized-concept
+Asset type: one right-facing single-leg-support / passing running keyframe, freshly drawn from the character reference.
+Input images: Image 1 is the authoritative neutral identity, proportions, clothing and camera. Draw this exact character at a different running phase, not a wide contact stride.
+
+Passing phase A: the NEAR leg carrying the black thigh strap is the SUPPORT leg, bent slightly with the boot directly underneath the waist and full sole touching the imaginary ground. The FAR leg carrying the blue circle is lifted, knee bent and moving FORWARD across the supporting leg; its boot is visibly off the ground beside the supporting shin, not stretched far to the left or right. The two thighs pass close together. Near arm with silver glove backplate is moving modestly backward, far arm modestly forward, elbows bent. Only one boot is grounded. This is the compact middle of a running step, NOT a standing pose, a wide stride, a squat or both legs stretched apart. Keep anatomical attachments and outfit markings on the proper limbs.
+
+Identity/camera lock: Image 1's exact face, head size and head-to-body proportions, silver ponytail volume, goggles, purple hair ornament, furry collar, black cropped jacket and round sleeve patch, blue/white neckline, belt sections, pouch, black shorts, thigh strap, gloves and boots. Same crisp black linework and cel shading. Same full-body scale, square canvas framing and camera looking slightly down at a three-quarter right-facing character. Keep head and waist near their neutral-reference positions, with only small natural vertical bob. Do not make the head bigger, shrink the person or crop the soles/hair.
+
+One character only on genuinely transparent alpha, including negative spaces. No drawn checkerboard, floor, shadow, text, weapons, props, watermark, smears, motion blur, extra limbs or ghost overlays. Preserve light hair, collar, skin and soles.

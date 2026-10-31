@@ -1,0 +1,914 @@
+{
+  "created": "2026-09-05T14:29:42.372125+00:00",
+  "public_root": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\snapshot\\public",
+  "config_sha256": "0b3d6e4a6a143c1380a38681e66b4859aad30feafdf67fc426af34bfa542e6a2",
+  "game_sha256": "3604c516abc28b1872224cedd5b51d3d3fbf48c62f340b8709eb605fa98580d3",
+  "sources": [
+    {
+      "direction": "right",
+      "index": 0,
+      "version": "v1",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_right_00_v1.png",
+      "sha256": "b1ac93744af19dc09735a8a9e996f2186d98bf78d6819d6a4e13f2c8b48d0a0b",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        283,
+        50,
+        691,
+        720
+      ]
+    },
+    {
+      "direction": "right",
+      "index": 1,
+      "version": "v1",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_right_01_v1.png",
+      "sha256": "f5168d5489c0d38cb3e8abed2e7a737667a562cfc81d29379fbc276f09bca167",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        252,
+        44,
+        668,
+        720
+      ]
+    },
+    {
+      "direction": "right",
+      "index": 2,
+      "version": "v1",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_right_02_v1.png",
+      "sha256": "3c3b00183089eb30a659dc774daafa451f18b0b22a1eec238c137787d2d6c7ea",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        235,
+        64,
+        622,
+        720
+      ]
+    },
+    {
+      "direction": "right",
+      "index": 3,
+      "version": "v1",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_right_03_v1.png",
+      "sha256": "52b29ef861bb3f2c25a319b162e81fe45edea5b5d170d79cb046f1f3ca2f34eb",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        141,
+        50,
+        507,
+        720
+      ]
+    },
+    {
+      "direction": "up_right",
+      "index": 0,
+      "version": "v1",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_up_right_00_v1.png",
+      "sha256": "93d16e49dd052fa38bb94bc5b042977e1b71433b148c91ce61d25ff1a74e821a",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        209,
+        45,
+        671,
+        720
+      ]
+    },
+    {
+      "direction": "up_right",
+      "index": 1,
+      "version": "v1",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_up_right_01_v1.png",
+      "sha256": "ef2f4ef716333380de6c11409511671e1b6d96141fbedf1b246838a699504b4b",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        227,
+        26,
+        666,
+        720
+      ]
+    },
+    {
+      "direction": "up_right",
+      "index": 2,
+      "version": "v1",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_up_right_02_v1.png",
+      "sha256": "caf2b0b19820f1396c825822f02203fe27274a09923a375856939edb96b37701",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        193,
+        22,
+        646,
+        720
+      ]
+    },
+    {
+      "direction": "up_right",
+      "index": 3,
+      "version": "v1",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_up_right_03_v1.png",
+      "sha256": "cdaacfd89e584074239aff2c896e0f67016588238b49088b1197af50b6834223",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        156,
+        37,
+        593,
+        720
+      ]
+    },
+    {
+      "direction": "up",
+      "index": 0,
+      "version": "v1",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_up_00_v1.png",
+      "sha256": "1999ae1a12cc18002640b3170cf9ef681ccb89152c922c1b811a2476cd49a7da",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        307,
+        40,
+        610,
+        720
+      ]
+    },
+    {
+      "direction": "up",
+      "index": 1,
+      "version": "v1",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_up_01_v1.png",
+      "sha256": "46cdde4684035119296acbb0333871af68b80c538042a7f003b9bb009453ffc6",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        289,
+        46,
+        585,
+        720
+      ]
+    },
+    {
+      "direction": "up",
+      "index": 2,
+      "version": "v1",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_up_02_v1.png",
+      "sha256": "0266b5f31d8d394ec1b77ce82b5ae8eb68d6ec401f32cb24c881bb87152863b9",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        225,
+        52,
+        551,
+        720
+      ]
+    },
+    {
+      "direction": "up",
+      "index": 3,
+      "version": "v1",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_up_03_v1.png",
+      "sha256": "d706bd3abdf808e7a7aa8b3fbe7eec1415ed9271a8defc89cf1f47c4f2d9013e",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        156,
+        50,
+        461,
+        720
+      ]
+    },
+    {
+      "direction": "up_left",
+      "index": 0,
+      "version": "v1",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_up_left_00_v1.png",
+      "sha256": "a6173834b17720da79a54f0ef999b09550b95be06a6dc90955f472a6597ccad2",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        214,
+        11,
+        681,
+        720
+      ]
+    },
+    {
+      "direction": "up_left",
+      "index": 1,
+      "version": "v1",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_up_left_01_v1.png",
+      "sha256": "d21d0bb943e65f294ca8993a18367539736d2d064fbc01291100482e2346c486",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        247,
+        20,
+        668,
+        720
+      ]
+    },
+    {
+      "direction": "up_left",
+      "index": 2,
+      "version": "v1",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_up_left_02_v1.png",
+      "sha256": "761d08b6780c0e4226bea8226eb5064979cf86259982f1153374fcdb2e245879",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        249,
+        11,
+        681,
+        720
+      ]
+    },
+    {
+      "direction": "up_left",
+      "index": 3,
+      "version": "v1",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_up_left_03_v1.png",
+      "sha256": "7174c202f00355edaadaa0510f02f96fb78a7c0b662e6ec0e351773dd5787e8b",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        175,
+        14,
+        590,
+        720
+      ]
+    },
+    {
+      "direction": "left",
+      "index": 0,
+      "version": "v1",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_left_00_v1.png",
+      "sha256": "a8260a1e4e8941c2f67dc31abe9462fc19b78345e57c119359fb2751800cbbe9",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        261,
+        93,
+        625,
+        720
+      ]
+    },
+    {
+      "direction": "left",
+      "index": 1,
+      "version": "v1",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_left_01_v1.png",
+      "sha256": "87b7824b11228682fa5f2484a40ebed03639e84c0cb9cde44691c14b0d422d2a",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        233,
+        83,
+        594,
+        720
+      ]
+    },
+    {
+      "direction": "left",
+      "index": 2,
+      "version": "v1",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_left_02_v1.png",
+      "sha256": "124fa760dc56ffa71fb822600deda95313b2127680175be0335aad87b266e607",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        193,
+        88,
+        579,
+        720
+      ]
+    },
+    {
+      "direction": "left",
+      "index": 3,
+      "version": "v1",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_left_03_v1.png",
+      "sha256": "097f3f729dfb600b93724c1cd9f4b550a8a175293e17898a031fc1b76a468ff0",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        131,
+        81,
+        497,
+        720
+      ]
+    },
+    {
+      "direction": "down_left",
+      "index": 0,
+      "version": "v1",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_down_left_00_v1.png",
+      "sha256": "03f9f2036209ecc7e1d93fe6cceaaa78faa6fb99ffda989e4fab2ab9ef1658ec",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        192,
+        62,
+        625,
+        720
+      ]
+    },
+    {
+      "direction": "down_left",
+      "index": 1,
+      "version": "v1",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_down_left_01_v1.png",
+      "sha256": "ad0632579d8ad73d95d203d078c499ed49ca8ecbd4d83246b112049d296b6346",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        211,
+        57,
+        655,
+        720
+      ]
+    },
+    {
+      "direction": "down_left",
+      "index": 2,
+      "version": "v1",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_down_left_02_v1.png",
+      "sha256": "6853d2ecb6a1aa04905d94a3c628601ed7641aa7471c2eb702b6b05a58aba87d",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        196,
+        54,
+        619,
+        720
+      ]
+    },
+    {
+      "direction": "down_left",
+      "index": 3,
+      "version": "v1",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_down_left_03_v1.png",
+      "sha256": "6a184eb8c161c1f926897b71bea5e690504795de3677987c265b368c4dbf968a",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        168,
+        55,
+        607,
+        720
+      ]
+    },
+    {
+      "direction": "down",
+      "index": 0,
+      "version": "v1",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_down_00_v1.png",
+      "sha256": "b2f5b9cdb52d83c776cec3c2a562e08138ab0c8fb531a53757914f2a2715dc5b",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        310,
+        56,
+        641,
+        720
+      ]
+    },
+    {
+      "direction": "down",
+      "index": 1,
+      "version": "v1",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_down_01_v1.png",
+      "sha256": "b7f52b04aacbd66bac66eb0590951c53f75699beef44f99006123577dd52107d",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        296,
+        56,
+        611,
+        720
+      ]
+    },
+    {
+      "direction": "down",
+      "index": 2,
+      "version": "v1",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_down_02_v1.png",
+      "sha256": "09a876c4a8d79d1e30996232d97354bf3d34c801507b6f23a4c194f4467d3abb",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        250,
+        51,
+        565,
+        720
+      ]
+    },
+    {
+      "direction": "down",
+      "index": 3,
+      "version": "v1",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_down_03_v1.png",
+      "sha256": "16c04316e53ea179393d592e1ff3fbc23ca47f918a37b1c544bbc1e6b44d742c",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        156,
+        51,
+        471,
+        720
+      ]
+    },
+    {
+      "direction": "down_right",
+      "index": 0,
+      "version": "v2",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_down_right_00_v2.png",
+      "sha256": "b52c370eff5c04481f8166a21d0a87516e046a3aeb37661db39ab0899396bd62",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        176,
+        190,
+        632,
+        720
+      ]
+    },
+    {
+      "direction": "down_right",
+      "index": 1,
+      "version": "v2",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_down_right_01_v2.png",
+      "sha256": "a909f8573b12effba19292de87e95b308212c0ecaa06d8e368d5a0deda0801ca",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        156,
+        210,
+        598,
+        720
+      ]
+    },
+    {
+      "direction": "down_right",
+      "index": 2,
+      "version": "v2",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_down_right_02_v2.png",
+      "sha256": "3e6982551654646b35faad594ed8716ef468398519c06f20a04943afec10da0a",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        198,
+        210,
+        625,
+        720
+      ]
+    },
+    {
+      "direction": "down_right",
+      "index": 3,
+      "version": "v2",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_down_right_03_v2.png",
+      "sha256": "97dd70a81d25b0dd997aff260981a25182b2575297a50d1dd2996bf3d147aa85",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        174,
+        173,
+        588,
+        720
+      ]
+    },
+    {
+      "direction": "down_right",
+      "index": 4,
+      "version": "v2",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_down_right_04_v2.png",
+      "sha256": "7962aee9438c23a8d9c22e49201257e9f76e814de1e4a7ac13077a37429a1e11",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        221,
+        186,
+        622,
+        720
+      ]
+    },
+    {
+      "direction": "down_right",
+      "index": 5,
+      "version": "v2",
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_down_right_05_v2.png",
+      "sha256": "a82faaa254d41c0fe8e83b6f377d81615688b402ec6db4410e7ef0fa1b46206b",
+      "size": [
+        768,
+        768
+      ],
+      "alpha_bbox": [
+        189,
+        196,
+        598,
+        720
+      ]
+    }
+  ],
+  "runtime": {
+    "status": "supplied_not_automatically_accepted",
+    "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime",
+    "files": [
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\file\\down_left_run.png",
+        "path": "runtime/file/down_left_run.png",
+        "sha256": "0750d149d7ca4f4c479b9bb78eb6d7efe704dac29c17d9ed4515ef9ae4de2813"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\file\\down_left_shoot_run.png",
+        "path": "runtime/file/down_left_shoot_run.png",
+        "sha256": "372f40a7c0a1467840afde4cee906e9f9006489bbd67752c3ab08bec381b888d"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\file\\down_left_shoot_stand.png",
+        "path": "runtime/file/down_left_shoot_stand.png",
+        "sha256": "f4f98416070d8d0fe5c5f9ebc4f76d3ae6f6930ff028189c61edbc9e9d0992c9"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\file\\down_right_run.png",
+        "path": "runtime/file/down_right_run.png",
+        "sha256": "4929d81ba0e773491e3e082982dfc009618c87e129bc0a86c730648a48e4b637"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\file\\down_right_shoot_run.png",
+        "path": "runtime/file/down_right_shoot_run.png",
+        "sha256": "5e858d34e22babf3c84933e35099d704eebbdafbe0c348908029b858273cf934"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\file\\down_right_shoot_stand.png",
+        "path": "runtime/file/down_right_shoot_stand.png",
+        "sha256": "1833367e74c654c13b6c13d68623c3a0ccfa7079dcc0e1ebfc96a1faec1a8317"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\file\\down_run.png",
+        "path": "runtime/file/down_run.png",
+        "sha256": "8419c715219dcf62de3fbde0659ee55952416cc1cfb24bbda95d4da2e1db1038"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\file\\down_shoot_run.png",
+        "path": "runtime/file/down_shoot_run.png",
+        "sha256": "13bd20ddcb5890e7a032a215e84a3eb6c90d65ca7d5c12c403d688112f49ab53"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\file\\down_shoot_stand.png",
+        "path": "runtime/file/down_shoot_stand.png",
+        "sha256": "95ecc9cdc6f3e8758715c739c856d64c0c63427fff69c38b0d9aa2c4fcff88da"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\file\\eight_directions.mp4",
+        "path": "runtime/file/eight_directions.mp4",
+        "sha256": "542e3481dcd83d1a1459be6ed110e2edb7ac8e997245e2fe5764db71884bae69"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\file\\initial.png",
+        "path": "runtime/file/initial.png",
+        "sha256": "144d5b37257e104814f69d65fc14c10786ac6847b0c7e3823feef54df30b1697"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\file\\knife_slash.png",
+        "path": "runtime/file/knife_slash.png",
+        "sha256": "985ec09b9ac91a568d87047e08def174bc8e9feb91071c812961d67527f9e315"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\file\\lab_paused_down_right.png",
+        "path": "runtime/file/lab_paused_down_right.png",
+        "sha256": "5f13189a6be31b1e4bea203fa875375852118618d29788734a4036eb19f87448"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\file\\left_run.png",
+        "path": "runtime/file/left_run.png",
+        "sha256": "a0198c6a185be2627d3cd2f3abcae3e0237abb47dc987556ce39f585a814642b"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\file\\left_shoot_run.png",
+        "path": "runtime/file/left_shoot_run.png",
+        "sha256": "40c83ee320aba401fe0c189799e99d9de6f7ddd3a9baed328b59940d3680052d"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\file\\left_shoot_stand.png",
+        "path": "runtime/file/left_shoot_stand.png",
+        "sha256": "e6a2113a4761647512b9c4bb4ae18f59034e9dcc0bd215de87f752c4fbddfdbd"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\file\\mouse_aim_right.png",
+        "path": "runtime/file/mouse_aim_right.png",
+        "sha256": "3e9fa113bf62a7e87158e813d22027bee90774337c49bd5918705eed0d6379b6"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\file\\pistol_shoot.png",
+        "path": "runtime/file/pistol_shoot.png",
+        "sha256": "4ff9862bc5037d82b40289d0577f3428ef7ef73dd53abf9fece79677c3de249e"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\file\\report.json",
+        "path": "runtime/file/report.json",
+        "sha256": "23ce8ec22a7b4f489ed0acc4b91e8bff0dae4f2936078c18c6954f3b1476972d"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\file\\right_run.png",
+        "path": "runtime/file/right_run.png",
+        "sha256": "aa9bc305ca308b6fee55786162d80e31e7fed03c67434175951df6f98925f9fe"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\file\\right_shoot_run.png",
+        "path": "runtime/file/right_shoot_run.png",
+        "sha256": "c4b789a37d2ae88d93d6866d37e42df947e43ba690defe993268144c829dca5f"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\file\\right_shoot_stand.png",
+        "path": "runtime/file/right_shoot_stand.png",
+        "sha256": "276161b44cedcc281d5aa8b2b99c3654b5c9b409276f61ebc49bedd33ec1f08b"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\file\\up_left_run.png",
+        "path": "runtime/file/up_left_run.png",
+        "sha256": "aeee795cff833379dd343fbb7a074cca9d45cc2745292a537af86b7abe1168ca"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\file\\up_left_shoot_run.png",
+        "path": "runtime/file/up_left_shoot_run.png",
+        "sha256": "1141be73f6c2b5fab07a6bf6093d878977a64e6cebfd808d5b28991ab18c60d1"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\file\\up_left_shoot_stand.png",
+        "path": "runtime/file/up_left_shoot_stand.png",
+        "sha256": "c1506a78fce1fbcb8d1ebf33c85dc27fe243a2b6db4cf200799149d0f85ecbeb"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\file\\up_right_run.png",
+        "path": "runtime/file/up_right_run.png",
+        "sha256": "64ec348f49ecbe540f03acf59064bd96f7379b1932ebdeb50befaf6e652d2cdf"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\file\\up_right_shoot_run.png",
+        "path": "runtime/file/up_right_shoot_run.png",
+        "sha256": "055dc7ffec284b891a9fd0ea80fe7565842f28718ae769ecf6745f590025d759"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\file\\up_right_shoot_stand.png",
+        "path": "runtime/file/up_right_shoot_stand.png",
+        "sha256": "83ac83b2f40903b4fec0d219f2845c3ceec06dd95b2c207aeb5a4f26ad548b01"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\file\\up_run.png",
+        "path": "runtime/file/up_run.png",
+        "sha256": "35d3d49b71d6ee3e15c89214893c3559529d5ea467aabae59352bb2f3fb494e0"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\file\\up_shoot_run.png",
+        "path": "runtime/file/up_shoot_run.png",
+        "sha256": "0b91ecbf7ae2bba0d01c3ebebbc714d5e5e66604cfede6c58899a3ceb3f863da"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\file\\up_shoot_stand.png",
+        "path": "runtime/file/up_shoot_stand.png",
+        "sha256": "ec2119da77c5afdd62a7ed189cc332bab5c9634495c1af2fbd921ff867dfb6fa"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\http\\down_left_run.png",
+        "path": "runtime/http/down_left_run.png",
+        "sha256": "cae63a549e61f266e47eb9028caf38aa8d221cc6259b8869492ee9666c587c0a"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\http\\down_left_shoot_run.png",
+        "path": "runtime/http/down_left_shoot_run.png",
+        "sha256": "e9f7182ccd2678aa66b7b69dabaa1e98def200f919168ddccae68bf0a6db11ee"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\http\\down_left_shoot_stand.png",
+        "path": "runtime/http/down_left_shoot_stand.png",
+        "sha256": "f44a365149d6f46c3d2eefe55ba7f90cbff82a54d9de829379ea131a03eb4195"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\http\\down_right_run.png",
+        "path": "runtime/http/down_right_run.png",
+        "sha256": "111ccf1c83177e263996e70fc403aac8ee840fbe510006dca1aa508cf842eaa3"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\http\\down_right_shoot_run.png",
+        "path": "runtime/http/down_right_shoot_run.png",
+        "sha256": "6b0acc6a77154fdcbd6fbab66b4e6e89e5ca964f6afb1d16b71ee11163357d9d"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\http\\down_right_shoot_stand.png",
+        "path": "runtime/http/down_right_shoot_stand.png",
+        "sha256": "d7ee8003cccb77b46f2695334415467190fd75ff1b4996775436052d9ea98d63"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\http\\down_run.png",
+        "path": "runtime/http/down_run.png",
+        "sha256": "71f4938aeb86224ad7c496183ab17adf680edf58de9cc6c654976ecbee9b2f9d"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\http\\down_shoot_run.png",
+        "path": "runtime/http/down_shoot_run.png",
+        "sha256": "0b00d9ec5c11083554522db1d389dfc67e490e1d38a35d15e60bd6991fe27468"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\http\\down_shoot_stand.png",
+        "path": "runtime/http/down_shoot_stand.png",
+        "sha256": "b5372a22e90d3b2d4970d8a0363ff62648b6c83f73fd4e42281e86e283c08975"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\http\\eight_directions.mp4",
+        "path": "runtime/http/eight_directions.mp4",
+        "sha256": "d28032ca86d7ff17ef8eb0f31d388bf5ae4ed068a3a5c241db2f0ded76899232"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\http\\initial.png",
+        "path": "runtime/http/initial.png",
+        "sha256": "16cb999b96933b939bb568e84b11cbb9292030b5a1d16b1c034f50c6757c62fa"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\http\\knife_slash.png",
+        "path": "runtime/http/knife_slash.png",
+        "sha256": "7bd93df0b260047249a79bd00ae9cbda3ef2af87c69c4a16d988790b0eba5284"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\http\\lab_paused_down_right.png",
+        "path": "runtime/http/lab_paused_down_right.png",
+        "sha256": "a458c8bd70b9382c575894121003d50853a0267867b54ba99816e6f6aeaa5416"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\http\\left_run.png",
+        "path": "runtime/http/left_run.png",
+        "sha256": "5c10e138bab651dd1ddef4ec9e91acddaa93ce3d5c8a45191d3ae03ca7805707"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\http\\left_shoot_run.png",
+        "path": "runtime/http/left_shoot_run.png",
+        "sha256": "66fc57240272a721bf59904b97f3ab8f715e38e69d3662be1156235c53f09167"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\http\\left_shoot_stand.png",
+        "path": "runtime/http/left_shoot_stand.png",
+        "sha256": "b93c89860a3272249ac990b2454900b299b957ffb0efde2fdde4e27c656ec587"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\http\\mouse_aim_right.png",
+        "path": "runtime/http/mouse_aim_right.png",
+        "sha256": "fde79c515364bed0907f7211f1c5b91326d51d5ffcc53c38611bbed7ddf48893"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\http\\pistol_shoot.png",
+        "path": "runtime/http/pistol_shoot.png",
+        "sha256": "c4674f9ab220d73ea3f54c88645edcad5afcac9ffbd0246d09216bf3372dfaaf"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\http\\report.json",
+        "path": "runtime/http/report.json",
+        "sha256": "f4a70ff86f51aa5fa220502a537b1509de65de44771524dc5b54119281b4678b"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\http\\right_run.png",
+        "path": "runtime/http/right_run.png",
+        "sha256": "b6dfafe8e19ebd84e4d7d86709ce1c9c0c1febe42764b02952cd36d0e387bee1"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\http\\right_shoot_run.png",
+        "path": "runtime/http/right_shoot_run.png",
+        "sha256": "1069e11a79c18a8be600bfca2c9be11a3b3c233e7413485d537c1bf55ca92e72"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\http\\right_shoot_stand.png",
+        "path": "runtime/http/right_shoot_stand.png",
+        "sha256": "95923189f7010826e92bf185a1b8d484348a4be0b348009626809a8ff93d3267"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\http\\up_left_run.png",
+        "path": "runtime/http/up_left_run.png",
+        "sha256": "c10f89e281851e689ff1bad1aa7cf361e84e4d640fc778156fed82de76b810d0"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\http\\up_left_shoot_run.png",
+        "path": "runtime/http/up_left_shoot_run.png",
+        "sha256": "bd93001b6bde81e0f4e6208dbd2641dd60a63421789cb5ba75f43a95564004dc"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\http\\up_left_shoot_stand.png",
+        "path": "runtime/http/up_left_shoot_stand.png",
+        "sha256": "cf386c1d5369505b790ea1f4634aeefd4a157a3929d6b905cfe8a97c1773d556"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\http\\up_right_run.png",
+        "path": "runtime/http/up_right_run.png",
+        "sha256": "74e5b2969fc9ae39f806593866e55067b1d293d75bbe512774f84fc360003bcc"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\http\\up_right_shoot_run.png",
+        "path": "runtime/http/up_right_shoot_run.png",
+        "sha256": "0ed8e884ba99bee4042a94fa248ffe5e9dc51d831c13191f75dde7717c4806fe"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\http\\up_right_shoot_stand.png",
+        "path": "runtime/http/up_right_shoot_stand.png",
+        "sha256": "9114471950ec8a4000147b97e47d23b714e29189724a651a118c9f501e1522ba"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\http\\up_run.png",
+        "path": "runtime/http/up_run.png",
+        "sha256": "87426c75c11004c38f0eb30a20ad17d47442f9089b217cb30716696e02ca9043"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\http\\up_shoot_run.png",
+        "path": "runtime/http/up_shoot_run.png",
+        "sha256": "67ed4262b9b17d34a5e695baf1b5007dacd682b6500928812efffe476f0b6855"
+      },
+      {
+        "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\polish_runtime_20260905_v2\\runtime\\http\\up_shoot_stand.png",
+        "path": "runtime/http/up_shoot_stand.png",
+        "sha256": "89c1bba9b6c2cdfef97ac0e7fd562131161827f4e2f1652b071e3bf9e276babf"
+      }
+    ]
+  },
+  "visual_status": "pending_review",
+  "preview": {
+    "cycle_ms": 480,
+    "step_ms": 20,
+    "sampling_fps": 50,
+    "origin": {
+      "x": 0.5,
+      "y": 0.7
+    },
+    "scale": 0.28,
+    "note": "Body + configured crossfade only; excludes procedural transforms/weapons/FX. GIF is not 60fps evidence."
+  }
+}

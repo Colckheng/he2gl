@@ -1,0 +1,1257 @@
+{
+  "createdAt": "2026-09-08T08:29:47.538Z",
+  "source": "D:\\github\\he2gl\\public",
+  "sourceHashes": {
+    "index.html": "3a2ac4d521015c9827a42fe7b5c94a0be644bc414882bdb32d645b4eb1a34438",
+    "styles.css": "eb192df68859cf816823a04c64e9e0e31cb1d6d518bdf5598c8a4c5ae1ede973",
+    "game.js": "d6f42357aebab0ca64ae05f634ae3790ffcc36160bbe646abfc6b3b3dfb698fe",
+    "body-animation.js": "c26d6791c8cefe450e194a67c31a243db9484261442f3a4edf97f99fdb40e560",
+    "motion-review.html": "b5fe7b7adcb7e962259249c1abe0b562a195a2a211a3cdf13c784a441584c836",
+    "motion-review.js": "83961a03f6883b495161f597828e33612c3c5e9c50956d09909ea020a5b4f36c",
+    "assets/data/silverwolf_runtime_v1.js": "2250410226c5e993fa5968211b464e8ad4f2c99566434271974ddc537935c487",
+    "assets/sprites/silverwolf/idle/silverwolf_idle_down_right_00_v1.png": "17221cb698116909e3bf00c7afc63b0074b47d264cb40055592e1a043acff266",
+    "assets/sprites/silverwolf/run/silverwolf_run_down_right_00_v2.png": "b52c370eff5c04481f8166a21d0a87516e046a3aeb37661db39ab0899396bd62",
+    "assets/sprites/silverwolf/run/silverwolf_run_down_right_01_v2.png": "a909f8573b12effba19292de87e95b308212c0ecaa06d8e368d5a0deda0801ca",
+    "assets/sprites/silverwolf/run/silverwolf_run_down_right_02_v2.png": "3e6982551654646b35faad594ed8716ef468398519c06f20a04943afec10da0a",
+    "assets/sprites/silverwolf/run/silverwolf_run_down_right_03_v2.png": "97dd70a81d25b0dd997aff260981a25182b2575297a50d1dd2996bf3d147aa85",
+    "assets/sprites/silverwolf/run/silverwolf_run_down_right_04_v2.png": "7962aee9438c23a8d9c22e49201257e9f76e814de1e4a7ac13077a37429a1e11",
+    "assets/sprites/silverwolf/run/silverwolf_run_down_right_05_v2.png": "a82faaa254d41c0fe8e83b6f377d81615688b402ec6db4410e7ef0fa1b46206b"
+  },
+  "protocols": [
+    {
+      "protocol": "file",
+      "checks": [
+        {
+          "id": "review_loads_six_fixed_canvas_sources",
+          "pass": true
+        },
+        {
+          "id": "review_loads_independent_768_neutral_base",
+          "pass": true
+        },
+        {
+          "id": "default_paused_and_no_procedural_transforms",
+          "pass": true,
+          "evidence": {
+            "time": 72,
+            "playing": false,
+            "polish": false,
+            "samples": [
+              {
+                "frame": 0,
+                "nextFrame": 1,
+                "blend": 0.6639231824417003,
+                "overlayAlpha": 0.36515775034293524,
+                "profileId": "legacy-overlay"
+              },
+              {
+                "frame": 0,
+                "nextFrame": 1,
+                "blend": 0.6639231824417003,
+                "overlayAlpha": 0.13278463648834007,
+                "profileId": "legacy-overlay"
+              },
+              {
+                "frame": 0,
+                "nextFrame": 1,
+                "blend": 0.6639231824417003,
+                "overlayAlpha": 0,
+                "profileId": "down-right-unarmed-crisp-v1"
+              }
+            ],
+            "sources": [
+              "assets/sprites/silverwolf/run/silverwolf_run_down_right_00_v2.png",
+              "assets/sprites/silverwolf/run/silverwolf_run_down_right_01_v2.png",
+              "assets/sprites/silverwolf/run/silverwolf_run_down_right_02_v2.png",
+              "assets/sprites/silverwolf/run/silverwolf_run_down_right_03_v2.png",
+              "assets/sprites/silverwolf/run/silverwolf_run_down_right_04_v2.png",
+              "assets/sprites/silverwolf/run/silverwolf_run_down_right_05_v2.png"
+            ],
+            "canvasSize": 768,
+            "scale": 0.44
+          }
+        },
+        {
+          "id": "three_columns_share_phase_but_different_overlay",
+          "pass": true,
+          "evidence": [
+            {
+              "frame": 0,
+              "nextFrame": 1,
+              "blend": 0.6639231824417003,
+              "overlayAlpha": 0.36515775034293524,
+              "profileId": "legacy-overlay"
+            },
+            {
+              "frame": 0,
+              "nextFrame": 1,
+              "blend": 0.6639231824417003,
+              "overlayAlpha": 0.13278463648834007,
+              "profileId": "legacy-overlay"
+            },
+            {
+              "frame": 0,
+              "nextFrame": 1,
+              "blend": 0.6639231824417003,
+              "overlayAlpha": 0,
+              "profileId": "down-right-unarmed-crisp-v1"
+            }
+          ]
+        },
+        {
+          "id": "paused_phase_does_not_advance",
+          "pass": true
+        },
+        {
+          "id": "step_advances_one_sixtieth",
+          "pass": true
+        },
+        {
+          "id": "phase_wraps_at_loop_seam",
+          "pass": true
+        },
+        {
+          "id": "play_advances_phase",
+          "pass": true,
+          "evidence": 59
+        },
+        {
+          "id": "scrub_pauses_and_sets_exact_phase",
+          "pass": true
+        },
+        {
+          "id": "lab_unarmed_run_has_no_overlay_through_full_loop",
+          "pass": true,
+          "evidence": {
+            "first": {
+              "texture": "run_down_right_0",
+              "alpha": 0,
+              "action": "run_unarmed"
+            },
+            "allCrisp": true,
+            "armed": 0.36515775034293524,
+            "otherDirection": 0.4927999999999999,
+            "live": {
+              "action": "run_unarmed",
+              "direction": "down_right",
+              "alpha": 0,
+              "texture": "run_down_right_0"
+            }
+          }
+        },
+        {
+          "id": "armed_and_other_directions_keep_legacy_blending",
+          "pass": true,
+          "evidence": {
+            "first": {
+              "texture": "run_down_right_0",
+              "alpha": 0,
+              "action": "run_unarmed"
+            },
+            "allCrisp": true,
+            "armed": 0.36515775034293524,
+            "otherDirection": 0.4927999999999999,
+            "live": {
+              "action": "run_unarmed",
+              "direction": "down_right",
+              "alpha": 0,
+              "texture": "run_down_right_0"
+            }
+          }
+        },
+        {
+          "id": "live_uses_same_scoped_profile_as_lab",
+          "pass": true,
+          "evidence": {
+            "action": "run_unarmed",
+            "direction": "down_right",
+            "alpha": 0,
+            "texture": "run_down_right_0"
+          }
+        },
+        {
+          "id": "idle_live_and_lab_use_independent_standing_pose",
+          "pass": true,
+          "evidence": {
+            "texture": "idle_unarmed_down_right_0",
+            "origin": [
+              0.60546875,
+              0.7
+            ],
+            "offset": [
+              410,
+              438
+            ],
+            "position": [
+              1300,
+              900
+            ],
+            "body": [
+              916,
+              516,
+              110,
+              130
+            ],
+            "scale": [
+              0.32,
+              0.32
+            ],
+            "rotation": 0,
+            "alpha": 1,
+            "overlay": 0
+          }
+        },
+        {
+          "id": "idle_registration_compensates_collision_offset",
+          "pass": true,
+          "evidence": {
+            "texture": "idle_unarmed_down_right_0",
+            "origin": [
+              0.60546875,
+              0.7
+            ],
+            "offset": [
+              410,
+              438
+            ],
+            "position": [
+              1300,
+              900
+            ],
+            "body": [
+              916,
+              516,
+              110,
+              130
+            ],
+            "scale": [
+              0.32,
+              0.32
+            ],
+            "rotation": 0,
+            "alpha": 1,
+            "overlay": 0
+          }
+        },
+        {
+          "id": "single_idle_pose_is_stable_without_fake_breathing",
+          "pass": true,
+          "evidence": {
+            "texture": "idle_unarmed_down_right_0",
+            "origin": [
+              0.60546875,
+              0.7
+            ],
+            "offset": [
+              410,
+              438
+            ],
+            "position": [
+              1300,
+              900
+            ],
+            "body": [
+              916,
+              516,
+              110,
+              130
+            ],
+            "scale": [
+              0.32,
+              0.32
+            ],
+            "rotation": 0,
+            "alpha": 1,
+            "overlay": 0
+          }
+        },
+        {
+          "id": "idle_has_full_alpha_and_no_stale_overlay",
+          "pass": true,
+          "evidence": {
+            "texture": "idle_unarmed_down_right_0",
+            "origin": [
+              0.60546875,
+              0.7
+            ],
+            "offset": [
+              410,
+              438
+            ],
+            "position": [
+              1300,
+              900
+            ],
+            "body": [
+              916,
+              516,
+              110,
+              130
+            ],
+            "scale": [
+              0.32,
+              0.32
+            ],
+            "rotation": 0,
+            "alpha": 1,
+            "overlay": 0
+          }
+        },
+        {
+          "id": "running_death_dash_switch_restore_original_registration",
+          "pass": true,
+          "evidence": [
+            {
+              "id": "run_unarmed",
+              "texture": "run_down_right_0",
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "offset": [
+                329,
+                438
+              ],
+              "position": [
+                1300,
+                900
+              ],
+              "body": [
+                916,
+                516,
+                110,
+                130
+              ],
+              "scale": [
+                0.32365205702257344,
+                0.3169566191478555
+              ],
+              "rotation": 0.00970820393249916,
+              "alpha": 1,
+              "overlay": 0
+            },
+            {
+              "id": "run_armed_primary",
+              "texture": "run_down_right_0",
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "offset": [
+                329,
+                438
+              ],
+              "position": [
+                1300,
+                900
+              ],
+              "body": [
+                916,
+                516,
+                110,
+                130
+              ],
+              "scale": [
+                0.32365205702257344,
+                0.3169566191478555
+              ],
+              "rotation": 0.00970820393249916,
+              "alpha": 1,
+              "overlay": 0.36515775034293524
+            },
+            {
+              "id": "death",
+              "texture": "run_down_right_0",
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "offset": [
+                329,
+                438
+              ],
+              "position": [
+                1300,
+                900
+              ],
+              "body": [
+                916,
+                516,
+                110,
+                130
+              ],
+              "scale": [
+                0.32,
+                0.1984
+              ],
+              "rotation": 2.0026702730475883,
+              "alpha": 0.72,
+              "overlay": 0
+            },
+            {
+              "id": "dash",
+              "texture": "run_down_right_0",
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "offset": [
+                329,
+                438
+              ],
+              "position": [
+                1300,
+                900
+              ],
+              "body": [
+                916,
+                516,
+                110,
+                130
+              ],
+              "scale": [
+                0.3560172627248308,
+                0.28526095723306993
+              ],
+              "rotation": 0.0662767464274232,
+              "alpha": 1,
+              "overlay": 0.36515775034293524
+            },
+            {
+              "id": "switch_to_primary",
+              "texture": "run_down_right_0",
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "offset": [
+                329,
+                438
+              ],
+              "position": [
+                1300,
+                900
+              ],
+              "body": [
+                916,
+                516,
+                110,
+                130
+              ],
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "alpha": 1,
+              "overlay": 0
+            }
+          ]
+        },
+        {
+          "id": "other_idle_directions_and_stances_are_unchanged",
+          "pass": true,
+          "evidence": [
+            {
+              "id": "idle_unarmed",
+              "direction": "right",
+              "independent": false
+            },
+            {
+              "id": "idle_armed_primary",
+              "direction": "right",
+              "independent": false
+            },
+            {
+              "id": "idle_armed_secondary",
+              "direction": "right",
+              "independent": false
+            },
+            {
+              "id": "idle_unarmed",
+              "direction": "up_right",
+              "independent": false
+            },
+            {
+              "id": "idle_armed_primary",
+              "direction": "up_right",
+              "independent": false
+            },
+            {
+              "id": "idle_armed_secondary",
+              "direction": "up_right",
+              "independent": false
+            },
+            {
+              "id": "idle_unarmed",
+              "direction": "up",
+              "independent": false
+            },
+            {
+              "id": "idle_armed_primary",
+              "direction": "up",
+              "independent": false
+            },
+            {
+              "id": "idle_armed_secondary",
+              "direction": "up",
+              "independent": false
+            },
+            {
+              "id": "idle_unarmed",
+              "direction": "up_left",
+              "independent": false
+            },
+            {
+              "id": "idle_armed_primary",
+              "direction": "up_left",
+              "independent": false
+            },
+            {
+              "id": "idle_armed_secondary",
+              "direction": "up_left",
+              "independent": false
+            },
+            {
+              "id": "idle_unarmed",
+              "direction": "left",
+              "independent": false
+            },
+            {
+              "id": "idle_armed_primary",
+              "direction": "left",
+              "independent": false
+            },
+            {
+              "id": "idle_armed_secondary",
+              "direction": "left",
+              "independent": false
+            },
+            {
+              "id": "idle_unarmed",
+              "direction": "down_left",
+              "independent": false
+            },
+            {
+              "id": "idle_armed_primary",
+              "direction": "down_left",
+              "independent": false
+            },
+            {
+              "id": "idle_armed_secondary",
+              "direction": "down_left",
+              "independent": false
+            },
+            {
+              "id": "idle_unarmed",
+              "direction": "down",
+              "independent": false
+            },
+            {
+              "id": "idle_armed_primary",
+              "direction": "down",
+              "independent": false
+            },
+            {
+              "id": "idle_armed_secondary",
+              "direction": "down",
+              "independent": false
+            },
+            {
+              "id": "idle_unarmed",
+              "direction": "down_right",
+              "independent": true
+            },
+            {
+              "id": "idle_armed_primary",
+              "direction": "down_right",
+              "independent": false
+            },
+            {
+              "id": "idle_armed_secondary",
+              "direction": "down_right",
+              "independent": false
+            }
+          ]
+        },
+        {
+          "id": "repeated_texture_switches_do_not_move_or_resize_collision",
+          "pass": true,
+          "evidence": {
+            "texture": "idle_unarmed_down_right_0",
+            "origin": [
+              0.60546875,
+              0.7
+            ],
+            "offset": [
+              410,
+              438
+            ],
+            "position": [
+              1300,
+              900
+            ],
+            "body": [
+              916,
+              516,
+              110,
+              130
+            ],
+            "scale": [
+              0.32,
+              0.32
+            ],
+            "rotation": 0,
+            "alpha": 1,
+            "overlay": 0
+          }
+        },
+        {
+          "id": "registration_does_not_reset_inflight_physics_step",
+          "pass": true
+        },
+        {
+          "id": "real_keyboard_move_stop_returns_to_registered_idle",
+          "pass": true,
+          "evidence": {
+            "x": 1340.8354166135225,
+            "action": "idle_unarmed",
+            "texture": "idle_unarmed_down_right_0",
+            "direction": "down_right",
+            "vx": 0,
+            "bodyCenterX": 1340.2354166135226,
+            "bodyWidth": 35.2,
+            "origin": 0.60546875
+          }
+        },
+        {
+          "id": "no_browser_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "protocol": "http",
+      "checks": [
+        {
+          "id": "review_loads_six_fixed_canvas_sources",
+          "pass": true
+        },
+        {
+          "id": "review_loads_independent_768_neutral_base",
+          "pass": true
+        },
+        {
+          "id": "default_paused_and_no_procedural_transforms",
+          "pass": true,
+          "evidence": {
+            "time": 72,
+            "playing": false,
+            "polish": false,
+            "samples": [
+              {
+                "frame": 0,
+                "nextFrame": 1,
+                "blend": 0.6639231824417003,
+                "overlayAlpha": 0.36515775034293524,
+                "profileId": "legacy-overlay"
+              },
+              {
+                "frame": 0,
+                "nextFrame": 1,
+                "blend": 0.6639231824417003,
+                "overlayAlpha": 0.13278463648834007,
+                "profileId": "legacy-overlay"
+              },
+              {
+                "frame": 0,
+                "nextFrame": 1,
+                "blend": 0.6639231824417003,
+                "overlayAlpha": 0,
+                "profileId": "down-right-unarmed-crisp-v1"
+              }
+            ],
+            "sources": [
+              "assets/sprites/silverwolf/run/silverwolf_run_down_right_00_v2.png",
+              "assets/sprites/silverwolf/run/silverwolf_run_down_right_01_v2.png",
+              "assets/sprites/silverwolf/run/silverwolf_run_down_right_02_v2.png",
+              "assets/sprites/silverwolf/run/silverwolf_run_down_right_03_v2.png",
+              "assets/sprites/silverwolf/run/silverwolf_run_down_right_04_v2.png",
+              "assets/sprites/silverwolf/run/silverwolf_run_down_right_05_v2.png"
+            ],
+            "canvasSize": 768,
+            "scale": 0.44
+          }
+        },
+        {
+          "id": "three_columns_share_phase_but_different_overlay",
+          "pass": true,
+          "evidence": [
+            {
+              "frame": 0,
+              "nextFrame": 1,
+              "blend": 0.6639231824417003,
+              "overlayAlpha": 0.36515775034293524,
+              "profileId": "legacy-overlay"
+            },
+            {
+              "frame": 0,
+              "nextFrame": 1,
+              "blend": 0.6639231824417003,
+              "overlayAlpha": 0.13278463648834007,
+              "profileId": "legacy-overlay"
+            },
+            {
+              "frame": 0,
+              "nextFrame": 1,
+              "blend": 0.6639231824417003,
+              "overlayAlpha": 0,
+              "profileId": "down-right-unarmed-crisp-v1"
+            }
+          ]
+        },
+        {
+          "id": "paused_phase_does_not_advance",
+          "pass": true
+        },
+        {
+          "id": "step_advances_one_sixtieth",
+          "pass": true
+        },
+        {
+          "id": "phase_wraps_at_loop_seam",
+          "pass": true
+        },
+        {
+          "id": "play_advances_phase",
+          "pass": true,
+          "evidence": 115.89999999999998
+        },
+        {
+          "id": "scrub_pauses_and_sets_exact_phase",
+          "pass": true
+        },
+        {
+          "id": "lab_unarmed_run_has_no_overlay_through_full_loop",
+          "pass": true,
+          "evidence": {
+            "first": {
+              "texture": "run_down_right_0",
+              "alpha": 0,
+              "action": "run_unarmed"
+            },
+            "allCrisp": true,
+            "armed": 0.36515775034293524,
+            "otherDirection": 0.4927999999999999,
+            "live": {
+              "action": "run_unarmed",
+              "direction": "down_right",
+              "alpha": 0,
+              "texture": "run_down_right_0"
+            }
+          }
+        },
+        {
+          "id": "armed_and_other_directions_keep_legacy_blending",
+          "pass": true,
+          "evidence": {
+            "first": {
+              "texture": "run_down_right_0",
+              "alpha": 0,
+              "action": "run_unarmed"
+            },
+            "allCrisp": true,
+            "armed": 0.36515775034293524,
+            "otherDirection": 0.4927999999999999,
+            "live": {
+              "action": "run_unarmed",
+              "direction": "down_right",
+              "alpha": 0,
+              "texture": "run_down_right_0"
+            }
+          }
+        },
+        {
+          "id": "live_uses_same_scoped_profile_as_lab",
+          "pass": true,
+          "evidence": {
+            "action": "run_unarmed",
+            "direction": "down_right",
+            "alpha": 0,
+            "texture": "run_down_right_0"
+          }
+        },
+        {
+          "id": "idle_live_and_lab_use_independent_standing_pose",
+          "pass": true,
+          "evidence": {
+            "texture": "idle_unarmed_down_right_0",
+            "origin": [
+              0.60546875,
+              0.7
+            ],
+            "offset": [
+              410,
+              438
+            ],
+            "position": [
+              1300,
+              900
+            ],
+            "body": [
+              916,
+              516,
+              110,
+              130
+            ],
+            "scale": [
+              0.32,
+              0.32
+            ],
+            "rotation": 0,
+            "alpha": 1,
+            "overlay": 0
+          }
+        },
+        {
+          "id": "idle_registration_compensates_collision_offset",
+          "pass": true,
+          "evidence": {
+            "texture": "idle_unarmed_down_right_0",
+            "origin": [
+              0.60546875,
+              0.7
+            ],
+            "offset": [
+              410,
+              438
+            ],
+            "position": [
+              1300,
+              900
+            ],
+            "body": [
+              916,
+              516,
+              110,
+              130
+            ],
+            "scale": [
+              0.32,
+              0.32
+            ],
+            "rotation": 0,
+            "alpha": 1,
+            "overlay": 0
+          }
+        },
+        {
+          "id": "single_idle_pose_is_stable_without_fake_breathing",
+          "pass": true,
+          "evidence": {
+            "texture": "idle_unarmed_down_right_0",
+            "origin": [
+              0.60546875,
+              0.7
+            ],
+            "offset": [
+              410,
+              438
+            ],
+            "position": [
+              1300,
+              900
+            ],
+            "body": [
+              916,
+              516,
+              110,
+              130
+            ],
+            "scale": [
+              0.32,
+              0.32
+            ],
+            "rotation": 0,
+            "alpha": 1,
+            "overlay": 0
+          }
+        },
+        {
+          "id": "idle_has_full_alpha_and_no_stale_overlay",
+          "pass": true,
+          "evidence": {
+            "texture": "idle_unarmed_down_right_0",
+            "origin": [
+              0.60546875,
+              0.7
+            ],
+            "offset": [
+              410,
+              438
+            ],
+            "position": [
+              1300,
+              900
+            ],
+            "body": [
+              916,
+              516,
+              110,
+              130
+            ],
+            "scale": [
+              0.32,
+              0.32
+            ],
+            "rotation": 0,
+            "alpha": 1,
+            "overlay": 0
+          }
+        },
+        {
+          "id": "running_death_dash_switch_restore_original_registration",
+          "pass": true,
+          "evidence": [
+            {
+              "id": "run_unarmed",
+              "texture": "run_down_right_0",
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "offset": [
+                329,
+                438
+              ],
+              "position": [
+                1300,
+                900
+              ],
+              "body": [
+                916,
+                516,
+                110,
+                130
+              ],
+              "scale": [
+                0.32365205702257344,
+                0.3169566191478555
+              ],
+              "rotation": 0.00970820393249916,
+              "alpha": 1,
+              "overlay": 0
+            },
+            {
+              "id": "run_armed_primary",
+              "texture": "run_down_right_0",
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "offset": [
+                329,
+                438
+              ],
+              "position": [
+                1300,
+                900
+              ],
+              "body": [
+                916,
+                516,
+                110,
+                130
+              ],
+              "scale": [
+                0.32365205702257344,
+                0.3169566191478555
+              ],
+              "rotation": 0.00970820393249916,
+              "alpha": 1,
+              "overlay": 0.36515775034293524
+            },
+            {
+              "id": "death",
+              "texture": "run_down_right_0",
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "offset": [
+                329,
+                438
+              ],
+              "position": [
+                1300,
+                900
+              ],
+              "body": [
+                916,
+                516,
+                110,
+                130
+              ],
+              "scale": [
+                0.32,
+                0.1984
+              ],
+              "rotation": 2.0026702730475883,
+              "alpha": 0.72,
+              "overlay": 0
+            },
+            {
+              "id": "dash",
+              "texture": "run_down_right_0",
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "offset": [
+                329,
+                438
+              ],
+              "position": [
+                1300,
+                900
+              ],
+              "body": [
+                916,
+                516,
+                110,
+                130
+              ],
+              "scale": [
+                0.3560172627248308,
+                0.28526095723306993
+              ],
+              "rotation": 0.0662767464274232,
+              "alpha": 1,
+              "overlay": 0.36515775034293524
+            },
+            {
+              "id": "switch_to_primary",
+              "texture": "run_down_right_0",
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "offset": [
+                329,
+                438
+              ],
+              "position": [
+                1300,
+                900
+              ],
+              "body": [
+                916,
+                516,
+                110,
+                130
+              ],
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "alpha": 1,
+              "overlay": 0
+            }
+          ]
+        },
+        {
+          "id": "other_idle_directions_and_stances_are_unchanged",
+          "pass": true,
+          "evidence": [
+            {
+              "id": "idle_unarmed",
+              "direction": "right",
+              "independent": false
+            },
+            {
+              "id": "idle_armed_primary",
+              "direction": "right",
+              "independent": false
+            },
+            {
+              "id": "idle_armed_secondary",
+              "direction": "right",
+              "independent": false
+            },
+            {
+              "id": "idle_unarmed",
+              "direction": "up_right",
+              "independent": false
+            },
+            {
+              "id": "idle_armed_primary",
+              "direction": "up_right",
+              "independent": false
+            },
+            {
+              "id": "idle_armed_secondary",
+              "direction": "up_right",
+              "independent": false
+            },
+            {
+              "id": "idle_unarmed",
+              "direction": "up",
+              "independent": false
+            },
+            {
+              "id": "idle_armed_primary",
+              "direction": "up",
+              "independent": false
+            },
+            {
+              "id": "idle_armed_secondary",
+              "direction": "up",
+              "independent": false
+            },
+            {
+              "id": "idle_unarmed",
+              "direction": "up_left",
+              "independent": false
+            },
+            {
+              "id": "idle_armed_primary",
+              "direction": "up_left",
+              "independent": false
+            },
+            {
+              "id": "idle_armed_secondary",
+              "direction": "up_left",
+              "independent": false
+            },
+            {
+              "id": "idle_unarmed",
+              "direction": "left",
+              "independent": false
+            },
+            {
+              "id": "idle_armed_primary",
+              "direction": "left",
+              "independent": false
+            },
+            {
+              "id": "idle_armed_secondary",
+              "direction": "left",
+              "independent": false
+            },
+            {
+              "id": "idle_unarmed",
+              "direction": "down_left",
+              "independent": false
+            },
+            {
+              "id": "idle_armed_primary",
+              "direction": "down_left",
+              "independent": false
+            },
+            {
+              "id": "idle_armed_secondary",
+              "direction": "down_left",
+              "independent": false
+            },
+            {
+              "id": "idle_unarmed",
+              "direction": "down",
+              "independent": false
+            },
+            {
+              "id": "idle_armed_primary",
+              "direction": "down",
+              "independent": false
+            },
+            {
+              "id": "idle_armed_secondary",
+              "direction": "down",
+              "independent": false
+            },
+            {
+              "id": "idle_unarmed",
+              "direction": "down_right",
+              "independent": true
+            },
+            {
+              "id": "idle_armed_primary",
+              "direction": "down_right",
+              "independent": false
+            },
+            {
+              "id": "idle_armed_secondary",
+              "direction": "down_right",
+              "independent": false
+            }
+          ]
+        },
+        {
+          "id": "repeated_texture_switches_do_not_move_or_resize_collision",
+          "pass": true,
+          "evidence": {
+            "texture": "idle_unarmed_down_right_0",
+            "origin": [
+              0.60546875,
+              0.7
+            ],
+            "offset": [
+              410,
+              438
+            ],
+            "position": [
+              1300,
+              900
+            ],
+            "body": [
+              916,
+              516,
+              110,
+              130
+            ],
+            "scale": [
+              0.32,
+              0.32
+            ],
+            "rotation": 0,
+            "alpha": 1,
+            "overlay": 0
+          }
+        },
+        {
+          "id": "registration_does_not_reset_inflight_physics_step",
+          "pass": true
+        },
+        {
+          "id": "real_keyboard_move_stop_returns_to_registered_idle",
+          "pass": true,
+          "evidence": {
+            "x": 1340.8354166135225,
+            "action": "idle_unarmed",
+            "texture": "idle_unarmed_down_right_0",
+            "direction": "down_right",
+            "vx": 0,
+            "bodyCenterX": 1340.2354166135226,
+            "bodyWidth": 35.2,
+            "origin": 0.60546875
+          }
+        },
+        {
+          "id": "no_browser_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "video": {
+    "status": "not_requested"
+  },
+  "summary": {
+    "checks": 44,
+    "failed": []
+  }
+}

@@ -1,0 +1,9 @@
+Use case: stylized-concept
+Asset type: one new opposite-contact running keyframe for the same right-facing chibi game character.
+Input images: Image 1 is the authoritative neutral character identity, proportions, costume and camera. Image 2 is a running PHASE reference only. Draw the OPPOSITE phase of Image 2, not a duplicate. Keep Image 1's costume details even where Image 2 drifted.
+
+Pose: Facing screen-right, the NEAR leg with the black thigh strap and side pouch is now trailing back toward screen-left, knee bending and boot lifted. The FAR leg with the small blue circle is forward toward screen-right with its boot making ground contact. The near forearm and silver-backplate glove swing FORWARD to screen-right at lower chest height, the far arm swings BACK. This must read as the opposite arm/leg swing from Image 2. Arms and same-side legs move in opposite directions. Keep thigh strap on the trailing near leg, and blue circle only on the forward far leg, not both on one leg. Do not mirror the whole character; head, face and costume asymmetries remain facing right.
+
+Maintain Image 1's exact face, head size, ponytail volume, goggles, violet ornament, pale collar, black cropped jacket, round sleeve patch, blue/white neckline, belt, pouch, shorts, gloves and boots. Same crisp black outline and cel shading. Moderate running stride, mild forward torso lean, same square-canvas framing and full-body scale, head and waist close to Image 1's positions with small natural bob. All fingers, hair and soles inside the canvas. Do not shrink the person to fit the stride.
+
+Genuine transparent alpha outside the one character and in negative spaces. Do not paint a checkerboard. No floor, cast shadow, props, weapons, text, watermark, motion blur, ghost overlays, extra hands or legs. Preserve pale hair, collar, skin and white soles.

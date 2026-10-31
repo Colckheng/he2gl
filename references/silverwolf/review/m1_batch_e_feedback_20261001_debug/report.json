@@ -1,0 +1,1213 @@
+{
+  "created": "2026-10-01T11:52:51.599Z",
+  "scope": "M1-06 targeted feedback in file and HTTP, real input plus explicit collision fixtures; normal simulation clock.",
+  "sourceHashes": {
+    "public/game.js": "4a9b48fce781571516d8ae508aabc77ade49e5367b7eede563ddb2cc64a95ada",
+    "public/relay-scene.js": "b14dae4649d621833464e5d0f44c05168ab3d242c8a87886ff5692bde2b2795c",
+    "public/combat-feedback.js": "1f886681c280f1afe7e2196959a06bb9f6b7cc444f22f57eecad7585e00e9cc4",
+    "public/combat-feedback.css": "9fb25f91d44fefbd758e5eb12dae16e3cb8cf68de23b28a15f398d347dbaec18",
+    "public/relay-ui.js": "8c2634c9e6a29107256a597607b58c05223adc0a9d8220c5bc354af90ea878eb",
+    "public/index.html": "eb2921b91756b3a874278f8029b9af37b08c8a1b0252c890737551ae6aea1c41",
+    "public/training.html": "7e91e917fdf9a19b50fa005eab88c557250a12c3c827bbf448ea3c3199083bde",
+    "tools/test_feedback_runtime_browser.cjs": "d298ccf18510042f413e9a7f385c155d8e8a024379f5b6e3fd9efbe08a7dedfd"
+  },
+  "pages": [
+    {
+      "entry": "index",
+      "protocol": "file",
+      "url": "file:///D:/github/he2gl/public/index.html",
+      "checks": [
+        {
+          "id": "feedback_controls_ready",
+          "pass": true,
+          "evidence": {
+            "count": 1,
+            "protected": true,
+            "inputs": 4,
+            "collapsed": true,
+            "stats": {
+              "attempts": 0,
+              "played": 0,
+              "suppressed": 0,
+              "active": 0,
+              "contextState": "uninitialized"
+            }
+          }
+        },
+        {
+          "id": "real_mouse_empty_floor_emits_shot_only_and_audio_runs",
+          "pass": true,
+          "evidence": {
+            "events": [
+              {
+                "kind": "shot",
+                "x": 1372,
+                "y": 1344,
+                "vector": {
+                  "x": 0.9778024140774096,
+                  "y": 0.2095290887308735
+                },
+                "time": 308.58999999999986,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": false,
+                "label": "miss",
+                "observedTime": 308.58999999999986
+              }
+            ],
+            "before": {
+              "attempts": 0,
+              "played": 0,
+              "suppressed": 0,
+              "active": 0,
+              "contextState": "running"
+            },
+            "after": {
+              "attempts": 1,
+              "played": 1,
+              "suppressed": 0,
+              "active": 0,
+              "contextState": "running"
+            }
+          }
+        },
+        {
+          "id": "real_mouse_enemy_hit_feedback",
+          "pass": true,
+          "evidence": {
+            "events": [
+              {
+                "kind": "shot",
+                "x": 1355.385912195122,
+                "y": 1290.8229775609757,
+                "vector": {
+                  "x": 0.8905796856974291,
+                  "y": 0.4548272456912278
+                },
+                "time": 868.5766666666686,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": false,
+                "label": "hit",
+                "observedTime": 868.5766666666686
+              },
+              {
+                "kind": "hit",
+                "x": 1501.5014500576835,
+                "y": 1365.4455281378785,
+                "vector": {
+                  "x": 0.8905796856974291,
+                  "y": 0.4548272456912278
+                },
+                "time": 1071.9066666666693,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": false,
+                "label": "hit",
+                "observedTime": 1071.9066666666693
+              }
+            ],
+            "trainingKill": [],
+            "state": {
+              "time": 1265.2566666666648,
+              "hp": 100,
+              "mission": {
+                "phase": "approach",
+                "paused": false,
+                "elapsed": 1265.2566666666648,
+                "upload": 0,
+                "wave": 0,
+                "remaining": 0,
+                "between": 0,
+                "kills": 0,
+                "hp": 100,
+                "invulnerable": 0
+              },
+              "action": "idle_armed_primary",
+              "lock": null,
+              "player": {
+                "x": 1300,
+                "y": 1380,
+                "vx": 0,
+                "vy": 0
+              },
+              "held": false,
+              "bullets": 0,
+              "stats": {
+                "attempts": 3,
+                "played": 3,
+                "suppressed": 0,
+                "active": 0,
+                "contextState": "running"
+              },
+              "settings": {
+                "volume": 0.45,
+                "muted": false,
+                "shake": true,
+                "intensity": 0.55
+              },
+              "shake": false,
+              "targets": [
+                {
+                  "id": 1,
+                  "x": 1537.1246374855793,
+                  "y": 1411.6386179655299,
+                  "hp": 4
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "enemy_kill_is_emitted_and_counted_once",
+          "pass": true,
+          "evidence": {
+            "events": [
+              {
+                "kind": "shot",
+                "x": 1355.385912195122,
+                "y": 1290.8229775609757,
+                "vector": {
+                  "x": 0.8905796856974291,
+                  "y": 0.4548272456912278
+                },
+                "time": 1365.2166666666642,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": false,
+                "label": "kill",
+                "observedTime": 1365.2166666666642
+              },
+              {
+                "kind": "kill",
+                "x": 1501.5014500576826,
+                "y": 1365.4455281378798,
+                "vector": {
+                  "x": 0.8905796856974291,
+                  "y": 0.4548272456912278
+                },
+                "time": 1568.6066666666595,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": false,
+                "label": "kill",
+                "observedTime": 1568.6066666666595
+              }
+            ],
+            "mission": {
+              "phase": "upload",
+              "paused": false,
+              "elapsed": 1788.6266666666545,
+              "upload": 516.7000000000015,
+              "wave": 1,
+              "remaining": 3,
+              "between": 0,
+              "kills": 1,
+              "hp": 100,
+              "invulnerable": 0
+            }
+          }
+        },
+        {
+          "id": "cover_contact_has_cover_feedback_without_enemy_hit",
+          "pass": true,
+          "evidence": [
+            {
+              "kind": "shot",
+              "x": 855.3859121951219,
+              "y": 1050.8229775609757,
+              "vector": {
+                "x": 0.9091021541834173,
+                "y": 0.41657325077238255
+              },
+              "time": 1978.5966666666504,
+              "intensity": 0.55,
+              "sound": true,
+              "shake": false,
+              "label": "cover",
+              "observedTime": 1978.5966666666504
+            },
+            {
+              "kind": "cover",
+              "x": 915,
+              "y": 1078.1396374483495,
+              "vector": {
+                "x": 0.9091021541834173,
+                "y": 0.41657325077238255
+              },
+              "time": 2058.6266666666493,
+              "intensity": 0.55,
+              "sound": true,
+              "shake": false,
+              "label": "cover",
+              "observedTime": 2058.6266666666493
+            }
+          ]
+        },
+        {
+          "id": "hit_push_respects_expanded_obstacle",
+          "pass": true,
+          "evidence": {
+            "x": 883,
+            "y": 1140,
+            "events": [
+              {
+                "kind": "shot",
+                "x": 705.3859121951219,
+                "y": 1050.8229775609757,
+                "vector": {
+                  "x": 0.9454864736769306,
+                  "y": 0.3256613702820197
+                },
+                "time": 2609.6666666666542,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": false,
+                "label": "push_cover_boundary",
+                "observedTime": 2609.6666666666542
+              },
+              {
+                "kind": "hit",
+                "x": 852.7444328423378,
+                "y": 1101.5788361509767,
+                "vector": {
+                  "x": 0.9454864736769306,
+                  "y": 0.3256613702820197
+                },
+                "time": 2802.0166666666532,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": false,
+                "label": "push_cover_boundary",
+                "observedTime": 2802.0166666666532
+              }
+            ],
+            "safe": true
+          }
+        },
+        {
+          "id": "one_hostile_impact_deducts_12_and_starts_hit_light",
+          "pass": true,
+          "evidence": {
+            "state": {
+              "time": 3271.9866666666517,
+              "hp": 88,
+              "mission": {
+                "phase": "approach",
+                "paused": false,
+                "elapsed": 3271.9866666666517,
+                "upload": 520.0300000000015,
+                "wave": 1,
+                "remaining": 3,
+                "between": 0,
+                "kills": 1,
+                "hp": 88,
+                "invulnerable": 743.34
+              },
+              "action": "hit_light",
+              "lock": "hit_light",
+              "player": {
+                "x": 1300,
+                "y": 1380,
+                "vx": 0,
+                "vy": 0
+              },
+              "held": false,
+              "bullets": 0,
+              "stats": {
+                "attempts": 10,
+                "played": 10,
+                "suppressed": 0,
+                "active": 1,
+                "contextState": "running"
+              },
+              "settings": {
+                "volume": 0.45,
+                "muted": false,
+                "shake": true,
+                "intensity": 0.55
+              },
+              "shake": true,
+              "targets": []
+            },
+            "events": [
+              {
+                "kind": "hurt",
+                "x": 1300,
+                "y": 1310,
+                "vector": {
+                  "x": 360,
+                  "y": 0
+                },
+                "time": 3268.6566666666517,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": true,
+                "label": "hurt",
+                "observedTime": 3268.6566666666517
+              }
+            ]
+          }
+        },
+        {
+          "id": "overlapping_hostile_impacts_only_emit_one_hurt",
+          "pass": true,
+          "evidence": [
+            {
+              "kind": "hurt",
+              "x": 1300,
+              "y": 1310,
+              "vector": {
+                "x": 360,
+                "y": 0
+              },
+              "time": 3268.6566666666517,
+              "intensity": 0.55,
+              "sound": true,
+              "shake": true,
+              "label": "hurt",
+              "observedTime": 3268.6566666666517
+            }
+          ]
+        },
+        {
+          "id": "player_can_move_during_hit_light",
+          "pass": true,
+          "evidence": {
+            "hurtNow": {
+              "time": 3271.9866666666517,
+              "hp": 88,
+              "mission": {
+                "phase": "approach",
+                "paused": false,
+                "elapsed": 3271.9866666666517,
+                "upload": 520.0300000000015,
+                "wave": 1,
+                "remaining": 3,
+                "between": 0,
+                "kills": 1,
+                "hp": 88,
+                "invulnerable": 743.34
+              },
+              "action": "hit_light",
+              "lock": "hit_light",
+              "player": {
+                "x": 1300,
+                "y": 1380,
+                "vx": 0,
+                "vy": 0
+              },
+              "held": false,
+              "bullets": 0,
+              "stats": {
+                "attempts": 10,
+                "played": 10,
+                "suppressed": 0,
+                "active": 1,
+                "contextState": "running"
+              },
+              "settings": {
+                "volume": 0.45,
+                "muted": false,
+                "shake": true,
+                "intensity": 0.55
+              },
+              "shake": true,
+              "targets": []
+            },
+            "movedDuringHit": {
+              "time": 3391.2466666666514,
+              "hp": 88,
+              "mission": {
+                "phase": "approach",
+                "paused": false,
+                "elapsed": 3391.2466666666514,
+                "upload": 520.0300000000015,
+                "wave": 1,
+                "remaining": 3,
+                "between": 0,
+                "kills": 1,
+                "hp": 88,
+                "invulnerable": 624.0799999999996
+              },
+              "action": "hit_light",
+              "lock": "hit_light",
+              "player": {
+                "x": 1336.75,
+                "y": 1380,
+                "vx": 0,
+                "vy": 0
+              },
+              "held": false,
+              "bullets": 0,
+              "stats": {
+                "attempts": 10,
+                "played": 10,
+                "suppressed": 0,
+                "active": 1,
+                "contextState": "running"
+              },
+              "settings": {
+                "volume": 0.45,
+                "muted": false,
+                "shake": true,
+                "intensity": 0.55
+              },
+              "shake": false,
+              "targets": []
+            }
+          }
+        },
+        {
+          "id": "hit_light_finishes_and_movement_recovers",
+          "pass": true,
+          "evidence": {
+            "before": {
+              "time": 3701.9066666666527,
+              "hp": 88,
+              "mission": {
+                "phase": "approach",
+                "paused": false,
+                "elapsed": 3701.9066666666527,
+                "upload": 520.0300000000015,
+                "wave": 1,
+                "remaining": 3,
+                "between": 0,
+                "kills": 1,
+                "hp": 88,
+                "invulnerable": 313.41999999999933
+              },
+              "action": "idle_armed_primary",
+              "lock": null,
+              "player": {
+                "x": 1336.75,
+                "y": 1380,
+                "vx": 0,
+                "vy": 0
+              },
+              "held": false,
+              "bullets": 0,
+              "stats": {
+                "attempts": 10,
+                "played": 10,
+                "suppressed": 0,
+                "active": 0,
+                "contextState": "running"
+              },
+              "settings": {
+                "volume": 0.45,
+                "muted": false,
+                "shake": true,
+                "intensity": 0.55
+              },
+              "shake": false,
+              "targets": []
+            },
+            "after": {
+              "time": 3968.5666666666534,
+              "hp": 88,
+              "mission": {
+                "phase": "approach",
+                "paused": false,
+                "elapsed": 3968.5666666666534,
+                "upload": 520.0300000000015,
+                "wave": 1,
+                "remaining": 3,
+                "between": 0,
+                "kills": 1,
+                "hp": 88,
+                "invulnerable": 46.75999999999938
+              },
+              "action": "idle_armed_primary",
+              "lock": null,
+              "player": {
+                "x": 1420.75,
+                "y": 1380,
+                "vx": 0,
+                "vy": 0
+              },
+              "held": false,
+              "bullets": 0,
+              "stats": {
+                "attempts": 10,
+                "played": 10,
+                "suppressed": 0,
+                "active": 0,
+                "contextState": "running"
+              },
+              "settings": {
+                "volume": 0.45,
+                "muted": false,
+                "shake": true,
+                "intensity": 0.55
+              },
+              "shake": false,
+              "targets": []
+            }
+          }
+        },
+        {
+          "id": "muted_volume_zero_and_intensity_zero_suppress_audio",
+          "pass": true,
+          "evidence": [
+            {
+              "name": "muted",
+              "pass": true,
+              "before": {
+                "attempts": 10,
+                "played": 10,
+                "suppressed": 0,
+                "active": 0,
+                "contextState": "running"
+              },
+              "after": {
+                "attempts": 11,
+                "played": 10,
+                "suppressed": 1,
+                "active": 0,
+                "contextState": "running"
+              },
+              "events": [
+                {
+                  "kind": "shot",
+                  "x": 1372,
+                  "y": 1344,
+                  "vector": {
+                    "x": 0.9778024140774096,
+                    "y": 0.2095290887308735
+                  },
+                  "time": 4211.786666666655,
+                  "intensity": 0.55,
+                  "sound": false,
+                  "shake": false,
+                  "label": "muted",
+                  "observedTime": 4211.786666666655
+                }
+              ]
+            },
+            {
+              "name": "volume_zero",
+              "pass": true,
+              "before": {
+                "attempts": 11,
+                "played": 10,
+                "suppressed": 1,
+                "active": 0,
+                "contextState": "running"
+              },
+              "after": {
+                "attempts": 12,
+                "played": 10,
+                "suppressed": 2,
+                "active": 0,
+                "contextState": "running"
+              },
+              "events": [
+                {
+                  "kind": "shot",
+                  "x": 1355.385912195122,
+                  "y": 1290.8229775609757,
+                  "vector": {
+                    "x": 0.9004504413113771,
+                    "y": 0.4349586218735595
+                  },
+                  "time": 4714.706666666654,
+                  "intensity": 0.55,
+                  "sound": false,
+                  "shake": false,
+                  "label": "volume_zero",
+                  "observedTime": 4714.706666666654
+                }
+              ]
+            },
+            {
+              "name": "intensity_zero",
+              "pass": true,
+              "before": {
+                "attempts": 12,
+                "played": 10,
+                "suppressed": 2,
+                "active": 0,
+                "contextState": "running"
+              },
+              "after": {
+                "attempts": 13,
+                "played": 10,
+                "suppressed": 3,
+                "active": 0,
+                "contextState": "running"
+              },
+              "events": [
+                {
+                  "kind": "shot",
+                  "x": 1355.385912195122,
+                  "y": 1290.8229775609757,
+                  "vector": {
+                    "x": 0.9004504413113771,
+                    "y": 0.4349586218735595
+                  },
+                  "time": 5165.046666666654,
+                  "intensity": 0,
+                  "sound": false,
+                  "shake": false,
+                  "label": "intensity_zero",
+                  "observedTime": 5165.046666666654
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "shake_off_and_zero_intensity_disable_camera_shake",
+          "pass": true,
+          "evidence": {
+            "noShake": true,
+            "noIntensity": true
+          }
+        },
+        {
+          "id": "pause_silences_voices_and_releases_fire",
+          "pass": true,
+          "evidence": {
+            "paused": {
+              "time": 7789.786666666655,
+              "hp": 64,
+              "mission": {
+                "phase": "approach",
+                "paused": true,
+                "elapsed": 7789.786666666655,
+                "upload": 520.0300000000015,
+                "wave": 1,
+                "remaining": 3,
+                "between": 0,
+                "kills": 1,
+                "hp": 64,
+                "invulnerable": 478.62999999999994
+              },
+              "action": "shoot_stand_primary",
+              "lock": null,
+              "player": {
+                "x": 1300,
+                "y": 1380,
+                "vx": 0,
+                "vy": 0
+              },
+              "held": false,
+              "bullets": 1,
+              "stats": {
+                "attempts": 16,
+                "played": 12,
+                "suppressed": 4,
+                "active": 0,
+                "contextState": "running"
+              },
+              "settings": {
+                "volume": 0.45,
+                "muted": false,
+                "shake": true,
+                "intensity": 0.55
+              },
+              "shake": false,
+              "targets": []
+            },
+            "pausedLater": {
+              "time": 7789.786666666655,
+              "hp": 64,
+              "mission": {
+                "phase": "approach",
+                "paused": true,
+                "elapsed": 7789.786666666655,
+                "upload": 520.0300000000015,
+                "wave": 1,
+                "remaining": 3,
+                "between": 0,
+                "kills": 1,
+                "hp": 64,
+                "invulnerable": 478.62999999999994
+              },
+              "action": "shoot_stand_primary",
+              "lock": null,
+              "player": {
+                "x": 1300,
+                "y": 1380,
+                "vx": 0,
+                "vy": 0
+              },
+              "held": false,
+              "bullets": 1,
+              "stats": {
+                "attempts": 16,
+                "played": 12,
+                "suppressed": 4,
+                "active": 0,
+                "contextState": "running"
+              },
+              "settings": {
+                "volume": 0.45,
+                "muted": false,
+                "shake": true,
+                "intensity": 0.55
+              },
+              "shake": false,
+              "targets": []
+            }
+          }
+        },
+        {
+          "id": "resume_does_not_resume_held_fire",
+          "pass": true
+        },
+        {
+          "id": "blur_silences_voices_pauses_and_releases_fire",
+          "pass": true,
+          "evidence": {
+            "time": 8156.476666666655,
+            "hp": 64,
+            "mission": {
+              "phase": "approach",
+              "paused": true,
+              "elapsed": 8156.476666666655,
+              "upload": 520.0300000000015,
+              "wave": 1,
+              "remaining": 3,
+              "between": 0,
+              "kills": 1,
+              "hp": 64,
+              "invulnerable": 111.94000000000015
+            },
+            "action": "shoot_stand_primary",
+            "lock": null,
+            "player": {
+              "x": 1300,
+              "y": 1380,
+              "vx": 0,
+              "vy": 0
+            },
+            "held": false,
+            "bullets": 2,
+            "stats": {
+              "attempts": 17,
+              "played": 13,
+              "suppressed": 4,
+              "active": 0,
+              "contextState": "running"
+            },
+            "settings": {
+              "volume": 0.45,
+              "muted": false,
+              "shake": true,
+              "intensity": 0.55
+            },
+            "shake": false,
+            "targets": []
+          }
+        },
+        {
+          "id": "focus_resume_does_not_auto_fire",
+          "pass": true
+        },
+        {
+          "id": "restart_retains_one_settings_panel_and_silence",
+          "pass": true,
+          "evidence": {
+            "settings": {
+              "volume": 0.45,
+              "muted": false,
+              "shake": true,
+              "intensity": 0.55
+            },
+            "panels": 1,
+            "controls": 4,
+            "stats": {
+              "attempts": 18,
+              "played": 14,
+              "suppressed": 4,
+              "active": 0,
+              "contextState": "running"
+            }
+          }
+        }
+      ],
+      "fixtures": [
+        {
+          "type": "quiet_target_positions",
+          "points": [],
+          "hp": 5,
+          "notes": "Enemy routes and attack deadlines are fixture data; updateTargets and collision stay live."
+        },
+        {
+          "type": "asset_warming",
+          "actions": [
+            "idle",
+            "shoot_stand",
+            "shoot_run",
+            "run",
+            "hit_light"
+          ],
+          "directions": [
+            "right",
+            "up_right",
+            "down_right"
+          ]
+        },
+        {
+          "type": "player_position",
+          "x": 1300,
+          "y": 1380
+        },
+        {
+          "type": "quiet_target_positions",
+          "points": [
+            {
+              "x": 1530,
+              "y": 1380
+            }
+          ],
+          "hp": 5,
+          "notes": "Enemy routes and attack deadlines are fixture data; updateTargets and collision stay live."
+        },
+        {
+          "type": "quiet_target_positions",
+          "points": [
+            {
+              "x": 1530,
+              "y": 1380
+            }
+          ],
+          "hp": 1,
+          "notes": "Enemy routes and attack deadlines are fixture data; updateTargets and collision stay live."
+        },
+        {
+          "type": "mission_kill_counter",
+          "phase": "upload",
+          "wave": 1,
+          "remaining": 4
+        },
+        {
+          "type": "quiet_target_positions",
+          "points": [],
+          "hp": 5,
+          "notes": "Enemy routes and attack deadlines are fixture data; updateTargets and collision stay live."
+        },
+        {
+          "type": "player_position",
+          "x": 800,
+          "y": 1140
+        },
+        {
+          "type": "player_position",
+          "x": 650,
+          "y": 1140
+        },
+        {
+          "type": "quiet_target_positions",
+          "points": [
+            {
+              "x": 883,
+              "y": 1112
+            }
+          ],
+          "hp": 5,
+          "notes": "Enemy routes and attack deadlines are fixture data; updateTargets and collision stay live."
+        },
+        {
+          "type": "quiet_target_positions",
+          "points": [],
+          "hp": 5,
+          "notes": "Enemy routes and attack deadlines are fixture data; updateTargets and collision stay live."
+        },
+        {
+          "type": "player_position",
+          "x": 1300,
+          "y": 1380
+        },
+        {
+          "type": "two_overlapping_hostile_projectiles",
+          "label": "hurt",
+          "hp": null,
+          "damage": 12,
+          "notes": "Live enemyShots collision; simultaneous second hit exercises invulnerability."
+        },
+        {
+          "type": "player_position",
+          "x": 1300,
+          "y": 1380
+        },
+        {
+          "type": "two_overlapping_hostile_projectiles",
+          "label": "shake_off",
+          "hp": null,
+          "damage": 12,
+          "notes": "Live enemyShots collision; simultaneous second hit exercises invulnerability."
+        },
+        {
+          "type": "two_overlapping_hostile_projectiles",
+          "label": "intensity_off",
+          "hp": null,
+          "damage": 12,
+          "notes": "Live enemyShots collision; simultaneous second hit exercises invulnerability."
+        },
+        {
+          "type": "window_blur_lifecycle_event",
+          "notes": "Dispatches browser blur event; actual input remains CDP keyboard/mouse."
+        },
+        {
+          "type": "two_overlapping_hostile_projectiles",
+          "label": "lethal",
+          "hp": 12,
+          "damage": 12,
+          "notes": "Live enemyShots collision; simultaneous second hit exercises invulnerability."
+        },
+        {
+          "type": "player_position",
+          "x": 1300,
+          "y": 1380
+        }
+      ],
+      "audioEvidence": "Web Audio context and voice accounting only; no subjective listening claim.",
+      "error": "Error: Timeout: neonRelay.getScene().simulationTime>=80\n    at Object.wait (D:\\github\\he2gl\\tools\\check_relay_scene.cjs:10:9)\n    at async advance (D:\\github\\he2gl\\tools\\test_feedback_runtime_browser.cjs:41:69)\n    at async position (D:\\github\\he2gl\\tools\\test_feedback_runtime_browser.cjs:50:5)\n    at async audit (D:\\github\\he2gl\\tools\\test_feedback_runtime_browser.cjs:171:117)\n    at async main (D:\\github\\he2gl\\tools\\test_feedback_runtime_browser.cjs:204:18)",
+      "lastState": {
+        "time": 0,
+        "hp": 100,
+        "mission": {
+          "phase": "approach",
+          "paused": false,
+          "elapsed": 0,
+          "upload": 0,
+          "wave": 0,
+          "remaining": 0,
+          "between": 0,
+          "kills": 0,
+          "hp": 100,
+          "invulnerable": 0
+        },
+        "action": "idle_armed_primary",
+        "lock": null,
+        "player": {
+          "x": 1300,
+          "y": 1380,
+          "vx": 0,
+          "vy": 0
+        },
+        "held": false,
+        "bullets": 0,
+        "stats": {
+          "attempts": 18,
+          "played": 14,
+          "suppressed": 4,
+          "active": 0,
+          "contextState": "running"
+        },
+        "settings": {
+          "volume": 0.45,
+          "muted": false,
+          "shake": true,
+          "intensity": 0.55
+        },
+        "shake": false,
+        "targets": []
+      },
+      "uiTrace": [
+        {
+          "id": "relay-primary",
+          "phase": "briefing",
+          "ready": true,
+          "generation": 1
+        },
+        {
+          "id": "",
+          "phase": "approach",
+          "ready": true,
+          "generation": 1
+        },
+        {
+          "id": "",
+          "phase": "approach",
+          "ready": true,
+          "generation": 1
+        },
+        {
+          "id": "",
+          "phase": "upload",
+          "ready": true,
+          "generation": 1
+        },
+        {
+          "id": "",
+          "phase": "approach",
+          "ready": true,
+          "generation": 1
+        },
+        {
+          "id": "",
+          "phase": "approach",
+          "ready": true,
+          "generation": 1
+        },
+        {
+          "id": "relay-pause",
+          "phase": "approach",
+          "ready": true,
+          "generation": 1
+        },
+        {
+          "id": "relay-primary",
+          "phase": "approach",
+          "ready": true,
+          "generation": 1
+        },
+        {
+          "id": "",
+          "phase": "approach",
+          "ready": true,
+          "generation": 1
+        },
+        {
+          "id": "",
+          "phase": "approach",
+          "ready": true,
+          "generation": 1
+        },
+        {
+          "id": "",
+          "phase": "approach",
+          "ready": true,
+          "generation": 1
+        },
+        {
+          "id": "",
+          "phase": "approach",
+          "ready": true,
+          "generation": 1
+        },
+        {
+          "id": "relay-primary",
+          "phase": "approach",
+          "ready": true,
+          "generation": 1
+        },
+        {
+          "id": "",
+          "phase": "approach",
+          "ready": true,
+          "generation": 1
+        },
+        {
+          "id": "relay-primary",
+          "phase": "approach",
+          "ready": true,
+          "generation": 1
+        },
+        {
+          "id": "relay-primary",
+          "phase": "lost",
+          "ready": true,
+          "generation": 1
+        },
+        {
+          "id": "relay-primary",
+          "phase": "briefing",
+          "ready": true,
+          "generation": 3
+        }
+      ],
+      "errors": [
+        {
+          "kind": "exception",
+          "detail": {
+            "exceptionId": 1,
+            "text": "Uncaught",
+            "lineNumber": 3,
+            "columnNumber": 17,
+            "scriptId": "25",
+            "stackTrace": {
+              "callFrames": [
+                {
+                  "functionName": "",
+                  "scriptId": "25",
+                  "url": "",
+                  "lineNumber": 3,
+                  "columnNumber": 17
+                },
+                {
+                  "functionName": "a.emit",
+                  "scriptId": "5",
+                  "url": "file:///D:/github/he2gl/public/vendor/phaser.min.js",
+                  "lineNumber": 0,
+                  "columnNumber": 2035
+                },
+                {
+                  "functionName": "step",
+                  "scriptId": "5",
+                  "url": "file:///D:/github/he2gl/public/vendor/phaser.min.js",
+                  "lineNumber": 0,
+                  "columnNumber": 978136
+                },
+                {
+                  "functionName": "update",
+                  "scriptId": "5",
+                  "url": "file:///D:/github/he2gl/public/vendor/phaser.min.js",
+                  "lineNumber": 0,
+                  "columnNumber": 965334
+                },
+                {
+                  "functionName": "step",
+                  "scriptId": "5",
+                  "url": "file:///D:/github/he2gl/public/vendor/phaser.min.js",
+                  "lineNumber": 0,
+                  "columnNumber": 76014
+                },
+                {
+                  "functionName": "step",
+                  "scriptId": "5",
+                  "url": "file:///D:/github/he2gl/public/vendor/phaser.min.js",
+                  "lineNumber": 0,
+                  "columnNumber": 80313
+                },
+                {
+                  "functionName": "e",
+                  "scriptId": "5",
+                  "url": "file:///D:/github/he2gl/public/vendor/phaser.min.js",
+                  "lineNumber": 0,
+                  "columnNumber": 141082
+                }
+              ]
+            },
+            "exception": {
+              "type": "object",
+              "subtype": "error",
+              "className": "TypeError",
+              "description": "TypeError: Cannot read properties of null (reading 'x')\n    at initialize.<anonymous> (<anonymous>:4:18)\n    at a.emit (file:///D:/github/he2gl/public/vendor/phaser.min.js:1:2036)\n    at initialize.step (file:///D:/github/he2gl/public/vendor/phaser.min.js:1:978137)\n    at initialize.update (file:///D:/github/he2gl/public/vendor/phaser.min.js:1:965335)\n    at initialize.step (file:///D:/github/he2gl/public/vendor/phaser.min.js:1:76015)\n    at initialize.step (file:///D:/github/he2gl/public/vendor/phaser.min.js:1:80314)\n    at e (file:///D:/github/he2gl/public/vendor/phaser.min.js:1:141083)",
+              "objectId": "-6464590878938581401.2.1",
+              "preview": {
+                "type": "object",
+                "subtype": "error",
+                "description": "TypeError: Cannot read properties of null (reading 'x')\n    at initialize.<anonymous> (<anonymous>:4:18)\n    at a.emit (file:///D:/github/he2gl/public/vendor/phaser.min.js:1:2036)\n    at initialize.step (file:///D:/github/he2gl/public/vendor/phaser.min.js:1:978137)\n    at initialize.update (file:///D:/github/he2gl/public/vendor/phaser.min.js:1:965335)\n    at initialize.step (file:///D:/github/he2gl/public/vendor/phaser.min.js:1:76015)\n    at initialize.step (file:///D:/github/he2gl/public/vendor/phaser.min.js:1:80314)\n    at e (file:///D:/github/he2gl/public/vendor/phaser.min.js:1:141083)",
+                "overflow": false,
+                "properties": [
+                  {
+                    "name": "stack",
+                    "type": "string",
+                    "value": "TypeError: Cannot read properties of null (reading…ithub/he2gl/public/vendor/phaser.min.js:1:141083)"
+                  },
+                  {
+                    "name": "message",
+                    "type": "string",
+                    "value": "Cannot read properties of null (reading 'x')"
+                  }
+                ]
+              }
+            },
+            "executionContextId": 2
+          }
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "checks": 17,
+    "failed": [
+      "file/index: Error: Timeout: neonRelay.getScene().simulationTime>=80\n    at Object.wait (D:\\github\\he2gl\\tools\\check_relay_scene.cjs:10:9)\n    at async advance (D:\\github\\he2gl\\tools\\test_feedback_runtime_browser.cjs:41:69)\n    at async position (D:\\github\\he2gl\\tools\\test_feedback_runtime_browser.cjs:50:5)\n    at async audit (D:\\github\\he2gl\\tools\\test_feedback_runtime_browser.cjs:171:117)\n    at async main (D:\\github\\he2gl\\tools\\test_feedback_runtime_browser.cjs:204:18)"
+    ]
+  }
+}

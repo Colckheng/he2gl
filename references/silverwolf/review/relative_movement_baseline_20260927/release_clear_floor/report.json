@@ -1,0 +1,137 @@
+{
+  "created": "2026-09-27T13:05:39.543Z",
+  "scope": "M1-01/02; file protocol; real CDP input; no controller, timeline, animation, collision or physics patch.",
+  "fixture": "Between cases only: body.reset(1300,1380), camera.centerOn, footBefore and locomotionPosition synchronized. Initial stance is default primary. No teleport inside cases. Training help collapsed with actual click. Shared browser helper uses deterministic Math.random seed 7427.",
+  "supplementalClearFloorRelease": true,
+  "capture": "Native CDP every third rendered frame, original timestamps in VFR mp4; not a device performance benchmark.",
+  "shotObservation": "New surviving bullets observed in postupdate without wrapping fire(). Bullets destroyed in their creation update are not in the sample. Pointer sampled at observation, not independently at exact fire event.",
+  "sources": [
+    {
+      "file": "public/game.js",
+      "bytes": 81603,
+      "sha256": "bab1bc769a8299999bf93150cd8026c0fcab83e92f96d6d518e5432373975d4b"
+    },
+    {
+      "file": "public/character-3d.js",
+      "bytes": 7374,
+      "sha256": "ee64ea2003e330f182ace19b449b807747da466d9a39e790f0cc96d3c63b4ef6"
+    },
+    {
+      "file": "public/relay-scene.js",
+      "bytes": 21592,
+      "sha256": "9227c08d3ddc0abfcd3d5ddfa31d5cd852b0e3619d99347b539876aa835ffc48"
+    },
+    {
+      "file": "public/relay-ui.js",
+      "bytes": 5332,
+      "sha256": "6cb204d826ac2c6ca28a3260fefda7fde589ca003b20466840feb59beaa3c8e7"
+    },
+    {
+      "file": "public/assets/data/silverwolf_3d_actions.json",
+      "bytes": 648357,
+      "sha256": "ca19e770ac214f67ab2b33007fc5f1e64d1b69d5955c64deb23da9d2f56355b2"
+    }
+  ],
+  "pages": [
+    {
+      "entry": "index",
+      "cases": [
+        {
+          "id": "09_release_move_fire_held",
+          "label": "跑射→松移动键仍按住射击",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 62,
+            "durationSeconds": 2.1144988536834717,
+            "meanCaptureFps": 28.8484431636071
+          },
+          "summary": {
+            "rows": 771,
+            "actions": [
+              "idle_armed_primary",
+              "run_armed_primary",
+              "shoot_run_primary",
+              "shoot_stand_primary"
+            ],
+            "directions": [
+              "down",
+              "right"
+            ],
+            "directionChanges": 1,
+            "textures": [
+              "sw3d_idle_armed_primary_down",
+              "sw3d_run_armed_primary_right",
+              "sw3d_shoot_run_primary_right",
+              "sw3d_idle_unarmed_right",
+              "sw3d_shoot_stand_primary_right",
+              "sw3d_idle_armed_primary_right"
+            ],
+            "loadingFrames": 8,
+            "movingFrames": 215,
+            "displacement": {
+              "x": 246.75,
+              "y": 0
+            },
+            "observedShots": 16,
+            "rayMissPx": {
+              "min": 0,
+              "max": 1.4210854715202004e-14
+            },
+            "trailToBulletMaxDegrees": 26.72564233392706,
+            "scaleConstant": true,
+            "originConstant": true,
+            "stages": [
+              {
+                "stage": "start",
+                "rows": 1,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "moving_fire",
+                "rows": 215,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "shoot_run_primary",
+                "distance": 246.75,
+                "shots": 7,
+                "paused": false
+              },
+              {
+                "stage": "release_move",
+                "rows": 276,
+                "firstAction": "shoot_run_primary",
+                "lastAction": "shoot_stand_primary",
+                "distance": 0,
+                "shots": 9,
+                "paused": false
+              },
+              {
+                "stage": "settle",
+                "rows": 279,
+                "firstAction": "shoot_stand_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              }
+            ]
+          }
+        }
+      ],
+      "errors": [],
+      "events": []
+    }
+  ],
+  "browser": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+  "toolSuccess": true
+}

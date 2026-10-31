@@ -1,0 +1,42 @@
+[
+  {
+    "path": "references/silverwolf/review/right_costume_20260913_v1/candidate.png",
+    "sha256": "11d959e5a5983ab6e6cf55715f4ea1bf9e2ed64364c91d1f3d8f0aa9fc42601d",
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGB",
+    "alpha_extrema": [
+      255,
+      255
+    ],
+    "transparent_fraction": 0.0,
+    "alpha_bboxes": {
+      "1": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "16": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "128": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "255": [
+        0,
+        0,
+        1254,
+        1254
+      ]
+    }
+  }
+]

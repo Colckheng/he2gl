@@ -1,0 +1,791 @@
+{
+  "kind": "read-only-feedback-diagnosis",
+  "createdAt": "2026-09-12T14:52:01.013Z",
+  "source": "D:\\github\\he2gl\\public",
+  "sourceHashes": {
+    "index.html": "b1fb911ddf681682ac932e8ccf43b50222fbf7815c02405f96cd8ad310468f1d",
+    "styles.css": "0b8303948972b2b98675a0f1f7e5b4b638030c518ac5ec066f42260fad96d559",
+    "game.js": "c532aa36001c94856c35f44dc1ab9066fedeee181cb70a6dac596fd7b6f6ec92",
+    "body-animation.js": "c26d6791c8cefe450e194a67c31a243db9484261442f3a4edf97f99fdb40e560",
+    "assets/data/silverwolf_runtime_v1.js": "2250410226c5e993fa5968211b464e8ad4f2c99566434271974ddc537935c487"
+  },
+  "samples": [
+    {
+      "label": "fresh_load",
+      "scene": "combat-preview",
+      "action": "idle_armed_primary",
+      "movement": "idle",
+      "stance": "primary",
+      "direction": "down",
+      "texture": "run_down_0",
+      "overlay": 0,
+      "runPhase": 0,
+      "idlePhase": 198.8699999999999,
+      "rotation": 0.0028998544833136464,
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "position": {
+        "x": 1300,
+        "y": 900
+      },
+      "held": []
+    },
+    {
+      "label": "right_held_0",
+      "scene": "combat-preview",
+      "action": "run_armed_primary",
+      "movement": "run",
+      "stance": "primary",
+      "direction": "right",
+      "texture": "run_right_0",
+      "overlay": 0,
+      "runPhase": 37.69000000000003,
+      "idlePhase": 325.1033333333333,
+      "rotation": 0.005683064374418123,
+      "velocity": {
+        "x": 315,
+        "y": 0
+      },
+      "position": {
+        "x": 1310.5,
+        "y": 900
+      },
+      "held": [
+        "right"
+      ]
+    },
+    {
+      "label": "right_held_1",
+      "scene": "combat-preview",
+      "action": "run_armed_primary",
+      "movement": "run",
+      "stance": "primary",
+      "direction": "right",
+      "texture": "run_right_0",
+      "overlay": 0,
+      "runPhase": 80.35333333333335,
+      "idlePhase": 367.7666666666667,
+      "rotation": 0.010419944326942598,
+      "velocity": {
+        "x": 315,
+        "y": 0
+      },
+      "position": {
+        "x": 1326.25,
+        "y": 900
+      },
+      "held": [
+        "right"
+      ]
+    },
+    {
+      "label": "right_held_2",
+      "scene": "combat-preview",
+      "action": "run_armed_primary",
+      "movement": "run",
+      "stance": "primary",
+      "direction": "right",
+      "texture": "run_right_0",
+      "overlay": 0.46788930675894724,
+      "runPhase": 127.18666666666668,
+      "idlePhase": 414.6,
+      "rotation": 0.011946940493267277,
+      "velocity": {
+        "x": 315,
+        "y": 0
+      },
+      "position": {
+        "x": 1336.75,
+        "y": 900
+      },
+      "held": [
+        "right"
+      ]
+    },
+    {
+      "label": "right_held_3",
+      "scene": "combat-preview",
+      "action": "run_armed_primary",
+      "movement": "run",
+      "stance": "primary",
+      "direction": "right",
+      "texture": "run_right_1",
+      "overlay": 0,
+      "runPhase": 177.0166666666667,
+      "idlePhase": 464.4300000000001,
+      "rotation": 0.008810092807339132,
+      "velocity": {
+        "x": 315,
+        "y": 0
+      },
+      "position": {
+        "x": 1352.5,
+        "y": 900
+      },
+      "held": [
+        "right"
+      ]
+    },
+    {
+      "label": "right_held_4",
+      "scene": "combat-preview",
+      "action": "run_armed_primary",
+      "movement": "run",
+      "stance": "primary",
+      "direction": "right",
+      "texture": "run_right_1",
+      "overlay": 0.36623349101607966,
+      "runPhase": 223.05999999999997,
+      "idlePhase": 510.4733333333334,
+      "rotation": 0.002639176019572531,
+      "velocity": {
+        "x": 315,
+        "y": 0
+      },
+      "position": {
+        "x": 1368.25,
+        "y": 900
+      },
+      "held": [
+        "right"
+      ]
+    },
+    {
+      "label": "right_held_5",
+      "scene": "combat-preview",
+      "action": "run_armed_primary",
+      "movement": "run",
+      "stance": "primary",
+      "direction": "right",
+      "texture": "run_right_2",
+      "overlay": 0,
+      "runPhase": 265.80999999999995,
+      "idlePhase": 553.2233333333334,
+      "rotation": -0.003977536692923778,
+      "velocity": {
+        "x": 315,
+        "y": 0
+      },
+      "position": {
+        "x": 1384,
+        "y": 900
+      },
+      "held": [
+        "right"
+      ]
+    },
+    {
+      "label": "right_held_6",
+      "scene": "combat-preview",
+      "action": "run_armed_primary",
+      "movement": "run",
+      "stance": "primary",
+      "direction": "right",
+      "texture": "run_right_2",
+      "overlay": 0,
+      "runPhase": 318.10999999999996,
+      "idlePhase": 605.5233333333337,
+      "rotation": -0.010240699489534322,
+      "velocity": {
+        "x": 315,
+        "y": 0
+      },
+      "position": {
+        "x": 1399.75,
+        "y": 900
+      },
+      "held": [
+        "right"
+      ]
+    },
+    {
+      "label": "right_held_7",
+      "scene": "combat-preview",
+      "action": "run_armed_primary",
+      "movement": "run",
+      "stance": "primary",
+      "direction": "right",
+      "texture": "run_right_2",
+      "overlay": 0.42234986055061996,
+      "runPhase": 362.75999999999993,
+      "idlePhase": 650.1733333333336,
+      "rotation": -0.011992169320716783,
+      "velocity": {
+        "x": 315,
+        "y": 0
+      },
+      "position": {
+        "x": 1415.5,
+        "y": 900
+      },
+      "held": [
+        "right"
+      ]
+    },
+    {
+      "label": "right_held_8",
+      "scene": "combat-preview",
+      "action": "run_armed_primary",
+      "movement": "run",
+      "stance": "primary",
+      "direction": "right",
+      "texture": "run_right_3",
+      "overlay": 0,
+      "runPhase": 412.78999999999996,
+      "idlePhase": 700.2033333333336,
+      "rotation": -0.009247160097352491,
+      "velocity": {
+        "x": 315,
+        "y": 0
+      },
+      "position": {
+        "x": 1431.25,
+        "y": 900
+      },
+      "held": [
+        "right"
+      ]
+    },
+    {
+      "label": "right_held_9",
+      "scene": "combat-preview",
+      "action": "run_armed_primary",
+      "movement": "run",
+      "stance": "primary",
+      "direction": "right",
+      "texture": "run_right_3",
+      "overlay": 0.274379902427885,
+      "runPhase": 458.10999999999984,
+      "idlePhase": 745.5233333333335,
+      "rotation": -0.003391613393381121,
+      "velocity": {
+        "x": 315,
+        "y": 0
+      },
+      "position": {
+        "x": 1441.75,
+        "y": 900
+      },
+      "held": [
+        "right"
+      ]
+    },
+    {
+      "label": "right_held_10",
+      "scene": "combat-preview",
+      "action": "run_armed_primary",
+      "movement": "run",
+      "stance": "primary",
+      "direction": "right",
+      "texture": "run_right_0",
+      "overlay": 0,
+      "runPhase": 506.7899999999999,
+      "idlePhase": 794.2033333333337,
+      "rotation": 0.004122441173898039,
+      "velocity": {
+        "x": 315,
+        "y": 0
+      },
+      "position": {
+        "x": 1457.5,
+        "y": 900
+      },
+      "held": [
+        "right"
+      ]
+    },
+    {
+      "label": "right_held_11",
+      "scene": "combat-preview",
+      "action": "run_armed_primary",
+      "movement": "run",
+      "stance": "primary",
+      "direction": "right",
+      "texture": "run_right_0",
+      "overlay": 0,
+      "runPhase": 551.0900000000001,
+      "idlePhase": 838.5033333333339,
+      "rotation": 0.009623497692675897,
+      "velocity": {
+        "x": 315,
+        "y": 0
+      },
+      "position": {
+        "x": 1473.25,
+        "y": 900
+      },
+      "held": [
+        "right"
+      ]
+    },
+    {
+      "label": "right_held_12",
+      "scene": "combat-preview",
+      "action": "run_armed_primary",
+      "movement": "run",
+      "stance": "primary",
+      "direction": "right",
+      "texture": "run_right_0",
+      "overlay": 0.33997224808179893,
+      "runPhase": 595.8200000000003,
+      "idlePhase": 883.233333333334,
+      "rotation": 0.011982041389874354,
+      "velocity": {
+        "x": 315,
+        "y": 0
+      },
+      "position": {
+        "x": 1483.75,
+        "y": 900
+      },
+      "held": [
+        "right"
+      ]
+    },
+    {
+      "label": "right_held_13",
+      "scene": "combat-preview",
+      "action": "run_armed_primary",
+      "movement": "run",
+      "stance": "primary",
+      "direction": "right",
+      "texture": "run_right_1",
+      "overlay": 0,
+      "runPhase": 639.1500000000003,
+      "idlePhase": 926.5633333333341,
+      "rotation": 0.010458419043029465,
+      "velocity": {
+        "x": 315,
+        "y": 0
+      },
+      "position": {
+        "x": 1499.5,
+        "y": 900
+      },
+      "held": [
+        "right"
+      ]
+    },
+    {
+      "label": "right_held_14",
+      "scene": "combat-preview",
+      "action": "run_armed_primary",
+      "movement": "run",
+      "stance": "primary",
+      "direction": "right",
+      "texture": "run_right_1",
+      "overlay": 0.11959350886277494,
+      "runPhase": 689.4500000000004,
+      "idlePhase": 976.8633333333341,
+      "rotation": 0.004671898948290121,
+      "velocity": {
+        "x": 315,
+        "y": 0
+      },
+      "position": {
+        "x": 1515.25,
+        "y": 900
+      },
+      "held": [
+        "right"
+      ]
+    },
+    {
+      "label": "right_held_15",
+      "scene": "combat-preview",
+      "action": "run_armed_primary",
+      "movement": "run",
+      "stance": "primary",
+      "direction": "right",
+      "texture": "run_right_2",
+      "overlay": 0,
+      "runPhase": 735.1400000000004,
+      "idlePhase": 1022.5533333333342,
+      "rotation": -0.002362648515788379,
+      "velocity": {
+        "x": 315,
+        "y": 0
+      },
+      "position": {
+        "x": 1531,
+        "y": 900
+      },
+      "held": [
+        "right"
+      ]
+    },
+    {
+      "label": "right_released_200ms",
+      "scene": "combat-preview",
+      "action": "idle_armed_primary",
+      "movement": "idle",
+      "stance": "primary",
+      "direction": "right",
+      "texture": "run_right_0",
+      "overlay": 0,
+      "runPhase": 808.1200000000003,
+      "idlePhase": 1303.8933333333343,
+      "rotation": 0.0017389653223478518,
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "position": {
+        "x": 1557.25,
+        "y": 900
+      },
+      "held": []
+    },
+    {
+      "label": "right_released_700ms",
+      "scene": "combat-preview",
+      "action": "idle_armed_primary",
+      "movement": "idle",
+      "stance": "primary",
+      "direction": "right",
+      "texture": "run_right_0",
+      "overlay": 0,
+      "runPhase": 808.1200000000003,
+      "idlePhase": 1930.9133333333345,
+      "rotation": -0.0021269796235898752,
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "position": {
+        "x": 1557.25,
+        "y": 900
+      },
+      "held": []
+    },
+    {
+      "label": "up_right_held",
+      "scene": "combat-preview",
+      "action": "run_armed_primary",
+      "movement": "run",
+      "stance": "primary",
+      "direction": "up_right",
+      "texture": "run_up_right_0",
+      "overlay": 0,
+      "runPhase": 1017.1300000000005,
+      "idlePhase": 2144.573333333335,
+      "rotation": 0.008160592269565115,
+      "velocity": {
+        "x": 222.73863607376245,
+        "y": -222.73863607376245
+      },
+      "position": {
+        "x": 1601.7977272147518,
+        "y": 855.4522727852482
+      },
+      "held": [
+        "up",
+        "right"
+      ]
+    },
+    {
+      "label": "up_right_released",
+      "scene": "combat-preview",
+      "action": "idle_armed_primary",
+      "movement": "idle",
+      "stance": "primary",
+      "direction": "right",
+      "texture": "run_right_0",
+      "overlay": 0,
+      "runPhase": 1027.1300000000006,
+      "idlePhase": 2321.5533333333356,
+      "rotation": -0.0013416251287790004,
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "position": {
+        "x": 1605.5100378159811,
+        "y": 851.7399621840189
+      },
+      "held": []
+    },
+    {
+      "label": "up_held",
+      "scene": "combat-preview",
+      "action": "run_armed_primary",
+      "movement": "run",
+      "stance": "primary",
+      "direction": "up",
+      "texture": "run_up_2",
+      "overlay": 0,
+      "runPhase": 1216.8200000000015,
+      "idlePhase": 2515.5833333333358,
+      "rotation": -0.0026207847399462025,
+      "velocity": {
+        "x": 0,
+        "y": -315
+      },
+      "position": {
+        "x": 1605.5100378159811,
+        "y": 793.9899621840189
+      },
+      "held": [
+        "up"
+      ]
+    },
+    {
+      "label": "up_released",
+      "scene": "combat-preview",
+      "action": "idle_armed_primary",
+      "movement": "idle",
+      "stance": "primary",
+      "direction": "up",
+      "texture": "run_up_0",
+      "overlay": 0,
+      "runPhase": 1222.4900000000016,
+      "idlePhase": 2689.9033333333355,
+      "rotation": 0.003355305801898467,
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "position": {
+        "x": 1605.5100378159811,
+        "y": 788.7399621840189
+      },
+      "held": []
+    },
+    {
+      "label": "up_left_held",
+      "scene": "combat-preview",
+      "action": "run_armed_primary",
+      "movement": "run",
+      "stance": "primary",
+      "direction": "up_left",
+      "texture": "run_up_left_3",
+      "overlay": 0.2564634828017137,
+      "runPhase": 1417.1600000000017,
+      "idlePhase": 2889.2433333333347,
+      "rotation": -0.0035344888434636346,
+      "velocity": {
+        "x": -222.73863607376245,
+        "y": -222.73863607376245
+      },
+      "position": {
+        "x": 1564.6746212024586,
+        "y": 742.6545455704963
+      },
+      "held": [
+        "up",
+        "left"
+      ]
+    },
+    {
+      "label": "up_left_released",
+      "scene": "combat-preview",
+      "action": "idle_armed_primary",
+      "movement": "idle",
+      "stance": "primary",
+      "direction": "left",
+      "texture": "run_left_0",
+      "overlay": 0,
+      "runPhase": 1427.5100000000016,
+      "idlePhase": 3082.253333333334,
+      "rotation": -0.0014027545799812913,
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "position": {
+        "x": 1559.4246212024586,
+        "y": 742.6545455704963
+      },
+      "held": []
+    },
+    {
+      "label": "left_held",
+      "scene": "combat-preview",
+      "action": "run_armed_primary",
+      "movement": "run",
+      "stance": "primary",
+      "direction": "left",
+      "texture": "run_left_1",
+      "overlay": 0,
+      "runPhase": 1624.8400000000024,
+      "idlePhase": 3284.263333333334,
+      "rotation": 0.007931028209434032,
+      "velocity": {
+        "x": -315,
+        "y": 0
+      },
+      "position": {
+        "x": 1496.4246212024586,
+        "y": 742.6545455704963
+      },
+      "held": [
+        "left"
+      ]
+    },
+    {
+      "label": "left_released",
+      "scene": "combat-preview",
+      "action": "idle_armed_primary",
+      "movement": "idle",
+      "stance": "primary",
+      "direction": "left",
+      "texture": "run_left_0",
+      "overlay": 0,
+      "runPhase": 1629.5000000000025,
+      "idlePhase": 3458.593333333335,
+      "rotation": -0.0022666085714639905,
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "position": {
+        "x": 1496.4246212024586,
+        "y": 742.6545455704963
+      },
+      "held": []
+    },
+    {
+      "label": "down_left_held",
+      "scene": "combat-preview",
+      "action": "run_armed_primary",
+      "movement": "run",
+      "stance": "primary",
+      "direction": "down_left",
+      "texture": "run_down_left_3",
+      "overlay": 0,
+      "runPhase": 1824.840000000002,
+      "idlePhase": 3658.2733333333344,
+      "rotation": -0.011371215280744806,
+      "velocity": {
+        "x": -222.73863607376245,
+        "y": 222.73863607376245
+      },
+      "position": {
+        "x": 1455.5892045889361,
+        "y": 783.4899621840189
+      },
+      "held": [
+        "left",
+        "down"
+      ]
+    },
+    {
+      "label": "down_left_released",
+      "scene": "combat-preview",
+      "action": "idle_armed_primary",
+      "movement": "idle",
+      "stance": "primary",
+      "direction": "left",
+      "texture": "run_left_0",
+      "overlay": 0,
+      "runPhase": 1834.1700000000021,
+      "idlePhase": 3829.923333333334,
+      "rotation": 0.0031363466170386545,
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "position": {
+        "x": 1451.8768939877068,
+        "y": 787.2022727852482
+      },
+      "held": []
+    },
+    {
+      "label": "down_held",
+      "scene": "combat-preview",
+      "action": "run_armed_primary",
+      "movement": "run",
+      "stance": "primary",
+      "direction": "down",
+      "texture": "run_down_0",
+      "overlay": 0.2682722633629854,
+      "runPhase": 2030.1900000000023,
+      "idlePhase": 4030.2833333333347,
+      "rotation": 0.011901197107381023,
+      "velocity": {
+        "x": 0,
+        "y": 315
+      },
+      "position": {
+        "x": 1451.8768939877068,
+        "y": 844.9522727852482
+      },
+      "held": [
+        "down"
+      ]
+    },
+    {
+      "label": "down_released",
+      "scene": "combat-preview",
+      "action": "idle_armed_primary",
+      "movement": "idle",
+      "stance": "primary",
+      "direction": "down",
+      "texture": "run_down_0",
+      "overlay": 0,
+      "runPhase": 2034.8600000000024,
+      "idlePhase": 4206.9433333333345,
+      "rotation": -0.0001221265933253335,
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "position": {
+        "x": 1451.8768939877068,
+        "y": 850.2022727852482
+      },
+      "held": []
+    },
+    {
+      "label": "down_right_held",
+      "scene": "combat-preview",
+      "action": "run_armed_primary",
+      "movement": "run",
+      "stance": "primary",
+      "direction": "down_right",
+      "texture": "run_down_right_3",
+      "overlay": 0.16995305812547337,
+      "runPhase": 2222.5200000000023,
+      "idlePhase": 4398.613333333335,
+      "rotation": -0.008760516140759123,
+      "velocity": {
+        "x": 222.73863607376245,
+        "y": 222.73863607376245
+      },
+      "position": {
+        "x": 1489,
+        "y": 892.5753787975414
+      },
+      "held": [
+        "down",
+        "right"
+      ]
+    },
+    {
+      "label": "down_right_released",
+      "scene": "combat-preview",
+      "action": "idle_armed_primary",
+      "movement": "idle",
+      "stance": "primary",
+      "direction": "right",
+      "texture": "run_right_0",
+      "overlay": 0,
+      "runPhase": 2232.8600000000024,
+      "idlePhase": 4573.963333333335,
+      "rotation": -0.003111168842778511,
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "position": {
+        "x": 1492.7123106012293,
+        "y": 896.2876893987707
+      },
+      "held": []
+    }
+  ],
+  "errors": []
+}

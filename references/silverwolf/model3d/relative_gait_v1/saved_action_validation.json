@@ -1,0 +1,129 @@
+{
+  "keyChecks": 20,
+  "fractionalBindingChecks": 16,
+  "maxAnkleKeyErrorMetres": 0.0,
+  "maxMuzzleKeyErrorMetres": 1.4600096599955427e-07,
+  "rows": [
+    {
+      "gait": "forward",
+      "index": 0,
+      "ankleErrorMetres": 0.0,
+      "muzzleErrorMetres": 1.4600096599955427e-07
+    },
+    {
+      "gait": "forward",
+      "index": 6,
+      "ankleErrorMetres": 0.0,
+      "muzzleErrorMetres": 8.429369702178807e-08
+    },
+    {
+      "gait": "forward",
+      "index": 12,
+      "ankleErrorMetres": 0.0,
+      "muzzleErrorMetres": 8.429369702178807e-08
+    },
+    {
+      "gait": "forward",
+      "index": 18,
+      "ankleErrorMetres": 0.0,
+      "muzzleErrorMetres": 8.429369702178807e-08
+    },
+    {
+      "gait": "forward",
+      "index": 24,
+      "ankleErrorMetres": 0.0,
+      "muzzleErrorMetres": 8.429369702178807e-08
+    },
+    {
+      "gait": "backward",
+      "index": 0,
+      "ankleErrorMetres": 0.0,
+      "muzzleErrorMetres": 8.429369702178807e-08
+    },
+    {
+      "gait": "backward",
+      "index": 6,
+      "ankleErrorMetres": 0.0,
+      "muzzleErrorMetres": 8.429369702178807e-08
+    },
+    {
+      "gait": "backward",
+      "index": 12,
+      "ankleErrorMetres": 0.0,
+      "muzzleErrorMetres": 8.429369702178807e-08
+    },
+    {
+      "gait": "backward",
+      "index": 18,
+      "ankleErrorMetres": 0.0,
+      "muzzleErrorMetres": 8.429369702178807e-08
+    },
+    {
+      "gait": "backward",
+      "index": 24,
+      "ankleErrorMetres": 0.0,
+      "muzzleErrorMetres": 8.429369702178807e-08
+    },
+    {
+      "gait": "strafe_left",
+      "index": 0,
+      "ankleErrorMetres": 0.0,
+      "muzzleErrorMetres": 8.429369702178807e-08
+    },
+    {
+      "gait": "strafe_left",
+      "index": 6,
+      "ankleErrorMetres": 0.0,
+      "muzzleErrorMetres": 8.429369702178807e-08
+    },
+    {
+      "gait": "strafe_left",
+      "index": 12,
+      "ankleErrorMetres": 0.0,
+      "muzzleErrorMetres": 8.429369702178807e-08
+    },
+    {
+      "gait": "strafe_left",
+      "index": 18,
+      "ankleErrorMetres": 0.0,
+      "muzzleErrorMetres": 8.429369702178807e-08
+    },
+    {
+      "gait": "strafe_left",
+      "index": 24,
+      "ankleErrorMetres": 0.0,
+      "muzzleErrorMetres": 8.429369702178807e-08
+    },
+    {
+      "gait": "strafe_right",
+      "index": 0,
+      "ankleErrorMetres": 0.0,
+      "muzzleErrorMetres": 8.429369702178807e-08
+    },
+    {
+      "gait": "strafe_right",
+      "index": 6,
+      "ankleErrorMetres": 0.0,
+      "muzzleErrorMetres": 8.429369702178807e-08
+    },
+    {
+      "gait": "strafe_right",
+      "index": 12,
+      "ankleErrorMetres": 0.0,
+      "muzzleErrorMetres": 8.429369702178807e-08
+    },
+    {
+      "gait": "strafe_right",
+      "index": 18,
+      "ankleErrorMetres": 0.0,
+      "muzzleErrorMetres": 8.429369702178807e-08
+    },
+    {
+      "gait": "strafe_right",
+      "index": 24,
+      "ankleErrorMetres": 0.0,
+      "muzzleErrorMetres": 8.429369702178807e-08
+    }
+  ],
+  "scope": "Saved .blend reopened: ankle positions at authored keys; root scale and wrist binding between keys. Not a full mesh collision or interpolated sole-contact proof."
+}

@@ -1,0 +1,13 @@
+source=D:\github\he2gl\references\silverwolf\generated\action_v2_down_right_image2_raw\silverwolf_hacker_handcannon_image2_v3_option_2_2161x728.png
+shared_scale=1.6628
+run 00: source_bbox=(45, 19, 319, 338) source_wh=(274,319) anchor_x=170.0 normalized_bbox=(176, 190, 632, 720)
+run 01: source_bbox=(64, 17, 330, 324) source_wh=(266,307) anchor_x=201.0 normalized_bbox=(156, 210, 598, 720)
+run 02: source_bbox=(66, 15, 323, 322) source_wh=(257,307) anchor_x=178.0 normalized_bbox=(198, 210, 625, 720)
+run 03: source_bbox=(74, 17, 323, 346) source_wh=(249,329) anchor_x=200.0 normalized_bbox=(174, 173, 588, 720)
+run 04: source_bbox=(62, 20, 303, 341) source_wh=(241,321) anchor_x=160.0 normalized_bbox=(221, 186, 622, 720)
+run 05: source_bbox=(36, 19, 282, 334) source_wh=(246,315) anchor_x=153.0 normalized_bbox=(189, 196, 598, 720)
+shoot 00: source_bbox=(61, 1, 408, 331) source_wh=(347,330) anchor_x=224.0 normalized_bbox=(113, 171, 690, 720)
+shoot 01: source_bbox=(44, 8, 432, 337) source_wh=(388,329) anchor_x=179.0 normalized_bbox=(160, 173, 768, 720)
+shoot 02: source_bbox=(0, 8, 433, 336) source_wh=(433,328) anchor_x=199.0 normalized_bbox=(53, 175, 768, 720)
+shoot 03: source_bbox=(0, 19, 393, 336) source_wh=(393,317) anchor_x=194.0 normalized_bbox=(61, 193, 714, 720)
+shoot 04: source_bbox=(20, 8, 367, 339) source_wh=(347,331) anchor_x=169.0 normalized_bbox=(136, 170, 713, 720)

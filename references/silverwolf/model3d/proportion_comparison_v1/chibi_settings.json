@@ -1,0 +1,64 @@
+{
+  "blender": "5.2.2 LTS",
+  "variant": "chibi",
+  "anatomical_head_ratio": 3.0118659280061206,
+  "ratio_definition": "feet to hair crown / chin to hair crown; pointed hair accessory excluded",
+  "body_rest_scale": [
+    0.800000011920929,
+    0.800000011920929,
+    0.6000000238418579
+  ],
+  "head_uniform_scale": 1.4,
+  "head_lift": 0.015,
+  "constant_model_normalization": 1.2895617951165759,
+  "bones": 488,
+  "vertices": 25838,
+  "shape_keys": 67,
+  "head_bones": 59,
+  "root_pixel": [
+    384.0,
+    689.9999942779541
+  ],
+  "camera_matrix": [
+    [
+      0.7071068286895752,
+      0.3535533547401428,
+      -0.6123723983764648,
+      -4.242640495300293
+    ],
+    [
+      -0.7071067690849304,
+      0.3535533845424652,
+      -0.6123724579811096,
+      -4.242640495300293
+    ],
+    [
+      -1.6543463488005727e-08,
+      0.866025447845459,
+      0.4999999701976776,
+      4.314101696014404
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "ortho_scale": 2.049999952316284,
+  "evaluated_bounds": [
+    [
+      -0.3125486969947815,
+      0.31254881620407104
+    ],
+    [
+      -0.21238522231578827,
+      0.43524178862571716
+    ],
+    [
+      -0.004646564833819866,
+      1.7153650522232056
+    ]
+  ],
+  "validation": "static silhouette and data integrity only; animation deformation not yet validated"
+}

@@ -1,0 +1,25 @@
+{
+  "source": "references\\silverwolf\\review\\right_run_inbetweens_20260914_v1\\flight_far_lead\\candidate.png",
+  "sha256": "9dc89fee9b84e07b5ee52e6f4ae4d476502432b0e8fc8a616e337c8ce0588e8f",
+  "regions": {
+    "hair": [
+      320,
+      100,
+      970,
+      560
+    ],
+    "body": [
+      470,
+      440,
+      990,
+      900
+    ],
+    "boots": [
+      390,
+      930,
+      980,
+      1220
+    ]
+  },
+  "purpose": "Coordinate review, RGB only; not an alpha or runtime preview."
+}

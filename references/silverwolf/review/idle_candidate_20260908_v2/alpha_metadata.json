@@ -1,0 +1,42 @@
+[
+  {
+    "path": "references/silverwolf/review/idle_candidate_20260908_v2/silverwolf_idle_down_right_candidate_v2.png",
+    "sha256": "9872f4e1892ee257cd91293f9fdf947347f9b444ff4093011ed90f0c30577e4b",
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "transparent_fraction": 0.7827354379860046,
+    "alpha_bboxes": {
+      "1": [
+        49,
+        39,
+        1198,
+        1223
+      ],
+      "16": [
+        225,
+        142,
+        909,
+        1186
+      ],
+      "128": [
+        226,
+        142,
+        908,
+        1186
+      ],
+      "255": [
+        229,
+        143,
+        907,
+        1185
+      ]
+    }
+  }
+]

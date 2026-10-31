@@ -1,0 +1,4851 @@
+{
+  "protocols": [
+    {
+      "protocol": "file",
+      "checks": [
+        {
+          "id": "query_opens_existing_lab_with_visible_buttons",
+          "pass": true
+        },
+        {
+          "id": "all_56_frames_loaded_and_used",
+          "pass": true,
+          "evidence": [
+            {
+              "action": "idle_unarmed",
+              "frame": 0,
+              "expected": "chibi3d_idle_down_right_0",
+              "texture": "chibi3d_idle_down_right_0",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 1,
+              "expected": "chibi3d_idle_down_right_1",
+              "texture": "chibi3d_idle_down_right_1",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 2,
+              "expected": "chibi3d_idle_down_right_2",
+              "texture": "chibi3d_idle_down_right_2",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 3,
+              "expected": "chibi3d_idle_down_right_3",
+              "texture": "chibi3d_idle_down_right_3",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 4,
+              "expected": "chibi3d_idle_down_right_4",
+              "texture": "chibi3d_idle_down_right_4",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 5,
+              "expected": "chibi3d_idle_down_right_5",
+              "texture": "chibi3d_idle_down_right_5",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 6,
+              "expected": "chibi3d_idle_down_right_6",
+              "texture": "chibi3d_idle_down_right_6",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 7,
+              "expected": "chibi3d_idle_down_right_7",
+              "texture": "chibi3d_idle_down_right_7",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 8,
+              "expected": "chibi3d_idle_down_right_8",
+              "texture": "chibi3d_idle_down_right_8",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 9,
+              "expected": "chibi3d_idle_down_right_9",
+              "texture": "chibi3d_idle_down_right_9",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 10,
+              "expected": "chibi3d_idle_down_right_10",
+              "texture": "chibi3d_idle_down_right_10",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 11,
+              "expected": "chibi3d_idle_down_right_11",
+              "texture": "chibi3d_idle_down_right_11",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 12,
+              "expected": "chibi3d_idle_down_right_12",
+              "texture": "chibi3d_idle_down_right_12",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 13,
+              "expected": "chibi3d_idle_down_right_13",
+              "texture": "chibi3d_idle_down_right_13",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 14,
+              "expected": "chibi3d_idle_down_right_14",
+              "texture": "chibi3d_idle_down_right_14",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 15,
+              "expected": "chibi3d_idle_down_right_15",
+              "texture": "chibi3d_idle_down_right_15",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 16,
+              "expected": "chibi3d_idle_down_right_16",
+              "texture": "chibi3d_idle_down_right_16",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 17,
+              "expected": "chibi3d_idle_down_right_17",
+              "texture": "chibi3d_idle_down_right_17",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 18,
+              "expected": "chibi3d_idle_down_right_18",
+              "texture": "chibi3d_idle_down_right_18",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 19,
+              "expected": "chibi3d_idle_down_right_19",
+              "texture": "chibi3d_idle_down_right_19",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 20,
+              "expected": "chibi3d_idle_down_right_20",
+              "texture": "chibi3d_idle_down_right_20",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 21,
+              "expected": "chibi3d_idle_down_right_21",
+              "texture": "chibi3d_idle_down_right_21",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 22,
+              "expected": "chibi3d_idle_down_right_22",
+              "texture": "chibi3d_idle_down_right_22",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 23,
+              "expected": "chibi3d_idle_down_right_23",
+              "texture": "chibi3d_idle_down_right_23",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 24,
+              "expected": "chibi3d_idle_down_right_24",
+              "texture": "chibi3d_idle_down_right_24",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 25,
+              "expected": "chibi3d_idle_down_right_25",
+              "texture": "chibi3d_idle_down_right_25",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 26,
+              "expected": "chibi3d_idle_down_right_26",
+              "texture": "chibi3d_idle_down_right_26",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 27,
+              "expected": "chibi3d_idle_down_right_27",
+              "texture": "chibi3d_idle_down_right_27",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 28,
+              "expected": "chibi3d_idle_down_right_28",
+              "texture": "chibi3d_idle_down_right_28",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 29,
+              "expected": "chibi3d_idle_down_right_29",
+              "texture": "chibi3d_idle_down_right_29",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 30,
+              "expected": "chibi3d_idle_down_right_30",
+              "texture": "chibi3d_idle_down_right_30",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 31,
+              "expected": "chibi3d_idle_down_right_31",
+              "texture": "chibi3d_idle_down_right_31",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 0,
+              "expected": "chibi3d_run_down_right_0",
+              "texture": "chibi3d_run_down_right_0",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 1,
+              "expected": "chibi3d_run_down_right_1",
+              "texture": "chibi3d_run_down_right_1",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 2,
+              "expected": "chibi3d_run_down_right_2",
+              "texture": "chibi3d_run_down_right_2",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 3,
+              "expected": "chibi3d_run_down_right_3",
+              "texture": "chibi3d_run_down_right_3",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 4,
+              "expected": "chibi3d_run_down_right_4",
+              "texture": "chibi3d_run_down_right_4",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 5,
+              "expected": "chibi3d_run_down_right_5",
+              "texture": "chibi3d_run_down_right_5",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 6,
+              "expected": "chibi3d_run_down_right_6",
+              "texture": "chibi3d_run_down_right_6",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 7,
+              "expected": "chibi3d_run_down_right_7",
+              "texture": "chibi3d_run_down_right_7",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 8,
+              "expected": "chibi3d_run_down_right_8",
+              "texture": "chibi3d_run_down_right_8",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 9,
+              "expected": "chibi3d_run_down_right_9",
+              "texture": "chibi3d_run_down_right_9",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 10,
+              "expected": "chibi3d_run_down_right_10",
+              "texture": "chibi3d_run_down_right_10",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 11,
+              "expected": "chibi3d_run_down_right_11",
+              "texture": "chibi3d_run_down_right_11",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 12,
+              "expected": "chibi3d_run_down_right_12",
+              "texture": "chibi3d_run_down_right_12",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 13,
+              "expected": "chibi3d_run_down_right_13",
+              "texture": "chibi3d_run_down_right_13",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 14,
+              "expected": "chibi3d_run_down_right_14",
+              "texture": "chibi3d_run_down_right_14",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 15,
+              "expected": "chibi3d_run_down_right_15",
+              "texture": "chibi3d_run_down_right_15",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 16,
+              "expected": "chibi3d_run_down_right_16",
+              "texture": "chibi3d_run_down_right_16",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 17,
+              "expected": "chibi3d_run_down_right_17",
+              "texture": "chibi3d_run_down_right_17",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 18,
+              "expected": "chibi3d_run_down_right_18",
+              "texture": "chibi3d_run_down_right_18",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 19,
+              "expected": "chibi3d_run_down_right_19",
+              "texture": "chibi3d_run_down_right_19",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 20,
+              "expected": "chibi3d_run_down_right_20",
+              "texture": "chibi3d_run_down_right_20",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 21,
+              "expected": "chibi3d_run_down_right_21",
+              "texture": "chibi3d_run_down_right_21",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 22,
+              "expected": "chibi3d_run_down_right_22",
+              "texture": "chibi3d_run_down_right_22",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 23,
+              "expected": "chibi3d_run_down_right_23",
+              "texture": "chibi3d_run_down_right_23",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "two_complete_loops_use_authored_timing",
+          "pass": true,
+          "evidence": [
+            {
+              "action": "idle_unarmed",
+              "step": 1,
+              "frame": "chibi3d_idle_down_right_1",
+              "expected": "chibi3d_idle_down_right_1"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 2,
+              "frame": "chibi3d_idle_down_right_2",
+              "expected": "chibi3d_idle_down_right_2"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 3,
+              "frame": "chibi3d_idle_down_right_3",
+              "expected": "chibi3d_idle_down_right_3"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 4,
+              "frame": "chibi3d_idle_down_right_4",
+              "expected": "chibi3d_idle_down_right_4"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 5,
+              "frame": "chibi3d_idle_down_right_5",
+              "expected": "chibi3d_idle_down_right_5"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 6,
+              "frame": "chibi3d_idle_down_right_6",
+              "expected": "chibi3d_idle_down_right_6"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 7,
+              "frame": "chibi3d_idle_down_right_7",
+              "expected": "chibi3d_idle_down_right_7"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 8,
+              "frame": "chibi3d_idle_down_right_8",
+              "expected": "chibi3d_idle_down_right_8"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 9,
+              "frame": "chibi3d_idle_down_right_9",
+              "expected": "chibi3d_idle_down_right_9"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 10,
+              "frame": "chibi3d_idle_down_right_10",
+              "expected": "chibi3d_idle_down_right_10"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 11,
+              "frame": "chibi3d_idle_down_right_11",
+              "expected": "chibi3d_idle_down_right_11"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 12,
+              "frame": "chibi3d_idle_down_right_12",
+              "expected": "chibi3d_idle_down_right_12"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 13,
+              "frame": "chibi3d_idle_down_right_13",
+              "expected": "chibi3d_idle_down_right_13"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 14,
+              "frame": "chibi3d_idle_down_right_14",
+              "expected": "chibi3d_idle_down_right_14"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 15,
+              "frame": "chibi3d_idle_down_right_15",
+              "expected": "chibi3d_idle_down_right_15"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 16,
+              "frame": "chibi3d_idle_down_right_16",
+              "expected": "chibi3d_idle_down_right_16"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 17,
+              "frame": "chibi3d_idle_down_right_17",
+              "expected": "chibi3d_idle_down_right_17"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 18,
+              "frame": "chibi3d_idle_down_right_18",
+              "expected": "chibi3d_idle_down_right_18"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 19,
+              "frame": "chibi3d_idle_down_right_19",
+              "expected": "chibi3d_idle_down_right_19"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 20,
+              "frame": "chibi3d_idle_down_right_20",
+              "expected": "chibi3d_idle_down_right_20"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 21,
+              "frame": "chibi3d_idle_down_right_21",
+              "expected": "chibi3d_idle_down_right_21"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 22,
+              "frame": "chibi3d_idle_down_right_22",
+              "expected": "chibi3d_idle_down_right_22"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 23,
+              "frame": "chibi3d_idle_down_right_23",
+              "expected": "chibi3d_idle_down_right_23"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 24,
+              "frame": "chibi3d_idle_down_right_24",
+              "expected": "chibi3d_idle_down_right_24"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 25,
+              "frame": "chibi3d_idle_down_right_25",
+              "expected": "chibi3d_idle_down_right_25"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 26,
+              "frame": "chibi3d_idle_down_right_26",
+              "expected": "chibi3d_idle_down_right_26"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 27,
+              "frame": "chibi3d_idle_down_right_27",
+              "expected": "chibi3d_idle_down_right_27"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 28,
+              "frame": "chibi3d_idle_down_right_28",
+              "expected": "chibi3d_idle_down_right_28"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 29,
+              "frame": "chibi3d_idle_down_right_29",
+              "expected": "chibi3d_idle_down_right_29"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 30,
+              "frame": "chibi3d_idle_down_right_30",
+              "expected": "chibi3d_idle_down_right_30"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 31,
+              "frame": "chibi3d_idle_down_right_31",
+              "expected": "chibi3d_idle_down_right_31"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 32,
+              "frame": "chibi3d_idle_down_right_0",
+              "expected": "chibi3d_idle_down_right_0"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 33,
+              "frame": "chibi3d_idle_down_right_1",
+              "expected": "chibi3d_idle_down_right_1"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 34,
+              "frame": "chibi3d_idle_down_right_2",
+              "expected": "chibi3d_idle_down_right_2"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 35,
+              "frame": "chibi3d_idle_down_right_3",
+              "expected": "chibi3d_idle_down_right_3"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 36,
+              "frame": "chibi3d_idle_down_right_4",
+              "expected": "chibi3d_idle_down_right_4"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 37,
+              "frame": "chibi3d_idle_down_right_5",
+              "expected": "chibi3d_idle_down_right_5"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 38,
+              "frame": "chibi3d_idle_down_right_6",
+              "expected": "chibi3d_idle_down_right_6"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 39,
+              "frame": "chibi3d_idle_down_right_7",
+              "expected": "chibi3d_idle_down_right_7"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 40,
+              "frame": "chibi3d_idle_down_right_8",
+              "expected": "chibi3d_idle_down_right_8"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 41,
+              "frame": "chibi3d_idle_down_right_9",
+              "expected": "chibi3d_idle_down_right_9"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 42,
+              "frame": "chibi3d_idle_down_right_10",
+              "expected": "chibi3d_idle_down_right_10"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 43,
+              "frame": "chibi3d_idle_down_right_11",
+              "expected": "chibi3d_idle_down_right_11"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 44,
+              "frame": "chibi3d_idle_down_right_12",
+              "expected": "chibi3d_idle_down_right_12"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 45,
+              "frame": "chibi3d_idle_down_right_13",
+              "expected": "chibi3d_idle_down_right_13"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 46,
+              "frame": "chibi3d_idle_down_right_14",
+              "expected": "chibi3d_idle_down_right_14"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 47,
+              "frame": "chibi3d_idle_down_right_15",
+              "expected": "chibi3d_idle_down_right_15"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 48,
+              "frame": "chibi3d_idle_down_right_16",
+              "expected": "chibi3d_idle_down_right_16"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 49,
+              "frame": "chibi3d_idle_down_right_17",
+              "expected": "chibi3d_idle_down_right_17"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 50,
+              "frame": "chibi3d_idle_down_right_18",
+              "expected": "chibi3d_idle_down_right_18"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 51,
+              "frame": "chibi3d_idle_down_right_19",
+              "expected": "chibi3d_idle_down_right_19"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 52,
+              "frame": "chibi3d_idle_down_right_20",
+              "expected": "chibi3d_idle_down_right_20"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 53,
+              "frame": "chibi3d_idle_down_right_21",
+              "expected": "chibi3d_idle_down_right_21"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 54,
+              "frame": "chibi3d_idle_down_right_22",
+              "expected": "chibi3d_idle_down_right_22"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 55,
+              "frame": "chibi3d_idle_down_right_23",
+              "expected": "chibi3d_idle_down_right_23"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 56,
+              "frame": "chibi3d_idle_down_right_24",
+              "expected": "chibi3d_idle_down_right_24"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 57,
+              "frame": "chibi3d_idle_down_right_25",
+              "expected": "chibi3d_idle_down_right_25"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 58,
+              "frame": "chibi3d_idle_down_right_26",
+              "expected": "chibi3d_idle_down_right_26"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 59,
+              "frame": "chibi3d_idle_down_right_27",
+              "expected": "chibi3d_idle_down_right_27"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 60,
+              "frame": "chibi3d_idle_down_right_28",
+              "expected": "chibi3d_idle_down_right_28"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 61,
+              "frame": "chibi3d_idle_down_right_29",
+              "expected": "chibi3d_idle_down_right_29"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 62,
+              "frame": "chibi3d_idle_down_right_30",
+              "expected": "chibi3d_idle_down_right_30"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 63,
+              "frame": "chibi3d_idle_down_right_31",
+              "expected": "chibi3d_idle_down_right_31"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 64,
+              "frame": "chibi3d_idle_down_right_0",
+              "expected": "chibi3d_idle_down_right_0"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 1,
+              "frame": "chibi3d_run_down_right_1",
+              "expected": "chibi3d_run_down_right_1"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 2,
+              "frame": "chibi3d_run_down_right_2",
+              "expected": "chibi3d_run_down_right_2"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 3,
+              "frame": "chibi3d_run_down_right_3",
+              "expected": "chibi3d_run_down_right_3"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 4,
+              "frame": "chibi3d_run_down_right_4",
+              "expected": "chibi3d_run_down_right_4"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 5,
+              "frame": "chibi3d_run_down_right_5",
+              "expected": "chibi3d_run_down_right_5"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 6,
+              "frame": "chibi3d_run_down_right_6",
+              "expected": "chibi3d_run_down_right_6"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 7,
+              "frame": "chibi3d_run_down_right_7",
+              "expected": "chibi3d_run_down_right_7"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 8,
+              "frame": "chibi3d_run_down_right_8",
+              "expected": "chibi3d_run_down_right_8"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 9,
+              "frame": "chibi3d_run_down_right_9",
+              "expected": "chibi3d_run_down_right_9"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 10,
+              "frame": "chibi3d_run_down_right_10",
+              "expected": "chibi3d_run_down_right_10"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 11,
+              "frame": "chibi3d_run_down_right_11",
+              "expected": "chibi3d_run_down_right_11"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 12,
+              "frame": "chibi3d_run_down_right_12",
+              "expected": "chibi3d_run_down_right_12"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 13,
+              "frame": "chibi3d_run_down_right_13",
+              "expected": "chibi3d_run_down_right_13"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 14,
+              "frame": "chibi3d_run_down_right_14",
+              "expected": "chibi3d_run_down_right_14"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 15,
+              "frame": "chibi3d_run_down_right_15",
+              "expected": "chibi3d_run_down_right_15"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 16,
+              "frame": "chibi3d_run_down_right_16",
+              "expected": "chibi3d_run_down_right_16"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 17,
+              "frame": "chibi3d_run_down_right_17",
+              "expected": "chibi3d_run_down_right_17"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 18,
+              "frame": "chibi3d_run_down_right_18",
+              "expected": "chibi3d_run_down_right_18"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 19,
+              "frame": "chibi3d_run_down_right_19",
+              "expected": "chibi3d_run_down_right_19"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 20,
+              "frame": "chibi3d_run_down_right_20",
+              "expected": "chibi3d_run_down_right_20"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 21,
+              "frame": "chibi3d_run_down_right_21",
+              "expected": "chibi3d_run_down_right_21"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 22,
+              "frame": "chibi3d_run_down_right_22",
+              "expected": "chibi3d_run_down_right_22"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 23,
+              "frame": "chibi3d_run_down_right_23",
+              "expected": "chibi3d_run_down_right_23"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 24,
+              "frame": "chibi3d_run_down_right_0",
+              "expected": "chibi3d_run_down_right_0"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 25,
+              "frame": "chibi3d_run_down_right_1",
+              "expected": "chibi3d_run_down_right_1"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 26,
+              "frame": "chibi3d_run_down_right_2",
+              "expected": "chibi3d_run_down_right_2"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 27,
+              "frame": "chibi3d_run_down_right_3",
+              "expected": "chibi3d_run_down_right_3"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 28,
+              "frame": "chibi3d_run_down_right_4",
+              "expected": "chibi3d_run_down_right_4"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 29,
+              "frame": "chibi3d_run_down_right_5",
+              "expected": "chibi3d_run_down_right_5"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 30,
+              "frame": "chibi3d_run_down_right_6",
+              "expected": "chibi3d_run_down_right_6"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 31,
+              "frame": "chibi3d_run_down_right_7",
+              "expected": "chibi3d_run_down_right_7"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 32,
+              "frame": "chibi3d_run_down_right_8",
+              "expected": "chibi3d_run_down_right_8"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 33,
+              "frame": "chibi3d_run_down_right_9",
+              "expected": "chibi3d_run_down_right_9"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 34,
+              "frame": "chibi3d_run_down_right_10",
+              "expected": "chibi3d_run_down_right_10"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 35,
+              "frame": "chibi3d_run_down_right_11",
+              "expected": "chibi3d_run_down_right_11"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 36,
+              "frame": "chibi3d_run_down_right_12",
+              "expected": "chibi3d_run_down_right_12"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 37,
+              "frame": "chibi3d_run_down_right_13",
+              "expected": "chibi3d_run_down_right_13"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 38,
+              "frame": "chibi3d_run_down_right_14",
+              "expected": "chibi3d_run_down_right_14"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 39,
+              "frame": "chibi3d_run_down_right_15",
+              "expected": "chibi3d_run_down_right_15"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 40,
+              "frame": "chibi3d_run_down_right_16",
+              "expected": "chibi3d_run_down_right_16"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 41,
+              "frame": "chibi3d_run_down_right_17",
+              "expected": "chibi3d_run_down_right_17"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 42,
+              "frame": "chibi3d_run_down_right_18",
+              "expected": "chibi3d_run_down_right_18"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 43,
+              "frame": "chibi3d_run_down_right_19",
+              "expected": "chibi3d_run_down_right_19"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 44,
+              "frame": "chibi3d_run_down_right_20",
+              "expected": "chibi3d_run_down_right_20"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 45,
+              "frame": "chibi3d_run_down_right_21",
+              "expected": "chibi3d_run_down_right_21"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 46,
+              "frame": "chibi3d_run_down_right_22",
+              "expected": "chibi3d_run_down_right_22"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 47,
+              "frame": "chibi3d_run_down_right_23",
+              "expected": "chibi3d_run_down_right_23"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 48,
+              "frame": "chibi3d_run_down_right_0",
+              "expected": "chibi3d_run_down_right_0"
+            }
+          ]
+        },
+        {
+          "id": "fixed_scale_origin_rotation_and_no_crossfade",
+          "pass": true
+        },
+        {
+          "id": "idle_run_preserve_world_position_and_collider",
+          "pass": true
+        },
+        {
+          "id": "new_old_registration_preserves_inflight_physics",
+          "pass": true
+        },
+        {
+          "id": "sample_button_selects_right_down_run",
+          "pass": true
+        },
+        {
+          "id": "run_travel_matches_315_px_per_second",
+          "pass": true,
+          "evidence": {
+            "mode": "travel",
+            "model": "lab-linear-v1",
+            "origin": {
+              "x": 1300,
+              "y": 900
+            },
+            "position": {
+              "x": 1406.914545315406,
+              "y": 1006.914545315406
+            },
+            "distance": 151.20000000000007,
+            "displacement": {
+              "x": 106.91454531540603,
+              "y": 106.91454531540603
+            },
+            "blocked": false,
+            "tracePoints": 2,
+            "traceTruncated": false
+          }
+        },
+        {
+          "id": "limited_coverage_explained",
+          "pass": true
+        },
+        {
+          "id": "no_browser_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "protocol": "http",
+      "checks": [
+        {
+          "id": "query_opens_existing_lab_with_visible_buttons",
+          "pass": true
+        },
+        {
+          "id": "all_56_frames_loaded_and_used",
+          "pass": true,
+          "evidence": [
+            {
+              "action": "idle_unarmed",
+              "frame": 0,
+              "expected": "chibi3d_idle_down_right_0",
+              "texture": "chibi3d_idle_down_right_0",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 1,
+              "expected": "chibi3d_idle_down_right_1",
+              "texture": "chibi3d_idle_down_right_1",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 2,
+              "expected": "chibi3d_idle_down_right_2",
+              "texture": "chibi3d_idle_down_right_2",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 3,
+              "expected": "chibi3d_idle_down_right_3",
+              "texture": "chibi3d_idle_down_right_3",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 4,
+              "expected": "chibi3d_idle_down_right_4",
+              "texture": "chibi3d_idle_down_right_4",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 5,
+              "expected": "chibi3d_idle_down_right_5",
+              "texture": "chibi3d_idle_down_right_5",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 6,
+              "expected": "chibi3d_idle_down_right_6",
+              "texture": "chibi3d_idle_down_right_6",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 7,
+              "expected": "chibi3d_idle_down_right_7",
+              "texture": "chibi3d_idle_down_right_7",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 8,
+              "expected": "chibi3d_idle_down_right_8",
+              "texture": "chibi3d_idle_down_right_8",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 9,
+              "expected": "chibi3d_idle_down_right_9",
+              "texture": "chibi3d_idle_down_right_9",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 10,
+              "expected": "chibi3d_idle_down_right_10",
+              "texture": "chibi3d_idle_down_right_10",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 11,
+              "expected": "chibi3d_idle_down_right_11",
+              "texture": "chibi3d_idle_down_right_11",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 12,
+              "expected": "chibi3d_idle_down_right_12",
+              "texture": "chibi3d_idle_down_right_12",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 13,
+              "expected": "chibi3d_idle_down_right_13",
+              "texture": "chibi3d_idle_down_right_13",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 14,
+              "expected": "chibi3d_idle_down_right_14",
+              "texture": "chibi3d_idle_down_right_14",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 15,
+              "expected": "chibi3d_idle_down_right_15",
+              "texture": "chibi3d_idle_down_right_15",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 16,
+              "expected": "chibi3d_idle_down_right_16",
+              "texture": "chibi3d_idle_down_right_16",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 17,
+              "expected": "chibi3d_idle_down_right_17",
+              "texture": "chibi3d_idle_down_right_17",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 18,
+              "expected": "chibi3d_idle_down_right_18",
+              "texture": "chibi3d_idle_down_right_18",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 19,
+              "expected": "chibi3d_idle_down_right_19",
+              "texture": "chibi3d_idle_down_right_19",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 20,
+              "expected": "chibi3d_idle_down_right_20",
+              "texture": "chibi3d_idle_down_right_20",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 21,
+              "expected": "chibi3d_idle_down_right_21",
+              "texture": "chibi3d_idle_down_right_21",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 22,
+              "expected": "chibi3d_idle_down_right_22",
+              "texture": "chibi3d_idle_down_right_22",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 23,
+              "expected": "chibi3d_idle_down_right_23",
+              "texture": "chibi3d_idle_down_right_23",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 24,
+              "expected": "chibi3d_idle_down_right_24",
+              "texture": "chibi3d_idle_down_right_24",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 25,
+              "expected": "chibi3d_idle_down_right_25",
+              "texture": "chibi3d_idle_down_right_25",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 26,
+              "expected": "chibi3d_idle_down_right_26",
+              "texture": "chibi3d_idle_down_right_26",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 27,
+              "expected": "chibi3d_idle_down_right_27",
+              "texture": "chibi3d_idle_down_right_27",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 28,
+              "expected": "chibi3d_idle_down_right_28",
+              "texture": "chibi3d_idle_down_right_28",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 29,
+              "expected": "chibi3d_idle_down_right_29",
+              "texture": "chibi3d_idle_down_right_29",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 30,
+              "expected": "chibi3d_idle_down_right_30",
+              "texture": "chibi3d_idle_down_right_30",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "idle_unarmed",
+              "frame": 31,
+              "expected": "chibi3d_idle_down_right_31",
+              "texture": "chibi3d_idle_down_right_31",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 0,
+              "expected": "chibi3d_run_down_right_0",
+              "texture": "chibi3d_run_down_right_0",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 1,
+              "expected": "chibi3d_run_down_right_1",
+              "texture": "chibi3d_run_down_right_1",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 2,
+              "expected": "chibi3d_run_down_right_2",
+              "texture": "chibi3d_run_down_right_2",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 3,
+              "expected": "chibi3d_run_down_right_3",
+              "texture": "chibi3d_run_down_right_3",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 4,
+              "expected": "chibi3d_run_down_right_4",
+              "texture": "chibi3d_run_down_right_4",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 5,
+              "expected": "chibi3d_run_down_right_5",
+              "texture": "chibi3d_run_down_right_5",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 6,
+              "expected": "chibi3d_run_down_right_6",
+              "texture": "chibi3d_run_down_right_6",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 7,
+              "expected": "chibi3d_run_down_right_7",
+              "texture": "chibi3d_run_down_right_7",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 8,
+              "expected": "chibi3d_run_down_right_8",
+              "texture": "chibi3d_run_down_right_8",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 9,
+              "expected": "chibi3d_run_down_right_9",
+              "texture": "chibi3d_run_down_right_9",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 10,
+              "expected": "chibi3d_run_down_right_10",
+              "texture": "chibi3d_run_down_right_10",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 11,
+              "expected": "chibi3d_run_down_right_11",
+              "texture": "chibi3d_run_down_right_11",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 12,
+              "expected": "chibi3d_run_down_right_12",
+              "texture": "chibi3d_run_down_right_12",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 13,
+              "expected": "chibi3d_run_down_right_13",
+              "texture": "chibi3d_run_down_right_13",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 14,
+              "expected": "chibi3d_run_down_right_14",
+              "texture": "chibi3d_run_down_right_14",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 15,
+              "expected": "chibi3d_run_down_right_15",
+              "texture": "chibi3d_run_down_right_15",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 16,
+              "expected": "chibi3d_run_down_right_16",
+              "texture": "chibi3d_run_down_right_16",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 17,
+              "expected": "chibi3d_run_down_right_17",
+              "texture": "chibi3d_run_down_right_17",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 18,
+              "expected": "chibi3d_run_down_right_18",
+              "texture": "chibi3d_run_down_right_18",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 19,
+              "expected": "chibi3d_run_down_right_19",
+              "texture": "chibi3d_run_down_right_19",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 20,
+              "expected": "chibi3d_run_down_right_20",
+              "texture": "chibi3d_run_down_right_20",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 21,
+              "expected": "chibi3d_run_down_right_21",
+              "texture": "chibi3d_run_down_right_21",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 22,
+              "expected": "chibi3d_run_down_right_22",
+              "texture": "chibi3d_run_down_right_22",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            },
+            {
+              "action": "run_unarmed",
+              "frame": 23,
+              "expected": "chibi3d_run_down_right_23",
+              "texture": "chibi3d_run_down_right_23",
+              "scale": [
+                0.32,
+                0.32
+              ],
+              "rotation": 0,
+              "origin": [
+                0.5,
+                0.8984375
+              ],
+              "overlay": 0,
+              "position": [
+                1300,
+                900
+              ],
+              "collider": [
+                1282.4,
+                868.128,
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "two_complete_loops_use_authored_timing",
+          "pass": true,
+          "evidence": [
+            {
+              "action": "idle_unarmed",
+              "step": 1,
+              "frame": "chibi3d_idle_down_right_1",
+              "expected": "chibi3d_idle_down_right_1"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 2,
+              "frame": "chibi3d_idle_down_right_2",
+              "expected": "chibi3d_idle_down_right_2"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 3,
+              "frame": "chibi3d_idle_down_right_3",
+              "expected": "chibi3d_idle_down_right_3"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 4,
+              "frame": "chibi3d_idle_down_right_4",
+              "expected": "chibi3d_idle_down_right_4"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 5,
+              "frame": "chibi3d_idle_down_right_5",
+              "expected": "chibi3d_idle_down_right_5"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 6,
+              "frame": "chibi3d_idle_down_right_6",
+              "expected": "chibi3d_idle_down_right_6"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 7,
+              "frame": "chibi3d_idle_down_right_7",
+              "expected": "chibi3d_idle_down_right_7"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 8,
+              "frame": "chibi3d_idle_down_right_8",
+              "expected": "chibi3d_idle_down_right_8"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 9,
+              "frame": "chibi3d_idle_down_right_9",
+              "expected": "chibi3d_idle_down_right_9"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 10,
+              "frame": "chibi3d_idle_down_right_10",
+              "expected": "chibi3d_idle_down_right_10"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 11,
+              "frame": "chibi3d_idle_down_right_11",
+              "expected": "chibi3d_idle_down_right_11"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 12,
+              "frame": "chibi3d_idle_down_right_12",
+              "expected": "chibi3d_idle_down_right_12"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 13,
+              "frame": "chibi3d_idle_down_right_13",
+              "expected": "chibi3d_idle_down_right_13"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 14,
+              "frame": "chibi3d_idle_down_right_14",
+              "expected": "chibi3d_idle_down_right_14"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 15,
+              "frame": "chibi3d_idle_down_right_15",
+              "expected": "chibi3d_idle_down_right_15"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 16,
+              "frame": "chibi3d_idle_down_right_16",
+              "expected": "chibi3d_idle_down_right_16"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 17,
+              "frame": "chibi3d_idle_down_right_17",
+              "expected": "chibi3d_idle_down_right_17"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 18,
+              "frame": "chibi3d_idle_down_right_18",
+              "expected": "chibi3d_idle_down_right_18"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 19,
+              "frame": "chibi3d_idle_down_right_19",
+              "expected": "chibi3d_idle_down_right_19"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 20,
+              "frame": "chibi3d_idle_down_right_20",
+              "expected": "chibi3d_idle_down_right_20"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 21,
+              "frame": "chibi3d_idle_down_right_21",
+              "expected": "chibi3d_idle_down_right_21"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 22,
+              "frame": "chibi3d_idle_down_right_22",
+              "expected": "chibi3d_idle_down_right_22"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 23,
+              "frame": "chibi3d_idle_down_right_23",
+              "expected": "chibi3d_idle_down_right_23"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 24,
+              "frame": "chibi3d_idle_down_right_24",
+              "expected": "chibi3d_idle_down_right_24"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 25,
+              "frame": "chibi3d_idle_down_right_25",
+              "expected": "chibi3d_idle_down_right_25"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 26,
+              "frame": "chibi3d_idle_down_right_26",
+              "expected": "chibi3d_idle_down_right_26"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 27,
+              "frame": "chibi3d_idle_down_right_27",
+              "expected": "chibi3d_idle_down_right_27"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 28,
+              "frame": "chibi3d_idle_down_right_28",
+              "expected": "chibi3d_idle_down_right_28"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 29,
+              "frame": "chibi3d_idle_down_right_29",
+              "expected": "chibi3d_idle_down_right_29"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 30,
+              "frame": "chibi3d_idle_down_right_30",
+              "expected": "chibi3d_idle_down_right_30"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 31,
+              "frame": "chibi3d_idle_down_right_31",
+              "expected": "chibi3d_idle_down_right_31"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 32,
+              "frame": "chibi3d_idle_down_right_0",
+              "expected": "chibi3d_idle_down_right_0"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 33,
+              "frame": "chibi3d_idle_down_right_1",
+              "expected": "chibi3d_idle_down_right_1"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 34,
+              "frame": "chibi3d_idle_down_right_2",
+              "expected": "chibi3d_idle_down_right_2"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 35,
+              "frame": "chibi3d_idle_down_right_3",
+              "expected": "chibi3d_idle_down_right_3"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 36,
+              "frame": "chibi3d_idle_down_right_4",
+              "expected": "chibi3d_idle_down_right_4"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 37,
+              "frame": "chibi3d_idle_down_right_5",
+              "expected": "chibi3d_idle_down_right_5"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 38,
+              "frame": "chibi3d_idle_down_right_6",
+              "expected": "chibi3d_idle_down_right_6"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 39,
+              "frame": "chibi3d_idle_down_right_7",
+              "expected": "chibi3d_idle_down_right_7"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 40,
+              "frame": "chibi3d_idle_down_right_8",
+              "expected": "chibi3d_idle_down_right_8"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 41,
+              "frame": "chibi3d_idle_down_right_9",
+              "expected": "chibi3d_idle_down_right_9"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 42,
+              "frame": "chibi3d_idle_down_right_10",
+              "expected": "chibi3d_idle_down_right_10"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 43,
+              "frame": "chibi3d_idle_down_right_11",
+              "expected": "chibi3d_idle_down_right_11"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 44,
+              "frame": "chibi3d_idle_down_right_12",
+              "expected": "chibi3d_idle_down_right_12"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 45,
+              "frame": "chibi3d_idle_down_right_13",
+              "expected": "chibi3d_idle_down_right_13"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 46,
+              "frame": "chibi3d_idle_down_right_14",
+              "expected": "chibi3d_idle_down_right_14"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 47,
+              "frame": "chibi3d_idle_down_right_15",
+              "expected": "chibi3d_idle_down_right_15"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 48,
+              "frame": "chibi3d_idle_down_right_16",
+              "expected": "chibi3d_idle_down_right_16"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 49,
+              "frame": "chibi3d_idle_down_right_17",
+              "expected": "chibi3d_idle_down_right_17"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 50,
+              "frame": "chibi3d_idle_down_right_18",
+              "expected": "chibi3d_idle_down_right_18"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 51,
+              "frame": "chibi3d_idle_down_right_19",
+              "expected": "chibi3d_idle_down_right_19"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 52,
+              "frame": "chibi3d_idle_down_right_20",
+              "expected": "chibi3d_idle_down_right_20"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 53,
+              "frame": "chibi3d_idle_down_right_21",
+              "expected": "chibi3d_idle_down_right_21"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 54,
+              "frame": "chibi3d_idle_down_right_22",
+              "expected": "chibi3d_idle_down_right_22"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 55,
+              "frame": "chibi3d_idle_down_right_23",
+              "expected": "chibi3d_idle_down_right_23"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 56,
+              "frame": "chibi3d_idle_down_right_24",
+              "expected": "chibi3d_idle_down_right_24"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 57,
+              "frame": "chibi3d_idle_down_right_25",
+              "expected": "chibi3d_idle_down_right_25"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 58,
+              "frame": "chibi3d_idle_down_right_26",
+              "expected": "chibi3d_idle_down_right_26"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 59,
+              "frame": "chibi3d_idle_down_right_27",
+              "expected": "chibi3d_idle_down_right_27"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 60,
+              "frame": "chibi3d_idle_down_right_28",
+              "expected": "chibi3d_idle_down_right_28"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 61,
+              "frame": "chibi3d_idle_down_right_29",
+              "expected": "chibi3d_idle_down_right_29"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 62,
+              "frame": "chibi3d_idle_down_right_30",
+              "expected": "chibi3d_idle_down_right_30"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 63,
+              "frame": "chibi3d_idle_down_right_31",
+              "expected": "chibi3d_idle_down_right_31"
+            },
+            {
+              "action": "idle_unarmed",
+              "step": 64,
+              "frame": "chibi3d_idle_down_right_0",
+              "expected": "chibi3d_idle_down_right_0"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 1,
+              "frame": "chibi3d_run_down_right_1",
+              "expected": "chibi3d_run_down_right_1"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 2,
+              "frame": "chibi3d_run_down_right_2",
+              "expected": "chibi3d_run_down_right_2"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 3,
+              "frame": "chibi3d_run_down_right_3",
+              "expected": "chibi3d_run_down_right_3"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 4,
+              "frame": "chibi3d_run_down_right_4",
+              "expected": "chibi3d_run_down_right_4"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 5,
+              "frame": "chibi3d_run_down_right_5",
+              "expected": "chibi3d_run_down_right_5"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 6,
+              "frame": "chibi3d_run_down_right_6",
+              "expected": "chibi3d_run_down_right_6"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 7,
+              "frame": "chibi3d_run_down_right_7",
+              "expected": "chibi3d_run_down_right_7"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 8,
+              "frame": "chibi3d_run_down_right_8",
+              "expected": "chibi3d_run_down_right_8"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 9,
+              "frame": "chibi3d_run_down_right_9",
+              "expected": "chibi3d_run_down_right_9"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 10,
+              "frame": "chibi3d_run_down_right_10",
+              "expected": "chibi3d_run_down_right_10"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 11,
+              "frame": "chibi3d_run_down_right_11",
+              "expected": "chibi3d_run_down_right_11"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 12,
+              "frame": "chibi3d_run_down_right_12",
+              "expected": "chibi3d_run_down_right_12"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 13,
+              "frame": "chibi3d_run_down_right_13",
+              "expected": "chibi3d_run_down_right_13"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 14,
+              "frame": "chibi3d_run_down_right_14",
+              "expected": "chibi3d_run_down_right_14"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 15,
+              "frame": "chibi3d_run_down_right_15",
+              "expected": "chibi3d_run_down_right_15"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 16,
+              "frame": "chibi3d_run_down_right_16",
+              "expected": "chibi3d_run_down_right_16"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 17,
+              "frame": "chibi3d_run_down_right_17",
+              "expected": "chibi3d_run_down_right_17"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 18,
+              "frame": "chibi3d_run_down_right_18",
+              "expected": "chibi3d_run_down_right_18"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 19,
+              "frame": "chibi3d_run_down_right_19",
+              "expected": "chibi3d_run_down_right_19"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 20,
+              "frame": "chibi3d_run_down_right_20",
+              "expected": "chibi3d_run_down_right_20"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 21,
+              "frame": "chibi3d_run_down_right_21",
+              "expected": "chibi3d_run_down_right_21"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 22,
+              "frame": "chibi3d_run_down_right_22",
+              "expected": "chibi3d_run_down_right_22"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 23,
+              "frame": "chibi3d_run_down_right_23",
+              "expected": "chibi3d_run_down_right_23"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 24,
+              "frame": "chibi3d_run_down_right_0",
+              "expected": "chibi3d_run_down_right_0"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 25,
+              "frame": "chibi3d_run_down_right_1",
+              "expected": "chibi3d_run_down_right_1"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 26,
+              "frame": "chibi3d_run_down_right_2",
+              "expected": "chibi3d_run_down_right_2"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 27,
+              "frame": "chibi3d_run_down_right_3",
+              "expected": "chibi3d_run_down_right_3"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 28,
+              "frame": "chibi3d_run_down_right_4",
+              "expected": "chibi3d_run_down_right_4"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 29,
+              "frame": "chibi3d_run_down_right_5",
+              "expected": "chibi3d_run_down_right_5"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 30,
+              "frame": "chibi3d_run_down_right_6",
+              "expected": "chibi3d_run_down_right_6"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 31,
+              "frame": "chibi3d_run_down_right_7",
+              "expected": "chibi3d_run_down_right_7"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 32,
+              "frame": "chibi3d_run_down_right_8",
+              "expected": "chibi3d_run_down_right_8"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 33,
+              "frame": "chibi3d_run_down_right_9",
+              "expected": "chibi3d_run_down_right_9"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 34,
+              "frame": "chibi3d_run_down_right_10",
+              "expected": "chibi3d_run_down_right_10"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 35,
+              "frame": "chibi3d_run_down_right_11",
+              "expected": "chibi3d_run_down_right_11"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 36,
+              "frame": "chibi3d_run_down_right_12",
+              "expected": "chibi3d_run_down_right_12"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 37,
+              "frame": "chibi3d_run_down_right_13",
+              "expected": "chibi3d_run_down_right_13"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 38,
+              "frame": "chibi3d_run_down_right_14",
+              "expected": "chibi3d_run_down_right_14"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 39,
+              "frame": "chibi3d_run_down_right_15",
+              "expected": "chibi3d_run_down_right_15"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 40,
+              "frame": "chibi3d_run_down_right_16",
+              "expected": "chibi3d_run_down_right_16"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 41,
+              "frame": "chibi3d_run_down_right_17",
+              "expected": "chibi3d_run_down_right_17"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 42,
+              "frame": "chibi3d_run_down_right_18",
+              "expected": "chibi3d_run_down_right_18"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 43,
+              "frame": "chibi3d_run_down_right_19",
+              "expected": "chibi3d_run_down_right_19"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 44,
+              "frame": "chibi3d_run_down_right_20",
+              "expected": "chibi3d_run_down_right_20"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 45,
+              "frame": "chibi3d_run_down_right_21",
+              "expected": "chibi3d_run_down_right_21"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 46,
+              "frame": "chibi3d_run_down_right_22",
+              "expected": "chibi3d_run_down_right_22"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 47,
+              "frame": "chibi3d_run_down_right_23",
+              "expected": "chibi3d_run_down_right_23"
+            },
+            {
+              "action": "run_unarmed",
+              "step": 48,
+              "frame": "chibi3d_run_down_right_0",
+              "expected": "chibi3d_run_down_right_0"
+            }
+          ]
+        },
+        {
+          "id": "fixed_scale_origin_rotation_and_no_crossfade",
+          "pass": true
+        },
+        {
+          "id": "idle_run_preserve_world_position_and_collider",
+          "pass": true
+        },
+        {
+          "id": "new_old_registration_preserves_inflight_physics",
+          "pass": true
+        },
+        {
+          "id": "sample_button_selects_right_down_run",
+          "pass": true
+        },
+        {
+          "id": "run_travel_matches_315_px_per_second",
+          "pass": true,
+          "evidence": {
+            "mode": "travel",
+            "model": "lab-linear-v1",
+            "origin": {
+              "x": 1300,
+              "y": 900
+            },
+            "position": {
+              "x": 1406.914545315406,
+              "y": 1006.914545315406
+            },
+            "distance": 151.20000000000007,
+            "displacement": {
+              "x": 106.91454531540603,
+              "y": 106.91454531540603
+            },
+            "blocked": false,
+            "tracePoints": 2,
+            "traceTruncated": false
+          }
+        },
+        {
+          "id": "limited_coverage_explained",
+          "pass": true
+        },
+        {
+          "id": "no_browser_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "failed": []
+}

@@ -1,0 +1,4138 @@
+{
+  "action_count": 47,
+  "objects": {
+    "body": "银狼_arm",
+    "face": "Key",
+    "root": "银狼",
+    "weapon": "SW_Props_Grip"
+  },
+  "samples": [
+    {
+      "action": "idle_unarmed",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "idle_unarmed",
+      "phase": 0.5,
+      "frame": 61.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "idle_unarmed",
+      "phase": 1,
+      "frame": 121.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "run_unarmed",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "run_unarmed",
+      "phase": 0.5,
+      "frame": 10.59993356111402,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "run_unarmed",
+      "phase": 1,
+      "frame": 20.19986712222804,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "idle_armed_primary",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 1,
+      "visible_groups": {
+        "primary": {
+          "render": false,
+          "viewport": false
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "idle_armed_primary",
+      "phase": 0.5,
+      "frame": 31.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 1,
+      "visible_groups": {
+        "primary": {
+          "render": false,
+          "viewport": false
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "idle_armed_primary",
+      "phase": 1,
+      "frame": 61.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 1,
+      "visible_groups": {
+        "primary": {
+          "render": false,
+          "viewport": false
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "run_armed_primary",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 1,
+      "visible_groups": {
+        "primary": {
+          "render": false,
+          "viewport": false
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "run_armed_primary",
+      "phase": 0.5,
+      "frame": 10.59993356111402,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 1,
+      "visible_groups": {
+        "primary": {
+          "render": false,
+          "viewport": false
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "run_armed_primary",
+      "phase": 1,
+      "frame": 20.19986712222804,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 1,
+      "visible_groups": {
+        "primary": {
+          "render": false,
+          "viewport": false
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "shoot_stand_primary",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 1,
+      "visible_groups": {
+        "primary": {
+          "render": false,
+          "viewport": false
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "shoot_stand_primary",
+      "phase": 0.5,
+      "frame": 10.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 1,
+      "visible_groups": {
+        "primary": {
+          "render": false,
+          "viewport": false
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "shoot_stand_primary",
+      "phase": 1,
+      "frame": 19.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 1,
+      "visible_groups": {
+        "primary": {
+          "render": false,
+          "viewport": false
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "shoot_run_primary",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 1,
+      "visible_groups": {
+        "primary": {
+          "render": false,
+          "viewport": false
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "shoot_run_primary",
+      "phase": 0.5,
+      "frame": 10.59993356111402,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 1,
+      "visible_groups": {
+        "primary": {
+          "render": false,
+          "viewport": false
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "shoot_run_primary",
+      "phase": 1,
+      "frame": 20.19986712222804,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 1,
+      "visible_groups": {
+        "primary": {
+          "render": false,
+          "viewport": false
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "switch_to_primary",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 1,
+      "visible_groups": {
+        "primary": {
+          "render": false,
+          "viewport": false
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "switch_to_primary",
+      "phase": 0.5,
+      "frame": 8.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 1,
+      "visible_groups": {
+        "primary": {
+          "render": false,
+          "viewport": false
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "switch_to_primary",
+      "phase": 1,
+      "frame": 15.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 1,
+      "visible_groups": {
+        "primary": {
+          "render": false,
+          "viewport": false
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "idle_armed_secondary",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 2,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": false,
+          "viewport": false
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "idle_armed_secondary",
+      "phase": 0.5,
+      "frame": 31.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 2,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": false,
+          "viewport": false
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "idle_armed_secondary",
+      "phase": 1,
+      "frame": 61.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 2,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": false,
+          "viewport": false
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "run_armed_secondary",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 2,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": false,
+          "viewport": false
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "run_armed_secondary",
+      "phase": 0.5,
+      "frame": 10.59993356111402,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 2,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": false,
+          "viewport": false
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "run_armed_secondary",
+      "phase": 1,
+      "frame": 20.19986712222804,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 2,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": false,
+          "viewport": false
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "shoot_stand_secondary",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 2,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": false,
+          "viewport": false
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "shoot_stand_secondary",
+      "phase": 0.5,
+      "frame": 10.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 2,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": false,
+          "viewport": false
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "shoot_stand_secondary",
+      "phase": 1,
+      "frame": 19.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 2,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": false,
+          "viewport": false
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "shoot_run_secondary",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 2,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": false,
+          "viewport": false
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "shoot_run_secondary",
+      "phase": 0.5,
+      "frame": 10.59993356111402,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 2,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": false,
+          "viewport": false
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "shoot_run_secondary",
+      "phase": 1,
+      "frame": 20.19986712222804,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 2,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": false,
+          "viewport": false
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "reload_primary",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 1,
+      "visible_groups": {
+        "primary": {
+          "render": false,
+          "viewport": false
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "reload_primary",
+      "phase": 0.5,
+      "frame": 20.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 1,
+      "visible_groups": {
+        "primary": {
+          "render": false,
+          "viewport": false
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "reload_primary",
+      "phase": 1,
+      "frame": 39.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 1,
+      "visible_groups": {
+        "primary": {
+          "render": false,
+          "viewport": false
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "switch_to_secondary",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 2,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": false,
+          "viewport": false
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "switch_to_secondary",
+      "phase": 0.5,
+      "frame": 7.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 2,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": false,
+          "viewport": false
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "switch_to_secondary",
+      "phase": 1,
+      "frame": 13.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 2,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": false,
+          "viewport": false
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "switch_to_melee",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 3,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": false,
+          "viewport": false
+        }
+      }
+    },
+    {
+      "action": "switch_to_melee",
+      "phase": 0.5,
+      "frame": 7.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 3,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": false,
+          "viewport": false
+        }
+      }
+    },
+    {
+      "action": "switch_to_melee",
+      "phase": 1,
+      "frame": 13.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 3,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": false,
+          "viewport": false
+        }
+      }
+    },
+    {
+      "action": "idle_armed_melee",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 3,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": false,
+          "viewport": false
+        }
+      }
+    },
+    {
+      "action": "idle_armed_melee",
+      "phase": 0.5,
+      "frame": 31.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 3,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": false,
+          "viewport": false
+        }
+      }
+    },
+    {
+      "action": "idle_armed_melee",
+      "phase": 1,
+      "frame": 61.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 3,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": false,
+          "viewport": false
+        }
+      }
+    },
+    {
+      "action": "run_armed_melee",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 3,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": false,
+          "viewport": false
+        }
+      }
+    },
+    {
+      "action": "run_armed_melee",
+      "phase": 0.5,
+      "frame": 10.59993356111402,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 3,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": false,
+          "viewport": false
+        }
+      }
+    },
+    {
+      "action": "run_armed_melee",
+      "phase": 1,
+      "frame": 20.19986712222804,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 3,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": false,
+          "viewport": false
+        }
+      }
+    },
+    {
+      "action": "melee_ready",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 3,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": false,
+          "viewport": false
+        }
+      }
+    },
+    {
+      "action": "melee_ready",
+      "phase": 0.5,
+      "frame": 31.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 3,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": false,
+          "viewport": false
+        }
+      }
+    },
+    {
+      "action": "melee_ready",
+      "phase": 1,
+      "frame": 61.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 3,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": false,
+          "viewport": false
+        }
+      }
+    },
+    {
+      "action": "melee_slash_1",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 3,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": false,
+          "viewport": false
+        }
+      }
+    },
+    {
+      "action": "melee_slash_1",
+      "phase": 0.5,
+      "frame": 8.75,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 3,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": false,
+          "viewport": false
+        }
+      }
+    },
+    {
+      "action": "melee_slash_1",
+      "phase": 1,
+      "frame": 16.5,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 3,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": false,
+          "viewport": false
+        }
+      }
+    },
+    {
+      "action": "dash",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "dash",
+      "phase": 0.5,
+      "frame": 7.25,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "dash",
+      "phase": 1,
+      "frame": 13.5,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "hit_light",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "hit_light",
+      "phase": 0.5,
+      "frame": 6.25,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "hit_light",
+      "phase": 1,
+      "frame": 11.5,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "reload_secondary",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 2,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": false,
+          "viewport": false
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "reload_secondary",
+      "phase": 0.5,
+      "frame": 16.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 2,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": false,
+          "viewport": false
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "reload_secondary",
+      "phase": 1,
+      "frame": 31.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 2,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": false,
+          "viewport": false
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "charged_shot_primary",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 1,
+      "visible_groups": {
+        "primary": {
+          "render": false,
+          "viewport": false
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "charged_shot_primary",
+      "phase": 0.5,
+      "frame": 21.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 1,
+      "visible_groups": {
+        "primary": {
+          "render": false,
+          "viewport": false
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "charged_shot_primary",
+      "phase": 1,
+      "frame": 41.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 1,
+      "visible_groups": {
+        "primary": {
+          "render": false,
+          "viewport": false
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "aim_hold_primary",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 1,
+      "visible_groups": {
+        "primary": {
+          "render": false,
+          "viewport": false
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "aim_hold_primary",
+      "phase": 0.5,
+      "frame": 31.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 1,
+      "visible_groups": {
+        "primary": {
+          "render": false,
+          "viewport": false
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "aim_hold_primary",
+      "phase": 1,
+      "frame": 61.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 1,
+      "visible_groups": {
+        "primary": {
+          "render": false,
+          "viewport": false
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "aim_hold_secondary",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 2,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": false,
+          "viewport": false
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "aim_hold_secondary",
+      "phase": 0.5,
+      "frame": 31.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 2,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": false,
+          "viewport": false
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "aim_hold_secondary",
+      "phase": 1,
+      "frame": 61.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 2,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": false,
+          "viewport": false
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "melee_slash_2",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 3,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": false,
+          "viewport": false
+        }
+      }
+    },
+    {
+      "action": "melee_slash_2",
+      "phase": 0.5,
+      "frame": 9.75,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 3,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": false,
+          "viewport": false
+        }
+      }
+    },
+    {
+      "action": "melee_slash_2",
+      "phase": 1,
+      "frame": 18.5,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 3,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": false,
+          "viewport": false
+        }
+      }
+    },
+    {
+      "action": "melee_dash_slash",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 3,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": false,
+          "viewport": false
+        }
+      }
+    },
+    {
+      "action": "melee_dash_slash",
+      "phase": 0.5,
+      "frame": 11.5,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 3,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": false,
+          "viewport": false
+        }
+      }
+    },
+    {
+      "action": "melee_dash_slash",
+      "phase": 1,
+      "frame": 22.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 3,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": false,
+          "viewport": false
+        }
+      }
+    },
+    {
+      "action": "hit_heavy",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "hit_heavy",
+      "phase": 0.5,
+      "frame": 10.75,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "hit_heavy",
+      "phase": 1,
+      "frame": 20.5,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "knockback",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "knockback",
+      "phase": 0.5,
+      "frame": 12.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "knockback",
+      "phase": 1,
+      "frame": 23.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "skill_cast_short",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "skill_cast_short",
+      "phase": 0.5,
+      "frame": 17.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "skill_cast_short",
+      "phase": 1,
+      "frame": 33.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "hack_interact",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "hack_interact",
+      "phase": 0.5,
+      "frame": 22.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "hack_interact",
+      "phase": 1,
+      "frame": 43.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "interact",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "interact",
+      "phase": 0.5,
+      "frame": 12.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "interact",
+      "phase": 1,
+      "frame": 23.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "pickup",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "pickup",
+      "phase": 0.5,
+      "frame": 12.5,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "pickup",
+      "phase": 1,
+      "frame": 24.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "holster_weapon",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "holster_weapon",
+      "phase": 0.5,
+      "frame": 8.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "holster_weapon",
+      "phase": 1,
+      "frame": 15.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "stop_skid",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "stop_skid",
+      "phase": 0.5,
+      "frame": 7.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "stop_skid",
+      "phase": 1,
+      "frame": 13.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "turn_in_place",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "turn_in_place",
+      "phase": 0.5,
+      "frame": 5.5,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "turn_in_place",
+      "phase": 1,
+      "frame": 10.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "stun_loop",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "stun_loop",
+      "phase": 0.5,
+      "frame": 16.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "stun_loop",
+      "phase": 1,
+      "frame": 31.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "downed",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "downed",
+      "phase": 0.5,
+      "frame": 18.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "downed",
+      "phase": 1,
+      "frame": 35.0,
+      "weapon_error": 1.4901161193847656e-08,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "death",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "death",
+      "phase": 0.5,
+      "frame": 23.5,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "death",
+      "phase": 1,
+      "frame": 46.0,
+      "weapon_error": 1.4901161193847656e-08,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "revive",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 1.4901161193847656e-08,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "revive",
+      "phase": 0.5,
+      "frame": 19.0,
+      "weapon_error": 5.960464477539063e-08,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "revive",
+      "phase": 1,
+      "frame": 37.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "skill_cast_long",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "skill_cast_long",
+      "phase": 0.5,
+      "frame": 25.5,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "skill_cast_long",
+      "phase": 1,
+      "frame": 50.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "ultimate_start",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "ultimate_start",
+      "phase": 0.5,
+      "frame": 22.5,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "ultimate_start",
+      "phase": 1,
+      "frame": 44.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "ultimate_loop",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "ultimate_loop",
+      "phase": 0.5,
+      "frame": 23.5,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "ultimate_loop",
+      "phase": 1,
+      "frame": 46.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "ultimate_end",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "ultimate_end",
+      "phase": 0.5,
+      "frame": 16.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "ultimate_end",
+      "phase": 1,
+      "frame": 31.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "taunt",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "taunt",
+      "phase": 0.5,
+      "frame": 21.5,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "taunt",
+      "phase": 1,
+      "frame": 42.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "victory",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "victory",
+      "phase": 0.5,
+      "frame": 23.5,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "victory",
+      "phase": 1,
+      "frame": 46.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "open_chest",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "open_chest",
+      "phase": 0.5,
+      "frame": 21.5,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "open_chest",
+      "phase": 1,
+      "frame": 42.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "use_terminal",
+      "phase": 0,
+      "frame": 1.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "use_terminal",
+      "phase": 0.5,
+      "frame": 23.5,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    },
+    {
+      "action": "use_terminal",
+      "phase": 1,
+      "frame": 46.0,
+      "weapon_error": 0.0,
+      "scale_error": 0.0,
+      "camera_error": 0.0,
+      "weapon_kind": 0,
+      "visible_groups": {
+        "primary": {
+          "render": true,
+          "viewport": true
+        },
+        "secondary": {
+          "render": true,
+          "viewport": true
+        },
+        "melee": {
+          "render": true,
+          "viewport": true
+        }
+      }
+    }
+  ],
+  "issues": [],
+  "ranges": {
+    "idle_unarmed": {
+      "body": [
+        1.0,
+        121.0
+      ],
+      "face": [
+        1.0,
+        121.0
+      ],
+      "root": [
+        1.0,
+        121.0
+      ],
+      "weapon": [
+        1.0,
+        121.0
+      ]
+    },
+    "run_unarmed": {
+      "body": [
+        1.0,
+        20.199867248535156
+      ],
+      "face": [
+        1.0,
+        20.199867248535156
+      ],
+      "root": [
+        1.0,
+        20.199867248535156
+      ],
+      "weapon": [
+        1.0,
+        20.199867248535156
+      ]
+    },
+    "idle_armed_primary": {
+      "body": [
+        1.0,
+        61.0
+      ],
+      "face": [
+        1.0,
+        61.0
+      ],
+      "root": [
+        1.0,
+        61.0
+      ],
+      "weapon": [
+        1.0,
+        61.0
+      ]
+    },
+    "run_armed_primary": {
+      "body": [
+        1.0,
+        20.199867248535156
+      ],
+      "face": [
+        1.0,
+        20.199867248535156
+      ],
+      "root": [
+        1.0,
+        20.199867248535156
+      ],
+      "weapon": [
+        1.0,
+        20.199867248535156
+      ]
+    },
+    "shoot_stand_primary": {
+      "body": [
+        1.0,
+        19.0
+      ],
+      "face": [
+        1.0,
+        19.0
+      ],
+      "root": [
+        1.0,
+        19.0
+      ],
+      "weapon": [
+        1.0,
+        19.0
+      ]
+    },
+    "shoot_run_primary": {
+      "body": [
+        1.0,
+        20.199867248535156
+      ],
+      "face": [
+        1.0,
+        20.199867248535156
+      ],
+      "root": [
+        1.0,
+        20.199867248535156
+      ],
+      "weapon": [
+        1.0,
+        20.199867248535156
+      ]
+    },
+    "switch_to_primary": {
+      "body": [
+        1.0,
+        15.0
+      ],
+      "face": [
+        1.0,
+        15.0
+      ],
+      "root": [
+        1.0,
+        15.0
+      ],
+      "weapon": [
+        1.0,
+        15.0
+      ]
+    },
+    "idle_armed_secondary": {
+      "body": [
+        1.0,
+        61.0
+      ],
+      "face": [
+        1.0,
+        61.0
+      ],
+      "root": [
+        1.0,
+        61.0
+      ],
+      "weapon": [
+        1.0,
+        61.0
+      ]
+    },
+    "run_armed_secondary": {
+      "body": [
+        1.0,
+        20.199867248535156
+      ],
+      "face": [
+        1.0,
+        20.199867248535156
+      ],
+      "root": [
+        1.0,
+        20.199867248535156
+      ],
+      "weapon": [
+        1.0,
+        20.199867248535156
+      ]
+    },
+    "shoot_stand_secondary": {
+      "body": [
+        1.0,
+        19.0
+      ],
+      "face": [
+        1.0,
+        19.0
+      ],
+      "root": [
+        1.0,
+        19.0
+      ],
+      "weapon": [
+        1.0,
+        19.0
+      ]
+    },
+    "shoot_run_secondary": {
+      "body": [
+        1.0,
+        20.199867248535156
+      ],
+      "face": [
+        1.0,
+        20.199867248535156
+      ],
+      "root": [
+        1.0,
+        20.199867248535156
+      ],
+      "weapon": [
+        1.0,
+        20.199867248535156
+      ]
+    },
+    "reload_primary": {
+      "body": [
+        1.0,
+        39.0
+      ],
+      "face": [
+        1.0,
+        39.0
+      ],
+      "root": [
+        1.0,
+        39.0
+      ],
+      "weapon": [
+        1.0,
+        39.0
+      ]
+    },
+    "switch_to_secondary": {
+      "body": [
+        1.0,
+        13.0
+      ],
+      "face": [
+        1.0,
+        13.0
+      ],
+      "root": [
+        1.0,
+        13.0
+      ],
+      "weapon": [
+        1.0,
+        13.0
+      ]
+    },
+    "switch_to_melee": {
+      "body": [
+        1.0,
+        13.0
+      ],
+      "face": [
+        1.0,
+        13.0
+      ],
+      "root": [
+        1.0,
+        13.0
+      ],
+      "weapon": [
+        1.0,
+        13.0
+      ]
+    },
+    "idle_armed_melee": {
+      "body": [
+        1.0,
+        61.0
+      ],
+      "face": [
+        1.0,
+        61.0
+      ],
+      "root": [
+        1.0,
+        61.0
+      ],
+      "weapon": [
+        1.0,
+        61.0
+      ]
+    },
+    "run_armed_melee": {
+      "body": [
+        1.0,
+        20.199867248535156
+      ],
+      "face": [
+        1.0,
+        20.199867248535156
+      ],
+      "root": [
+        1.0,
+        20.199867248535156
+      ],
+      "weapon": [
+        1.0,
+        20.199867248535156
+      ]
+    },
+    "melee_ready": {
+      "body": [
+        1.0,
+        61.0
+      ],
+      "face": [
+        1.0,
+        61.0
+      ],
+      "root": [
+        1.0,
+        61.0
+      ],
+      "weapon": [
+        1.0,
+        61.0
+      ]
+    },
+    "melee_slash_1": {
+      "body": [
+        1.0,
+        16.5
+      ],
+      "face": [
+        1.0,
+        16.5
+      ],
+      "root": [
+        1.0,
+        16.5
+      ],
+      "weapon": [
+        1.0,
+        16.5
+      ]
+    },
+    "dash": {
+      "body": [
+        1.0,
+        13.5
+      ],
+      "face": [
+        1.0,
+        13.5
+      ],
+      "root": [
+        1.0,
+        13.5
+      ],
+      "weapon": [
+        1.0,
+        13.5
+      ]
+    },
+    "hit_light": {
+      "body": [
+        1.0,
+        11.5
+      ],
+      "face": [
+        1.0,
+        11.5
+      ],
+      "root": [
+        1.0,
+        11.5
+      ],
+      "weapon": [
+        1.0,
+        11.5
+      ]
+    },
+    "reload_secondary": {
+      "body": [
+        1.0,
+        31.0
+      ],
+      "face": [
+        1.0,
+        31.0
+      ],
+      "root": [
+        1.0,
+        31.0
+      ],
+      "weapon": [
+        1.0,
+        31.0
+      ]
+    },
+    "charged_shot_primary": {
+      "body": [
+        1.0,
+        41.0
+      ],
+      "face": [
+        1.0,
+        41.0
+      ],
+      "root": [
+        1.0,
+        41.0
+      ],
+      "weapon": [
+        1.0,
+        41.0
+      ]
+    },
+    "aim_hold_primary": {
+      "body": [
+        1.0,
+        61.0
+      ],
+      "face": [
+        1.0,
+        61.0
+      ],
+      "root": [
+        1.0,
+        61.0
+      ],
+      "weapon": [
+        1.0,
+        61.0
+      ]
+    },
+    "aim_hold_secondary": {
+      "body": [
+        1.0,
+        61.0
+      ],
+      "face": [
+        1.0,
+        61.0
+      ],
+      "root": [
+        1.0,
+        61.0
+      ],
+      "weapon": [
+        1.0,
+        61.0
+      ]
+    },
+    "melee_slash_2": {
+      "body": [
+        1.0,
+        18.5
+      ],
+      "face": [
+        1.0,
+        18.5
+      ],
+      "root": [
+        1.0,
+        18.5
+      ],
+      "weapon": [
+        1.0,
+        18.5
+      ]
+    },
+    "melee_dash_slash": {
+      "body": [
+        1.0,
+        22.0
+      ],
+      "face": [
+        1.0,
+        22.0
+      ],
+      "root": [
+        1.0,
+        22.0
+      ],
+      "weapon": [
+        1.0,
+        22.0
+      ]
+    },
+    "hit_heavy": {
+      "body": [
+        1.0,
+        20.5
+      ],
+      "face": [
+        1.0,
+        20.5
+      ],
+      "root": [
+        1.0,
+        20.5
+      ],
+      "weapon": [
+        1.0,
+        20.5
+      ]
+    },
+    "knockback": {
+      "body": [
+        1.0,
+        23.0
+      ],
+      "face": [
+        1.0,
+        23.0
+      ],
+      "root": [
+        1.0,
+        23.0
+      ],
+      "weapon": [
+        1.0,
+        23.0
+      ]
+    },
+    "skill_cast_short": {
+      "body": [
+        1.0,
+        33.0
+      ],
+      "face": [
+        1.0,
+        33.0
+      ],
+      "root": [
+        1.0,
+        33.0
+      ],
+      "weapon": [
+        1.0,
+        33.0
+      ]
+    },
+    "hack_interact": {
+      "body": [
+        1.0,
+        43.0
+      ],
+      "face": [
+        1.0,
+        43.0
+      ],
+      "root": [
+        1.0,
+        43.0
+      ],
+      "weapon": [
+        1.0,
+        43.0
+      ]
+    },
+    "interact": {
+      "body": [
+        1.0,
+        23.0
+      ],
+      "face": [
+        1.0,
+        23.0
+      ],
+      "root": [
+        1.0,
+        23.0
+      ],
+      "weapon": [
+        1.0,
+        23.0
+      ]
+    },
+    "pickup": {
+      "body": [
+        1.0,
+        24.0
+      ],
+      "face": [
+        1.0,
+        24.0
+      ],
+      "root": [
+        1.0,
+        24.0
+      ],
+      "weapon": [
+        1.0,
+        24.0
+      ]
+    },
+    "holster_weapon": {
+      "body": [
+        1.0,
+        15.0
+      ],
+      "face": [
+        1.0,
+        15.0
+      ],
+      "root": [
+        1.0,
+        15.0
+      ],
+      "weapon": [
+        1.0,
+        15.0
+      ]
+    },
+    "stop_skid": {
+      "body": [
+        1.0,
+        13.0
+      ],
+      "face": [
+        1.0,
+        13.0
+      ],
+      "root": [
+        1.0,
+        13.0
+      ],
+      "weapon": [
+        1.0,
+        13.0
+      ]
+    },
+    "turn_in_place": {
+      "body": [
+        1.0,
+        10.0
+      ],
+      "face": [
+        1.0,
+        10.0
+      ],
+      "root": [
+        1.0,
+        10.0
+      ],
+      "weapon": [
+        1.0,
+        10.0
+      ]
+    },
+    "stun_loop": {
+      "body": [
+        1.0,
+        31.0
+      ],
+      "face": [
+        1.0,
+        31.0
+      ],
+      "root": [
+        1.0,
+        31.0
+      ],
+      "weapon": [
+        1.0,
+        31.0
+      ]
+    },
+    "downed": {
+      "body": [
+        1.0,
+        35.0
+      ],
+      "face": [
+        1.0,
+        35.0
+      ],
+      "root": [
+        1.0,
+        35.0
+      ],
+      "weapon": [
+        1.0,
+        35.0
+      ]
+    },
+    "death": {
+      "body": [
+        1.0,
+        46.0
+      ],
+      "face": [
+        1.0,
+        46.0
+      ],
+      "root": [
+        1.0,
+        46.0
+      ],
+      "weapon": [
+        1.0,
+        46.0
+      ]
+    },
+    "revive": {
+      "body": [
+        1.0,
+        37.0
+      ],
+      "face": [
+        1.0,
+        37.0
+      ],
+      "root": [
+        1.0,
+        37.0
+      ],
+      "weapon": [
+        1.0,
+        37.0
+      ]
+    },
+    "skill_cast_long": {
+      "body": [
+        1.0,
+        50.0
+      ],
+      "face": [
+        1.0,
+        50.0
+      ],
+      "root": [
+        1.0,
+        50.0
+      ],
+      "weapon": [
+        1.0,
+        50.0
+      ]
+    },
+    "ultimate_start": {
+      "body": [
+        1.0,
+        44.0
+      ],
+      "face": [
+        1.0,
+        44.0
+      ],
+      "root": [
+        1.0,
+        44.0
+      ],
+      "weapon": [
+        1.0,
+        44.0
+      ]
+    },
+    "ultimate_loop": {
+      "body": [
+        1.0,
+        46.0
+      ],
+      "face": [
+        1.0,
+        46.0
+      ],
+      "root": [
+        1.0,
+        46.0
+      ],
+      "weapon": [
+        1.0,
+        46.0
+      ]
+    },
+    "ultimate_end": {
+      "body": [
+        1.0,
+        31.0
+      ],
+      "face": [
+        1.0,
+        31.0
+      ],
+      "root": [
+        1.0,
+        31.0
+      ],
+      "weapon": [
+        1.0,
+        31.0
+      ]
+    },
+    "taunt": {
+      "body": [
+        1.0,
+        42.0
+      ],
+      "face": [
+        1.0,
+        42.0
+      ],
+      "root": [
+        1.0,
+        42.0
+      ],
+      "weapon": [
+        1.0,
+        42.0
+      ]
+    },
+    "victory": {
+      "body": [
+        1.0,
+        46.0
+      ],
+      "face": [
+        1.0,
+        46.0
+      ],
+      "root": [
+        1.0,
+        46.0
+      ],
+      "weapon": [
+        1.0,
+        46.0
+      ]
+    },
+    "open_chest": {
+      "body": [
+        1.0,
+        42.0
+      ],
+      "face": [
+        1.0,
+        42.0
+      ],
+      "root": [
+        1.0,
+        42.0
+      ],
+      "weapon": [
+        1.0,
+        42.0
+      ]
+    },
+    "use_terminal": {
+      "body": [
+        1.0,
+        46.0
+      ],
+      "face": [
+        1.0,
+        46.0
+      ],
+      "root": [
+        1.0,
+        46.0
+      ],
+      "weapon": [
+        1.0,
+        46.0
+      ]
+    }
+  },
+  "fall_revive_max_error": {
+    "death": 0.0,
+    "downed": 0.0
+  },
+  "max_weapon_error": 5.960464477539063e-08,
+  "max_visible_weapon_error": 0.0,
+  "camera": {
+    "matrix": [
+      [
+        0.7071068286895752,
+        0.3535533547401428,
+        -0.6123723983764648,
+        -4.242640495300293
+      ],
+      [
+        -0.7071067690849304,
+        0.3535533845424652,
+        -0.6123724579811096,
+        -4.242640495300293
+      ],
+      [
+        -1.6543463488005727e-08,
+        0.866025447845459,
+        0.4999999701976776,
+        4.314101696014404
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "ortho": 3.5
+  }
+}

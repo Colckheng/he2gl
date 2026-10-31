@@ -1,0 +1,13 @@
+.....F..................
+======================================================================
+FAIL: test_unarmed_direction_profile_can_disable_overlay (test_audit_package.AuditTests.test_unarmed_direction_profile_can_disable_overlay)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\github\he2gl\tools\test_audit_package.py", line 57, in test_unarmed_direction_profile_can_disable_overlay
+    self.assertGreater(legacy.getpixel((100, 100))[2], 0)
+AssertionError: 0 not greater than 0
+
+----------------------------------------------------------------------
+Ran 24 tests in 1.017s
+
+FAILED (failures=1)

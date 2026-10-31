@@ -1,0 +1,10 @@
+#training-controls { position:absolute; z-index:20; top:142px; left:28px; width:min(350px,calc(100vw - 56px)); padding:12px 16px; border:1px solid #527b8d; border-radius:8px; background:#101d2bea; color:#e4f4fa; pointer-events:auto; font-size:12px; }
+#training-controls output { display:block; margin:8px 0; line-height:1.6; }
+#training-controls button { padding:6px 10px; margin-right:4px; border:1px solid #61939e; border-radius:4px; background:#203d48; color:#e4f4fa; cursor:pointer; }
+#training-controls button:disabled { opacity:.5; cursor:default; }
+#training-controls button:focus-visible { outline:2px solid #9af2df; outline-offset:2px; }
+#training-controls p { margin:8px 0 0; color:#b6cbd7; line-height:1.5; }
+#training-controls nav { display:flex; gap:6px; margin-bottom:10px; }
+#training-controls nav button[aria-pressed="true"] { background:#28665f; border-color:#9af2df; }
+#training-controls [hidden] { display:none; }
+#training-rules { margin-bottom:10px !important; }

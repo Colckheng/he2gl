@@ -1,0 +1,50 @@
+[
+  {
+    "path": "public/action-rules.js",
+    "sha256": "E5546F33B0F5E56E7B01507E7DEB23F857EF36004D774D079C40334F044A5B48"
+  },
+  {
+    "path": "public/game.js",
+    "sha256": "49DA9AC4021A8B7AEF0B05B69D5D7844DD78AB587691DB859935C9DB59DC70A5"
+  },
+  {
+    "path": "public/relay-scene.js",
+    "sha256": "3F8620E1D627AF1A691488FD2EA00BDBF497F8F2AC8FD72A77651DEADCDAFEE5"
+  },
+  {
+    "path": "public/training-environment.js",
+    "sha256": "A393D21DE9A189C947C43653DC7A5FEAA57F5AF6C695D4D4B6558A2789B792DD"
+  },
+  {
+    "path": "public/training-session.js",
+    "sha256": "DB5158FB3C150D49ACBF26E5C174DAB8C52F8FDC7262DDE5DA968C66BBC0574A"
+  },
+  {
+    "path": "public/training-session.css",
+    "sha256": "487D4767D86502AB06FADBC7516D438F5746CD6168F3CB25DDFD4466212C8CA8"
+  },
+  {
+    "path": "public/training.html",
+    "sha256": "C03BB7B52734CAEE31E52D243E97D5DA16DE8856CFA3D5724B15D9A0706095BF"
+  },
+  {
+    "path": "public/player-ui.js",
+    "sha256": "FFFB04D9DDB60797E69FFE245F0F8926A1063CDC2361EB45C5709ADB7BFAF879"
+  },
+  {
+    "path": "public/action-lab.js",
+    "sha256": "D47B1F2AECF795694EA43A1C577A2BE03A0793F6472C066F973FD36B0FDDAD5F"
+  },
+  {
+    "path": "tools/test_training_session.cjs",
+    "sha256": "0918E3259344A00A3B15D0BEC18FBDDD20AB1505A1974AF1782BB792D15B0435"
+  },
+  {
+    "path": "tools/test_training_session_browser.cjs",
+    "sha256": "9B07B89508E861FB303C0C31FC2504454A1884925A3CBAA07B6198A55CC0B005"
+  },
+  {
+    "path": "tools/test_training_environment_browser.cjs",
+    "sha256": "3D61A338DC143A2CC17628DCD297C01479792ACF54E1DBC63082D59F43B86499"
+  }
+]

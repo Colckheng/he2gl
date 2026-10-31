@@ -1,0 +1,6 @@
+Use case: stylized-concept
+Asset type: seamless tileable ground material for the playable 2D game Neon Relay, not concept art or a screenshot.
+Primary request: a square, perfectly overhead, orthographic science-fiction station floor texture. Dark blue-gray brushed metal panels with restrained beveled seams, small inset fasteners, subtly worn maintenance plates and very fine scuffs. Rich tactile material detail, designed to repeat seamlessly.
+Composition: uniform flat ground only, all surfaces parallel to camera; consistent scale and subdued contrast across the entire tile. Large panel divisions should be sparse and horizontal/vertical. No vanishing point, walls, furniture, consoles, characters, pipes, raised obstacles or built-in shadows from objects. The game renders these separately.
+Palette: desaturated slate blue and gunmetal, low contrast so an anime chibi player and orange projectiles remain readable. No glowing neon stripes, no circles, no large symbols, no writing.
+Lighting: soft neutral overhead diffuse lighting, no directional gradients, no strong highlights. Professional hand-painted stylized game material rather than photoreal metal photography. Opaque RGB, no transparency needed. No borders, no UI, no watermark.

@@ -1,0 +1,34 @@
+{
+  "character": "silverwolf",
+  "set": "shoot_8dir_integrated_v1",
+  "description": "Integrated character + hacker handcannon 8-direction shooting animation set generated with ChatGPT image2.",
+  "frameSize": [768, 768],
+  "frameCountPerDirection": 3,
+  "directions": [
+    "right",
+    "up_right",
+    "up",
+    "up_left",
+    "left",
+    "down_left",
+    "down",
+    "down_right"
+  ],
+  "framePattern": "frames/silverwolf_shoot_{direction}_{frameIndex:00}_v1.png",
+  "timingMs": [130, 150, 130],
+  "sourceVersions": {
+    "right": "right_shoot_3f_strip_image2_v1",
+    "up_right": "up_right_shoot_3f_strip_image2_v1",
+    "up": "up_shoot_3f_strip_image2_v1",
+    "up_left": "up_left_shoot_3f_strip_image2_v1",
+    "left": "left_shoot_3f_strip_image2_v1",
+    "down_left": "down_left_shoot_3f_strip_image2_v1",
+    "down": "down_shoot_3f_strip_image2_v1",
+    "down_right": "down_right_shoot_3f_strip_image2_v2"
+  },
+  "notes": [
+    "All canonical frames are transparent RGBA PNGs.",
+    "Down-right uses the accepted v2 source because v1 had cell-boundary artifacts.",
+    "Existing run frames include ground shadows; this shooting set is transparent-only."
+  ]
+}

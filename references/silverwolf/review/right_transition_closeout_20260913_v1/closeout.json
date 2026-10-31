@@ -1,0 +1,174 @@
+{
+  "createdAt": "2026-09-13T15:07:24.732706+00:00",
+  "scope": "Candidate-only batch; no new browser or runtime version claimed.",
+  "checks": [
+    {
+      "id": "34_python_tests_passed",
+      "pass": true
+    },
+    {
+      "id": "43_node_tests_passed",
+      "pass": true
+    },
+    {
+      "id": "three_builtin_generated_candidates_not_visually_accepted",
+      "pass": true
+    },
+    {
+      "id": "costume_source_copy_matches_metadata",
+      "pass": true
+    },
+    {
+      "id": "costume_rgb_background_failure_recorded",
+      "pass": true
+    },
+    {
+      "id": "costume_original_generation_preserved",
+      "pass": true
+    },
+    {
+      "id": "start_source_copy_matches_metadata",
+      "pass": true
+    },
+    {
+      "id": "start_rgb_background_failure_recorded",
+      "pass": true
+    },
+    {
+      "id": "start_original_generation_preserved",
+      "pass": true
+    },
+    {
+      "id": "settle_source_copy_matches_metadata",
+      "pass": true
+    },
+    {
+      "id": "settle_rgb_background_failure_recorded",
+      "pass": true
+    },
+    {
+      "id": "settle_original_generation_preserved",
+      "pass": true
+    },
+    {
+      "id": "right_costume_mask_20260913_v1_recipe_and_tool_unchanged",
+      "pass": true
+    },
+    {
+      "id": "right_costume_mask_20260913_v1_no_geometry_or_global_edge_erasure",
+      "pass": true
+    },
+    {
+      "id": "right_costume_v1_masked.png_hashes_match",
+      "pass": true
+    },
+    {
+      "id": "right_costume_v1_masked.png_five_pixel_checks_match_exact_outputs",
+      "pass": true
+    },
+    {
+      "id": "right_transition_mask_20260913_v1_recipe_and_tool_unchanged",
+      "pass": true
+    },
+    {
+      "id": "right_transition_mask_20260913_v1_no_geometry_or_global_edge_erasure",
+      "pass": true
+    },
+    {
+      "id": "right_start_v1_masked.png_hashes_match",
+      "pass": true
+    },
+    {
+      "id": "right_start_v1_masked.png_five_pixel_checks_match_exact_outputs",
+      "pass": true
+    },
+    {
+      "id": "right_settle_v1_masked.png_hashes_match",
+      "pass": true
+    },
+    {
+      "id": "right_settle_v1_masked.png_five_pixel_checks_match_exact_outputs",
+      "pass": true
+    },
+    {
+      "id": "preview_source_and_configuration_hashes_match",
+      "pass": true
+    },
+    {
+      "id": "preview_is_not_runtime_or_visual_acceptance",
+      "pass": true
+    },
+    {
+      "id": "all_161_public_files_unchanged_from_v14",
+      "pass": true
+    },
+    {
+      "id": "all_142_public_pngs_unchanged_from_v14",
+      "pass": true
+    }
+  ],
+  "evidence": {
+    "references/silverwolf/review/right_transition_review_20260913_v1/generation_provenance.json": "afe194030720ca49085e7ead2c54d2a8267a7476bcb17ed8d9ea8d17d0481437",
+    "references/silverwolf/review/right_costume_20260913_v1/output_metadata.json": "246651d7fa4e3001b3c5f21f041f73d9b41d34167fb1c3801b36f74a295697bf",
+    "references/silverwolf/review/right_costume_20260913_v1/input_stance.png": "916e9215afad9d10517b426b018c7882f857d87129bf5fe0a958c4c2916a3ac0",
+    "references/silverwolf/review/right_costume_20260913_v1/input_run.png": "710be7664d86f2ce28fa5d464dafa6aad5b66aee65268d9655f68baa808b5761",
+    "references/silverwolf/review/right_costume_20260913_v1/prompt.md": "cf9deee8c0ced85e51705d83f31d91c8274141ba91f5c177c4f729b403b0fc91",
+    "references/silverwolf/review/right_costume_20260913_v1/candidate.png": "11d959e5a5983ab6e6cf55715f4ea1bf9e2ed64364c91d1f3d8f0aa9fc42601d",
+    "references/silverwolf/review/right_start_20260913_v1/output_metadata.json": "b228b379ce2f2cb84f9829ca25c4e560f62d3cde1bc76e0c9a6f09a7b59fce09",
+    "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png": "9348e518fcb9c6be1746986a77415edc2e9567b3ccc1f706d6985bd96aba3476",
+    "references/silverwolf/review/right_start_20260913_v1/prompt.md": "e976a6d0b7a736439b308a6c0b231016ed5514c2f9b82ffdaaf03d57c7bc16ac",
+    "references/silverwolf/review/right_start_20260913_v1/candidate.png": "395a8d99ec9c4341721ad21e2865b94c17220c86af4082e888756682b02bfa09",
+    "references/silverwolf/review/right_settle_20260913_v1/output_metadata.json": "c898d0817fb89cc8e1ec4522e615d85a5e86ade231b2729fb35a5c4cd4a18afa",
+    "references/silverwolf/review/right_settle_20260913_v1/prompt.md": "041a49fa9ddcc249e0be9baf3add6d6d732bef5f92874db54291ef08db661925",
+    "references/silverwolf/review/right_settle_20260913_v1/candidate.png": "20c9cec067e1888b1c5bd479049ca7bd7b1c1290976aa233eece7c27c155cd90",
+    "tools/right_costume_masks_20260913_v1.json": "e21b59ac0f6e35f4e08f8dd92e3106316117d3d38c7024577a8efde5208009b6",
+    "references/silverwolf/review/right_costume_mask_20260913_v1/report.json": "50fb12f1439521b19320c0cffe361deef79c961b62f73c4690e2e6c8683497e1",
+    "references/silverwolf/review/right_costume_inspect_20260913_v1/report.json": "529b558d4791adf7b35f4f81ec7614b24ba983245caade84d98455c7abf84077",
+    "tools/right_transition_masks_20260913_v1.json": "35367f050d3a2a50e82024a46223e5d5ecb22bcf41941449f568aec930634d66",
+    "references/silverwolf/review/right_transition_mask_20260913_v1/report.json": "578ecb1861bc57fbdf9c6fe90455ab941d0c7467482d37beb66dc38030a3b10d",
+    "references/silverwolf/review/right_start_inspect_20260913_v1/report.json": "15d7117070a9ae097755c35280e7107447700b2a637e284b4efc5af25ea31f7e",
+    "references/silverwolf/review/right_settle_inspect_20260913_v1/report.json": "2d33eb2e27ae8e7ee3219ca3a9a45cc9a86c3507f4e794f6f050338c838197a7",
+    "references/silverwolf/review/right_transition_review_20260913_v1/report.json": "d5d70aa5a0ff6915454ce6144913213f867934a91a96d504a2dfe8cc8cae4755",
+    "references/silverwolf/review/polish_runtime_20260913_v14/snapshot_manifest.json": "a675fb9eda7bf930b30540fa28edbdb5672b1313a147da450d8c6878798debdb"
+  },
+  "testRuns": [
+    {
+      "command": [
+        "C:\\Users\\hengxing\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tools",
+        "-p",
+        "test_*.py"
+      ],
+      "exitCode": 0,
+      "log": "python_tests.txt",
+      "sha256": "28234347f37fde2d9a31e9251dbcb41649e076d9fded78342be27aa01f900aed"
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "tools/test_runtime_rules.cjs",
+        "tools/test_replay_rules.cjs",
+        "tools/test_action_timeline.cjs",
+        "tools/test_body_animation.cjs",
+        "tools/test_lab_motion.cjs",
+        "tools/test_input_sequence_rules.cjs"
+      ],
+      "exitCode": 0,
+      "log": "node_tests.tap",
+      "sha256": "150fb46c1620a48a02a22942a3f05733cef048e6c0733f56b9275d42f8b513a1"
+    }
+  ],
+  "summary": {
+    "checks": 26,
+    "failed": [],
+    "pythonTests": 34,
+    "nodeTests": 43,
+    "pixelChecks": 15,
+    "runtimeModified": false
+  }
+}

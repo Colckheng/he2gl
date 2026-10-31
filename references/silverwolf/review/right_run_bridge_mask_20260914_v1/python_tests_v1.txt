@@ -1,0 +1,13 @@
+...........................................F......
+======================================================================
+FAIL: test_probe_correction_is_only_the_enclosed_flight_gap (test_run_bridge_masks.RunBridgeMasks.test_probe_correction_is_only_the_enclosed_flight_gap)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\github\he2gl\tools\test_run_bridge_masks.py", line 71, in test_probe_correction_is_only_the_enclosed_flight_gap
+    self.assertLess(int(y.max()), 850)
+AssertionError: 857 not less than 850
+
+----------------------------------------------------------------------
+Ran 50 tests in 22.495s
+
+FAILED (failures=1)

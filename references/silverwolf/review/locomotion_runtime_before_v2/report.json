@@ -1,0 +1,15 @@
+{
+  "scope": "Actual WASD keyboard, eight directions, release and rapid restart; postupdate observations only",
+  "pages": [
+    {
+      "entry": "training",
+      "errors": [],
+      "error": "TypeError: h.screenshot is not a function\n    at main (D:\\github\\he2gl\\tools\\test_locomotion_runtime_browser.cjs:46:68)"
+    },
+    {
+      "entry": "index",
+      "errors": [],
+      "error": "TypeError: h.screenshot is not a function\n    at main (D:\\github\\he2gl\\tools\\test_locomotion_runtime_browser.cjs:46:68)"
+    }
+  ]
+}

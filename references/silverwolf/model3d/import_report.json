@@ -1,0 +1,8365 @@
+{
+  "blender_version": "5.2.2 LTS",
+  "mmd_tools_version": "4.5.14",
+  "source": "D:\\github\\he2gl\\references\\silverwolf\\model3d\\source\\星穹铁道——银狼\\银狼.pmx",
+  "objects": [
+    {
+      "name": "银狼_arm",
+      "type": "ARMATURE",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dimensions": [
+        1.1190091371536255,
+        0.42942705750465393,
+        1.7317289113998413
+      ],
+      "vertices": null
+    },
+    {
+      "name": "银狼_mesh",
+      "type": "MESH",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dimensions": [
+        1.1271830797195435,
+        0.42418861389160156,
+        1.7194914817810059
+      ],
+      "vertices": 25838
+    }
+  ],
+  "images": [
+    {
+      "name": "mc1.png",
+      "filepath": "D:\\github\\he2gl\\references\\silverwolf\\model3d\\source\\星穹铁道——银狼\\mc1.png",
+      "exists": true,
+      "size": [
+        512,
+        512
+      ]
+    },
+    {
+      "name": "mc3.png",
+      "filepath": "D:\\github\\he2gl\\references\\silverwolf\\model3d\\source\\星穹铁道——银狼\\mc3.png",
+      "exists": true,
+      "size": [
+        512,
+        512
+      ]
+    },
+    {
+      "name": "toon01.bmp",
+      "filepath": "D:\\github\\he2gl\\references\\silverwolf\\model3d\\vendor\\mmd_tools\\externals\\MikuMikuDance\\toon01.bmp",
+      "exists": true,
+      "size": [
+        32,
+        32
+      ]
+    },
+    {
+      "name": "toon02.bmp",
+      "filepath": "D:\\github\\he2gl\\references\\silverwolf\\model3d\\vendor\\mmd_tools\\externals\\MikuMikuDance\\toon02.bmp",
+      "exists": true,
+      "size": [
+        32,
+        32
+      ]
+    },
+    {
+      "name": "toon2.png",
+      "filepath": "D:\\github\\he2gl\\references\\silverwolf\\model3d\\source\\星穹铁道——银狼\\toon2.png",
+      "exists": true,
+      "size": [
+        800,
+        800
+      ]
+    },
+    {
+      "name": "toon3.png",
+      "filepath": "D:\\github\\he2gl\\references\\silverwolf\\model3d\\source\\星穹铁道——银狼\\toon3.png",
+      "exists": true,
+      "size": [
+        800,
+        800
+      ]
+    },
+    {
+      "name": "外套.png",
+      "filepath": "D:\\github\\he2gl\\references\\silverwolf\\model3d\\source\\星穹铁道——银狼\\外套.png",
+      "exists": true,
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "头发.png",
+      "filepath": "D:\\github\\he2gl\\references\\silverwolf\\model3d\\source\\星穹铁道——银狼\\头发.png",
+      "exists": true,
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "脸.png",
+      "filepath": "D:\\github\\he2gl\\references\\silverwolf\\model3d\\source\\星穹铁道——银狼\\脸.png",
+      "exists": true,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "衣服.png",
+      "filepath": "D:\\github\\he2gl\\references\\silverwolf\\model3d\\source\\星穹铁道——银狼\\衣服.png",
+      "exists": true,
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "表情.png",
+      "filepath": "D:\\github\\he2gl\\references\\silverwolf\\model3d\\source\\星穹铁道——银狼\\表情.png",
+      "exists": true,
+      "size": [
+        1181,
+        1181
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Dots Stroke",
+      "diffuse": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Frame",
+          "type": "FRAME",
+          "image": null
+        },
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED",
+          "image": null
+        },
+        {
+          "name": "Material Output.001",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "Diffuse BSDF",
+          "type": "BSDF_DIFFUSE",
+          "image": null
+        }
+      ]
+    },
+    {
+      "name": "Material",
+      "diffuse": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED",
+          "image": null
+        }
+      ]
+    },
+    {
+      "name": "匕首",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "外套.png"
+        },
+        {
+          "name": "mmd_toon_tex",
+          "type": "TEX_IMAGE",
+          "image": "toon2.png"
+        },
+        {
+          "name": "mmd_sphere_tex",
+          "type": "TEX_IMAGE",
+          "image": "mc1.png"
+        }
+      ]
+    },
+    {
+      "name": "发饰",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "外套.png"
+        },
+        {
+          "name": "mmd_toon_tex",
+          "type": "TEX_IMAGE",
+          "image": "toon2.png"
+        },
+        {
+          "name": "mmd_sphere_tex",
+          "type": "TEX_IMAGE",
+          "image": "mc1.png"
+        }
+      ]
+    },
+    {
+      "name": "口腔",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "脸.png"
+        },
+        {
+          "name": "mmd_toon_tex",
+          "type": "TEX_IMAGE",
+          "image": "toon3.png"
+        }
+      ]
+    },
+    {
+      "name": "墨镜",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "外套.png"
+        },
+        {
+          "name": "mmd_toon_tex",
+          "type": "TEX_IMAGE",
+          "image": "toon2.png"
+        },
+        {
+          "name": "mmd_sphere_tex",
+          "type": "TEX_IMAGE",
+          "image": "mc1.png"
+        }
+      ]
+    },
+    {
+      "name": "墨镜1",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "外套.png"
+        },
+        {
+          "name": "mmd_toon_tex",
+          "type": "TEX_IMAGE",
+          "image": "toon2.png"
+        },
+        {
+          "name": "mmd_sphere_tex",
+          "type": "TEX_IMAGE",
+          "image": "mc1.png"
+        }
+      ]
+    },
+    {
+      "name": "外套",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "衣服.png"
+        },
+        {
+          "name": "mmd_toon_tex",
+          "type": "TEX_IMAGE",
+          "image": "toon2.png"
+        },
+        {
+          "name": "mmd_sphere_tex",
+          "type": "TEX_IMAGE",
+          "image": "mc3.png"
+        }
+      ]
+    },
+    {
+      "name": "外套金属",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "衣服.png"
+        },
+        {
+          "name": "mmd_toon_tex",
+          "type": "TEX_IMAGE",
+          "image": "toon2.png"
+        },
+        {
+          "name": "mmd_sphere_tex",
+          "type": "TEX_IMAGE",
+          "image": "mc1.png"
+        }
+      ]
+    },
+    {
+      "name": "头发",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "头发.png"
+        },
+        {
+          "name": "mmd_toon_tex",
+          "type": "TEX_IMAGE",
+          "image": "toon2.png"
+        },
+        {
+          "name": "mmd_sphere_tex",
+          "type": "TEX_IMAGE",
+          "image": "mc3.png"
+        }
+      ]
+    },
+    {
+      "name": "头饰",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "衣服.png"
+        },
+        {
+          "name": "mmd_toon_tex",
+          "type": "TEX_IMAGE",
+          "image": "toon2.png"
+        },
+        {
+          "name": "mmd_sphere_tex",
+          "type": "TEX_IMAGE",
+          "image": "mc3.png"
+        }
+      ]
+    },
+    {
+      "name": "头饰铁",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "衣服.png"
+        },
+        {
+          "name": "mmd_toon_tex",
+          "type": "TEX_IMAGE",
+          "image": "toon2.png"
+        },
+        {
+          "name": "mmd_sphere_tex",
+          "type": "TEX_IMAGE",
+          "image": "mc1.png"
+        }
+      ]
+    },
+    {
+      "name": "手套",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "衣服.png"
+        },
+        {
+          "name": "mmd_toon_tex",
+          "type": "TEX_IMAGE",
+          "image": "toon2.png"
+        },
+        {
+          "name": "mmd_sphere_tex",
+          "type": "TEX_IMAGE",
+          "image": "mc3.png"
+        }
+      ]
+    },
+    {
+      "name": "手套铁",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "衣服.png"
+        },
+        {
+          "name": "mmd_toon_tex",
+          "type": "TEX_IMAGE",
+          "image": "toon2.png"
+        },
+        {
+          "name": "mmd_sphere_tex",
+          "type": "TEX_IMAGE",
+          "image": "mc1.png"
+        }
+      ]
+    },
+    {
+      "name": "牙齿",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "脸.png"
+        },
+        {
+          "name": "mmd_toon_tex",
+          "type": "TEX_IMAGE",
+          "image": "toon3.png"
+        }
+      ]
+    },
+    {
+      "name": "皮肤",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "衣服.png"
+        },
+        {
+          "name": "mmd_toon_tex",
+          "type": "TEX_IMAGE",
+          "image": "toon3.png"
+        }
+      ]
+    },
+    {
+      "name": "眉毛",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "脸.png"
+        },
+        {
+          "name": "mmd_toon_tex",
+          "type": "TEX_IMAGE",
+          "image": "toon3.png"
+        }
+      ]
+    },
+    {
+      "name": "眼白",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "脸.png"
+        },
+        {
+          "name": "mmd_toon_tex",
+          "type": "TEX_IMAGE",
+          "image": "toon3.png"
+        }
+      ]
+    },
+    {
+      "name": "眼睛",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "脸.png"
+        },
+        {
+          "name": "mmd_toon_tex",
+          "type": "TEX_IMAGE",
+          "image": "toon3.png"
+        }
+      ]
+    },
+    {
+      "name": "眼睛1",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        0.30000001192092896
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "脸.png"
+        }
+      ]
+    },
+    {
+      "name": "绒毛",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "外套.png"
+        },
+        {
+          "name": "mmd_toon_tex",
+          "type": "TEX_IMAGE",
+          "image": "toon2.png"
+        },
+        {
+          "name": "mmd_sphere_tex",
+          "type": "TEX_IMAGE",
+          "image": "mc3.png"
+        }
+      ]
+    },
+    {
+      "name": "脖饰",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "外套.png"
+        },
+        {
+          "name": "mmd_toon_tex",
+          "type": "TEX_IMAGE",
+          "image": "toon2.png"
+        },
+        {
+          "name": "mmd_sphere_tex",
+          "type": "TEX_IMAGE",
+          "image": "mc1.png"
+        }
+      ]
+    },
+    {
+      "name": "脸",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "脸.png"
+        },
+        {
+          "name": "mmd_toon_tex",
+          "type": "TEX_IMAGE",
+          "image": "toon3.png"
+        }
+      ]
+    },
+    {
+      "name": "腰布",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "外套.png"
+        },
+        {
+          "name": "mmd_toon_tex",
+          "type": "TEX_IMAGE",
+          "image": "toon2.png"
+        },
+        {
+          "name": "mmd_sphere_tex",
+          "type": "TEX_IMAGE",
+          "image": "mc3.png"
+        }
+      ]
+    },
+    {
+      "name": "腰布+",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        0.8999999761581421
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "外套.png"
+        },
+        {
+          "name": "mmd_toon_tex",
+          "type": "TEX_IMAGE",
+          "image": "toon2.png"
+        },
+        {
+          "name": "mmd_sphere_tex",
+          "type": "TEX_IMAGE",
+          "image": "mc3.png"
+        }
+      ]
+    },
+    {
+      "name": "腰带",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "外套.png"
+        },
+        {
+          "name": "mmd_toon_tex",
+          "type": "TEX_IMAGE",
+          "image": "toon2.png"
+        },
+        {
+          "name": "mmd_sphere_tex",
+          "type": "TEX_IMAGE",
+          "image": "mc3.png"
+        }
+      ]
+    },
+    {
+      "name": "腰饰",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "外套.png"
+        },
+        {
+          "name": "mmd_toon_tex",
+          "type": "TEX_IMAGE",
+          "image": "toon2.png"
+        },
+        {
+          "name": "mmd_sphere_tex",
+          "type": "TEX_IMAGE",
+          "image": "mc1.png"
+        }
+      ]
+    },
+    {
+      "name": "腿环",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "衣服.png"
+        },
+        {
+          "name": "mmd_toon_tex",
+          "type": "TEX_IMAGE",
+          "image": "toon2.png"
+        },
+        {
+          "name": "mmd_sphere_tex",
+          "type": "TEX_IMAGE",
+          "image": "mc3.png"
+        }
+      ]
+    },
+    {
+      "name": "腿皮肤",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "衣服.png"
+        },
+        {
+          "name": "mmd_toon_tex",
+          "type": "TEX_IMAGE",
+          "image": "toon3.png"
+        }
+      ]
+    },
+    {
+      "name": "腿饰",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "外套.png"
+        },
+        {
+          "name": "mmd_toon_tex",
+          "type": "TEX_IMAGE",
+          "image": "toon2.png"
+        },
+        {
+          "name": "mmd_sphere_tex",
+          "type": "TEX_IMAGE",
+          "image": "mc1.png"
+        }
+      ]
+    },
+    {
+      "name": "舌头",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "脸.png"
+        },
+        {
+          "name": "mmd_toon_tex",
+          "type": "TEX_IMAGE",
+          "image": "toon3.png"
+        }
+      ]
+    },
+    {
+      "name": "衣服",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "衣服.png"
+        },
+        {
+          "name": "mmd_toon_tex",
+          "type": "TEX_IMAGE",
+          "image": "toon2.png"
+        },
+        {
+          "name": "mmd_sphere_tex",
+          "type": "TEX_IMAGE",
+          "image": "mc3.png"
+        }
+      ]
+    },
+    {
+      "name": "表情",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "表情.png"
+        },
+        {
+          "name": "mmd_toon_tex",
+          "type": "TEX_IMAGE",
+          "image": "toon02.bmp"
+        }
+      ]
+    },
+    {
+      "name": "裤子",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "衣服.png"
+        },
+        {
+          "name": "mmd_toon_tex",
+          "type": "TEX_IMAGE",
+          "image": "toon2.png"
+        },
+        {
+          "name": "mmd_sphere_tex",
+          "type": "TEX_IMAGE",
+          "image": "mc3.png"
+        }
+      ]
+    },
+    {
+      "name": "鞋子",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "外套.png"
+        },
+        {
+          "name": "mmd_toon_tex",
+          "type": "TEX_IMAGE",
+          "image": "toon2.png"
+        },
+        {
+          "name": "mmd_sphere_tex",
+          "type": "TEX_IMAGE",
+          "image": "mc3.png"
+        }
+      ]
+    },
+    {
+      "name": "鞋子铁",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL",
+          "image": null
+        },
+        {
+          "name": "mmd_shader",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_tex_uv",
+          "type": "GROUP",
+          "image": null
+        },
+        {
+          "name": "mmd_base_tex",
+          "type": "TEX_IMAGE",
+          "image": "外套.png"
+        },
+        {
+          "name": "mmd_toon_tex",
+          "type": "TEX_IMAGE",
+          "image": "toon2.png"
+        },
+        {
+          "name": "mmd_sphere_tex",
+          "type": "TEX_IMAGE",
+          "image": "mc1.png"
+        }
+      ]
+    }
+  ],
+  "bones": [
+    {
+      "name": "全ての親",
+      "parent": null,
+      "head": [
+        0.0,
+        -0.0046781511045992374,
+        0.0021103182807564735
+      ],
+      "tail": [
+        0.0,
+        -0.0046781511045992374,
+        0.704131543636322
+      ]
+    },
+    {
+      "name": "センター",
+      "parent": "全ての親",
+      "head": [
+        0.0,
+        -0.0046781511045992374,
+        0.704131543636322
+      ],
+      "tail": [
+        0.0,
+        -0.0046781511045992374,
+        0.0021104812622070312
+      ]
+    },
+    {
+      "name": "グルーブ",
+      "parent": "センター",
+      "head": [
+        0.0,
+        -0.0046781511045992374,
+        0.7216818332672119
+      ],
+      "tail": [
+        0.0,
+        -0.0046781511045992374,
+        0.8445355296134949
+      ]
+    },
+    {
+      "name": "腰",
+      "parent": "グルーブ",
+      "head": [
+        0.0,
+        0.045110076665878296,
+        0.907221257686615
+      ],
+      "tail": [
+        0.0,
+        -0.008745741099119186,
+        0.9655402898788452
+      ]
+    },
+    {
+      "name": "上半身",
+      "parent": "腰",
+      "head": [
+        0.0,
+        -0.022210564464330673,
+        0.9852634072303772
+      ],
+      "tail": [
+        0.0,
+        -0.02988707646727562,
+        1.142846941947937
+      ]
+    },
+    {
+      "name": "上半身2",
+      "parent": "上半身",
+      "head": [
+        0.0,
+        -0.02988707646727562,
+        1.142846941947937
+      ],
+      "tail": [
+        0.0,
+        0.012476079165935516,
+        1.2951842546463013
+      ]
+    },
+    {
+      "name": "首",
+      "parent": "上半身2",
+      "head": [
+        0.0,
+        0.012476079165935516,
+        1.2951842546463013
+      ],
+      "tail": [
+        0.0,
+        0.002775150118395686,
+        1.3577749729156494
+      ]
+    },
+    {
+      "name": "頭",
+      "parent": "首",
+      "head": [
+        0.0,
+        0.002775150118395686,
+        1.3577749729156494
+      ],
+      "tail": [
+        0.0,
+        0.002775150118395686,
+        1.4894039630889893
+      ]
+    },
+    {
+      "name": "右目",
+      "parent": "頭",
+      "head": [
+        -0.02905314415693283,
+        -0.03398522734642029,
+        1.4215447902679443
+      ],
+      "tail": [
+        -0.042884714901447296,
+        -0.0783696323633194,
+        1.4204821586608887
+      ]
+    },
+    {
+      "name": "右目戻",
+      "parent": "右目",
+      "head": [
+        -0.042884714901447296,
+        -0.0783696323633194,
+        1.4204816818237305
+      ],
+      "tail": [
+        -0.0439000129699707,
+        -0.08310827612876892,
+        1.4201306104660034
+      ]
+    },
+    {
+      "name": "左目",
+      "parent": "頭",
+      "head": [
+        0.02905314415693283,
+        -0.03398522734642029,
+        1.4215447902679443
+      ],
+      "tail": [
+        0.042884714901447296,
+        -0.0783696323633194,
+        1.4204821586608887
+      ]
+    },
+    {
+      "name": "左目戻",
+      "parent": "左目",
+      "head": [
+        0.042884714901447296,
+        -0.0783696323633194,
+        1.4204816818237305
+      ],
+      "tail": [
+        0.0439000129699707,
+        -0.08310827612876892,
+        1.4201306104660034
+      ]
+    },
+    {
+      "name": "両目",
+      "parent": "頭",
+      "head": [
+        0.0,
+        -0.06325951218605042,
+        1.645874261856079
+      ],
+      "tail": [
+        0.0,
+        -0.1334616243839264,
+        1.645874261856079
+      ]
+    },
+    {
+      "name": "_dummy_右目",
+      "parent": "両目",
+      "head": [
+        0.0,
+        -0.06325951218605042,
+        1.645874261856079
+      ],
+      "tail": [
+        -0.013831570744514465,
+        -0.10764391720294952,
+        1.6448116302490234
+      ]
+    },
+    {
+      "name": "_dummy_左目",
+      "parent": "両目",
+      "head": [
+        0.0,
+        -0.06325951218605042,
+        1.645874261856079
+      ],
+      "tail": [
+        0.013831570744514465,
+        -0.10764391720294952,
+        1.6448116302490234
+      ]
+    },
+    {
+      "name": "メガネ",
+      "parent": "頭",
+      "head": [
+        0.0,
+        -0.0038539692759513855,
+        1.417084813117981
+      ],
+      "tail": [
+        0.0,
+        -0.08043306320905685,
+        1.410941243171692
+      ]
+    },
+    {
+      "name": "Glass_JNT",
+      "parent": "頭",
+      "head": [
+        -9.572384270598934e-19,
+        0.013372976332902908,
+        1.4903779029846191
+      ],
+      "tail": [
+        -9.572384270598934e-19,
+        0.013372976332902908,
+        1.5703779458999634
+      ]
+    },
+    {
+      "name": "HairFA1_JNT",
+      "parent": "頭",
+      "head": [
+        2.8658807213700067e-17,
+        -0.10298130661249161,
+        1.4914147853851318
+      ],
+      "tail": [
+        4.171212094392577e-17,
+        -0.10395364463329315,
+        1.460543155670166
+      ]
+    },
+    {
+      "name": "HairFA2_JNT",
+      "parent": "HairFA1_JNT",
+      "head": [
+        4.171212094392577e-17,
+        -0.10395364463329315,
+        1.460543155670166
+      ],
+      "tail": [
+        5.55404135726075e-17,
+        -0.10257484018802643,
+        1.4296875
+      ]
+    },
+    {
+      "name": "HairFA3_JNT",
+      "parent": "HairFA2_JNT",
+      "head": [
+        5.55404135726075e-17,
+        -0.10257484018802643,
+        1.4296875
+      ],
+      "tail": [
+        5.55404135726075e-17,
+        -0.09769969433546066,
+        1.4004366397857666
+      ]
+    },
+    {
+      "name": "HairFB1_JNT",
+      "parent": "頭",
+      "head": [
+        -0.04506992548704147,
+        -0.09753823280334473,
+        1.4854621887207031
+      ],
+      "tail": [
+        -0.047854017466306686,
+        -0.09468855708837509,
+        1.4624030590057373
+      ]
+    },
+    {
+      "name": "HairFB2_JNT",
+      "parent": "HairFB1_JNT",
+      "head": [
+        -0.047854017466306686,
+        -0.09468855708837509,
+        1.4624030590057373
+      ],
+      "tail": [
+        -0.04921163618564606,
+        -0.08954226225614548,
+        1.4396157264709473
+      ]
+    },
+    {
+      "name": "HairFB3_JNT",
+      "parent": "HairFB2_JNT",
+      "head": [
+        -0.04921163618564606,
+        -0.08954226225614548,
+        1.4396157264709473
+      ],
+      "tail": [
+        -0.04921163618564606,
+        -0.08271705359220505,
+        1.4201151132583618
+      ]
+    },
+    {
+      "name": "HairFC1_JNT",
+      "parent": "頭",
+      "head": [
+        0.054399169981479645,
+        -0.0892653614282608,
+        1.485793113708496
+      ],
+      "tail": [
+        0.05760946124792099,
+        -0.08921048790216446,
+        1.4577429294586182
+      ]
+    },
+    {
+      "name": "HairFC2_JNT",
+      "parent": "HairFC1_JNT",
+      "head": [
+        0.05760946124792099,
+        -0.08921048790216446,
+        1.4577429294586182
+      ],
+      "tail": [
+        0.056124959141016006,
+        -0.08693180978298187,
+        1.4296406507492065
+      ]
+    },
+    {
+      "name": "HairFC3_JNT",
+      "parent": "HairFC2_JNT",
+      "head": [
+        0.056124959141016006,
+        -0.08693180978298187,
+        1.4296406507492065
+      ],
+      "tail": [
+        0.04637466371059418,
+        -0.08010660111904144,
+        1.4003897905349731
+      ]
+    },
+    {
+      "name": "HairRA1_JNT",
+      "parent": "頭",
+      "head": [
+        -0.08486608415842056,
+        -0.06872931122779846,
+        1.4728209972381592
+      ],
+      "tail": [
+        -0.08388321101665497,
+        -0.06476184725761414,
+        1.436302661895752
+      ]
+    },
+    {
+      "name": "HairRA2_JNT",
+      "parent": "HairRA1_JNT",
+      "head": [
+        -0.08388321101665497,
+        -0.06476184725761414,
+        1.436302661895752
+      ],
+      "tail": [
+        -0.07614334672689438,
+        -0.06598889827728271,
+        1.4004014730453491
+      ]
+    },
+    {
+      "name": "HairRA3_JNT",
+      "parent": "HairRA2_JNT",
+      "head": [
+        -0.07614334672689438,
+        -0.06598889827728271,
+        1.4004014730453491
+      ],
+      "tail": [
+        -0.06639305502176285,
+        -0.07086404412984848,
+        1.3711506128311157
+      ]
+    },
+    {
+      "name": "HairRB1_JNT",
+      "parent": "頭",
+      "head": [
+        -0.0949583575129509,
+        -0.03773364797234535,
+        1.474223017692566
+      ],
+      "tail": [
+        -0.09406132251024246,
+        -0.03208097442984581,
+        1.4372217655181885
+      ]
+    },
+    {
+      "name": "HairRB2_JNT",
+      "parent": "HairRB1_JNT",
+      "head": [
+        -0.09406132251024246,
+        -0.03208097442984581,
+        1.4372217655181885
+      ],
+      "tail": [
+        -0.08789966255426407,
+        -0.03215884789824486,
+        1.4002912044525146
+      ]
+    },
+    {
+      "name": "HairRB3_JNT",
+      "parent": "HairRB2_JNT",
+      "head": [
+        -0.08789966255426407,
+        -0.03215884789824486,
+        1.4002912044525146
+      ],
+      "tail": [
+        -0.07677193731069565,
+        -0.03799351677298546,
+        1.3650214672088623
+      ]
+    },
+    {
+      "name": "HairRB4_JNT",
+      "parent": "HairRB3_JNT",
+      "head": [
+        -0.07677193731069565,
+        -0.03799351677298546,
+        1.3650214672088623
+      ],
+      "tail": [
+        -0.05239620432257652,
+        -0.05749410390853882,
+        1.3308954238891602
+      ]
+    },
+    {
+      "name": "HairRC1_JNT",
+      "parent": "頭",
+      "head": [
+        -0.108949676156044,
+        0.0020045542623847723,
+        1.4728639125823975
+      ],
+      "tail": [
+        -0.1137610673904419,
+        0.00939247664064169,
+        1.4437484741210938
+      ]
+    },
+    {
+      "name": "HairRC2_JNT",
+      "parent": "HairRC1_JNT",
+      "head": [
+        -0.1137610673904419,
+        0.00939247664064169,
+        1.4437484741210938
+      ],
+      "tail": [
+        -0.11585434526205063,
+        0.01127858366817236,
+        1.4134578704833984
+      ]
+    },
+    {
+      "name": "HairRC3_JNT",
+      "parent": "HairRC2_JNT",
+      "head": [
+        -0.11585434526205063,
+        0.01127858366817236,
+        1.4134578704833984
+      ],
+      "tail": [
+        -0.11585434526205063,
+        0.0064034368842840195,
+        1.384207010269165
+      ]
+    },
+    {
+      "name": "HairLA1_JNT",
+      "parent": "頭",
+      "head": [
+        0.088466115295887,
+        -0.027909690514206886,
+        1.4870634078979492
+      ],
+      "tail": [
+        0.09176228195428848,
+        -0.025590188801288605,
+        1.4510170221328735
+      ]
+    },
+    {
+      "name": "HairLA2_JNT",
+      "parent": "HairLA1_JNT",
+      "head": [
+        0.09176228195428848,
+        -0.025590188801288605,
+        1.4510170221328735
+      ],
+      "tail": [
+        0.08829738199710846,
+        -0.02790234424173832,
+        1.4149861335754395
+      ]
+    },
+    {
+      "name": "HairLA3_JNT",
+      "parent": "HairLA2_JNT",
+      "head": [
+        0.08829738199710846,
+        -0.02790234424173832,
+        1.4149861335754395
+      ],
+      "tail": [
+        0.07659702748060226,
+        -0.037652637809515,
+        1.3808600902557373
+      ]
+    },
+    {
+      "name": "HairLB1_JNT",
+      "parent": "頭",
+      "head": [
+        0.08620885759592056,
+        0.025555958971381187,
+        1.4293575286865234
+      ],
+      "tail": [
+        0.0802989974617958,
+        0.026080941781401634,
+        1.3958975076675415
+      ]
+    },
+    {
+      "name": "HairLB2_JNT",
+      "parent": "HairLB1_JNT",
+      "head": [
+        0.0802989974617958,
+        0.026080941781401634,
+        1.3958975076675415
+      ],
+      "tail": [
+        0.07032070308923721,
+        0.014633677899837494,
+        1.3654972314834595
+      ]
+    },
+    {
+      "name": "HairLB3_JNT",
+      "parent": "HairLB2_JNT",
+      "head": [
+        0.07032070308923721,
+        0.014633677899837494,
+        1.3654972314834595
+      ],
+      "tail": [
+        0.05082011595368385,
+        -0.004866909235715866,
+        1.336246371269226
+      ]
+    },
+    {
+      "name": "HairLD1_JNT",
+      "parent": "HairLB1_JNT",
+      "head": [
+        0.08979280292987823,
+        0.043924592435359955,
+        1.390533208847046
+      ],
+      "tail": [
+        0.1092933863401413,
+        0.053674884140491486,
+        1.3612823486328125
+      ]
+    },
+    {
+      "name": "HairLC1_JNT",
+      "parent": "頭",
+      "head": [
+        0.1020393893122673,
+        0.03787608444690704,
+        1.4549425840377808
+      ],
+      "tail": [
+        0.10946615785360336,
+        0.05160018801689148,
+        1.4354411363601685
+      ]
+    },
+    {
+      "name": "HairLC2_JNT",
+      "parent": "HairLC1_JNT",
+      "head": [
+        0.10946615785360336,
+        0.05160018801689148,
+        1.4354411363601685
+      ],
+      "tail": [
+        0.12896674871444702,
+        0.06622562557458878,
+        1.4208157062530518
+      ]
+    },
+    {
+      "name": "HairUA1_JNT",
+      "parent": "頭",
+      "head": [
+        0.022517628967761993,
+        0.05469198897480965,
+        1.5864830017089844
+      ],
+      "tail": [
+        0.04161449521780014,
+        0.0737309604883194,
+        1.6160961389541626
+      ]
+    },
+    {
+      "name": "HairUA2_JNT",
+      "parent": "HairUA1_JNT",
+      "head": [
+        0.04161449521780014,
+        0.0737309604883194,
+        1.6160961389541626
+      ],
+      "tail": [
+        0.05953525751829147,
+        0.09159741550683975,
+        1.6438857316970825
+      ]
+    },
+    {
+      "name": "HairUA3_JNT",
+      "parent": "HairUA2_JNT",
+      "head": [
+        0.05953525751829147,
+        0.09159741550683975,
+        1.6438857316970825
+      ],
+      "tail": [
+        0.07416069507598877,
+        0.11109800636768341,
+        1.673136591911316
+      ]
+    },
+    {
+      "name": "HairUB1_JNT",
+      "parent": "頭",
+      "head": [
+        -0.025987975299358368,
+        0.057096146047115326,
+        1.59017813205719
+      ],
+      "tail": [
+        -0.05004999414086342,
+        0.08159053325653076,
+        1.6322098970413208
+      ]
+    },
+    {
+      "name": "HairUB2_JNT",
+      "parent": "HairUB1_JNT",
+      "head": [
+        -0.05004999414086342,
+        0.08159053325653076,
+        1.6322098970413208
+      ],
+      "tail": [
+        -0.07264214009046555,
+        0.10625302791595459,
+        1.6717743873596191
+      ]
+    },
+    {
+      "name": "HairUB3_JNT",
+      "parent": "HairUB2_JNT",
+      "head": [
+        -0.07264214009046555,
+        0.10625302791595459,
+        1.6717743873596191
+      ],
+      "tail": [
+        -0.0921427309513092,
+        0.14037905633449554,
+        1.720525860786438
+      ]
+    },
+    {
+      "name": "bz_0_1",
+      "parent": "頭",
+      "head": [
+        -6.509022796308273e-07,
+        0.07666382938623428,
+        1.5778526067733765
+      ],
+      "tail": [
+        0.003175420919433236,
+        0.10755917429924011,
+        1.5728261470794678
+      ]
+    },
+    {
+      "name": "bz_1_1",
+      "parent": "bz_0_1",
+      "head": [
+        0.003175420919433236,
+        0.10755917429924011,
+        1.5728261470794678
+      ],
+      "tail": [
+        0.002680433914065361,
+        0.13196539878845215,
+        1.5524336099624634
+      ]
+    },
+    {
+      "name": "bz_2_1",
+      "parent": "bz_1_1",
+      "head": [
+        0.002680433914065361,
+        0.13196539878845215,
+        1.5524336099624634
+      ],
+      "tail": [
+        -6.843191613370436e-07,
+        0.15024562180042267,
+        1.5199166536331177
+      ]
+    },
+    {
+      "name": "bz_3_1",
+      "parent": "bz_2_1",
+      "head": [
+        -6.843191613370436e-07,
+        0.15024562180042267,
+        1.5199166536331177
+      ],
+      "tail": [
+        -0.003630493301898241,
+        0.16291281580924988,
+        1.478243350982666
+      ]
+    },
+    {
+      "name": "bz_4_1",
+      "parent": "bz_3_1",
+      "head": [
+        -0.003630493301898241,
+        0.16291281580924988,
+        1.478243350982666
+      ],
+      "tail": [
+        -0.00721903657540679,
+        0.17062979936599731,
+        1.4301084280014038
+      ]
+    },
+    {
+      "name": "bz_5_1",
+      "parent": "bz_4_1",
+      "head": [
+        -0.00721903657540679,
+        0.17062979936599731,
+        1.4301084280014038
+      ],
+      "tail": [
+        -0.010023847222328186,
+        0.17420925199985504,
+        1.3779325485229492
+      ]
+    },
+    {
+      "name": "bz_6_1",
+      "parent": "bz_5_1",
+      "head": [
+        -0.010023847222328186,
+        0.17420925199985504,
+        1.3779325485229492
+      ],
+      "tail": [
+        -0.011549941264092922,
+        0.17461366951465607,
+        1.3238627910614014
+      ]
+    },
+    {
+      "name": "bz_7_1",
+      "parent": "bz_6_1",
+      "head": [
+        -0.011549941264092922,
+        0.17461366951465607,
+        1.3238627910614014
+      ],
+      "tail": [
+        -0.011549822054803371,
+        0.1729554384946823,
+        1.2697721719741821
+      ]
+    },
+    {
+      "name": "bz_8_1",
+      "parent": "bz_7_1",
+      "head": [
+        -0.011549822054803371,
+        0.1729554384946823,
+        1.2697721719741821
+      ],
+      "tail": [
+        -0.010023479349911213,
+        0.17049676179885864,
+        1.2172605991363525
+      ]
+    },
+    {
+      "name": "bz_9_1",
+      "parent": "bz_8_1",
+      "head": [
+        -0.010023479349911213,
+        0.17049676179885864,
+        1.2172605991363525
+      ],
+      "tail": [
+        -0.007218389306217432,
+        0.16864974796772003,
+        1.167654037475586
+      ]
+    },
+    {
+      "name": "bz_10_1",
+      "parent": "bz_9_1",
+      "head": [
+        -0.007218389306217432,
+        0.16864974796772003,
+        1.167654037475586
+      ],
+      "tail": [
+        -0.0036295109894126654,
+        0.16897626221179962,
+        1.122004508972168
+      ]
+    },
+    {
+      "name": "bz_11_1",
+      "parent": "bz_10_1",
+      "head": [
+        -0.0036295109894126654,
+        0.16897626221179962,
+        1.122004508972168
+      ],
+      "tail": [
+        7.046598398119386e-07,
+        0.17318813502788544,
+        1.0810906887054443
+      ]
+    },
+    {
+      "name": "bz_12_1",
+      "parent": "bz_11_1",
+      "head": [
+        7.046598398119386e-07,
+        0.17318813502788544,
+        1.0810906887054443
+      ],
+      "tail": [
+        7.046598398119386e-07,
+        0.17318813502788544,
+        1.1610907316207886
+      ]
+    },
+    {
+      "name": "_shadow_右目",
+      "parent": "頭",
+      "head": [
+        0.0,
+        -0.06325951218605042,
+        1.645874261856079
+      ],
+      "tail": [
+        -0.013831570744514465,
+        -0.10764391720294952,
+        1.6448116302490234
+      ]
+    },
+    {
+      "name": "_shadow_左目",
+      "parent": "頭",
+      "head": [
+        0.0,
+        -0.06325951218605042,
+        1.645874261856079
+      ],
+      "tail": [
+        0.013831570744514465,
+        -0.10764391720294952,
+        1.6448116302490234
+      ]
+    },
+    {
+      "name": "右肩P",
+      "parent": "上半身2",
+      "head": [
+        -0.01675352454185486,
+        0.01278715580701828,
+        1.2739843130111694
+      ],
+      "tail": [
+        -0.01675352454185486,
+        0.01278715580701828,
+        1.3539843559265137
+      ]
+    },
+    {
+      "name": "右肩",
+      "parent": "右肩P",
+      "head": [
+        -0.01675352454185486,
+        0.01278715580701828,
+        1.2739843130111694
+      ],
+      "tail": [
+        -0.0959654152393341,
+        0.013857739046216011,
+        1.2546933889389038
+      ]
+    },
+    {
+      "name": "右肩C",
+      "parent": "右肩",
+      "head": [
+        -0.0959654152393341,
+        0.013857739046216011,
+        1.2546933889389038
+      ],
+      "tail": [
+        -0.0959654152393341,
+        0.013857739046216011,
+        1.334693431854248
+      ]
+    },
+    {
+      "name": "右腕",
+      "parent": "右肩C",
+      "head": [
+        -0.0959654152393341,
+        0.013857739046216011,
+        1.2546933889389038
+      ],
+      "tail": [
+        -0.27417948842048645,
+        0.016757963225245476,
+        1.1161357164382935
+      ]
+    },
+    {
+      "name": "右腕捩",
+      "parent": "右腕",
+      "head": [
+        -0.20289383828639984,
+        0.015215925872325897,
+        1.1715586185455322
+      ],
+      "tail": [
+        -0.26604193449020386,
+        0.016581935808062553,
+        1.122462272644043
+      ]
+    },
+    {
+      "name": "右ひじ",
+      "parent": "右腕捩",
+      "head": [
+        -0.27417948842048645,
+        0.016757963225245476,
+        1.1161357164382935
+      ],
+      "tail": [
+        -0.4376663565635681,
+        0.016039544716477394,
+        0.9870873689651489
+      ]
+    },
+    {
+      "name": "右手捩",
+      "parent": "右ひじ",
+      "head": [
+        -0.3722715377807617,
+        0.016326913610100746,
+        1.0387067794799805
+      ],
+      "tail": [
+        -0.4350655674934387,
+        0.016050975769758224,
+        0.9891403317451477
+      ]
+    },
+    {
+      "name": "右手首",
+      "parent": "右手捩",
+      "head": [
+        -0.4376663565635681,
+        0.016039544716477394,
+        0.9870873689651489
+      ],
+      "tail": [
+        -0.47492873668670654,
+        0.018131567165255547,
+        0.9563924670219421
+      ]
+    },
+    {
+      "name": "右ダミー",
+      "parent": "右手首",
+      "head": [
+        -0.4711368978023529,
+        -0.012814518995583057,
+        0.9279763698577881
+      ],
+      "tail": [
+        -0.4081430733203888,
+        -0.012814518995583057,
+        0.8435931205749512
+      ]
+    },
+    {
+      "name": "右手先",
+      "parent": "右手首",
+      "head": [
+        -0.47492873668670654,
+        0.018131567165255547,
+        0.9563924670219421
+      ],
+      "tail": [
+        -0.47873982787132263,
+        0.018298296257853508,
+        0.9533456563949585
+      ]
+    },
+    {
+      "name": "右中指１",
+      "parent": "右手首",
+      "head": [
+        -0.4961559474468231,
+        0.015241535380482674,
+        0.9468153119087219
+      ],
+      "tail": [
+        -0.5258671045303345,
+        0.014897385612130165,
+        0.9213524460792542
+      ]
+    },
+    {
+      "name": "右中指２",
+      "parent": "右中指１",
+      "head": [
+        -0.5258671045303345,
+        0.014897385612130165,
+        0.9213524460792542
+      ],
+      "tail": [
+        -0.5435046553611755,
+        0.01464064046740532,
+        0.9056950211524963
+      ]
+    },
+    {
+      "name": "右中指３",
+      "parent": "右中指２",
+      "head": [
+        -0.5435046553611755,
+        0.01464064046740532,
+        0.9056950211524963
+      ],
+      "tail": [
+        -0.5595046281814575,
+        0.01464064046740532,
+        0.8896950483322144
+      ]
+    },
+    {
+      "name": "右人指１",
+      "parent": "右手首",
+      "head": [
+        -0.4943940341472626,
+        -0.003387107979506254,
+        0.9437167048454285
+      ],
+      "tail": [
+        -0.5207923650741577,
+        -0.004497638903558254,
+        0.9213375449180603
+      ]
+    },
+    {
+      "name": "右人指２",
+      "parent": "右人指１",
+      "head": [
+        -0.5207923650741577,
+        -0.004497638903558254,
+        0.9213375449180603
+      ],
+      "tail": [
+        -0.5354539155960083,
+        -0.004690565634518862,
+        0.9087411761283875
+      ]
+    },
+    {
+      "name": "右人指３",
+      "parent": "右人指２",
+      "head": [
+        -0.5354539155960083,
+        -0.004690565634518862,
+        0.9087411761283875
+      ],
+      "tail": [
+        -0.5514538884162903,
+        -0.004690565634518862,
+        0.8927412033081055
+      ]
+    },
+    {
+      "name": "右親指０",
+      "parent": "右手首",
+      "head": [
+        -0.44150638580322266,
+        -0.0069092088378965855,
+        0.9721884727478027
+      ],
+      "tail": [
+        -0.4592829644680023,
+        -0.02103918232023716,
+        0.946500837802887
+      ]
+    },
+    {
+      "name": "右親指１",
+      "parent": "右親指０",
+      "head": [
+        -0.4592829644680023,
+        -0.02103918232023716,
+        0.946500837802887
+      ],
+      "tail": [
+        -0.4738719165325165,
+        -0.029723040759563446,
+        0.9257615208625793
+      ]
+    },
+    {
+      "name": "右親指２",
+      "parent": "右親指１",
+      "head": [
+        -0.4738719165325165,
+        -0.029723040759563446,
+        0.9257615208625793
+      ],
+      "tail": [
+        -0.48587191104888916,
+        -0.03772304207086563,
+        0.9097615480422974
+      ]
+    },
+    {
+      "name": "右薬指１",
+      "parent": "右手首",
+      "head": [
+        -0.49153468012809753,
+        0.031271081417798996,
+        0.945281982421875
+      ],
+      "tail": [
+        -0.5177430510520935,
+        0.03291023522615433,
+        0.9216648936271667
+      ]
+    },
+    {
+      "name": "右薬指２",
+      "parent": "右薬指１",
+      "head": [
+        -0.5177430510520935,
+        0.03291023522615433,
+        0.9216648936271667
+      ],
+      "tail": [
+        -0.5362482070922852,
+        0.03315519914031029,
+        0.9039070010185242
+      ]
+    },
+    {
+      "name": "右薬指３",
+      "parent": "右薬指２",
+      "head": [
+        -0.5362482070922852,
+        0.03315519914031029,
+        0.9039070010185242
+      ],
+      "tail": [
+        -0.5522481799125671,
+        0.03315519914031029,
+        0.8879070281982422
+      ]
+    },
+    {
+      "name": "右小指１",
+      "parent": "右手首",
+      "head": [
+        -0.48109111189842224,
+        0.045434702187776566,
+        0.9417248368263245
+      ],
+      "tail": [
+        -0.5053806900978088,
+        0.04903716966509819,
+        0.9219186902046204
+      ]
+    },
+    {
+      "name": "右小指２",
+      "parent": "右小指１",
+      "head": [
+        -0.5053806900978088,
+        0.04903716966509819,
+        0.9219186902046204
+      ],
+      "tail": [
+        -0.5204586386680603,
+        0.05053321272134781,
+        0.9103729724884033
+      ]
+    },
+    {
+      "name": "右小指３",
+      "parent": "右小指２",
+      "head": [
+        -0.5204586386680603,
+        0.05053321272134781,
+        0.9103729724884033
+      ],
+      "tail": [
+        -0.5364586114883423,
+        0.05053321272134781,
+        0.8943729996681213
+      ]
+    },
+    {
+      "name": "_dummy_右手捩1",
+      "parent": "右手捩",
+      "head": [
+        -0.3722715377807617,
+        0.016326913610100746,
+        1.0387067794799805
+      ],
+      "tail": [
+        -0.3722715377807617,
+        0.016326913610100746,
+        1.1187069416046143
+      ]
+    },
+    {
+      "name": "_dummy_右手捩2",
+      "parent": "右手捩",
+      "head": [
+        -0.3722715377807617,
+        0.016326913610100746,
+        1.0387067794799805
+      ],
+      "tail": [
+        -0.37227150797843933,
+        0.016326913610100746,
+        1.1187069416046143
+      ]
+    },
+    {
+      "name": "_dummy_右手捩3",
+      "parent": "右手捩",
+      "head": [
+        -0.3722715377807617,
+        0.016326913610100746,
+        1.0387067794799805
+      ],
+      "tail": [
+        -0.3722715377807617,
+        0.016326913610100746,
+        1.1187068223953247
+      ]
+    },
+    {
+      "name": "右手捩1",
+      "parent": "右ひじ",
+      "head": [
+        -0.32649528980255127,
+        0.016528068110346794,
+        1.0748403072357178
+      ],
+      "tail": [
+        -0.32649528980255127,
+        0.016528068110346794,
+        1.154840350151062
+      ]
+    },
+    {
+      "name": "右手捩2",
+      "parent": "右ひじ",
+      "head": [
+        -0.3591926395893097,
+        0.016384383663535118,
+        1.0490305423736572
+      ],
+      "tail": [
+        -0.3591926395893097,
+        0.016384383663535118,
+        1.1290305852890015
+      ]
+    },
+    {
+      "name": "右手捩3",
+      "parent": "右ひじ",
+      "head": [
+        -0.3918900489807129,
+        0.01624070294201374,
+        1.0232208967208862
+      ],
+      "tail": [
+        -0.3918900489807129,
+        0.01624070294201374,
+        1.1032209396362305
+      ]
+    },
+    {
+      "name": "_shadow_右手捩1",
+      "parent": "右ひじ",
+      "head": [
+        -0.3722715377807617,
+        0.016326913610100746,
+        1.0387067794799805
+      ],
+      "tail": [
+        -0.3722715377807617,
+        0.016326913610100746,
+        1.1187069416046143
+      ]
+    },
+    {
+      "name": "_shadow_右手捩2",
+      "parent": "右ひじ",
+      "head": [
+        -0.3722715377807617,
+        0.016326913610100746,
+        1.0387067794799805
+      ],
+      "tail": [
+        -0.37227150797843933,
+        0.016326913610100746,
+        1.1187069416046143
+      ]
+    },
+    {
+      "name": "_shadow_右手捩3",
+      "parent": "右ひじ",
+      "head": [
+        -0.3722715377807617,
+        0.016326913610100746,
+        1.0387067794799805
+      ],
+      "tail": [
+        -0.3722715377807617,
+        0.016326913610100746,
+        1.1187068223953247
+      ]
+    },
+    {
+      "name": "_dummy_右腕捩1",
+      "parent": "右腕捩",
+      "head": [
+        -0.20289383828639984,
+        0.015215925872325897,
+        1.1715586185455322
+      ],
+      "tail": [
+        -0.20289382338523865,
+        0.015215924941003323,
+        1.251558780670166
+      ]
+    },
+    {
+      "name": "_dummy_右腕捩2",
+      "parent": "右腕捩",
+      "head": [
+        -0.20289383828639984,
+        0.015215925872325897,
+        1.1715586185455322
+      ],
+      "tail": [
+        -0.20289385318756104,
+        0.015215925872325897,
+        1.251558542251587
+      ]
+    },
+    {
+      "name": "_dummy_右腕捩3",
+      "parent": "右腕捩",
+      "head": [
+        -0.20289383828639984,
+        0.015215925872325897,
+        1.1715586185455322
+      ],
+      "tail": [
+        -0.20289385318756104,
+        0.015215925872325897,
+        1.251558542251587
+      ]
+    },
+    {
+      "name": "右腕捩1",
+      "parent": "右腕",
+      "head": [
+        -0.12576493620872498,
+        0.01423624623566866,
+        1.23152494430542
+      ],
+      "tail": [
+        -0.12576493620872498,
+        0.01423624623566866,
+        1.3115249872207642
+      ]
+    },
+    {
+      "name": "右腕捩2",
+      "parent": "右腕",
+      "head": [
+        -0.17048406600952148,
+        0.014804260805249214,
+        1.1967566013336182
+      ],
+      "tail": [
+        -0.17048406600952148,
+        0.014804260805249214,
+        1.2767566442489624
+      ]
+    },
+    {
+      "name": "右腕捩3",
+      "parent": "右腕",
+      "head": [
+        -0.21520322561264038,
+        0.015372274443507195,
+        1.1619884967803955
+      ],
+      "tail": [
+        -0.21520322561264038,
+        0.015372274443507195,
+        1.2419885396957397
+      ]
+    },
+    {
+      "name": "右ひじ補助",
+      "parent": "右腕",
+      "head": [
+        -0.27537956833839417,
+        0.016709698364138603,
+        1.1151816844940186
+      ],
+      "tail": [
+        -0.3015289902687073,
+        0.01600855402648449,
+        1.0952987670898438
+      ]
+    },
+    {
+      "name": "+右ひじ補助",
+      "parent": "右ひじ補助",
+      "head": [
+        -0.27537956833839417,
+        0.016709698364138603,
+        1.1151816844940186
+      ],
+      "tail": [
+        -0.3015289902687073,
+        0.01600855402648449,
+        1.0952987670898438
+      ]
+    },
+    {
+      "name": "_shadow_右腕捩1",
+      "parent": "右腕",
+      "head": [
+        -0.20289383828639984,
+        0.015215925872325897,
+        1.1715586185455322
+      ],
+      "tail": [
+        -0.20289382338523865,
+        0.015215924941003323,
+        1.251558780670166
+      ]
+    },
+    {
+      "name": "_shadow_右腕捩2",
+      "parent": "右腕",
+      "head": [
+        -0.20289383828639984,
+        0.015215925872325897,
+        1.1715586185455322
+      ],
+      "tail": [
+        -0.20289385318756104,
+        0.015215925872325897,
+        1.251558542251587
+      ]
+    },
+    {
+      "name": "_shadow_右腕捩3",
+      "parent": "右腕",
+      "head": [
+        -0.20289383828639984,
+        0.015215925872325897,
+        1.1715586185455322
+      ],
+      "tail": [
+        -0.20289385318756104,
+        0.015215925872325897,
+        1.251558542251587
+      ]
+    },
+    {
+      "name": "BeltE1_JNT",
+      "parent": "右肩",
+      "head": [
+        -0.08306337147951126,
+        0.030508633702993393,
+        1.2913604974746704
+      ],
+      "tail": [
+        -0.08306337147951126,
+        0.030508633702993393,
+        1.3713605403900146
+      ]
+    },
+    {
+      "name": "BeltD1_JNT",
+      "parent": "右肩",
+      "head": [
+        -0.09955358505249023,
+        -0.014649717137217522,
+        1.283958077430725
+      ],
+      "tail": [
+        -0.13256661593914032,
+        -0.02215990424156189,
+        1.2871447801589966
+      ]
+    },
+    {
+      "name": "BeltD2_JNT",
+      "parent": "BeltD1_JNT",
+      "head": [
+        -0.13256661593914032,
+        -0.02215990424156189,
+        1.2871447801589966
+      ],
+      "tail": [
+        -0.13256661593914032,
+        -0.02215990424156189,
+        1.3671448230743408
+      ]
+    },
+    {
+      "name": "BeltG1_JNT",
+      "parent": "右肩",
+      "head": [
+        -0.096205934882164,
+        -0.054566264152526855,
+        1.2503138780593872
+      ],
+      "tail": [
+        -0.096205934882164,
+        -0.054566264152526855,
+        1.3303139209747314
+      ]
+    },
+    {
+      "name": "_dummy_右肩C",
+      "parent": "右肩P",
+      "head": [
+        -0.01675352454185486,
+        0.01278715580701828,
+        1.2739843130111694
+      ],
+      "tail": [
+        -0.01675352454185486,
+        0.01278715580701828,
+        1.3539844751358032
+      ]
+    },
+    {
+      "name": "左肩P",
+      "parent": "上半身2",
+      "head": [
+        0.01675352454185486,
+        0.01278715580701828,
+        1.2739843130111694
+      ],
+      "tail": [
+        0.01675352454185486,
+        0.01278715580701828,
+        1.3539843559265137
+      ]
+    },
+    {
+      "name": "左肩",
+      "parent": "左肩P",
+      "head": [
+        0.01675352454185486,
+        0.01278715580701828,
+        1.2739843130111694
+      ],
+      "tail": [
+        0.0959654152393341,
+        0.013857739046216011,
+        1.2546933889389038
+      ]
+    },
+    {
+      "name": "左肩C",
+      "parent": "左肩",
+      "head": [
+        0.0959654152393341,
+        0.013857739046216011,
+        1.2546933889389038
+      ],
+      "tail": [
+        0.0959654152393341,
+        0.013857739046216011,
+        1.334693431854248
+      ]
+    },
+    {
+      "name": "左腕",
+      "parent": "左肩C",
+      "head": [
+        0.0959654152393341,
+        0.013857739046216011,
+        1.2546933889389038
+      ],
+      "tail": [
+        0.27417948842048645,
+        0.016757963225245476,
+        1.1161357164382935
+      ]
+    },
+    {
+      "name": "左腕捩",
+      "parent": "左腕",
+      "head": [
+        0.20289383828639984,
+        0.015328305773437023,
+        1.1715586185455322
+      ],
+      "tail": [
+        0.2660432457923889,
+        0.016594786196947098,
+        1.1224613189697266
+      ]
+    },
+    {
+      "name": "左ひじ",
+      "parent": "左腕捩",
+      "head": [
+        0.27417948842048645,
+        0.016757963225245476,
+        1.1161357164382935
+      ],
+      "tail": [
+        0.4376663565635681,
+        0.016039544716477394,
+        0.9870873689651489
+      ]
+    },
+    {
+      "name": "左手捩",
+      "parent": "左ひじ",
+      "head": [
+        0.3722715377807617,
+        0.016326913610100746,
+        1.0387067794799805
+      ],
+      "tail": [
+        0.4350655674934387,
+        0.016050975769758224,
+        0.9891403317451477
+      ]
+    },
+    {
+      "name": "左手首",
+      "parent": "左手捩",
+      "head": [
+        0.4376663565635681,
+        0.016039544716477394,
+        0.9870873689651489
+      ],
+      "tail": [
+        0.47492873668670654,
+        0.018131567165255547,
+        0.9563924670219421
+      ]
+    },
+    {
+      "name": "左ダミー",
+      "parent": "左手首",
+      "head": [
+        0.4711368978023529,
+        -0.012814518995583057,
+        0.9279763698577881
+      ],
+      "tail": [
+        0.40814322233200073,
+        -0.012814518995583057,
+        0.8435930013656616
+      ]
+    },
+    {
+      "name": "左手先",
+      "parent": "左手首",
+      "head": [
+        0.47492873668670654,
+        0.018131567165255547,
+        0.9563924670219421
+      ],
+      "tail": [
+        0.47873982787132263,
+        0.018298296257853508,
+        0.9533456563949585
+      ]
+    },
+    {
+      "name": "左中指１",
+      "parent": "左手首",
+      "head": [
+        0.4961559474468231,
+        0.015241535380482674,
+        0.9468153119087219
+      ],
+      "tail": [
+        0.5258671045303345,
+        0.014897385612130165,
+        0.9213524460792542
+      ]
+    },
+    {
+      "name": "左中指２",
+      "parent": "左中指１",
+      "head": [
+        0.5258671045303345,
+        0.014897385612130165,
+        0.9213524460792542
+      ],
+      "tail": [
+        0.5435046553611755,
+        0.01464064046740532,
+        0.9056950211524963
+      ]
+    },
+    {
+      "name": "左中指３",
+      "parent": "左中指２",
+      "head": [
+        0.5435046553611755,
+        0.01464064046740532,
+        0.9056950211524963
+      ],
+      "tail": [
+        0.5595046281814575,
+        0.01464064046740532,
+        0.8896950483322144
+      ]
+    },
+    {
+      "name": "左人指１",
+      "parent": "左手首",
+      "head": [
+        0.4943940341472626,
+        -0.003387107979506254,
+        0.9437167048454285
+      ],
+      "tail": [
+        0.5207923650741577,
+        -0.004497638903558254,
+        0.9213375449180603
+      ]
+    },
+    {
+      "name": "左人指２",
+      "parent": "左人指１",
+      "head": [
+        0.5207923650741577,
+        -0.004497638903558254,
+        0.9213375449180603
+      ],
+      "tail": [
+        0.5354539155960083,
+        -0.004690565634518862,
+        0.9087411761283875
+      ]
+    },
+    {
+      "name": "左人指３",
+      "parent": "左人指２",
+      "head": [
+        0.5354539155960083,
+        -0.004690565634518862,
+        0.9087411761283875
+      ],
+      "tail": [
+        0.5514538884162903,
+        -0.004690565634518862,
+        0.8927412033081055
+      ]
+    },
+    {
+      "name": "左親指０",
+      "parent": "左手首",
+      "head": [
+        0.44150638580322266,
+        -0.0069092088378965855,
+        0.9721884727478027
+      ],
+      "tail": [
+        0.4592829644680023,
+        -0.02103918232023716,
+        0.946500837802887
+      ]
+    },
+    {
+      "name": "左親指１",
+      "parent": "左親指０",
+      "head": [
+        0.4592829644680023,
+        -0.02103918232023716,
+        0.946500837802887
+      ],
+      "tail": [
+        0.4738719165325165,
+        -0.029723040759563446,
+        0.9257615208625793
+      ]
+    },
+    {
+      "name": "左親指２",
+      "parent": "左親指１",
+      "head": [
+        0.4738719165325165,
+        -0.029723040759563446,
+        0.9257615208625793
+      ],
+      "tail": [
+        0.48587191104888916,
+        -0.03772304207086563,
+        0.9097615480422974
+      ]
+    },
+    {
+      "name": "左薬指１",
+      "parent": "左手首",
+      "head": [
+        0.49153468012809753,
+        0.031271081417798996,
+        0.945281982421875
+      ],
+      "tail": [
+        0.5177430510520935,
+        0.03291023522615433,
+        0.9216648936271667
+      ]
+    },
+    {
+      "name": "左薬指２",
+      "parent": "左薬指１",
+      "head": [
+        0.5177430510520935,
+        0.03291023522615433,
+        0.9216648936271667
+      ],
+      "tail": [
+        0.5362482070922852,
+        0.03315519914031029,
+        0.9039070010185242
+      ]
+    },
+    {
+      "name": "左薬指３",
+      "parent": "左薬指２",
+      "head": [
+        0.5362482070922852,
+        0.03315519914031029,
+        0.9039070010185242
+      ],
+      "tail": [
+        0.5522481799125671,
+        0.03315519914031029,
+        0.8879070281982422
+      ]
+    },
+    {
+      "name": "左小指１",
+      "parent": "左手首",
+      "head": [
+        0.48109111189842224,
+        0.045434702187776566,
+        0.9417248368263245
+      ],
+      "tail": [
+        0.5053806900978088,
+        0.04903716966509819,
+        0.9219186902046204
+      ]
+    },
+    {
+      "name": "左小指２",
+      "parent": "左小指１",
+      "head": [
+        0.5053806900978088,
+        0.04903716966509819,
+        0.9219186902046204
+      ],
+      "tail": [
+        0.5204586386680603,
+        0.05053321272134781,
+        0.9103729724884033
+      ]
+    },
+    {
+      "name": "左小指３",
+      "parent": "左小指２",
+      "head": [
+        0.5204586386680603,
+        0.05053321272134781,
+        0.9103729724884033
+      ],
+      "tail": [
+        0.5364586114883423,
+        0.05053321272134781,
+        0.8943729996681213
+      ]
+    },
+    {
+      "name": "_dummy_左手捩1",
+      "parent": "左手捩",
+      "head": [
+        0.3722715377807617,
+        0.016326913610100746,
+        1.0387067794799805
+      ],
+      "tail": [
+        0.3722715377807617,
+        0.016326913610100746,
+        1.1187069416046143
+      ]
+    },
+    {
+      "name": "_dummy_左手捩2",
+      "parent": "左手捩",
+      "head": [
+        0.3722715377807617,
+        0.016326913610100746,
+        1.0387067794799805
+      ],
+      "tail": [
+        0.37227150797843933,
+        0.016326913610100746,
+        1.1187069416046143
+      ]
+    },
+    {
+      "name": "_dummy_左手捩3",
+      "parent": "左手捩",
+      "head": [
+        0.3722715377807617,
+        0.016326913610100746,
+        1.0387067794799805
+      ],
+      "tail": [
+        0.3722715377807617,
+        0.016326913610100746,
+        1.1187068223953247
+      ]
+    },
+    {
+      "name": "左手捩1",
+      "parent": "左ひじ",
+      "head": [
+        0.32649528980255127,
+        0.016528068110346794,
+        1.0748403072357178
+      ],
+      "tail": [
+        0.32649528980255127,
+        0.016528068110346794,
+        1.154840350151062
+      ]
+    },
+    {
+      "name": "左手捩2",
+      "parent": "左ひじ",
+      "head": [
+        0.3591926395893097,
+        0.016384383663535118,
+        1.0490305423736572
+      ],
+      "tail": [
+        0.3591926395893097,
+        0.016384383663535118,
+        1.1290305852890015
+      ]
+    },
+    {
+      "name": "左手捩3",
+      "parent": "左ひじ",
+      "head": [
+        0.3918900489807129,
+        0.01624070294201374,
+        1.0232208967208862
+      ],
+      "tail": [
+        0.3918900489807129,
+        0.01624070294201374,
+        1.1032209396362305
+      ]
+    },
+    {
+      "name": "_shadow_左手捩1",
+      "parent": "左ひじ",
+      "head": [
+        0.3722715377807617,
+        0.016326913610100746,
+        1.0387067794799805
+      ],
+      "tail": [
+        0.3722715377807617,
+        0.016326913610100746,
+        1.1187069416046143
+      ]
+    },
+    {
+      "name": "_shadow_左手捩2",
+      "parent": "左ひじ",
+      "head": [
+        0.3722715377807617,
+        0.016326913610100746,
+        1.0387067794799805
+      ],
+      "tail": [
+        0.37227150797843933,
+        0.016326913610100746,
+        1.1187069416046143
+      ]
+    },
+    {
+      "name": "_shadow_左手捩3",
+      "parent": "左ひじ",
+      "head": [
+        0.3722715377807617,
+        0.016326913610100746,
+        1.0387067794799805
+      ],
+      "tail": [
+        0.3722715377807617,
+        0.016326913610100746,
+        1.1187068223953247
+      ]
+    },
+    {
+      "name": "_dummy_左腕捩1",
+      "parent": "左腕捩",
+      "head": [
+        0.20289383828639984,
+        0.015328305773437023,
+        1.1715586185455322
+      ],
+      "tail": [
+        0.20289385318756104,
+        0.015328306704759598,
+        1.2515586614608765
+      ]
+    },
+    {
+      "name": "_dummy_左腕捩2",
+      "parent": "左腕捩",
+      "head": [
+        0.20289383828639984,
+        0.015328305773437023,
+        1.1715586185455322
+      ],
+      "tail": [
+        0.20289383828639984,
+        0.015328304842114449,
+        1.2515586614608765
+      ]
+    },
+    {
+      "name": "_dummy_左腕捩3",
+      "parent": "左腕捩",
+      "head": [
+        0.20289383828639984,
+        0.015328305773437023,
+        1.1715586185455322
+      ],
+      "tail": [
+        0.20289383828639984,
+        0.015328305773437023,
+        1.2515586614608765
+      ]
+    },
+    {
+      "name": "左腕捩1",
+      "parent": "左腕",
+      "head": [
+        0.15299391746520996,
+        0.014642041176557541,
+        1.2103549242019653
+      ],
+      "tail": [
+        0.15299391746520996,
+        0.014642041176557541,
+        1.2903549671173096
+      ]
+    },
+    {
+      "name": "左腕捩2",
+      "parent": "左腕",
+      "head": [
+        0.18863673508167267,
+        0.015132231637835503,
+        1.1826432943344116
+      ],
+      "tail": [
+        0.18863673508167267,
+        0.015132231637835503,
+        1.2626433372497559
+      ]
+    },
+    {
+      "name": "左腕捩3",
+      "parent": "左腕",
+      "head": [
+        0.22427953779697418,
+        0.01562242116779089,
+        1.154931902885437
+      ],
+      "tail": [
+        0.22427953779697418,
+        0.01562242116779089,
+        1.2349319458007812
+      ]
+    },
+    {
+      "name": "左ひじ補助",
+      "parent": "左腕",
+      "head": [
+        0.27537956833839417,
+        0.016709698364138603,
+        1.1151816844940186
+      ],
+      "tail": [
+        0.3015289902687073,
+        0.01600855402648449,
+        1.0952987670898438
+      ]
+    },
+    {
+      "name": "+左ひじ補助",
+      "parent": "左ひじ補助",
+      "head": [
+        0.27537956833839417,
+        0.016709698364138603,
+        1.1151816844940186
+      ],
+      "tail": [
+        0.3015289902687073,
+        0.01600855402648449,
+        1.0952987670898438
+      ]
+    },
+    {
+      "name": "_shadow_左腕捩1",
+      "parent": "左腕",
+      "head": [
+        0.20289383828639984,
+        0.015328305773437023,
+        1.1715586185455322
+      ],
+      "tail": [
+        0.20289385318756104,
+        0.015328306704759598,
+        1.2515586614608765
+      ]
+    },
+    {
+      "name": "_shadow_左腕捩2",
+      "parent": "左腕",
+      "head": [
+        0.20289383828639984,
+        0.015328305773437023,
+        1.1715586185455322
+      ],
+      "tail": [
+        0.20289383828639984,
+        0.015328304842114449,
+        1.2515586614608765
+      ]
+    },
+    {
+      "name": "_shadow_左腕捩3",
+      "parent": "左腕",
+      "head": [
+        0.20289383828639984,
+        0.015328305773437023,
+        1.1715586185455322
+      ],
+      "tail": [
+        0.20289383828639984,
+        0.015328305773437023,
+        1.2515586614608765
+      ]
+    },
+    {
+      "name": "BeltC1_JNT",
+      "parent": "左肩",
+      "head": [
+        0.08302116394042969,
+        0.031651176512241364,
+        1.2884548902511597
+      ],
+      "tail": [
+        0.08302116394042969,
+        0.031651176512241364,
+        1.368454933166504
+      ]
+    },
+    {
+      "name": "BeltB1_JNT",
+      "parent": "左肩",
+      "head": [
+        0.09524386376142502,
+        -0.013778840191662312,
+        1.2860418558120728
+      ],
+      "tail": [
+        0.136726513504982,
+        -0.025791892781853676,
+        1.3016599416732788
+      ]
+    },
+    {
+      "name": "BeltB2_JNT",
+      "parent": "BeltB1_JNT",
+      "head": [
+        0.136726513504982,
+        -0.025791892781853676,
+        1.3016599416732788
+      ],
+      "tail": [
+        0.136726513504982,
+        -0.025791892781853676,
+        1.381659984588623
+      ]
+    },
+    {
+      "name": "BeltF1_JNT",
+      "parent": "左肩",
+      "head": [
+        0.09454122930765152,
+        -0.044155191630125046,
+        1.2556599378585815
+      ],
+      "tail": [
+        0.09454122930765152,
+        -0.044155191630125046,
+        1.3356599807739258
+      ]
+    },
+    {
+      "name": "ButtonA_JNT",
+      "parent": "左肩",
+      "head": [
+        0.12325754016637802,
+        -0.055637285113334656,
+        1.2839356660842896
+      ],
+      "tail": [
+        0.12325754016637802,
+        -0.055637285113334656,
+        1.3639357089996338
+      ]
+    },
+    {
+      "name": "ButtonB_JNT",
+      "parent": "左肩",
+      "head": [
+        0.11162914335727692,
+        -0.06946776062250137,
+        1.245739221572876
+      ],
+      "tail": [
+        0.11162914335727692,
+        -0.06946776062250137,
+        1.3257392644882202
+      ]
+    },
+    {
+      "name": "_dummy_左肩C",
+      "parent": "左肩P",
+      "head": [
+        0.01675352454185486,
+        0.01278715580701828,
+        1.2739843130111694
+      ],
+      "tail": [
+        0.01675352454185486,
+        0.01278715580701828,
+        1.3539844751358032
+      ]
+    },
+    {
+      "name": "左胸上2",
+      "parent": "上半身2",
+      "head": [
+        0.031114036217331886,
+        -0.029206931591033936,
+        1.1678622961044312
+      ],
+      "tail": [
+        0.05993380397558212,
+        -0.10645357519388199,
+        1.1701596975326538
+      ]
+    },
+    {
+      "name": "右胸上2",
+      "parent": "上半身2",
+      "head": [
+        -0.031114036217331886,
+        -0.029206931591033936,
+        1.1678622961044312
+      ],
+      "tail": [
+        -0.05993380397558212,
+        -0.10645357519388199,
+        1.1701596975326538
+      ]
+    },
+    {
+      "name": "左胸変形",
+      "parent": "上半身2",
+      "head": [
+        0.031114036217331886,
+        -0.029206931591033936,
+        1.200047492980957
+      ],
+      "tail": [
+        0.05993380397558212,
+        -0.1064535602927208,
+        1.2023448944091797
+      ]
+    },
+    {
+      "name": "右胸変形",
+      "parent": "上半身2",
+      "head": [
+        -0.031114036217331886,
+        -0.029206931591033936,
+        1.200047492980957
+      ],
+      "tail": [
+        -0.05993380397558212,
+        -0.1064535602927208,
+        1.2023448944091797
+      ]
+    },
+    {
+      "name": "右胸",
+      "parent": "上半身2",
+      "head": [
+        -0.043234389275312424,
+        -0.015449807047843933,
+        1.1539874076843262
+      ],
+      "tail": [
+        -0.043234389275312424,
+        -0.10470020771026611,
+        1.1539874076843262
+      ]
+    },
+    {
+      "name": "右胸先",
+      "parent": "右胸",
+      "head": [
+        -0.043234389275312424,
+        -0.10470020771026611,
+        1.1539874076843262
+      ],
+      "tail": [
+        -0.043234389275312424,
+        -0.10470020771026611,
+        1.2339874505996704
+      ]
+    },
+    {
+      "name": "左胸",
+      "parent": "上半身2",
+      "head": [
+        0.043234385550022125,
+        -0.015449807047843933,
+        1.1539874076843262
+      ],
+      "tail": [
+        0.043234385550022125,
+        -0.10470020771026611,
+        1.1539874076843262
+      ]
+    },
+    {
+      "name": "左胸先",
+      "parent": "左胸",
+      "head": [
+        0.043234385550022125,
+        -0.10470020771026611,
+        1.1539874076843262
+      ],
+      "tail": [
+        0.043234385550022125,
+        -0.10470020771026611,
+        1.2339874505996704
+      ]
+    },
+    {
+      "name": "BeltA1_JNT",
+      "parent": "上半身2",
+      "head": [
+        7.12284736437141e-06,
+        0.0539247989654541,
+        1.2866947650909424
+      ],
+      "tail": [
+        7.12284736437141e-06,
+        0.0539247989654541,
+        1.3666948080062866
+      ]
+    },
+    {
+      "name": "BeltK1_JNT",
+      "parent": "上半身2",
+      "head": [
+        0.08916610479354858,
+        -0.07272613048553467,
+        1.205036997795105
+      ],
+      "tail": [
+        0.08916610479354858,
+        -0.07272613048553467,
+        1.2850370407104492
+      ]
+    },
+    {
+      "name": "BeltH1_JNT",
+      "parent": "上半身2",
+      "head": [
+        -0.08305927366018295,
+        -0.07431498914957047,
+        1.203373670578003
+      ],
+      "tail": [
+        -0.08305927366018295,
+        -0.07431498914957047,
+        1.2833737134933472
+      ]
+    },
+    {
+      "name": "_shadow_右肩C",
+      "parent": "上半身2",
+      "head": [
+        -0.01675352454185486,
+        0.01278715580701828,
+        1.2739843130111694
+      ],
+      "tail": [
+        -0.01675352454185486,
+        0.01278715580701828,
+        1.3539844751358032
+      ]
+    },
+    {
+      "name": "_shadow_左肩C",
+      "parent": "上半身2",
+      "head": [
+        0.01675352454185486,
+        0.01278715580701828,
+        1.2739843130111694
+      ],
+      "tail": [
+        0.01675352454185486,
+        0.01278715580701828,
+        1.3539844751358032
+      ]
+    },
+    {
+      "name": "LD1",
+      "parent": "上半身",
+      "head": [
+        3.922578476743633e-17,
+        -0.13377785682678223,
+        1.0824482440948486
+      ],
+      "tail": [
+        3.5363488546078085e-19,
+        -0.13377785682678223,
+        1.0687307119369507
+      ]
+    },
+    {
+      "name": "LD2",
+      "parent": "LD1",
+      "head": [
+        3.5363488546078085e-19,
+        -0.13377785682678223,
+        1.0687307119369507
+      ],
+      "tail": [
+        2.0369219186541737e-18,
+        -0.13377785682678223,
+        1.0572056770324707
+      ]
+    },
+    {
+      "name": "LD3",
+      "parent": "LD2",
+      "head": [
+        2.0369219186541737e-18,
+        -0.13377785682678223,
+        1.0572056770324707
+      ],
+      "tail": [
+        3.720209236190902e-18,
+        -0.13377785682678223,
+        1.0491071939468384
+      ]
+    },
+    {
+      "name": "LD4",
+      "parent": "LD3",
+      "head": [
+        3.720209236190902e-18,
+        -0.13377785682678223,
+        1.0491071939468384
+      ],
+      "tail": [
+        4.561852688164113e-18,
+        -0.13377785682678223,
+        1.0404558181762695
+      ]
+    },
+    {
+      "name": "LD5",
+      "parent": "LD4",
+      "head": [
+        4.561852688164113e-18,
+        -0.13377785682678223,
+        1.0404558181762695
+      ],
+      "tail": [
+        4.982674207355566e-18,
+        -0.13377785682678223,
+        1.0317379236221313
+      ]
+    },
+    {
+      "name": "LD6",
+      "parent": "LD5",
+      "head": [
+        4.982674207355566e-18,
+        -0.13377785682678223,
+        1.0317379236221313
+      ],
+      "tail": [
+        5.403496140137324e-18,
+        -0.13377785682678223,
+        1.0230202674865723
+      ]
+    },
+    {
+      "name": "LD7",
+      "parent": "LD6",
+      "head": [
+        5.403496140137324e-18,
+        -0.13377785682678223,
+        1.0230202674865723
+      ],
+      "tail": [
+        6.245140005700842e-18,
+        -0.13377785682678223,
+        1.013750433921814
+      ]
+    },
+    {
+      "name": "LD8",
+      "parent": "LD7",
+      "head": [
+        6.245140005700842e-18,
+        -0.13377785682678223,
+        1.013750433921814
+      ],
+      "tail": [
+        6.6659619384826004e-18,
+        -0.13377785682678223,
+        1.0034644603729248
+      ]
+    },
+    {
+      "name": "LD9",
+      "parent": "LD8",
+      "head": [
+        6.6659619384826004e-18,
+        -0.13377785682678223,
+        1.0034644603729248
+      ],
+      "tail": [
+        7.086783871264359e-18,
+        -0.13377782702445984,
+        0.9931785464286804
+      ]
+    },
+    {
+      "name": "LD10",
+      "parent": "LD9",
+      "head": [
+        7.086783871264359e-18,
+        -0.13377782702445984,
+        0.9931785464286804
+      ],
+      "tail": [
+        7.086783871264359e-18,
+        -0.13377782702445984,
+        1.0731785297393799
+      ]
+    },
+    {
+      "name": "下半身",
+      "parent": "腰",
+      "head": [
+        0.0,
+        -0.02220969833433628,
+        0.9801200032234192
+      ],
+      "tail": [
+        0.0,
+        -0.02143835462629795,
+        0.8944076299667358
+      ]
+    },
+    {
+      "name": "腰キャンセル右",
+      "parent": "下半身",
+      "head": [
+        -0.06851433962583542,
+        -0.020081209018826485,
+        0.8890919089317322
+      ],
+      "tail": [
+        -0.06851433962583542,
+        -0.020081209018826485,
+        0.9690918922424316
+      ]
+    },
+    {
+      "name": "右足",
+      "parent": "腰キャンセル右",
+      "head": [
+        -0.06851433962583542,
+        -0.020081209018826485,
+        0.8890919089317322
+      ],
+      "tail": [
+        -0.07096035778522491,
+        -0.006212952546775341,
+        0.5142343640327454
+      ]
+    },
+    {
+      "name": "右ひざ",
+      "parent": "右足",
+      "head": [
+        -0.07096035778522491,
+        -0.006212952546775341,
+        0.5142343640327454
+      ],
+      "tail": [
+        -0.07225529104471207,
+        0.02372397854924202,
+        0.09968312084674835
+      ]
+    },
+    {
+      "name": "右足首",
+      "parent": "右ひざ",
+      "head": [
+        -0.07225529104471207,
+        0.02372397854924202,
+        0.09968312084674835
+      ],
+      "tail": [
+        -0.07225529104471207,
+        -0.11871688067913055,
+        0.010238617658615112
+      ]
+    },
+    {
+      "name": "右つま先",
+      "parent": "右足首",
+      "head": [
+        -0.07225529104471207,
+        -0.12083854526281357,
+        0.052760593593120575
+      ],
+      "tail": [
+        -0.07225529104471207,
+        -0.12083854526281357,
+        0.13276058435440063
+      ]
+    },
+    {
+      "name": "_dummy_右足首D",
+      "parent": "右足首",
+      "head": [
+        -0.07225529104471207,
+        0.02372397854924202,
+        0.09968312084674835
+      ],
+      "tail": [
+        -0.07225529104471207,
+        0.02372397854924202,
+        0.1796831339597702
+      ]
+    },
+    {
+      "name": "_dummy_右ひざD",
+      "parent": "右ひざ",
+      "head": [
+        -0.07096035778522491,
+        -0.006212952546775341,
+        0.5142343640327454
+      ],
+      "tail": [
+        -0.07096035778522491,
+        -0.006212952546775341,
+        0.5942344069480896
+      ]
+    },
+    {
+      "name": "_shadow_右足首D",
+      "parent": "右ひざ",
+      "head": [
+        -0.07225529104471207,
+        0.02372397854924202,
+        0.09968312084674835
+      ],
+      "tail": [
+        -0.07225529104471207,
+        0.02372397854924202,
+        0.1796831339597702
+      ]
+    },
+    {
+      "name": "_dummy_右足D",
+      "parent": "右足",
+      "head": [
+        -0.06851433962583542,
+        -0.020081209018826485,
+        0.8890919089317322
+      ],
+      "tail": [
+        -0.06851433962583542,
+        -0.020081209018826485,
+        0.9690919518470764
+      ]
+    },
+    {
+      "name": "_shadow_右ひざD",
+      "parent": "右足",
+      "head": [
+        -0.07096035778522491,
+        -0.006212952546775341,
+        0.5142343640327454
+      ],
+      "tail": [
+        -0.07096035778522491,
+        -0.006212952546775341,
+        0.5942344069480896
+      ]
+    },
+    {
+      "name": "右足D",
+      "parent": "腰キャンセル右",
+      "head": [
+        -0.06851433962583542,
+        -0.020081209018826485,
+        0.8890919089317322
+      ],
+      "tail": [
+        -0.06851433962583542,
+        -0.020081209018826485,
+        0.9690918922424316
+      ]
+    },
+    {
+      "name": "右ひざD",
+      "parent": "右足D",
+      "head": [
+        -0.07096035778522491,
+        -0.006212952546775341,
+        0.5142343640327454
+      ],
+      "tail": [
+        -0.07096035778522491,
+        -0.006212952546775341,
+        0.5942343473434448
+      ]
+    },
+    {
+      "name": "右足首D",
+      "parent": "右ひざD",
+      "head": [
+        -0.07225529104471207,
+        0.02372397854924202,
+        0.09968312084674835
+      ],
+      "tail": [
+        -0.07225529104471207,
+        0.02372397854924202,
+        0.179683119058609
+      ]
+    },
+    {
+      "name": "右足先EX",
+      "parent": "右足首D",
+      "head": [
+        -0.07225529104471207,
+        -0.0526343509554863,
+        0.02510754205286503
+      ],
+      "tail": [
+        -0.07225529104471207,
+        -0.1377108097076416,
+        0.02510754205286503
+      ]
+    },
+    {
+      "name": "dao",
+      "parent": "右ひざD",
+      "head": [
+        -0.16527733206748962,
+        0.02801726572215557,
+        0.4626661241054535
+      ],
+      "tail": [
+        -0.16527733206748962,
+        0.02801726572215557,
+        0.5426661372184753
+      ]
+    },
+    {
+      "name": "_shadow_右足D",
+      "parent": "腰キャンセル右",
+      "head": [
+        -0.06851433962583542,
+        -0.020081209018826485,
+        0.8890919089317322
+      ],
+      "tail": [
+        -0.06851433962583542,
+        -0.020081209018826485,
+        0.9690919518470764
+      ]
+    },
+    {
+      "name": "腰キャンセル左",
+      "parent": "下半身",
+      "head": [
+        0.06851433962583542,
+        -0.020081209018826485,
+        0.8890919089317322
+      ],
+      "tail": [
+        0.06851433962583542,
+        -0.020081209018826485,
+        0.9690918922424316
+      ]
+    },
+    {
+      "name": "左足",
+      "parent": "腰キャンセル左",
+      "head": [
+        0.06851433962583542,
+        -0.020081209018826485,
+        0.8890919089317322
+      ],
+      "tail": [
+        0.07096035778522491,
+        -0.006212952546775341,
+        0.5142343640327454
+      ]
+    },
+    {
+      "name": "左ひざ",
+      "parent": "左足",
+      "head": [
+        0.07096035778522491,
+        -0.006212952546775341,
+        0.5142343640327454
+      ],
+      "tail": [
+        0.07225529104471207,
+        0.02372397854924202,
+        0.09968312084674835
+      ]
+    },
+    {
+      "name": "左足首",
+      "parent": "左ひざ",
+      "head": [
+        0.07225529104471207,
+        0.02372397854924202,
+        0.09968312084674835
+      ],
+      "tail": [
+        0.07225529104471207,
+        -0.11871688067913055,
+        0.010238617658615112
+      ]
+    },
+    {
+      "name": "左つま先",
+      "parent": "左足首",
+      "head": [
+        0.07225529104471207,
+        -0.12083854526281357,
+        0.052760593593120575
+      ],
+      "tail": [
+        0.07225529104471207,
+        -0.12083854526281357,
+        0.13276058435440063
+      ]
+    },
+    {
+      "name": "_dummy_左足首D",
+      "parent": "左足首",
+      "head": [
+        0.07225529104471207,
+        0.02372397854924202,
+        0.09968312084674835
+      ],
+      "tail": [
+        0.07225529104471207,
+        0.02372397854924202,
+        0.1796831339597702
+      ]
+    },
+    {
+      "name": "_dummy_左ひざD",
+      "parent": "左ひざ",
+      "head": [
+        0.07096035778522491,
+        -0.006212952546775341,
+        0.5142343640327454
+      ],
+      "tail": [
+        0.07096035778522491,
+        -0.006212952546775341,
+        0.5942344069480896
+      ]
+    },
+    {
+      "name": "_shadow_左足首D",
+      "parent": "左ひざ",
+      "head": [
+        0.07225529104471207,
+        0.02372397854924202,
+        0.09968312084674835
+      ],
+      "tail": [
+        0.07225529104471207,
+        0.02372397854924202,
+        0.1796831339597702
+      ]
+    },
+    {
+      "name": "_dummy_左足D",
+      "parent": "左足",
+      "head": [
+        0.06851433962583542,
+        -0.020081209018826485,
+        0.8890919089317322
+      ],
+      "tail": [
+        0.06851433962583542,
+        -0.020081209018826485,
+        0.9690919518470764
+      ]
+    },
+    {
+      "name": "_shadow_左ひざD",
+      "parent": "左足",
+      "head": [
+        0.07096035778522491,
+        -0.006212952546775341,
+        0.5142343640327454
+      ],
+      "tail": [
+        0.07096035778522491,
+        -0.006212952546775341,
+        0.5942344069480896
+      ]
+    },
+    {
+      "name": "左足D",
+      "parent": "腰キャンセル左",
+      "head": [
+        0.06851433962583542,
+        -0.020081209018826485,
+        0.8890919089317322
+      ],
+      "tail": [
+        0.06851433962583542,
+        -0.020081209018826485,
+        0.9690918922424316
+      ]
+    },
+    {
+      "name": "左ひざD",
+      "parent": "左足D",
+      "head": [
+        0.07096035778522491,
+        -0.006212952546775341,
+        0.5142343640327454
+      ],
+      "tail": [
+        0.07096035778522491,
+        -0.006212952546775341,
+        0.5942343473434448
+      ]
+    },
+    {
+      "name": "左足首D",
+      "parent": "左ひざD",
+      "head": [
+        0.07225529104471207,
+        0.02372397854924202,
+        0.09968312084674835
+      ],
+      "tail": [
+        0.07225529104471207,
+        0.02372397854924202,
+        0.179683119058609
+      ]
+    },
+    {
+      "name": "左足先EX",
+      "parent": "左足首D",
+      "head": [
+        0.07225529104471207,
+        -0.0526343509554863,
+        0.02510754205286503
+      ],
+      "tail": [
+        0.07225529104471207,
+        -0.1377108097076416,
+        0.02510754205286503
+      ]
+    },
+    {
+      "name": "_shadow_左足D",
+      "parent": "腰キャンセル左",
+      "head": [
+        0.06851433962583542,
+        -0.020081209018826485,
+        0.8890919089317322
+      ],
+      "tail": [
+        0.06851433962583542,
+        -0.020081209018826485,
+        0.9690919518470764
+      ]
+    },
+    {
+      "name": "腰パーツ親",
+      "parent": "下半身",
+      "head": [
+        0.0,
+        -0.003206862136721611,
+        0.8895779252052307
+      ],
+      "tail": [
+        0.0,
+        -0.016369758173823357,
+        0.8895779252052307
+      ]
+    },
+    {
+      "name": "PhoneA1_JNT",
+      "parent": "下半身",
+      "head": [
+        -0.14881835877895355,
+        -0.023049695417284966,
+        0.884222149848938
+      ],
+      "tail": [
+        -0.14881835877895355,
+        -0.023049695417284966,
+        0.9642221331596375
+      ]
+    },
+    {
+      "name": "ButtonA1_JNT",
+      "parent": "下半身",
+      "head": [
+        -0.08276385813951492,
+        -0.10955031216144562,
+        0.8958032727241516
+      ],
+      "tail": [
+        -0.08276385813951492,
+        -0.10955031216144562,
+        0.9758032560348511
+      ]
+    },
+    {
+      "name": "QZ_0_0",
+      "parent": "下半身",
+      "head": [
+        0.034577224403619766,
+        -0.10746335983276367,
+        0.8898003697395325
+      ],
+      "tail": [
+        0.03726242855191231,
+        -0.11086539179086685,
+        0.8706941604614258
+      ]
+    },
+    {
+      "name": "QZ_1_0",
+      "parent": "QZ_0_0",
+      "head": [
+        0.03726242855191231,
+        -0.11086539179086685,
+        0.8706941604614258
+      ],
+      "tail": [
+        0.03994763642549515,
+        -0.11426745355129242,
+        0.8515879511833191
+      ]
+    },
+    {
+      "name": "QZ_2_0",
+      "parent": "QZ_1_0",
+      "head": [
+        0.03994763642549515,
+        -0.11426745355129242,
+        0.8515879511833191
+      ],
+      "tail": [
+        0.04263283684849739,
+        -0.1176694929599762,
+        0.8324816226959229
+      ]
+    },
+    {
+      "name": "QZ_3_0",
+      "parent": "QZ_2_0",
+      "head": [
+        0.04263283684849739,
+        -0.1176694929599762,
+        0.8324816226959229
+      ],
+      "tail": [
+        0.04531804844737053,
+        -0.12107155472040176,
+        0.8133753538131714
+      ]
+    },
+    {
+      "name": "QZ_4_0",
+      "parent": "QZ_3_0",
+      "head": [
+        0.04531804844737053,
+        -0.12107155472040176,
+        0.8133753538131714
+      ],
+      "tail": [
+        0.04800325259566307,
+        -0.12447362393140793,
+        0.794269323348999
+      ]
+    },
+    {
+      "name": "QZ_5_0",
+      "parent": "QZ_4_0",
+      "head": [
+        0.04800325259566307,
+        -0.12447362393140793,
+        0.794269323348999
+      ],
+      "tail": [
+        0.05068845674395561,
+        -0.1278756707906723,
+        0.7751629948616028
+      ]
+    },
+    {
+      "name": "QZ_6_0",
+      "parent": "QZ_5_0",
+      "head": [
+        0.05068845674395561,
+        -0.1278756707906723,
+        0.7751629948616028
+      ],
+      "tail": [
+        0.05337366461753845,
+        -0.13127772510051727,
+        0.7560566663742065
+      ]
+    },
+    {
+      "name": "QZ_7_0",
+      "parent": "QZ_6_0",
+      "head": [
+        0.05337366461753845,
+        -0.13127772510051727,
+        0.7560566663742065
+      ],
+      "tail": [
+        0.05337366461753845,
+        -0.13127772510051727,
+        0.836056649684906
+      ]
+    },
+    {
+      "name": "QZ_0_1",
+      "parent": "下半身",
+      "head": [
+        0.03958787024021149,
+        -0.10601174086332321,
+        0.8895125389099121
+      ],
+      "tail": [
+        0.042338497936725616,
+        -0.10936813056468964,
+        0.8704198002815247
+      ]
+    },
+    {
+      "name": "QZ_1_1",
+      "parent": "QZ_0_1",
+      "head": [
+        0.042338497936725616,
+        -0.10936813056468964,
+        0.8704198002815247
+      ],
+      "tail": [
+        0.04509037733078003,
+        -0.11272524297237396,
+        0.8513254523277283
+      ]
+    },
+    {
+      "name": "QZ_2_1",
+      "parent": "QZ_1_1",
+      "head": [
+        0.04509037733078003,
+        -0.11272524297237396,
+        0.8513254523277283
+      ],
+      "tail": [
+        0.047843512147665024,
+        -0.11608318984508514,
+        0.8322294354438782
+      ]
+    },
+    {
+      "name": "QZ_3_1",
+      "parent": "QZ_2_1",
+      "head": [
+        0.047843512147665024,
+        -0.11608318984508514,
+        0.8322294354438782
+      ],
+      "tail": [
+        0.05059794336557388,
+        -0.11944219470024109,
+        0.8131324052810669
+      ]
+    },
+    {
+      "name": "QZ_4_1",
+      "parent": "QZ_3_1",
+      "head": [
+        0.05059794336557388,
+        -0.11944219470024109,
+        0.8131324052810669
+      ],
+      "tail": [
+        0.05335367098450661,
+        -0.12280233949422836,
+        0.794033944606781
+      ]
+    },
+    {
+      "name": "QZ_5_1",
+      "parent": "QZ_4_1",
+      "head": [
+        0.05335367098450661,
+        -0.12280233949422836,
+        0.794033944606781
+      ],
+      "tail": [
+        0.056110724806785583,
+        -0.1261637657880783,
+        0.7749342918395996
+      ]
+    },
+    {
+      "name": "QZ_6_1",
+      "parent": "QZ_5_1",
+      "head": [
+        0.056110724806785583,
+        -0.1261637657880783,
+        0.7749342918395996
+      ],
+      "tail": [
+        0.058869123458862305,
+        -0.12952664494514465,
+        0.7558337450027466
+      ]
+    },
+    {
+      "name": "QZ_7_1",
+      "parent": "QZ_6_1",
+      "head": [
+        0.058869123458862305,
+        -0.12952664494514465,
+        0.7558337450027466
+      ],
+      "tail": [
+        0.058869123458862305,
+        -0.12952664494514465,
+        0.835833728313446
+      ]
+    },
+    {
+      "name": "QZ_0_2",
+      "parent": "下半身",
+      "head": [
+        0.05266707390546799,
+        -0.10069207102060318,
+        0.8892591595649719
+      ],
+      "tail": [
+        0.05565928667783737,
+        -0.10404112935066223,
+        0.8701679110527039
+      ]
+    },
+    {
+      "name": "QZ_1_2",
+      "parent": "QZ_0_2",
+      "head": [
+        0.05565928667783737,
+        -0.10404112935066223,
+        0.8701679110527039
+      ],
+      "tail": [
+        0.05865360423922539,
+        -0.10739227384328842,
+        0.8510771989822388
+      ]
+    },
+    {
+      "name": "QZ_2_2",
+      "parent": "QZ_1_2",
+      "head": [
+        0.05865360423922539,
+        -0.10739227384328842,
+        0.8510771989822388
+      ],
+      "tail": [
+        0.06164997071027756,
+        -0.11074549704790115,
+        0.8319871425628662
+      ]
+    },
+    {
+      "name": "QZ_3_2",
+      "parent": "QZ_2_2",
+      "head": [
+        0.06164997071027756,
+        -0.11074549704790115,
+        0.8319871425628662
+      ],
+      "tail": [
+        0.06464833766222,
+        -0.11410089582204819,
+        0.8128979802131653
+      ]
+    },
+    {
+      "name": "QZ_4_2",
+      "parent": "QZ_3_2",
+      "head": [
+        0.06464833766222,
+        -0.11410089582204819,
+        0.8128979802131653
+      ],
+      "tail": [
+        0.06764862686395645,
+        -0.11745845526456833,
+        0.7938095927238464
+      ]
+    },
+    {
+      "name": "QZ_5_2",
+      "parent": "QZ_4_2",
+      "head": [
+        0.06764862686395645,
+        -0.11745845526456833,
+        0.7938095927238464
+      ],
+      "tail": [
+        0.07065077871084213,
+        -0.12081819027662277,
+        0.7747219800949097
+      ]
+    },
+    {
+      "name": "QZ_6_2",
+      "parent": "QZ_5_2",
+      "head": [
+        0.07065077871084213,
+        -0.12081819027662277,
+        0.7747219800949097
+      ],
+      "tail": [
+        0.07365473359823227,
+        -0.12418016046285629,
+        0.7556349635124207
+      ]
+    },
+    {
+      "name": "QZ_7_2",
+      "parent": "QZ_6_2",
+      "head": [
+        0.07365473359823227,
+        -0.12418016046285629,
+        0.7556349635124207
+      ],
+      "tail": [
+        0.07365473359823227,
+        -0.12418016046285629,
+        0.8356349468231201
+      ]
+    },
+    {
+      "name": "QZ_0_3",
+      "parent": "下半身",
+      "head": [
+        0.07031837850809097,
+        -0.09294785559177399,
+        0.8891672492027283
+      ],
+      "tail": [
+        0.07366874814033508,
+        -0.09634991735219955,
+        0.8701663613319397
+      ]
+    },
+    {
+      "name": "QZ_1_3",
+      "parent": "QZ_0_3",
+      "head": [
+        0.07366874814033508,
+        -0.09634991735219955,
+        0.8701663613319397
+      ],
+      "tail": [
+        0.077019102871418,
+        -0.09975196421146393,
+        0.8511655330657959
+      ]
+    },
+    {
+      "name": "QZ_2_3",
+      "parent": "QZ_1_3",
+      "head": [
+        0.077019102871418,
+        -0.09975196421146393,
+        0.8511655330657959
+      ],
+      "tail": [
+        0.08036945760250092,
+        -0.10315398871898651,
+        0.8321645259857178
+      ]
+    },
+    {
+      "name": "QZ_3_3",
+      "parent": "QZ_2_3",
+      "head": [
+        0.08036945760250092,
+        -0.10315398871898651,
+        0.8321645259857178
+      ],
+      "tail": [
+        0.08371983468532562,
+        -0.10655607283115387,
+        0.8131636381149292
+      ]
+    },
+    {
+      "name": "QZ_4_3",
+      "parent": "QZ_3_3",
+      "head": [
+        0.08371983468532562,
+        -0.10655607283115387,
+        0.8131636381149292
+      ],
+      "tail": [
+        0.08707020431756973,
+        -0.10995811969041824,
+        0.7941628098487854
+      ]
+    },
+    {
+      "name": "QZ_5_3",
+      "parent": "QZ_4_3",
+      "head": [
+        0.08707020431756973,
+        -0.10995811969041824,
+        0.7941628098487854
+      ],
+      "tail": [
+        0.09042056649923325,
+        -0.11336018145084381,
+        0.775161862373352
+      ]
+    },
+    {
+      "name": "QZ_6_3",
+      "parent": "QZ_5_3",
+      "head": [
+        0.09042056649923325,
+        -0.11336018145084381,
+        0.775161862373352
+      ],
+      "tail": [
+        0.09377095103263855,
+        -0.11676223576068878,
+        0.7561610341072083
+      ]
+    },
+    {
+      "name": "QZ_7_3",
+      "parent": "QZ_6_3",
+      "head": [
+        0.09377095103263855,
+        -0.11676223576068878,
+        0.7561610341072083
+      ],
+      "tail": [
+        0.09377095103263855,
+        -0.11676223576068878,
+        0.8361610174179077
+      ]
+    },
+    {
+      "name": "QZ_0_4",
+      "parent": "下半身",
+      "head": [
+        0.0834631621837616,
+        -0.08845782279968262,
+        0.8889877796173096
+      ],
+      "tail": [
+        0.08764363080263138,
+        -0.09176316112279892,
+        0.8701933026313782
+      ]
+    },
+    {
+      "name": "QZ_1_4",
+      "parent": "QZ_0_4",
+      "head": [
+        0.08764363080263138,
+        -0.09176316112279892,
+        0.8701933026313782
+      ],
+      "tail": [
+        0.09183204174041748,
+        -0.09506924450397491,
+        0.8513956069946289
+      ]
+    },
+    {
+      "name": "QZ_2_4",
+      "parent": "QZ_1_4",
+      "head": [
+        0.09183204174041748,
+        -0.09506924450397491,
+        0.8513956069946289
+      ],
+      "tail": [
+        0.0960279181599617,
+        -0.09837628155946732,
+        0.8325945734977722
+      ]
+    },
+    {
+      "name": "QZ_3_4",
+      "parent": "QZ_2_4",
+      "head": [
+        0.0960279181599617,
+        -0.09837628155946732,
+        0.8325945734977722
+      ],
+      "tail": [
+        0.1002308651804924,
+        -0.10168451815843582,
+        0.8137911558151245
+      ]
+    },
+    {
+      "name": "QZ_4_4",
+      "parent": "QZ_3_4",
+      "head": [
+        0.1002308651804924,
+        -0.10168451815843582,
+        0.8137911558151245
+      ],
+      "tail": [
+        0.1044403687119484,
+        -0.10499414056539536,
+        0.7949852347373962
+      ]
+    },
+    {
+      "name": "QZ_5_4",
+      "parent": "QZ_4_4",
+      "head": [
+        0.1044403687119484,
+        -0.10499414056539536,
+        0.7949852347373962
+      ],
+      "tail": [
+        0.10865597426891327,
+        -0.10830536484718323,
+        0.7761772274971008
+      ]
+    },
+    {
+      "name": "QZ_6_4",
+      "parent": "QZ_5_4",
+      "head": [
+        0.10865597426891327,
+        -0.10830536484718323,
+        0.7761772274971008
+      ],
+      "tail": [
+        0.1128772497177124,
+        -0.11161839216947556,
+        0.7573673129081726
+      ]
+    },
+    {
+      "name": "QZ_7_4",
+      "parent": "QZ_6_4",
+      "head": [
+        0.1128772497177124,
+        -0.11161839216947556,
+        0.7573673129081726
+      ],
+      "tail": [
+        0.1128772497177124,
+        -0.11161839216947556,
+        0.8373672962188721
+      ]
+    },
+    {
+      "name": "QZ_0_5",
+      "parent": "下半身",
+      "head": [
+        0.09223846346139908,
+        -0.08555072546005249,
+        0.8888814449310303
+      ],
+      "tail": [
+        0.09696722030639648,
+        -0.08886408805847168,
+        0.8702982664108276
+      ]
+    },
+    {
+      "name": "QZ_1_5",
+      "parent": "QZ_0_5",
+      "head": [
+        0.09696722030639648,
+        -0.08886408805847168,
+        0.8702982664108276
+      ],
+      "tail": [
+        0.10170906037092209,
+        -0.09217581897974014,
+        0.8517060875892639
+      ]
+    },
+    {
+      "name": "QZ_2_5",
+      "parent": "QZ_1_5",
+      "head": [
+        0.10170906037092209,
+        -0.09217581897974014,
+        0.8517060875892639
+      ],
+      "tail": [
+        0.106463223695755,
+        -0.09548638761043549,
+        0.8331053853034973
+      ]
+    },
+    {
+      "name": "QZ_3_5",
+      "parent": "QZ_2_5",
+      "head": [
+        0.106463223695755,
+        -0.09548638761043549,
+        0.8331053853034973
+      ],
+      "tail": [
+        0.11122890561819077,
+        -0.09879633039236069,
+        0.8144972920417786
+      ]
+    },
+    {
+      "name": "QZ_4_5",
+      "parent": "QZ_3_5",
+      "head": [
+        0.11122890561819077,
+        -0.09879633039236069,
+        0.8144972920417786
+      ],
+      "tail": [
+        0.1160053014755249,
+        -0.10210610926151276,
+        0.7958821654319763
+      ]
+    },
+    {
+      "name": "QZ_5_5",
+      "parent": "QZ_4_5",
+      "head": [
+        0.1160053014755249,
+        -0.10210610926151276,
+        0.7958821654319763
+      ],
+      "tail": [
+        0.12079162150621414,
+        -0.1054162085056305,
+        0.7772607207298279
+      ]
+    },
+    {
+      "name": "QZ_6_5",
+      "parent": "QZ_5_5",
+      "head": [
+        0.12079162150621414,
+        -0.1054162085056305,
+        0.7772607207298279
+      ],
+      "tail": [
+        0.1255870759487152,
+        -0.1087270975112915,
+        0.7586337327957153
+      ]
+    },
+    {
+      "name": "QZ_7_5",
+      "parent": "QZ_6_5",
+      "head": [
+        0.1255870759487152,
+        -0.1087270975112915,
+        0.7586337327957153
+      ],
+      "tail": [
+        0.1255870759487152,
+        -0.1087270975112915,
+        0.8386337161064148
+      ]
+    },
+    {
+      "name": "QZ_0_6",
+      "parent": "下半身",
+      "head": [
+        0.10127981007099152,
+        -0.07742489874362946,
+        0.8898599743843079
+      ],
+      "tail": [
+        0.10693732649087906,
+        -0.08048970997333527,
+        0.8713551163673401
+      ]
+    },
+    {
+      "name": "QZ_1_6",
+      "parent": "QZ_0_6",
+      "head": [
+        0.10693732649087906,
+        -0.08048970997333527,
+        0.8713551163673401
+      ],
+      "tail": [
+        0.11259487271308899,
+        -0.08355451375246048,
+        0.8528501987457275
+      ]
+    },
+    {
+      "name": "QZ_2_6",
+      "parent": "QZ_1_6",
+      "head": [
+        0.11259487271308899,
+        -0.08355451375246048,
+        0.8528501987457275
+      ],
+      "tail": [
+        0.11825235933065414,
+        -0.0866193100810051,
+        0.8343451023101807
+      ]
+    },
+    {
+      "name": "QZ_3_6",
+      "parent": "QZ_2_6",
+      "head": [
+        0.11825235933065414,
+        -0.0866193100810051,
+        0.8343451023101807
+      ],
+      "tail": [
+        0.12390989810228348,
+        -0.0896841287612915,
+        0.8158403038978577
+      ]
+    },
+    {
+      "name": "QZ_4_6",
+      "parent": "QZ_3_6",
+      "head": [
+        0.12390989810228348,
+        -0.0896841287612915,
+        0.8158403038978577
+      ],
+      "tail": [
+        0.12956741452217102,
+        -0.09274895489215851,
+        0.7973354458808899
+      ]
+    },
+    {
+      "name": "QZ_5_6",
+      "parent": "QZ_4_6",
+      "head": [
+        0.12956741452217102,
+        -0.09274895489215851,
+        0.7973354458808899
+      ],
+      "tail": [
+        0.13522492349147797,
+        -0.09581373631954193,
+        0.7788304090499878
+      ]
+    },
+    {
+      "name": "QZ_6_6",
+      "parent": "QZ_5_6",
+      "head": [
+        0.13522492349147797,
+        -0.09581373631954193,
+        0.7788304090499878
+      ],
+      "tail": [
+        0.1408824622631073,
+        -0.09887856245040894,
+        0.7603254318237305
+      ]
+    },
+    {
+      "name": "QZ_7_6",
+      "parent": "QZ_6_6",
+      "head": [
+        0.1408824622631073,
+        -0.09887856245040894,
+        0.7603254318237305
+      ],
+      "tail": [
+        0.1408824622631073,
+        -0.09887856245040894,
+        0.8403254151344299
+      ]
+    },
+    {
+      "name": "QZ_0_7",
+      "parent": "下半身",
+      "head": [
+        0.11007016897201538,
+        -0.06845640391111374,
+        0.8914861679077148
+      ],
+      "tail": [
+        0.11620848625898361,
+        -0.07114110887050629,
+        0.8729074001312256
+      ]
+    },
+    {
+      "name": "QZ_1_7",
+      "parent": "QZ_0_7",
+      "head": [
+        0.11620848625898361,
+        -0.07114110887050629,
+        0.8729074001312256
+      ],
+      "tail": [
+        0.12232358008623123,
+        -0.07382909953594208,
+        0.8543388843536377
+      ]
+    },
+    {
+      "name": "QZ_2_7",
+      "parent": "QZ_1_7",
+      "head": [
+        0.12232358008623123,
+        -0.07382909953594208,
+        0.8543388843536377
+      ],
+      "tail": [
+        0.12841686606407166,
+        -0.076519675552845,
+        0.8357798457145691
+      ]
+    },
+    {
+      "name": "QZ_3_7",
+      "parent": "QZ_2_7",
+      "head": [
+        0.12841686606407166,
+        -0.076519675552845,
+        0.8357798457145691
+      ],
+      "tail": [
+        0.13448984920978546,
+        -0.07921217381954193,
+        0.817229688167572
+      ]
+    },
+    {
+      "name": "QZ_4_7",
+      "parent": "QZ_3_7",
+      "head": [
+        0.13448984920978546,
+        -0.07921217381954193,
+        0.817229688167572
+      ],
+      "tail": [
+        0.14054393768310547,
+        -0.08190589398145676,
+        0.7986873984336853
+      ]
+    },
+    {
+      "name": "QZ_5_7",
+      "parent": "QZ_4_7",
+      "head": [
+        0.14054393768310547,
+        -0.08190589398145676,
+        0.7986873984336853
+      ],
+      "tail": [
+        0.1465805470943451,
+        -0.08460017293691635,
+        0.7801519632339478
+      ]
+    },
+    {
+      "name": "QZ_6_7",
+      "parent": "QZ_5_7",
+      "head": [
+        0.1465805470943451,
+        -0.08460017293691635,
+        0.7801519632339478
+      ],
+      "tail": [
+        0.1526011824607849,
+        -0.08729428797960281,
+        0.7616229057312012
+      ]
+    },
+    {
+      "name": "QZ_7_7",
+      "parent": "QZ_6_7",
+      "head": [
+        0.1526011824607849,
+        -0.08729428797960281,
+        0.7616229057312012
+      ],
+      "tail": [
+        0.1526011824607849,
+        -0.08729428797960281,
+        0.8416228890419006
+      ]
+    },
+    {
+      "name": "QZ_0_8",
+      "parent": "下半身",
+      "head": [
+        0.11612613499164581,
+        -0.0629597082734108,
+        0.8928653597831726
+      ],
+      "tail": [
+        0.12210546433925629,
+        -0.06492359936237335,
+        0.8742128610610962
+      ]
+    },
+    {
+      "name": "QZ_1_8",
+      "parent": "QZ_0_8",
+      "head": [
+        0.12210546433925629,
+        -0.06492359936237335,
+        0.8742128610610962
+      ],
+      "tail": [
+        0.12807194888591766,
+        -0.06689000874757767,
+        0.8555660843849182
+      ]
+    },
+    {
+      "name": "QZ_2_8",
+      "parent": "QZ_1_8",
+      "head": [
+        0.12807194888591766,
+        -0.06689000874757767,
+        0.8555660843849182
+      ],
+      "tail": [
+        0.1340264230966568,
+        -0.0688585564494133,
+        0.8369242548942566
+      ]
+    },
+    {
+      "name": "QZ_3_8",
+      "parent": "QZ_2_8",
+      "head": [
+        0.1340264230966568,
+        -0.0688585564494133,
+        0.8369242548942566
+      ],
+      "tail": [
+        0.13996972143650055,
+        -0.0708288848400116,
+        0.8182874917984009
+      ]
+    },
+    {
+      "name": "QZ_4_8",
+      "parent": "QZ_3_8",
+      "head": [
+        0.13996972143650055,
+        -0.0708288848400116,
+        0.8182874917984009
+      ],
+      "tail": [
+        0.14590255916118622,
+        -0.07280056923627853,
+        0.7996551394462585
+      ]
+    },
+    {
+      "name": "QZ_5_8",
+      "parent": "QZ_4_8",
+      "head": [
+        0.14590255916118622,
+        -0.07280056923627853,
+        0.7996551394462585
+      ],
+      "tail": [
+        0.1518257111310959,
+        -0.07477321475744247,
+        0.7810266017913818
+      ]
+    },
+    {
+      "name": "QZ_6_8",
+      "parent": "QZ_5_8",
+      "head": [
+        0.1518257111310959,
+        -0.07477321475744247,
+        0.7810266017913818
+      ],
+      "tail": [
+        0.15773998200893402,
+        -0.07674644142389297,
+        0.7624015808105469
+      ]
+    },
+    {
+      "name": "QZ_7_8",
+      "parent": "QZ_6_8",
+      "head": [
+        0.15773998200893402,
+        -0.07674644142389297,
+        0.7624015808105469
+      ],
+      "tail": [
+        0.15773998200893402,
+        -0.07674644142389297,
+        0.8424015641212463
+      ]
+    },
+    {
+      "name": "QZ_0_9",
+      "parent": "下半身",
+      "head": [
+        0.12295571714639664,
+        -0.05290939286351204,
+        0.8942353129386902
+      ],
+      "tail": [
+        0.1289396584033966,
+        -0.05398392677307129,
+        0.8756107687950134
+      ]
+    },
+    {
+      "name": "QZ_1_9",
+      "parent": "QZ_0_9",
+      "head": [
+        0.1289396584033966,
+        -0.05398392677307129,
+        0.8756107687950134
+      ],
+      "tail": [
+        0.13492357730865479,
+        -0.05505845323204994,
+        0.8569862842559814
+      ]
+    },
+    {
+      "name": "QZ_2_9",
+      "parent": "QZ_1_9",
+      "head": [
+        0.13492357730865479,
+        -0.05505845323204994,
+        0.8569862842559814
+      ],
+      "tail": [
+        0.14090751111507416,
+        -0.0561329647898674,
+        0.8383617997169495
+      ]
+    },
+    {
+      "name": "QZ_3_9",
+      "parent": "QZ_2_9",
+      "head": [
+        0.14090751111507416,
+        -0.0561329647898674,
+        0.8383617997169495
+      ],
+      "tail": [
+        0.14689144492149353,
+        -0.05720749869942665,
+        0.8197373151779175
+      ]
+    },
+    {
+      "name": "QZ_4_9",
+      "parent": "QZ_3_9",
+      "head": [
+        0.14689144492149353,
+        -0.05720749869942665,
+        0.8197373151779175
+      ],
+      "tail": [
+        0.1528753936290741,
+        -0.05828201770782471,
+        0.8011128306388855
+      ]
+    },
+    {
+      "name": "QZ_5_9",
+      "parent": "QZ_4_9",
+      "head": [
+        0.1528753936290741,
+        -0.05828201770782471,
+        0.8011128306388855
+      ],
+      "tail": [
+        0.15885931253433228,
+        -0.05935654044151306,
+        0.7824884653091431
+      ]
+    },
+    {
+      "name": "QZ_6_9",
+      "parent": "QZ_5_9",
+      "head": [
+        0.15885931253433228,
+        -0.05935654044151306,
+        0.7824884653091431
+      ],
+      "tail": [
+        0.16484327614307404,
+        -0.06043105944991112,
+        0.7638640403747559
+      ]
+    },
+    {
+      "name": "QZ_7_9",
+      "parent": "QZ_6_9",
+      "head": [
+        0.16484327614307404,
+        -0.06043105944991112,
+        0.7638640403747559
+      ],
+      "tail": [
+        0.16484327614307404,
+        -0.06043105944991112,
+        0.8438640236854553
+      ]
+    },
+    {
+      "name": "QZ_0_10",
+      "parent": "下半身",
+      "head": [
+        0.13036245107650757,
+        -0.03803446143865585,
+        0.8951268792152405
+      ],
+      "tail": [
+        0.1370542347431183,
+        -0.03763781860470772,
+        0.876751184463501
+      ]
+    },
+    {
+      "name": "QZ_1_10",
+      "parent": "QZ_0_10",
+      "head": [
+        0.1370542347431183,
+        -0.03763781860470772,
+        0.876751184463501
+      ],
+      "tail": [
+        0.14374326169490814,
+        -0.037242427468299866,
+        0.8583754301071167
+      ]
+    },
+    {
+      "name": "QZ_2_10",
+      "parent": "QZ_1_10",
+      "head": [
+        0.14374326169490814,
+        -0.037242427468299866,
+        0.8583754301071167
+      ],
+      "tail": [
+        0.1504296362400055,
+        -0.03684822842478752,
+        0.8399999141693115
+      ]
+    },
+    {
+      "name": "QZ_3_10",
+      "parent": "QZ_2_10",
+      "head": [
+        0.1504296362400055,
+        -0.03684822842478752,
+        0.8399999141693115
+      ],
+      "tail": [
+        0.15711361169815063,
+        -0.036455169320106506,
+        0.8216245770454407
+      ]
+    },
+    {
+      "name": "QZ_4_10",
+      "parent": "QZ_3_10",
+      "head": [
+        0.15711361169815063,
+        -0.036455169320106506,
+        0.8216245770454407
+      ],
+      "tail": [
+        0.16379527747631073,
+        -0.03606318309903145,
+        0.8032493591308594
+      ]
+    },
+    {
+      "name": "QZ_5_10",
+      "parent": "QZ_4_10",
+      "head": [
+        0.16379527747631073,
+        -0.03606318309903145,
+        0.8032493591308594
+      ],
+      "tail": [
+        0.17047476768493652,
+        -0.035672225058078766,
+        0.7848742008209229
+      ]
+    },
+    {
+      "name": "QZ_6_10",
+      "parent": "QZ_5_10",
+      "head": [
+        0.17047476768493652,
+        -0.035672225058078766,
+        0.7848742008209229
+      ],
+      "tail": [
+        0.17715229094028473,
+        -0.035282231867313385,
+        0.7664991617202759
+      ]
+    },
+    {
+      "name": "QZ_7_10",
+      "parent": "QZ_6_10",
+      "head": [
+        0.17715229094028473,
+        -0.035282231867313385,
+        0.7664991617202759
+      ],
+      "tail": [
+        0.17715229094028473,
+        -0.035282231867313385,
+        0.8464991450309753
+      ]
+    },
+    {
+      "name": "QZ_0_11",
+      "parent": "下半身",
+      "head": [
+        0.13423535227775574,
+        -0.026213523000478745,
+        0.8952155709266663
+      ],
+      "tail": [
+        0.1415308117866516,
+        -0.024810802191495895,
+        0.8771256804466248
+      ]
+    },
+    {
+      "name": "QZ_1_11",
+      "parent": "QZ_0_11",
+      "head": [
+        0.1415308117866516,
+        -0.024810802191495895,
+        0.8771256804466248
+      ],
+      "tail": [
+        0.14882348477840424,
+        -0.023409435525536537,
+        0.859035849571228
+      ]
+    },
+    {
+      "name": "QZ_2_11",
+      "parent": "QZ_1_11",
+      "head": [
+        0.14882348477840424,
+        -0.023409435525536537,
+        0.859035849571228
+      ],
+      "tail": [
+        0.15611352026462555,
+        -0.022009342908859253,
+        0.8409460186958313
+      ]
+    },
+    {
+      "name": "QZ_3_11",
+      "parent": "QZ_2_11",
+      "head": [
+        0.15611352026462555,
+        -0.022009342908859253,
+        0.8409460186958313
+      ],
+      "tail": [
+        0.16340109705924988,
+        -0.020610487088561058,
+        0.8228563666343689
+      ]
+    },
+    {
+      "name": "QZ_4_11",
+      "parent": "QZ_3_11",
+      "head": [
+        0.16340109705924988,
+        -0.020610487088561058,
+        0.8228563666343689
+      ],
+      "tail": [
+        0.17068637907505035,
+        -0.019212786108255386,
+        0.8047668933868408
+      ]
+    },
+    {
+      "name": "QZ_5_11",
+      "parent": "QZ_4_11",
+      "head": [
+        0.17068637907505035,
+        -0.019212786108255386,
+        0.8047668933868408
+      ],
+      "tail": [
+        0.17796947062015533,
+        -0.01781618408858776,
+        0.786677360534668
+      ]
+    },
+    {
+      "name": "QZ_6_11",
+      "parent": "QZ_5_11",
+      "head": [
+        0.17796947062015533,
+        -0.01781618408858776,
+        0.786677360534668
+      ],
+      "tail": [
+        0.18525055050849915,
+        -0.01642061583697796,
+        0.7685878872871399
+      ]
+    },
+    {
+      "name": "QZ_7_11",
+      "parent": "QZ_6_11",
+      "head": [
+        0.18525055050849915,
+        -0.01642061583697796,
+        0.7685878872871399
+      ],
+      "tail": [
+        0.18525055050849915,
+        -0.01642061583697796,
+        0.8485878705978394
+      ]
+    },
+    {
+      "name": "QZ_0_12",
+      "parent": "下半身",
+      "head": [
+        0.1335075944662094,
+        -0.02065654657781124,
+        0.8951150178909302
+      ],
+      "tail": [
+        0.14114615321159363,
+        -0.018974965438246727,
+        0.8771524429321289
+      ]
+    },
+    {
+      "name": "QZ_1_12",
+      "parent": "QZ_0_12",
+      "head": [
+        0.14114615321159363,
+        -0.018974965438246727,
+        0.8771524429321289
+      ],
+      "tail": [
+        0.14878471195697784,
+        -0.017293382436037064,
+        0.8591898083686829
+      ]
+    },
+    {
+      "name": "QZ_2_12",
+      "parent": "QZ_1_12",
+      "head": [
+        0.14878471195697784,
+        -0.017293382436037064,
+        0.8591898083686829
+      ],
+      "tail": [
+        0.15642322599887848,
+        -0.015611797571182251,
+        0.8412268757820129
+      ]
+    },
+    {
+      "name": "QZ_3_12",
+      "parent": "QZ_2_12",
+      "head": [
+        0.15642322599887848,
+        -0.015611797571182251,
+        0.8412268757820129
+      ],
+      "tail": [
+        0.16406181454658508,
+        -0.013930214568972588,
+        0.8232643604278564
+      ]
+    },
+    {
+      "name": "QZ_4_12",
+      "parent": "QZ_3_12",
+      "head": [
+        0.16406181454658508,
+        -0.013930214568972588,
+        0.8232643604278564
+      ],
+      "tail": [
+        0.1717003434896469,
+        -0.012248632498085499,
+        0.8053017258644104
+      ]
+    },
+    {
+      "name": "QZ_5_12",
+      "parent": "QZ_4_12",
+      "head": [
+        0.1717003434896469,
+        -0.012248632498085499,
+        0.8053017258644104
+      ],
+      "tail": [
+        0.17933888733386993,
+        -0.010567049495875835,
+        0.7873390913009644
+      ]
+    },
+    {
+      "name": "QZ_6_12",
+      "parent": "QZ_5_12",
+      "head": [
+        0.17933888733386993,
+        -0.010567049495875835,
+        0.7873390913009644
+      ],
+      "tail": [
+        0.18697746098041534,
+        -0.008885467424988747,
+        0.7693764567375183
+      ]
+    },
+    {
+      "name": "QZ_7_12",
+      "parent": "QZ_6_12",
+      "head": [
+        0.18697746098041534,
+        -0.008885467424988747,
+        0.7693764567375183
+      ],
+      "tail": [
+        0.18697746098041534,
+        -0.008885467424988747,
+        0.8493764400482178
+      ]
+    },
+    {
+      "name": "QH_0_0",
+      "parent": "下半身",
+      "head": [
+        0.06472969055175781,
+        0.07330267876386642,
+        0.8891003131866455
+      ],
+      "tail": [
+        0.0715026929974556,
+        0.08855738490819931,
+        0.8527176380157471
+      ]
+    },
+    {
+      "name": "QH_1_0",
+      "parent": "QH_0_0",
+      "head": [
+        0.0715026929974556,
+        0.08855738490819931,
+        0.8527176380157471
+      ],
+      "tail": [
+        0.07811962068080902,
+        0.10397901386022568,
+        0.8162996768951416
+      ]
+    },
+    {
+      "name": "QH_2_0",
+      "parent": "QH_1_0",
+      "head": [
+        0.07811962068080902,
+        0.10397901386022568,
+        0.8162996768951416
+      ],
+      "tail": [
+        0.08453314006328583,
+        0.11961764842271805,
+        0.7798013091087341
+      ]
+    },
+    {
+      "name": "QH_3_0",
+      "parent": "QH_2_0",
+      "head": [
+        0.08453314006328583,
+        0.11961764842271805,
+        0.7798013091087341
+      ],
+      "tail": [
+        0.09069579839706421,
+        0.13552330434322357,
+        0.7431769371032715
+      ]
+    },
+    {
+      "name": "QH_4_0",
+      "parent": "QH_3_0",
+      "head": [
+        0.09069579839706421,
+        0.13552330434322357,
+        0.7431769371032715
+      ],
+      "tail": [
+        0.0965602770447731,
+        0.15174609422683716,
+        0.7063814401626587
+      ]
+    },
+    {
+      "name": "QH_5_0",
+      "parent": "QH_4_0",
+      "head": [
+        0.0965602770447731,
+        0.15174609422683716,
+        0.7063814401626587
+      ],
+      "tail": [
+        0.1020791232585907,
+        0.1683359295129776,
+        0.6693689823150635
+      ]
+    },
+    {
+      "name": "QH_6_0",
+      "parent": "QH_5_0",
+      "head": [
+        0.1020791232585907,
+        0.1683359295129776,
+        0.6693689823150635
+      ],
+      "tail": [
+        0.10720498114824295,
+        0.18534298241138458,
+        0.6320942640304565
+      ]
+    },
+    {
+      "name": "QH_7_0",
+      "parent": "QH_6_0",
+      "head": [
+        0.10720498114824295,
+        0.18534298241138458,
+        0.6320942640304565
+      ],
+      "tail": [
+        0.11189043521881104,
+        0.2028171867132187,
+        0.594511866569519
+      ]
+    },
+    {
+      "name": "QH_8_0",
+      "parent": "QH_7_0",
+      "head": [
+        0.11189043521881104,
+        0.2028171867132187,
+        0.594511866569519
+      ],
+      "tail": [
+        0.11608812212944031,
+        0.22080865502357483,
+        0.5565764307975769
+      ]
+    },
+    {
+      "name": "QH_9_0",
+      "parent": "QH_8_0",
+      "head": [
+        0.11608812212944031,
+        0.22080865502357483,
+        0.5565764307975769
+      ],
+      "tail": [
+        0.11975063383579254,
+        0.23936742544174194,
+        0.5182422995567322
+      ]
+    },
+    {
+      "name": "QH_10_0",
+      "parent": "QH_9_0",
+      "head": [
+        0.11975063383579254,
+        0.23936742544174194,
+        0.5182422995567322
+      ],
+      "tail": [
+        0.1228305920958519,
+        0.25854355096817017,
+        0.47946420311927795
+      ]
+    },
+    {
+      "name": "QH_11_0",
+      "parent": "QH_10_0",
+      "head": [
+        0.1228305920958519,
+        0.25854355096817017,
+        0.47946420311927795
+      ],
+      "tail": [
+        0.12528060376644135,
+        0.27838703989982605,
+        0.4401967227458954
+      ]
+    },
+    {
+      "name": "QH_12_0",
+      "parent": "QH_11_0",
+      "head": [
+        0.12528060376644135,
+        0.27838703989982605,
+        0.4401967227458954
+      ],
+      "tail": [
+        0.12528060376644135,
+        0.27838703989982605,
+        0.5201967358589172
+      ]
+    },
+    {
+      "name": "QH_0_1",
+      "parent": "下半身",
+      "head": [
+        0.07068431377410889,
+        0.07299824804067612,
+        0.8909288644790649
+      ],
+      "tail": [
+        0.07865402847528458,
+        0.08766615390777588,
+        0.8546774387359619
+      ]
+    },
+    {
+      "name": "QH_1_1",
+      "parent": "QH_0_1",
+      "head": [
+        0.07865402847528458,
+        0.08766615390777588,
+        0.8546774387359619
+      ],
+      "tail": [
+        0.08644210547208786,
+        0.10247885435819626,
+        0.8183726072311401
+      ]
+    },
+    {
+      "name": "QH_2_1",
+      "parent": "QH_1_1",
+      "head": [
+        0.08644210547208786,
+        0.10247885435819626,
+        0.8183726072311401
+      ],
+      "tail": [
+        0.09401598572731018,
+        0.11748190969228745,
+        0.7819718718528748
+      ]
+    },
+    {
+      "name": "QH_3_1",
+      "parent": "QH_2_1",
+      "head": [
+        0.09401598572731018,
+        0.11748190969228745,
+        0.7819718718528748
+      ],
+      "tail": [
+        0.1013430580496788,
+        0.13272079825401306,
+        0.7454324960708618
+      ]
+    },
+    {
+      "name": "QH_4_1",
+      "parent": "QH_3_1",
+      "head": [
+        0.1013430580496788,
+        0.13272079825401306,
+        0.7454324960708618
+      ],
+      "tail": [
+        0.10839077830314636,
+        0.14824114739894867,
+        0.7087120413780212
+      ]
+    },
+    {
+      "name": "QH_5_1",
+      "parent": "QH_4_1",
+      "head": [
+        0.10839077830314636,
+        0.14824114739894867,
+        0.7087120413780212
+      ],
+      "tail": [
+        0.11512652784585953,
+        0.1640884429216385,
+        0.6717678904533386
+      ]
+    },
+    {
+      "name": "QH_6_1",
+      "parent": "QH_5_1",
+      "head": [
+        0.11512652784585953,
+        0.1640884429216385,
+        0.6717678904533386
+      ],
+      "tail": [
+        0.12151776254177094,
+        0.18030822277069092,
+        0.63455730676651
+      ]
+    },
+    {
+      "name": "QH_7_1",
+      "parent": "QH_6_1",
+      "head": [
+        0.12151776254177094,
+        0.18030822277069092,
+        0.63455730676651
+      ],
+      "tail": [
+        0.12753190100193024,
+        0.19694606959819794,
+        0.5970379114151001
+      ]
+    },
+    {
+      "name": "QH_8_1",
+      "parent": "QH_7_1",
+      "head": [
+        0.12753190100193024,
+        0.19694606959819794,
+        0.5970379114151001
+      ],
+      "tail": [
+        0.1331363469362259,
+        0.21404750645160675,
+        0.5591670870780945
+      ]
+    },
+    {
+      "name": "QH_9_1",
+      "parent": "QH_8_1",
+      "head": [
+        0.1331363469362259,
+        0.21404750645160675,
+        0.5591670870780945
+      ],
+      "tail": [
+        0.13829851150512695,
+        0.23165802657604218,
+        0.5209022164344788
+      ]
+    },
+    {
+      "name": "QH_10_1",
+      "parent": "QH_9_1",
+      "head": [
+        0.13829851150512695,
+        0.23165802657604218,
+        0.5209022164344788
+      ],
+      "tail": [
+        0.14298588037490845,
+        0.24982330203056335,
+        0.48220089077949524
+      ]
+    },
+    {
+      "name": "QH_11_1",
+      "parent": "QH_10_1",
+      "head": [
+        0.14298588037490845,
+        0.24982330203056335,
+        0.48220089077949524
+      ],
+      "tail": [
+        0.14716579020023346,
+        0.26858872175216675,
+        0.4430203139781952
+      ]
+    },
+    {
+      "name": "QH_12_1",
+      "parent": "QH_11_1",
+      "head": [
+        0.14716579020023346,
+        0.26858872175216675,
+        0.4430203139781952
+      ],
+      "tail": [
+        0.14716579020023346,
+        0.26858872175216675,
+        0.523020327091217
+      ]
+    },
+    {
+      "name": "QH_0_2",
+      "parent": "下半身",
+      "head": [
+        0.08387645334005356,
+        0.06781688332557678,
+        0.8935621380805969
+      ],
+      "tail": [
+        0.09469205886125565,
+        0.08079163730144501,
+        0.857580304145813
+      ]
+    },
+    {
+      "name": "QH_1_2",
+      "parent": "QH_0_2",
+      "head": [
+        0.09469205886125565,
+        0.08079163730144501,
+        0.857580304145813
+      ],
+      "tail": [
+        0.10528180748224258,
+        0.09389311820268631,
+        0.8215180039405823
+      ]
+    },
+    {
+      "name": "QH_2_2",
+      "parent": "QH_1_2",
+      "head": [
+        0.10528180748224258,
+        0.09389311820268631,
+        0.8215180039405823
+      ],
+      "tail": [
+        0.1156473308801651,
+        0.10714912414550781,
+        0.7853372693061829
+      ]
+    },
+    {
+      "name": "QH_3_2",
+      "parent": "QH_2_2",
+      "head": [
+        0.1156473308801651,
+        0.10714912414550781,
+        0.7853372693061829
+      ],
+      "tail": [
+        0.12579022347927094,
+        0.12058734893798828,
+        0.7490002512931824
+      ]
+    },
+    {
+      "name": "QH_4_2",
+      "parent": "QH_3_2",
+      "head": [
+        0.12579022347927094,
+        0.12058734893798828,
+        0.7490002512931824
+      ],
+      "tail": [
+        0.13571208715438843,
+        0.13423557579517365,
+        0.7124688029289246
+      ]
+    },
+    {
+      "name": "QH_5_2",
+      "parent": "QH_4_2",
+      "head": [
+        0.13571208715438843,
+        0.13423557579517365,
+        0.7124688029289246
+      ],
+      "tail": [
+        0.14541445672512054,
+        0.14812155067920685,
+        0.6757047772407532
+      ]
+    },
+    {
+      "name": "QH_6_2",
+      "parent": "QH_5_2",
+      "head": [
+        0.14541445672512054,
+        0.14812155067920685,
+        0.6757047772407532
+      ],
+      "tail": [
+        0.154899001121521,
+        0.16227295994758606,
+        0.6386703848838806
+      ]
+    },
+    {
+      "name": "QH_7_2",
+      "parent": "QH_6_2",
+      "head": [
+        0.154899001121521,
+        0.16227295994758606,
+        0.6386703848838806
+      ],
+      "tail": [
+        0.16416725516319275,
+        0.1767176389694214,
+        0.6013274788856506
+      ]
+    },
+    {
+      "name": "QH_8_2",
+      "parent": "QH_7_2",
+      "head": [
+        0.16416725516319275,
+        0.1767176389694214,
+        0.6013274788856506
+      ],
+      "tail": [
+        0.17322084307670593,
+        0.1914832442998886,
+        0.5636380314826965
+      ]
+    },
+    {
+      "name": "QH_9_2",
+      "parent": "QH_8_2",
+      "head": [
+        0.17322084307670593,
+        0.1914832442998886,
+        0.5636380314826965
+      ],
+      "tail": [
+        0.1820612996816635,
+        0.20659759640693665,
+        0.5255641341209412
+      ]
+    },
+    {
+      "name": "QH_10_2",
+      "parent": "QH_9_2",
+      "head": [
+        0.1820612996816635,
+        0.20659759640693665,
+        0.5255641341209412
+      ],
+      "tail": [
+        0.1906903088092804,
+        0.22208836674690247,
+        0.4870675802230835
+      ]
+    },
+    {
+      "name": "QH_11_2",
+      "parent": "QH_10_2",
+      "head": [
+        0.1906903088092804,
+        0.22208836674690247,
+        0.4870675802230835
+      ],
+      "tail": [
+        0.19910942018032074,
+        0.2379833608865738,
+        0.4481106102466583
+      ]
+    },
+    {
+      "name": "QH_12_2",
+      "parent": "QH_11_2",
+      "head": [
+        0.19910942018032074,
+        0.2379833608865738,
+        0.4481106102466583
+      ],
+      "tail": [
+        0.19910942018032074,
+        0.2379833608865738,
+        0.5281106233596802
+      ]
+    },
+    {
+      "name": "QH_0_3",
+      "parent": "下半身",
+      "head": [
+        0.09509066492319107,
+        0.0621863454580307,
+        0.8949722647666931
+      ],
+      "tail": [
+        0.10778718441724777,
+        0.0739678144454956,
+        0.8591238856315613
+      ]
+    },
+    {
+      "name": "QH_1_3",
+      "parent": "QH_0_3",
+      "head": [
+        0.10778718441724777,
+        0.0739678144454956,
+        0.8591238856315613
+      ],
+      "tail": [
+        0.12018995732069016,
+        0.08589741587638855,
+        0.8231814503669739
+      ]
+    },
+    {
+      "name": "QH_2_3",
+      "parent": "QH_1_3",
+      "head": [
+        0.12018995732069016,
+        0.08589741587638855,
+        0.8231814503669739
+      ],
+      "tail": [
+        0.132325679063797,
+        0.09798850864171982,
+        0.7871091365814209
+      ]
+    },
+    {
+      "name": "QH_3_3",
+      "parent": "QH_2_3",
+      "head": [
+        0.132325679063797,
+        0.09798850864171982,
+        0.7871091365814209
+      ],
+      "tail": [
+        0.1442210078239441,
+        0.1102544441819191,
+        0.7508716583251953
+      ]
+    },
+    {
+      "name": "QH_4_3",
+      "parent": "QH_3_3",
+      "head": [
+        0.1442210078239441,
+        0.1102544441819191,
+        0.7508716583251953
+      ],
+      "tail": [
+        0.15590262413024902,
+        0.12270853668451309,
+        0.7144332528114319
+      ]
+    },
+    {
+      "name": "QH_5_3",
+      "parent": "QH_4_3",
+      "head": [
+        0.15590262413024902,
+        0.12270853668451309,
+        0.7144332528114319
+      ],
+      "tail": [
+        0.1673971563577652,
+        0.13536414504051208,
+        0.6777581572532654
+      ]
+    },
+    {
+      "name": "QH_6_3",
+      "parent": "QH_5_3",
+      "head": [
+        0.1673971563577652,
+        0.13536414504051208,
+        0.6777581572532654
+      ],
+      "tail": [
+        0.17873124778270721,
+        0.14823457598686218,
+        0.6408108472824097
+      ]
+    },
+    {
+      "name": "QH_7_3",
+      "parent": "QH_6_3",
+      "head": [
+        0.17873124778270721,
+        0.14823457598686218,
+        0.6408108472824097
+      ],
+      "tail": [
+        0.18993167579174042,
+        0.16133324801921844,
+        0.6035557389259338
+      ]
+    },
+    {
+      "name": "QH_8_3",
+      "parent": "QH_7_3",
+      "head": [
+        0.18993167579174042,
+        0.16133324801921844,
+        0.6035557389259338
+      ],
+      "tail": [
+        0.20102497935295105,
+        0.1746734231710434,
+        0.5659573078155518
+      ]
+    },
+    {
+      "name": "QH_9_3",
+      "parent": "QH_8_3",
+      "head": [
+        0.20102497935295105,
+        0.1746734231710434,
+        0.5659573078155518
+      ],
+      "tail": [
+        0.21203792095184326,
+        0.18826846778392792,
+        0.527979850769043
+      ]
+    },
+    {
+      "name": "QH_10_3",
+      "parent": "QH_9_3",
+      "head": [
+        0.21203792095184326,
+        0.18826846778392792,
+        0.527979850769043
+      ],
+      "tail": [
+        0.22299712896347046,
+        0.2021317481994629,
+        0.4895877242088318
+      ]
+    },
+    {
+      "name": "QH_11_3",
+      "parent": "QH_10_3",
+      "head": [
+        0.22299712896347046,
+        0.2021317481994629,
+        0.4895877242088318
+      ],
+      "tail": [
+        0.23392923176288605,
+        0.21627657115459442,
+        0.4507453441619873
+      ]
+    },
+    {
+      "name": "QH_12_3",
+      "parent": "QH_11_3",
+      "head": [
+        0.23392923176288605,
+        0.21627657115459442,
+        0.4507453441619873
+      ],
+      "tail": [
+        0.23392923176288605,
+        0.21627657115459442,
+        0.5307453274726868
+      ]
+    },
+    {
+      "name": "QH_0_4",
+      "parent": "下半身",
+      "head": [
+        0.1012721061706543,
+        0.0573389008641243,
+        0.8949399590492249
+      ],
+      "tail": [
+        0.11486860364675522,
+        0.06843369454145432,
+        0.8591177463531494
+      ]
+    },
+    {
+      "name": "QH_1_4",
+      "parent": "QH_0_4",
+      "head": [
+        0.11486860364675522,
+        0.06843369454145432,
+        0.8591177463531494
+      ],
+      "tail": [
+        0.12812668085098267,
+        0.07971040159463882,
+        0.8232018351554871
+      ]
+    },
+    {
+      "name": "QH_2_4",
+      "parent": "QH_1_4",
+      "head": [
+        0.12812668085098267,
+        0.07971040159463882,
+        0.8232018351554871
+      ],
+      "tail": [
+        0.14108587801456451,
+        0.09117244184017181,
+        0.7871574759483337
+      ]
+    },
+    {
+      "name": "QH_3_4",
+      "parent": "QH_2_4",
+      "head": [
+        0.14108587801456451,
+        0.09117244184017181,
+        0.7871574759483337
+      ],
+      "tail": [
+        0.1537855714559555,
+        0.1028231531381607,
+        0.7509488463401794
+      ]
+    },
+    {
+      "name": "QH_4_4",
+      "parent": "QH_3_4",
+      "head": [
+        0.1537855714559555,
+        0.1028231531381607,
+        0.7509488463401794
+      ],
+      "tail": [
+        0.16626527905464172,
+        0.1146659329533577,
+        0.7145407199859619
+      ]
+    },
+    {
+      "name": "QH_5_4",
+      "parent": "QH_4_4",
+      "head": [
+        0.16626527905464172,
+        0.1146659329533577,
+        0.7145407199859619
+      ],
+      "tail": [
+        0.1785643845796585,
+        0.126704141497612,
+        0.6778971552848816
+      ]
+    },
+    {
+      "name": "QH_6_4",
+      "parent": "QH_5_4",
+      "head": [
+        0.1785643845796585,
+        0.126704141497612,
+        0.6778971552848816
+      ],
+      "tail": [
+        0.19072243571281433,
+        0.13894116878509521,
+        0.6409830451011658
+      ]
+    },
+    {
+      "name": "QH_7_4",
+      "parent": "QH_6_4",
+      "head": [
+        0.19072243571281433,
+        0.13894116878509521,
+        0.6409830451011658
+      ],
+      "tail": [
+        0.20277883112430573,
+        0.15138038992881775,
+        0.6037627458572388
+      ]
+    },
+    {
+      "name": "QH_8_4",
+      "parent": "QH_7_4",
+      "head": [
+        0.20277883112430573,
+        0.15138038992881775,
+        0.6037627458572388
+      ],
+      "tail": [
+        0.2147730141878128,
+        0.1640251725912094,
+        0.5662007331848145
+      ]
+    },
+    {
+      "name": "QH_9_4",
+      "parent": "QH_8_4",
+      "head": [
+        0.2147730141878128,
+        0.1640251725912094,
+        0.5662007331848145
+      ],
+      "tail": [
+        0.22674447298049927,
+        0.1768788844347,
+        0.5282617211341858
+      ]
+    },
+    {
+      "name": "QH_10_4",
+      "parent": "QH_9_4",
+      "head": [
+        0.22674447298049927,
+        0.1768788844347,
+        0.5282617211341858
+      ],
+      "tail": [
+        0.23873268067836761,
+        0.18994495272636414,
+        0.4899100363254547
+      ]
+    },
+    {
+      "name": "QH_11_4",
+      "parent": "QH_10_4",
+      "head": [
+        0.23873268067836761,
+        0.18994495272636414,
+        0.4899100363254547
+      ],
+      "tail": [
+        0.2507770359516144,
+        0.20322667062282562,
+        0.45111024379730225
+      ]
+    },
+    {
+      "name": "QH_12_4",
+      "parent": "QH_11_4",
+      "head": [
+        0.2507770359516144,
+        0.20322667062282562,
+        0.45111024379730225
+      ],
+      "tail": [
+        0.2507770359516144,
+        0.20322667062282562,
+        0.5311102271080017
+      ]
+    },
+    {
+      "name": "QH_0_5",
+      "parent": "下半身",
+      "head": [
+        0.11050982028245926,
+        0.04883107542991638,
+        0.8952478766441345
+      ],
+      "tail": [
+        0.12545841932296753,
+        0.05868060514330864,
+        0.8594706058502197
+      ]
+    },
+    {
+      "name": "QH_1_5",
+      "parent": "QH_0_5",
+      "head": [
+        0.12545841932296753,
+        0.05868060514330864,
+        0.8594706058502197
+      ],
+      "tail": [
+        0.1400027573108673,
+        0.06877268105745316,
+        0.8235976099967957
+      ]
+    },
+    {
+      "name": "QH_2_5",
+      "parent": "QH_1_5",
+      "head": [
+        0.1400027573108673,
+        0.06877268105745316,
+        0.8235976099967957
+      ],
+      "tail": [
+        0.15420159697532654,
+        0.07909300923347473,
+        0.7875946760177612
+      ]
+    },
+    {
+      "name": "QH_3_5",
+      "parent": "QH_2_5",
+      "head": [
+        0.15420159697532654,
+        0.07909300923347473,
+        0.7875946760177612
+      ],
+      "tail": [
+        0.16811352968215942,
+        0.08962725102901459,
+        0.7514263987541199
+      ]
+    },
+    {
+      "name": "QH_4_5",
+      "parent": "QH_3_5",
+      "head": [
+        0.16811352968215942,
+        0.08962725102901459,
+        0.7514263987541199
+      ],
+      "tail": [
+        0.18179726600646973,
+        0.10036113858222961,
+        0.7150583267211914
+      ]
+    },
+    {
+      "name": "QH_5_5",
+      "parent": "QH_4_5",
+      "head": [
+        0.18179726600646973,
+        0.10036113858222961,
+        0.7150583267211914
+      ],
+      "tail": [
+        0.19531144201755524,
+        0.11128031462430954,
+        0.6784553527832031
+      ]
+    },
+    {
+      "name": "QH_6_5",
+      "parent": "QH_5_5",
+      "head": [
+        0.19531144201755524,
+        0.11128031462430954,
+        0.6784553527832031
+      ],
+      "tail": [
+        0.20871466398239136,
+        0.12237050384283066,
+        0.6415826082229614
+      ]
+    },
+    {
+      "name": "QH_7_5",
+      "parent": "QH_6_5",
+      "head": [
+        0.20871466398239136,
+        0.12237050384283066,
+        0.6415826082229614
+      ],
+      "tail": [
+        0.222065731883049,
+        0.13361738622188568,
+        0.6044055223464966
+      ]
+    },
+    {
+      "name": "QH_8_5",
+      "parent": "QH_7_5",
+      "head": [
+        0.222065731883049,
+        0.13361738622188568,
+        0.6044055223464966
+      ],
+      "tail": [
+        0.23542313277721405,
+        0.14500664174556732,
+        0.5668889284133911
+      ]
+    },
+    {
+      "name": "QH_9_5",
+      "parent": "QH_8_5",
+      "head": [
+        0.23542313277721405,
+        0.14500664174556732,
+        0.5668889284133911
+      ],
+      "tail": [
+        0.24884560704231262,
+        0.1565239578485489,
+        0.5289981961250305
+      ]
+    },
+    {
+      "name": "QH_10_5",
+      "parent": "QH_9_5",
+      "head": [
+        0.24884560704231262,
+        0.1565239578485489,
+        0.5289981961250305
+      ],
+      "tail": [
+        0.2623918950557709,
+        0.16815507411956787,
+        0.4906983971595764
+      ]
+    },
+    {
+      "name": "QH_11_5",
+      "parent": "QH_10_5",
+      "head": [
+        0.2623918950557709,
+        0.16815507411956787,
+        0.4906983971595764
+      ],
+      "tail": [
+        0.27612054347991943,
+        0.1798856109380722,
+        0.45195475220680237
+      ]
+    },
+    {
+      "name": "QH_12_5",
+      "parent": "QH_11_5",
+      "head": [
+        0.27612054347991943,
+        0.1798856109380722,
+        0.45195475220680237
+      ],
+      "tail": [
+        0.27612054347991943,
+        0.1798856109380722,
+        0.5319547653198242
+      ]
+    },
+    {
+      "name": "QH_0_6",
+      "parent": "下半身",
+      "head": [
+        0.11584047973155975,
+        0.043076042085886,
+        0.8956635594367981
+      ],
+      "tail": [
+        0.13154727220535278,
+        0.05208510160446167,
+        0.8599156737327576
+      ]
+    },
+    {
+      "name": "QH_1_6",
+      "parent": "QH_0_6",
+      "head": [
+        0.13154727220535278,
+        0.05208510160446167,
+        0.8599156737327576
+      ],
+      "tail": [
+        0.1468125581741333,
+        0.061378344893455505,
+        0.8240684866905212
+      ]
+    },
+    {
+      "name": "QH_2_6",
+      "parent": "QH_1_6",
+      "head": [
+        0.1468125581741333,
+        0.061378344893455505,
+        0.8240684866905212
+      ],
+      "tail": [
+        0.16170606017112732,
+        0.07092956453561783,
+        0.7880882620811462
+      ]
+    },
+    {
+      "name": "QH_3_6",
+      "parent": "QH_2_6",
+      "head": [
+        0.16170606017112732,
+        0.07092956453561783,
+        0.7880882620811462
+      ],
+      "tail": [
+        0.17629733681678772,
+        0.08071253448724747,
+        0.7519406080245972
+      ]
+    },
+    {
+      "name": "QH_4_6",
+      "parent": "QH_3_6",
+      "head": [
+        0.17629733681678772,
+        0.08071253448724747,
+        0.7519406080245972
+      ],
+      "tail": [
+        0.19065606594085693,
+        0.09070104360580444,
+        0.7155914306640625
+      ]
+    },
+    {
+      "name": "QH_5_6",
+      "parent": "QH_4_6",
+      "head": [
+        0.19065606594085693,
+        0.09070104360580444,
+        0.7155914306640625
+      ],
+      "tail": [
+        0.20485185086727142,
+        0.10086880624294281,
+        0.6790062785148621
+      ]
+    },
+    {
+      "name": "QH_6_6",
+      "parent": "QH_5_6",
+      "head": [
+        0.20485185086727142,
+        0.10086880624294281,
+        0.6790062785148621
+      ],
+      "tail": [
+        0.21895432472229004,
+        0.11118964105844498,
+        0.6421512365341187
+      ]
+    },
+    {
+      "name": "QH_7_6",
+      "parent": "QH_6_6",
+      "head": [
+        0.21895432472229004,
+        0.11118964105844498,
+        0.6421512365341187
+      ],
+      "tail": [
+        0.23303315043449402,
+        0.12163729220628738,
+        0.604992151260376
+      ]
+    },
+    {
+      "name": "QH_8_6",
+      "parent": "QH_7_6",
+      "head": [
+        0.23303315043449402,
+        0.12163729220628738,
+        0.604992151260376
+      ],
+      "tail": [
+        0.24715791642665863,
+        0.13218554854393005,
+        0.5674947500228882
+      ]
+    },
+    {
+      "name": "QH_9_6",
+      "parent": "QH_8_6",
+      "head": [
+        0.24715791642665863,
+        0.13218554854393005,
+        0.5674947500228882
+      ],
+      "tail": [
+        0.2613983154296875,
+        0.14280816912651062,
+        0.5296248197555542
+      ]
+    },
+    {
+      "name": "QH_10_6",
+      "parent": "QH_9_6",
+      "head": [
+        0.2613983154296875,
+        0.14280816912651062,
+        0.5296248197555542
+      ],
+      "tail": [
+        0.2758239507675171,
+        0.15347892045974731,
+        0.49134814739227295
+      ]
+    },
+    {
+      "name": "QH_11_6",
+      "parent": "QH_10_6",
+      "head": [
+        0.2758239507675171,
+        0.15347892045974731,
+        0.49134814739227295
+      ],
+      "tail": [
+        0.29050442576408386,
+        0.16417159140110016,
+        0.4526306390762329
+      ]
+    },
+    {
+      "name": "QH_12_6",
+      "parent": "QH_11_6",
+      "head": [
+        0.29050442576408386,
+        0.16417159140110016,
+        0.4526306390762329
+      ],
+      "tail": [
+        0.29050442576408386,
+        0.16417159140110016,
+        0.5326306223869324
+      ]
+    },
+    {
+      "name": "QH_0_7",
+      "parent": "下半身",
+      "head": [
+        0.12241309136152267,
+        0.032325148582458496,
+        0.8948463201522827
+      ],
+      "tail": [
+        0.13946646451950073,
+        0.03955497220158577,
+        0.8590725660324097
+      ]
+    },
+    {
+      "name": "QH_1_7",
+      "parent": "QH_0_7",
+      "head": [
+        0.13946646451950073,
+        0.03955497220158577,
+        0.8590725660324097
+      ],
+      "tail": [
+        0.15605102479457855,
+        0.04713531211018562,
+        0.8232098817825317
+      ]
+    },
+    {
+      "name": "QH_2_7",
+      "parent": "QH_1_7",
+      "head": [
+        0.15605102479457855,
+        0.04713531211018562,
+        0.8232098817825317
+      ],
+      "tail": [
+        0.17225292325019836,
+        0.05501610040664673,
+        0.7872238159179688
+      ]
+    },
+    {
+      "name": "QH_3_7",
+      "parent": "QH_2_7",
+      "head": [
+        0.17225292325019836,
+        0.05501610040664673,
+        0.7872238159179688
+      ],
+      "tail": [
+        0.18815822899341583,
+        0.06314723193645477,
+        0.7510788440704346
+      ]
+    },
+    {
+      "name": "QH_4_7",
+      "parent": "QH_3_7",
+      "head": [
+        0.18815822899341583,
+        0.06314723193645477,
+        0.7510788440704346
+      ],
+      "tail": [
+        0.2038530558347702,
+        0.07147861272096634,
+        0.7147397994995117
+      ]
+    },
+    {
+      "name": "QH_5_7",
+      "parent": "QH_4_7",
+      "head": [
+        0.2038530558347702,
+        0.07147861272096634,
+        0.7147397994995117
+      ],
+      "tail": [
+        0.21942353248596191,
+        0.07996014505624771,
+        0.6781713962554932
+      ]
+    },
+    {
+      "name": "QH_6_7",
+      "parent": "QH_5_7",
+      "head": [
+        0.21942353248596191,
+        0.07996014505624771,
+        0.6781713962554932
+      ],
+      "tail": [
+        0.23495572805404663,
+        0.08854174613952637,
+        0.6413384675979614
+      ]
+    },
+    {
+      "name": "QH_7_7",
+      "parent": "QH_6_7",
+      "head": [
+        0.23495572805404663,
+        0.08854174613952637,
+        0.6413384675979614
+      ],
+      "tail": [
+        0.2505358159542084,
+        0.097173310816288,
+        0.6042059063911438
+      ]
+    },
+    {
+      "name": "QH_8_7",
+      "parent": "QH_7_7",
+      "head": [
+        0.2505358159542084,
+        0.097173310816288,
+        0.6042059063911438
+      ],
+      "tail": [
+        0.26624980568885803,
+        0.10580474883317947,
+        0.5667383670806885
+      ]
+    },
+    {
+      "name": "QH_9_7",
+      "parent": "QH_8_7",
+      "head": [
+        0.26624980568885803,
+        0.10580474883317947,
+        0.5667383670806885
+      ],
+      "tail": [
+        0.2821838855743408,
+        0.11438599228858948,
+        0.5289009213447571
+      ]
+    },
+    {
+      "name": "QH_10_7",
+      "parent": "QH_9_7",
+      "head": [
+        0.2821838855743408,
+        0.11438599228858948,
+        0.5289009213447571
+      ],
+      "tail": [
+        0.2984241843223572,
+        0.1228669136762619,
+        0.4906579852104187
+      ]
+    },
+    {
+      "name": "QH_11_7",
+      "parent": "QH_10_7",
+      "head": [
+        0.2984241843223572,
+        0.1228669136762619,
+        0.4906579852104187
+      ],
+      "tail": [
+        0.315056711435318,
+        0.13119743764400482,
+        0.45197466015815735
+      ]
+    },
+    {
+      "name": "QH_12_7",
+      "parent": "QH_11_7",
+      "head": [
+        0.315056711435318,
+        0.13119743764400482,
+        0.45197466015815735
+      ],
+      "tail": [
+        0.315056711435318,
+        0.13119743764400482,
+        0.5319746732711792
+      ]
+    },
+    {
+      "name": "QH_0_8",
+      "parent": "下半身",
+      "head": [
+        0.12874355912208557,
+        0.019526422023773193,
+        0.8928638100624084
+      ],
+      "tail": [
+        0.1477249562740326,
+        0.024052724242210388,
+        0.856979489326477
+      ]
+    },
+    {
+      "name": "QH_1_8",
+      "parent": "QH_0_8",
+      "head": [
+        0.1477249562740326,
+        0.024052724242210388,
+        0.856979489326477
+      ],
+      "tail": [
+        0.16625089943408966,
+        0.028975950554013252,
+        0.8210324645042419
+      ]
+    },
+    {
+      "name": "QH_2_8",
+      "parent": "QH_1_8",
+      "head": [
+        0.16625089943408966,
+        0.028975950554013252,
+        0.8210324645042419
+      ],
+      "tail": [
+        0.18442827463150024,
+        0.03421330079436302,
+        0.7849851250648499
+      ]
+    },
+    {
+      "name": "QH_3_8",
+      "parent": "QH_2_8",
+      "head": [
+        0.18442827463150024,
+        0.03421330079436302,
+        0.7849851250648499
+      ],
+      "tail": [
+        0.2023637741804123,
+        0.03968195989727974,
+        0.748799204826355
+      ]
+    },
+    {
+      "name": "QH_4_8",
+      "parent": "QH_3_8",
+      "head": [
+        0.2023637741804123,
+        0.03968195989727974,
+        0.748799204826355
+      ],
+      "tail": [
+        0.22016426920890808,
+        0.045299138873815536,
+        0.7124372124671936
+      ]
+    },
+    {
+      "name": "QH_5_8",
+      "parent": "QH_4_8",
+      "head": [
+        0.22016426920890808,
+        0.045299138873815536,
+        0.7124372124671936
+      ],
+      "tail": [
+        0.23793646693229675,
+        0.050982002168893814,
+        0.6758607625961304
+      ]
+    },
+    {
+      "name": "QH_6_8",
+      "parent": "QH_5_8",
+      "head": [
+        0.23793646693229675,
+        0.050982002168893814,
+        0.6758607625961304
+      ],
+      "tail": [
+        0.2557871639728546,
+        0.05664776265621185,
+        0.6390320658683777
+      ]
+    },
+    {
+      "name": "QH_7_8",
+      "parent": "QH_6_8",
+      "head": [
+        0.2557871639728546,
+        0.05664776265621185,
+        0.6390320658683777
+      ],
+      "tail": [
+        0.27382323145866394,
+        0.06221361085772514,
+        0.6019133925437927
+      ]
+    },
+    {
+      "name": "QH_8_8",
+      "parent": "QH_7_8",
+      "head": [
+        0.27382323145866394,
+        0.06221361085772514,
+        0.6019133925437927
+      ],
+      "tail": [
+        0.2921513020992279,
+        0.06759672611951828,
+        0.564466655254364
+      ]
+    },
+    {
+      "name": "QH_9_8",
+      "parent": "QH_8_8",
+      "head": [
+        0.2921513020992279,
+        0.06759672611951828,
+        0.564466655254364
+      ],
+      "tail": [
+        0.3108782172203064,
+        0.07271432131528854,
+        0.5266538858413696
+      ]
+    },
+    {
+      "name": "QH_10_8",
+      "parent": "QH_9_8",
+      "head": [
+        0.3108782172203064,
+        0.07271432131528854,
+        0.5266538858413696
+      ],
+      "tail": [
+        0.3301108479499817,
+        0.07748357206583023,
+        0.4884372353553772
+      ]
+    },
+    {
+      "name": "QH_11_8",
+      "parent": "QH_10_8",
+      "head": [
+        0.3301108479499817,
+        0.07748357206583023,
+        0.4884372353553772
+      ],
+      "tail": [
+        0.34995588660240173,
+        0.08182168006896973,
+        0.4497787356376648
+      ]
+    },
+    {
+      "name": "QH_12_8",
+      "parent": "QH_11_8",
+      "head": [
+        0.34995588660240173,
+        0.08182168006896973,
+        0.4497787356376648
+      ],
+      "tail": [
+        0.34995588660240173,
+        0.08182168006896973,
+        0.5297787189483643
+      ]
+    },
+    {
+      "name": "QH_0_9",
+      "parent": "下半身",
+      "head": [
+        0.12959779798984528,
+        0.013559957034885883,
+        0.8912621736526489
+      ],
+      "tail": [
+        0.14926591515541077,
+        0.01693844236433506,
+        0.8553091883659363
+      ]
+    },
+    {
+      "name": "QH_1_9",
+      "parent": "QH_0_9",
+      "head": [
+        0.14926591515541077,
+        0.01693844236433506,
+        0.8553091883659363
+      ],
+      "tail": [
+        0.16849789023399353,
+        0.02074178121984005,
+        0.8193115592002869
+      ]
+    },
+    {
+      "name": "QH_2_9",
+      "parent": "QH_1_9",
+      "head": [
+        0.16849789023399353,
+        0.02074178121984005,
+        0.8193115592002869
+      ],
+      "tail": [
+        0.18740637600421906,
+        0.02487269602715969,
+        0.7832297086715698
+      ]
+    },
+    {
+      "name": "QH_3_9",
+      "parent": "QH_2_9",
+      "head": [
+        0.18740637600421906,
+        0.02487269602715969,
+        0.7832297086715698
+      ],
+      "tail": [
+        0.20610393583774567,
+        0.029233893379569054,
+        0.7470231652259827
+      ]
+    },
+    {
+      "name": "QH_4_9",
+      "parent": "QH_3_9",
+      "head": [
+        0.20610393583774567,
+        0.029233893379569054,
+        0.7470231652259827
+      ],
+      "tail": [
+        0.22470314800739288,
+        0.03372810408473015,
+        0.710652232170105
+      ]
+    },
+    {
+      "name": "QH_5_9",
+      "parent": "QH_4_9",
+      "head": [
+        0.22470314800739288,
+        0.03372810408473015,
+        0.710652232170105
+      ],
+      "tail": [
+        0.24331657588481903,
+        0.03825802728533745,
+        0.6740759611129761
+      ]
+    },
+    {
+      "name": "QH_6_9",
+      "parent": "QH_5_9",
+      "head": [
+        0.24331657588481903,
+        0.03825802728533745,
+        0.6740759611129761
+      ],
+      "tail": [
+        0.26205679774284363,
+        0.042726390063762665,
+        0.637255072593689
+      ]
+    },
+    {
+      "name": "QH_7_9",
+      "parent": "QH_6_9",
+      "head": [
+        0.26205679774284363,
+        0.042726390063762665,
+        0.637255072593689
+      ],
+      "tail": [
+        0.2810364067554474,
+        0.04703591391444206,
+        0.6001490354537964
+      ]
+    },
+    {
+      "name": "QH_8_9",
+      "parent": "QH_7_9",
+      "head": [
+        0.2810364067554474,
+        0.04703591391444206,
+        0.6001490354537964
+      ],
+      "tail": [
+        0.30036795139312744,
+        0.05108930170536041,
+        0.5627179741859436
+      ]
+    },
+    {
+      "name": "QH_9_9",
+      "parent": "QH_8_9",
+      "head": [
+        0.30036795139312744,
+        0.05108930170536041,
+        0.5627179741859436
+      ],
+      "tail": [
+        0.3201639950275421,
+        0.05478927120566368,
+        0.5249215364456177
+      ]
+    },
+    {
+      "name": "QH_10_9",
+      "parent": "QH_9_9",
+      "head": [
+        0.3201639950275421,
+        0.05478927120566368,
+        0.5249215364456177
+      ],
+      "tail": [
+        0.3405371904373169,
+        0.05803855136036873,
+        0.4867198169231415
+      ]
+    },
+    {
+      "name": "QH_11_9",
+      "parent": "QH_10_9",
+      "head": [
+        0.3405371904373169,
+        0.05803855136036873,
+        0.4867198169231415
+      ],
+      "tail": [
+        0.3616000711917877,
+        0.06073984503746033,
+        0.4480725824832916
+      ]
+    },
+    {
+      "name": "QH_12_9",
+      "parent": "QH_11_9",
+      "head": [
+        0.3616000711917877,
+        0.06073984503746033,
+        0.4480725824832916
+      ],
+      "tail": [
+        0.3616000711917877,
+        0.06073984503746033,
+        0.5280725955963135
+      ]
+    },
+    {
+      "name": "_dummy_腰キャンセル右",
+      "parent": "腰",
+      "head": [
+        0.0,
+        0.045110076665878296,
+        0.907221257686615
+      ],
+      "tail": [
+        0.0,
+        0.045110076665878296,
+        0.9872213006019592
+      ]
+    },
+    {
+      "name": "_dummy_腰キャンセル左",
+      "parent": "腰",
+      "head": [
+        0.0,
+        0.045110076665878296,
+        0.907221257686615
+      ],
+      "tail": [
+        0.0,
+        0.045110076665878296,
+        0.9872213006019592
+      ]
+    },
+    {
+      "name": "_shadow_腰キャンセル右",
+      "parent": "グルーブ",
+      "head": [
+        0.0,
+        0.045110076665878296,
+        0.907221257686615
+      ],
+      "tail": [
+        0.0,
+        0.045110076665878296,
+        0.9872213006019592
+      ]
+    },
+    {
+      "name": "_shadow_腰キャンセル左",
+      "parent": "グルーブ",
+      "head": [
+        0.0,
+        0.045110076665878296,
+        0.907221257686615
+      ],
+      "tail": [
+        0.0,
+        0.045110076665878296,
+        0.9872213006019592
+      ]
+    },
+    {
+      "name": "右足IK親",
+      "parent": "全ての親",
+      "head": [
+        -0.07225529104471207,
+        0.023723987862467766,
+        0.02991439960896969
+      ],
+      "tail": [
+        -0.07225529104471207,
+        0.023723987862467766,
+        0.09968294203281403
+      ]
+    },
+    {
+      "name": "右足ＩＫ",
+      "parent": "右足IK親",
+      "head": [
+        -0.07225529104471207,
+        0.023723987862467766,
+        0.09968294203281403
+      ],
+      "tail": [
+        -0.07225529104471207,
+        0.12375058233737946,
+        0.09971189498901367
+      ]
+    },
+    {
+      "name": "右つま先ＩＫ",
+      "parent": "右足ＩＫ",
+      "head": [
+        -0.07225529104471207,
+        -0.12083853781223297,
+        0.052760593593120575
+      ],
+      "tail": [
+        -0.07225529104471207,
+        -0.12056300044059753,
+        -0.011203177273273468
+      ]
+    },
+    {
+      "name": "左足IK親",
+      "parent": "全ての親",
+      "head": [
+        0.07225529104471207,
+        0.023723987862467766,
+        0.02991439960896969
+      ],
+      "tail": [
+        0.07225529104471207,
+        0.023723987862467766,
+        0.09968294203281403
+      ]
+    },
+    {
+      "name": "左足ＩＫ",
+      "parent": "左足IK親",
+      "head": [
+        0.07225529104471207,
+        0.023723987862467766,
+        0.09968294203281403
+      ],
+      "tail": [
+        0.07225529104471207,
+        0.12375058233737946,
+        0.09971189498901367
+      ]
+    },
+    {
+      "name": "左つま先ＩＫ",
+      "parent": "左足ＩＫ",
+      "head": [
+        0.07225529104471207,
+        -0.12083853781223297,
+        0.052760593593120575
+      ],
+      "tail": [
+        0.07225529104471207,
+        -0.12056300044059753,
+        -0.011203177273273468
+      ]
+    },
+    {
+      "name": "YD1",
+      "parent": null,
+      "head": [
+        -0.1326034516096115,
+        0.05325324833393097,
+        0.8574958443641663
+      ],
+      "tail": [
+        -0.13705819845199585,
+        0.0574200376868248,
+        0.8313168287277222
+      ]
+    },
+    {
+      "name": "YD2",
+      "parent": "YD1",
+      "head": [
+        -0.13705819845199585,
+        0.0574200376868248,
+        0.8313168287277222
+      ],
+      "tail": [
+        -0.141512930393219,
+        0.06158681586384773,
+        0.8051376938819885
+      ]
+    },
+    {
+      "name": "YD3",
+      "parent": "YD2",
+      "head": [
+        -0.141512930393219,
+        0.06158681586384773,
+        0.8051376938819885
+      ],
+      "tail": [
+        -0.14596769213676453,
+        0.0657535120844841,
+        0.7789585590362549
+      ]
+    },
+    {
+      "name": "YD4",
+      "parent": "YD3",
+      "head": [
+        -0.14596769213676453,
+        0.0657535120844841,
+        0.7789585590362549
+      ],
+      "tail": [
+        -0.15042242407798767,
+        0.06992029398679733,
+        0.7527793049812317
+      ]
+    },
+    {
+      "name": "YD5",
+      "parent": "YD4",
+      "head": [
+        -0.15042242407798767,
+        0.06992029398679733,
+        0.7527793049812317
+      ],
+      "tail": [
+        -0.15487715601921082,
+        0.0740869864821434,
+        0.726600170135498
+      ]
+    },
+    {
+      "name": "YD6",
+      "parent": "YD5",
+      "head": [
+        -0.15487715601921082,
+        0.0740869864821434,
+        0.726600170135498
+      ],
+      "tail": [
+        -0.15933190286159515,
+        0.07825371623039246,
+        0.7004210352897644
+      ]
+    },
+    {
+      "name": "YD7",
+      "parent": "YD6",
+      "head": [
+        -0.15933190286159515,
+        0.07825371623039246,
+        0.7004210352897644
+      ],
+      "tail": [
+        -0.1637866497039795,
+        0.08242049068212509,
+        0.6742419004440308
+      ]
+    },
+    {
+      "name": "YD8",
+      "parent": "YD7",
+      "head": [
+        -0.1637866497039795,
+        0.08242049068212509,
+        0.6742419004440308
+      ],
+      "tail": [
+        -0.16824138164520264,
+        0.08658723533153534,
+        0.6480628252029419
+      ]
+    },
+    {
+      "name": "YD9",
+      "parent": "YD8",
+      "head": [
+        -0.16824138164520264,
+        0.08658723533153534,
+        0.6480628252029419
+      ],
+      "tail": [
+        -0.17269611358642578,
+        0.09075397998094559,
+        0.6218835711479187
+      ]
+    },
+    {
+      "name": "YD10",
+      "parent": "YD9",
+      "head": [
+        -0.17269611358642578,
+        0.09075397998094559,
+        0.6218835711479187
+      ],
+      "tail": [
+        -0.1771508902311325,
+        0.09492071717977524,
+        0.5957044959068298
+      ]
+    },
+    {
+      "name": "YD11",
+      "parent": "YD10",
+      "head": [
+        -0.1771508902311325,
+        0.09492071717977524,
+        0.5957044959068298
+      ],
+      "tail": [
+        -0.18160562217235565,
+        0.09908746182918549,
+        0.5695253610610962
+      ]
+    },
+    {
+      "name": "YD12",
+      "parent": "YD11",
+      "head": [
+        -0.18160562217235565,
+        0.09908746182918549,
+        0.5695253610610962
+      ],
+      "tail": [
+        -0.1860603541135788,
+        0.10325422137975693,
+        0.5433461666107178
+      ]
+    },
+    {
+      "name": "YD13",
+      "parent": "YD12",
+      "head": [
+        -0.1860603541135788,
+        0.10325422137975693,
+        0.5433461666107178
+      ],
+      "tail": [
+        -0.19051510095596313,
+        0.10742093622684479,
+        0.5171670913696289
+      ]
+    },
+    {
+      "name": "YD14",
+      "parent": "YD13",
+      "head": [
+        -0.19051510095596313,
+        0.10742093622684479,
+        0.5171670913696289
+      ],
+      "tail": [
+        -0.19496986269950867,
+        0.11158766597509384,
+        0.4909879267215729
+      ]
+    },
+    {
+      "name": "YD15",
+      "parent": "YD14",
+      "head": [
+        -0.19496986269950867,
+        0.11158766597509384,
+        0.4909879267215729
+      ],
+      "tail": [
+        -0.2002769559621811,
+        0.1165444552898407,
+        0.45956388115882874
+      ]
+    },
+    {
+      "name": "YD16",
+      "parent": "YD15",
+      "head": [
+        -0.2002769559621811,
+        0.1165444552898407,
+        0.45956388115882874
+      ],
+      "tail": [
+        -0.20189709961414337,
+        0.11805985867977142,
+        0.45004287362098694
+      ]
+    },
+    {
+      "name": "YD17",
+      "parent": "YD16",
+      "head": [
+        -0.20189709961414337,
+        0.11805985867977142,
+        0.45004287362098694
+      ],
+      "tail": [
+        -0.21397709846496582,
+        0.12936611473560333,
+        0.37928855419158936
+      ]
+    },
+    {
+      "name": "YD18",
+      "parent": "YD17",
+      "head": [
+        -0.21397709846496582,
+        0.12936611473560333,
+        0.37928855419158936
+      ],
+      "tail": [
+        -0.21397709846496582,
+        0.12936611473560333,
+        0.4592885375022888
+      ]
+    }
+  ]
+}

@@ -1,0 +1,912 @@
+{
+  "createdAt": "2026-09-06T11:44:11.262Z",
+  "source": "D:\\github\\he2gl\\public",
+  "sourceHashes": {
+    "index.html": "b33a992cf9bc8b7fb056772b0ae679f0b051e7fae832a8300ad053e3dfbd127e",
+    "game.js": "768a94379bd66fe0e66f69de77b8a4f9354f756ab1122fcda2201b72aeea7a4d",
+    "action-lab.js": "6fb2a777a1236a873b54323d220e9d780b22ec8c27b66f475c43c4ce9af29494",
+    "action-rules.js": "c296225ca18856c5dde333e4eb9b841126f0fcfb2f521a0c8e6cd1912e01bee4",
+    "action-timeline.js": "0a2326148b1279cdcb590975f22b6842c59181b3cedfcab81bab8b398f043985",
+    "replay-rules.js": "b4c02a2daea05437a45aac3a5737c8a7714be87a8a74a7eae88b92d898aa84dd",
+    "assets/data/silverwolf_runtime_v1.js": "226814d5cdc112837f735820fab3d1294e936929d554d23497d61281508ac98b"
+  },
+  "testScriptSha256": "70f91faa6dd6788209995a702a69f08950e309e16932145fd4c4a625b80f338c",
+  "protocols": [
+    {
+      "protocol": "file",
+      "checks": [
+        {
+          "id": "attacks_use_separate_targets_and_stats",
+          "pass": true,
+          "evidence": {
+            "same": true,
+            "paused": true,
+            "labHits": 3,
+            "liveHits": 1,
+            "disjoint": true
+          }
+        },
+        {
+          "id": "live_world_and_action_timers_frozen",
+          "pass": true,
+          "evidence": {
+            "same": true,
+            "paused": true,
+            "labHits": 3,
+            "liveHits": 1,
+            "disjoint": true
+          }
+        },
+        {
+          "id": "live_restores_inflight_projectile_fx_and_lock",
+          "pass": true,
+          "evidence": {
+            "same": true,
+            "active": true,
+            "paused": false
+          }
+        },
+        {
+          "id": "charged_action_continues_after_return",
+          "pass": true,
+          "evidence": {
+            "clock": 974.3966666671135,
+            "lock": null
+          }
+        },
+        {
+          "id": "pause_freezes_bullets_targets_hit_pulse_and_ghosts",
+          "pass": true,
+          "evidence": {
+            "before": {
+              "sample": {
+                "actionId": "dash",
+                "direction": "right",
+                "elapsedMs": 94.04,
+                "runPhase": 94.04,
+                "texture": "run_right_0",
+                "player": {
+                  "x": 1300,
+                  "y": 900,
+                  "scaleX": 0.354655,
+                  "scaleY": 0.28619,
+                  "rotation": 0.091314
+                },
+                "weapon": {
+                  "id": "compact_rifle",
+                  "rotation": -0.035,
+                  "muzzle": {
+                    "x": 1388.126668,
+                    "y": 837.184309
+                  }
+                },
+                "bullets": [
+                  {
+                    "x": 1392.71,
+                    "y": 839.194156,
+                    "life": 620,
+                    "vx": 820,
+                    "vy": 0
+                  }
+                ],
+                "targets": [
+                  {
+                    "x": 880,
+                    "y": 600.211297,
+                    "scaleX": 1.12,
+                    "scaleY": 1.12,
+                    "rotation": 0.058677,
+                    "hp": 2
+                  },
+                  {
+                    "x": 1680,
+                    "y": 639.940197,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": -0.023734,
+                    "hp": 3
+                  },
+                  {
+                    "x": 720,
+                    "y": 1120.241567,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": 0.068732,
+                    "hp": 3
+                  },
+                  {
+                    "x": 1520,
+                    "y": 1179.81874,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": -0.049051,
+                    "hp": 3
+                  },
+                  {
+                    "x": 2020,
+                    "y": 940.269216,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": 0.079969,
+                    "hp": 3
+                  }
+                ],
+                "hits": 1,
+                "hp": 100,
+                "eventSequence": 1,
+                "fx": [
+                  {
+                    "x": 1300,
+                    "y": 900,
+                    "scaleX": 0.34762,
+                    "scaleY": 0.278719,
+                    "rotation": 0.086624,
+                    "life": 120.63,
+                    "alpha": 0.156109
+                  },
+                  {
+                    "x": 1300,
+                    "y": 900,
+                    "scaleX": 0.354655,
+                    "scaleY": 0.28619,
+                    "rotation": 0.091314,
+                    "life": 170,
+                    "alpha": 0.22
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": 0,
+                    "life": 95,
+                    "alpha": 1
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": 0,
+                    "life": 70,
+                    "alpha": 1
+                  },
+                  {
+                    "x": 880,
+                    "y": 600.211297,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": 0,
+                    "life": 130,
+                    "alpha": 1
+                  }
+                ]
+              },
+              "state": {
+                "movement": "idle",
+                "stance": "primary",
+                "action": "dash",
+                "direction": "right"
+              },
+              "lock": null,
+              "clock": 94.04000000000005,
+              "shotAt": 94.04000000000005,
+              "actionPhase": 94.04000000000005,
+              "idlePhase": 94.04000000000005,
+              "attackPhase": 0,
+              "slashTime": 0,
+              "recoilTime": 95,
+              "dead": false,
+              "camera": {
+                "x": 660,
+                "y": 540,
+                "zoom": 1
+              },
+              "targetPulses": [
+                90,
+                0,
+                0,
+                0,
+                0
+              ],
+              "velocity": {
+                "x": 0,
+                "y": 0
+              }
+            },
+            "after": {
+              "sample": {
+                "actionId": "dash",
+                "direction": "right",
+                "elapsedMs": 94.04,
+                "runPhase": 94.04,
+                "texture": "run_right_0",
+                "player": {
+                  "x": 1300,
+                  "y": 900,
+                  "scaleX": 0.354655,
+                  "scaleY": 0.28619,
+                  "rotation": 0.091314
+                },
+                "weapon": {
+                  "id": "compact_rifle",
+                  "rotation": -0.035,
+                  "muzzle": {
+                    "x": 1388.126668,
+                    "y": 837.184309
+                  }
+                },
+                "bullets": [
+                  {
+                    "x": 1392.71,
+                    "y": 839.194156,
+                    "life": 620,
+                    "vx": 820,
+                    "vy": 0
+                  }
+                ],
+                "targets": [
+                  {
+                    "x": 880,
+                    "y": 600.211297,
+                    "scaleX": 1.12,
+                    "scaleY": 1.12,
+                    "rotation": 0.058677,
+                    "hp": 2
+                  },
+                  {
+                    "x": 1680,
+                    "y": 639.940197,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": -0.023734,
+                    "hp": 3
+                  },
+                  {
+                    "x": 720,
+                    "y": 1120.241567,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": 0.068732,
+                    "hp": 3
+                  },
+                  {
+                    "x": 1520,
+                    "y": 1179.81874,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": -0.049051,
+                    "hp": 3
+                  },
+                  {
+                    "x": 2020,
+                    "y": 940.269216,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": 0.079969,
+                    "hp": 3
+                  }
+                ],
+                "hits": 1,
+                "hp": 100,
+                "eventSequence": 1,
+                "fx": [
+                  {
+                    "x": 1300,
+                    "y": 900,
+                    "scaleX": 0.34762,
+                    "scaleY": 0.278719,
+                    "rotation": 0.086624,
+                    "life": 120.63,
+                    "alpha": 0.156109
+                  },
+                  {
+                    "x": 1300,
+                    "y": 900,
+                    "scaleX": 0.354655,
+                    "scaleY": 0.28619,
+                    "rotation": 0.091314,
+                    "life": 170,
+                    "alpha": 0.22
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": 0,
+                    "life": 95,
+                    "alpha": 1
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": 0,
+                    "life": 70,
+                    "alpha": 1
+                  },
+                  {
+                    "x": 880,
+                    "y": 600.211297,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": 0,
+                    "life": 130,
+                    "alpha": 1
+                  }
+                ]
+              },
+              "state": {
+                "movement": "idle",
+                "stance": "primary",
+                "action": "dash",
+                "direction": "right"
+              },
+              "lock": null,
+              "clock": 94.04000000000005,
+              "shotAt": 94.04000000000005,
+              "actionPhase": 94.04000000000005,
+              "idlePhase": 94.04000000000005,
+              "attackPhase": 0,
+              "slashTime": 0,
+              "recoilTime": 95,
+              "dead": false,
+              "camera": {
+                "x": 660,
+                "y": 540,
+                "zoom": 1
+              },
+              "targetPulses": [
+                90,
+                0,
+                0,
+                0,
+                0
+              ],
+              "velocity": {
+                "x": 0,
+                "y": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "step_advances_exactly_one_sixtieth",
+          "pass": true,
+          "evidence": 16.666666666666714
+        },
+        {
+          "id": "preview_revive_cannot_revive_live_player",
+          "pass": true
+        },
+        {
+          "id": "live_revive_lock_retains_remaining_time",
+          "pass": true
+        },
+        {
+          "id": "live_revive_finishes_once_after_return",
+          "pass": true
+        },
+        {
+          "id": "seeded_replay_is_identical_for_all_samples",
+          "pass": true,
+          "evidence": {
+            "frames": 130
+          }
+        },
+        {
+          "id": "replay_leaves_live_world_unchanged",
+          "pass": true
+        },
+        {
+          "id": "invalid_replay_is_rejected_before_mutation",
+          "pass": true
+        },
+        {
+          "id": "repeated_entry_has_two_scenes_and_eight_directions",
+          "pass": true,
+          "evidence": {
+            "scenes": 2,
+            "directions": 8,
+            "paused": true
+          }
+        },
+        {
+          "id": "step_button_is_bound_once",
+          "pass": true
+        },
+        {
+          "id": "reload_primary_survives_preview",
+          "pass": true
+        },
+        {
+          "id": "dash_survives_preview",
+          "pass": true
+        },
+        {
+          "id": "panel_keys_do_not_leak_on_live_return",
+          "pass": true,
+          "evidence": {
+            "dead": false,
+            "lock": null,
+            "weapon": "compact_rifle"
+          }
+        },
+        {
+          "id": "slow_auto_uses_simulation_not_wall_time",
+          "pass": true,
+          "evidence": {
+            "action": "ultimate_loop",
+            "elapsed": 500.00000000000085
+          }
+        },
+        {
+          "id": "live_scene_restart_cleans_up_controls",
+          "pass": true
+        },
+        {
+          "id": "restart_does_not_duplicate_step_listener",
+          "pass": true
+        },
+        {
+          "id": "no_browser_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "protocol": "http",
+      "checks": [
+        {
+          "id": "attacks_use_separate_targets_and_stats",
+          "pass": true,
+          "evidence": {
+            "same": true,
+            "paused": true,
+            "labHits": 3,
+            "liveHits": 1,
+            "disjoint": true
+          }
+        },
+        {
+          "id": "live_world_and_action_timers_frozen",
+          "pass": true,
+          "evidence": {
+            "same": true,
+            "paused": true,
+            "labHits": 3,
+            "liveHits": 1,
+            "disjoint": true
+          }
+        },
+        {
+          "id": "live_restores_inflight_projectile_fx_and_lock",
+          "pass": true,
+          "evidence": {
+            "same": true,
+            "active": true,
+            "paused": false
+          }
+        },
+        {
+          "id": "charged_action_continues_after_return",
+          "pass": true,
+          "evidence": {
+            "clock": 1034.0299999999997,
+            "lock": null
+          }
+        },
+        {
+          "id": "pause_freezes_bullets_targets_hit_pulse_and_ghosts",
+          "pass": true,
+          "evidence": {
+            "before": {
+              "sample": {
+                "actionId": "dash",
+                "direction": "right",
+                "elapsedMs": 112.34,
+                "runPhase": 112.34,
+                "texture": "run_right_0",
+                "player": {
+                  "x": 1300,
+                  "y": 900,
+                  "scaleX": 0.352841,
+                  "scaleY": 0.287426,
+                  "rotation": 0.09194
+                },
+                "weapon": {
+                  "id": "compact_rifle",
+                  "rotation": -0.035,
+                  "muzzle": {
+                    "x": 1388.126668,
+                    "y": 836.683584
+                  }
+                },
+                "bullets": [
+                  {
+                    "x": 1392.71,
+                    "y": 838.693431,
+                    "life": 620,
+                    "vx": 820,
+                    "vy": 0
+                  }
+                ],
+                "targets": [
+                  {
+                    "x": 880,
+                    "y": 600.256856,
+                    "scaleX": 1.12,
+                    "scaleY": 1.12,
+                    "rotation": 0.059771,
+                    "hp": 2
+                  },
+                  {
+                    "x": 1680,
+                    "y": 639.936591,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": -0.022176,
+                    "hp": 3
+                  },
+                  {
+                    "x": 720,
+                    "y": 1120.291504,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": 0.06955,
+                    "hp": 3
+                  },
+                  {
+                    "x": 1520,
+                    "y": 1179.777983,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": -0.050326,
+                    "hp": 3
+                  },
+                  {
+                    "x": 2020,
+                    "y": 940.320476,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": 0.079998,
+                    "hp": 3
+                  }
+                ],
+                "hits": 1,
+                "hp": 100,
+                "eventSequence": 1,
+                "fx": [
+                  {
+                    "x": 1300,
+                    "y": 900,
+                    "scaleX": 0.344559,
+                    "scaleY": 0.276264,
+                    "rotation": 0.086626,
+                    "life": 102.35,
+                    "alpha": 0.132453
+                  },
+                  {
+                    "x": 1300,
+                    "y": 900,
+                    "scaleX": 0.350949,
+                    "scaleY": 0.282351,
+                    "rotation": 0.090879,
+                    "life": 144.38,
+                    "alpha": 0.186845
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": 0,
+                    "life": 95,
+                    "alpha": 1
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": 0,
+                    "life": 70,
+                    "alpha": 1
+                  },
+                  {
+                    "x": 880,
+                    "y": 600.256856,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": 0,
+                    "life": 130,
+                    "alpha": 1
+                  }
+                ]
+              },
+              "state": {
+                "movement": "idle",
+                "stance": "primary",
+                "action": "dash",
+                "direction": "right"
+              },
+              "lock": null,
+              "clock": 112.34000000000002,
+              "shotAt": 112.34000000000002,
+              "actionPhase": 112.34000000000002,
+              "idlePhase": 112.34000000000002,
+              "attackPhase": 0,
+              "slashTime": 0,
+              "recoilTime": 95,
+              "dead": false,
+              "camera": {
+                "x": 660,
+                "y": 540,
+                "zoom": 1
+              },
+              "targetPulses": [
+                90,
+                0,
+                0,
+                0,
+                0
+              ],
+              "velocity": {
+                "x": 0,
+                "y": 0
+              }
+            },
+            "after": {
+              "sample": {
+                "actionId": "dash",
+                "direction": "right",
+                "elapsedMs": 112.34,
+                "runPhase": 112.34,
+                "texture": "run_right_0",
+                "player": {
+                  "x": 1300,
+                  "y": 900,
+                  "scaleX": 0.352841,
+                  "scaleY": 0.287426,
+                  "rotation": 0.09194
+                },
+                "weapon": {
+                  "id": "compact_rifle",
+                  "rotation": -0.035,
+                  "muzzle": {
+                    "x": 1388.126668,
+                    "y": 836.683584
+                  }
+                },
+                "bullets": [
+                  {
+                    "x": 1392.71,
+                    "y": 838.693431,
+                    "life": 620,
+                    "vx": 820,
+                    "vy": 0
+                  }
+                ],
+                "targets": [
+                  {
+                    "x": 880,
+                    "y": 600.256856,
+                    "scaleX": 1.12,
+                    "scaleY": 1.12,
+                    "rotation": 0.059771,
+                    "hp": 2
+                  },
+                  {
+                    "x": 1680,
+                    "y": 639.936591,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": -0.022176,
+                    "hp": 3
+                  },
+                  {
+                    "x": 720,
+                    "y": 1120.291504,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": 0.06955,
+                    "hp": 3
+                  },
+                  {
+                    "x": 1520,
+                    "y": 1179.777983,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": -0.050326,
+                    "hp": 3
+                  },
+                  {
+                    "x": 2020,
+                    "y": 940.320476,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": 0.079998,
+                    "hp": 3
+                  }
+                ],
+                "hits": 1,
+                "hp": 100,
+                "eventSequence": 1,
+                "fx": [
+                  {
+                    "x": 1300,
+                    "y": 900,
+                    "scaleX": 0.344559,
+                    "scaleY": 0.276264,
+                    "rotation": 0.086626,
+                    "life": 102.35,
+                    "alpha": 0.132453
+                  },
+                  {
+                    "x": 1300,
+                    "y": 900,
+                    "scaleX": 0.350949,
+                    "scaleY": 0.282351,
+                    "rotation": 0.090879,
+                    "life": 144.38,
+                    "alpha": 0.186845
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": 0,
+                    "life": 95,
+                    "alpha": 1
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": 0,
+                    "life": 70,
+                    "alpha": 1
+                  },
+                  {
+                    "x": 880,
+                    "y": 600.256856,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": 0,
+                    "life": 130,
+                    "alpha": 1
+                  }
+                ]
+              },
+              "state": {
+                "movement": "idle",
+                "stance": "primary",
+                "action": "dash",
+                "direction": "right"
+              },
+              "lock": null,
+              "clock": 112.34000000000002,
+              "shotAt": 112.34000000000002,
+              "actionPhase": 112.34000000000002,
+              "idlePhase": 112.34000000000002,
+              "attackPhase": 0,
+              "slashTime": 0,
+              "recoilTime": 95,
+              "dead": false,
+              "camera": {
+                "x": 660,
+                "y": 540,
+                "zoom": 1
+              },
+              "targetPulses": [
+                90,
+                0,
+                0,
+                0,
+                0
+              ],
+              "velocity": {
+                "x": 0,
+                "y": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "step_advances_exactly_one_sixtieth",
+          "pass": true,
+          "evidence": 16.666666666666686
+        },
+        {
+          "id": "preview_revive_cannot_revive_live_player",
+          "pass": true
+        },
+        {
+          "id": "live_revive_lock_retains_remaining_time",
+          "pass": true
+        },
+        {
+          "id": "live_revive_finishes_once_after_return",
+          "pass": true
+        },
+        {
+          "id": "seeded_replay_is_identical_for_all_samples",
+          "pass": true,
+          "evidence": {
+            "frames": 130
+          }
+        },
+        {
+          "id": "replay_leaves_live_world_unchanged",
+          "pass": true
+        },
+        {
+          "id": "invalid_replay_is_rejected_before_mutation",
+          "pass": true
+        },
+        {
+          "id": "repeated_entry_has_two_scenes_and_eight_directions",
+          "pass": true,
+          "evidence": {
+            "scenes": 2,
+            "directions": 8,
+            "paused": true
+          }
+        },
+        {
+          "id": "step_button_is_bound_once",
+          "pass": true
+        },
+        {
+          "id": "reload_primary_survives_preview",
+          "pass": true
+        },
+        {
+          "id": "dash_survives_preview",
+          "pass": true
+        },
+        {
+          "id": "panel_keys_do_not_leak_on_live_return",
+          "pass": true,
+          "evidence": {
+            "dead": false,
+            "lock": null,
+            "weapon": "compact_rifle"
+          }
+        },
+        {
+          "id": "slow_auto_uses_simulation_not_wall_time",
+          "pass": true,
+          "evidence": {
+            "action": "ultimate_loop",
+            "elapsed": 500.00000000000085
+          }
+        },
+        {
+          "id": "live_scene_restart_cleans_up_controls",
+          "pass": true
+        },
+        {
+          "id": "restart_does_not_duplicate_step_listener",
+          "pass": true
+        },
+        {
+          "id": "no_browser_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "summary": {
+    "checks": 42,
+    "failed": []
+  }
+}

@@ -1,0 +1,32 @@
+# ---- 本地工具与临时产物 ----
+.qa-edge-profile/
+__pycache__/
+*.pyc
+*.log
+/Codex 图像*.png
+*.blend1
+*trace*.json
+
+# ---- 第三方压缩包（MMD 模型包，保留在磁盘，不进版本库）----
+*.zip
+
+# ---- 运行时批量图集（可由 .blend 源经 tools 重建）----
+public/assets/sprites/
+
+# ---- 渲染帧、历史截图、视频等批量产物（保留在磁盘，不进版本库）----
+references/**/frames/
+references/**/*.png
+references/**/*.jpg
+references/**/*.jpeg
+references/**/*.webp
+references/**/*.gif
+references/**/*.psd
+references/**/*.tif
+references/**/*.tiff
+references/**/*.mp4
+references/**/*.webm
+
+# 原始模型导入源贴图与小型源图（这些是重建链路的源头，保留）
+!references/silverwolf/model3d/source/**/*.png
+!references/weapons/**/*.png
+!references/neon-relay/**/*.png

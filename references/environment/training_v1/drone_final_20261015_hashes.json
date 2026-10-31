@@ -1,0 +1,50 @@
+[
+  {
+    "path": "public/drone-combat.js",
+    "sha256": "F335E8A04DEECC9AD6A90B4E12FE52C825B5DDEEEB416CD030D51FDA33D8040A"
+  },
+  {
+    "path": "public/relay-rules.js",
+    "sha256": "9681CBB03BF5BB1958D6F68FF4EDA5312FBA5D34C6E1A423BC11C4BB8F982BA1"
+  },
+  {
+    "path": "public/relay-scene.js",
+    "sha256": "2D1DB68728B14C0A3ECA1933726F0F517581CB62AE88DE38CAAB58FEA09FCAF4"
+  },
+  {
+    "path": "public/index.html",
+    "sha256": "B1837CF0429AAA8C0605BEF54BEC29AC558E8D231674CB6A60449EB85295768E"
+  },
+  {
+    "path": "public/training-session.js",
+    "sha256": "0DDD034B2DF8AD25297046F49E14F8F4DEB219D12FF40636C4802F2A560D9A02"
+  },
+  {
+    "path": "public/training-session.css",
+    "sha256": "8A82975F37E60A39392C72EC452DB0A76DB9661093C2D7E8F45A16BB05CA1C6A"
+  },
+  {
+    "path": "public/training-environment.js",
+    "sha256": "8EF6685C4275B6701E7B7700D8306A6A63C94EC1721459A390D4738E3285E371"
+  },
+  {
+    "path": "public/training.html",
+    "sha256": "483D7CF3EE3358047735D0A6A46BC49D07B198BE4BCED41E1AAEA5AA91D14BB0"
+  },
+  {
+    "path": "public/player-ui.js",
+    "sha256": "5C460D1312695E86534A106F6AC710C8157E63A6B8D05840D542C4A0117AFDD8"
+  },
+  {
+    "path": "tools/test_drone_training.cjs",
+    "sha256": "9C956F88C06BF7B0B664B298D38876AF84DBED9982C650677DFB8CBF60FB7807"
+  },
+  {
+    "path": "tools/test_drone_training_browser.cjs",
+    "sha256": "9B26F45428A12C692AF6F382B6968F8E6BFC45213D8933D46EE35B8C1DF5518E"
+  },
+  {
+    "path": "tools/test_relay_gameplay.cjs",
+    "sha256": "192A2D56C83A0703C7B81CAF07F5C9BE754FDD2E9B673A7E4884F717FC844FAF"
+  }
+]

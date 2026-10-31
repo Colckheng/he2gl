@@ -1,0 +1,158 @@
+{
+  "scope": "Observational baseline; toolSuccess is capture completeness, not behavior acceptance. Simulation and renderer unchanged. Units are world pixels unless noted.",
+  "entries": {
+    "training": {
+      "coldLoadingSamples": 4,
+      "warmLoadingSamples": 0,
+      "orbitLoadingSamples": 16,
+      "orbitTrailBulletMaxDegrees": 2.0087713777664348e-13,
+      "boundaryChangesDuringJitter": 20,
+      "nearBodyDirectionChanges": 20,
+      "events": [
+        {
+          "type": "visibility",
+          "hidden": true,
+          "wall": 31164.89999999851,
+          "time": 30199.866666666603
+        },
+        {
+          "type": "visibility",
+          "hidden": false,
+          "wall": 31681.89999999851,
+          "time": 30199.866666666603
+        }
+      ],
+      "returned": {
+        "samples": 132,
+        "distance": 168.0,
+        "newSurvivingBullets": 4
+      },
+      "resumed": {
+        "samples": 0,
+        "distance": 0,
+        "newSurvivingBullets": 0
+      }
+    },
+    "index": {
+      "coldLoadingSamples": 4,
+      "warmLoadingSamples": 0,
+      "orbitLoadingSamples": 35,
+      "orbitTrailBulletMaxDegrees": 39.105370918684535,
+      "boundaryChangesDuringJitter": 21,
+      "nearBodyDirectionChanges": 21,
+      "events": [
+        {
+          "type": "visibility",
+          "hidden": true,
+          "wall": 36353.199999999255,
+          "time": 35208.4900000014
+        },
+        {
+          "type": "visibility",
+          "hidden": false,
+          "wall": 36847,
+          "time": 35208.4900000014
+        }
+      ],
+      "returned": {
+        "samples": 134,
+        "distance": 0.0,
+        "newSurvivingBullets": 0
+      },
+      "resumed": {
+        "samples": 224,
+        "distance": 0.0,
+        "newSurvivingBullets": 0
+      },
+      "whenActuallyPaused": {
+        "samples": 155,
+        "xRange": 0.0,
+        "yRange": 0,
+        "newSurvivingBullets": 0
+      }
+    }
+  },
+  "clearFloorRelease": {
+    "rows": 771,
+    "actions": [
+      "idle_armed_primary",
+      "run_armed_primary",
+      "shoot_run_primary",
+      "shoot_stand_primary"
+    ],
+    "directions": [
+      "down",
+      "right"
+    ],
+    "directionChanges": 1,
+    "textures": [
+      "sw3d_idle_armed_primary_down",
+      "sw3d_run_armed_primary_right",
+      "sw3d_shoot_run_primary_right",
+      "sw3d_idle_unarmed_right",
+      "sw3d_shoot_stand_primary_right",
+      "sw3d_idle_armed_primary_right"
+    ],
+    "loadingFrames": 8,
+    "movingFrames": 215,
+    "displacement": {
+      "x": 246.75,
+      "y": 0
+    },
+    "observedShots": 16,
+    "rayMissPx": {
+      "min": 0,
+      "max": 1.4210854715202004e-14
+    },
+    "trailToBulletMaxDegrees": 26.72564233392706,
+    "scaleConstant": true,
+    "originConstant": true,
+    "stages": [
+      {
+        "stage": "start",
+        "rows": 1,
+        "firstAction": "idle_armed_primary",
+        "lastAction": "idle_armed_primary",
+        "distance": 0,
+        "shots": 0,
+        "paused": false
+      },
+      {
+        "stage": "moving_fire",
+        "rows": 215,
+        "firstAction": "idle_armed_primary",
+        "lastAction": "shoot_run_primary",
+        "distance": 246.75,
+        "shots": 7,
+        "paused": false
+      },
+      {
+        "stage": "release_move",
+        "rows": 276,
+        "firstAction": "shoot_run_primary",
+        "lastAction": "shoot_stand_primary",
+        "distance": 0,
+        "shots": 9,
+        "paused": false
+      },
+      {
+        "stage": "settle",
+        "rows": 279,
+        "firstAction": "shoot_stand_primary",
+        "lastAction": "idle_armed_primary",
+        "distance": 0,
+        "shots": 0,
+        "paused": false
+      }
+    ]
+  },
+  "limits": [
+    "Baseline mission fixture (1300,1200) intersects real cover after some paths. Backward displacement is collision-limited; do not compare its path length to training.",
+    "Mission original release-move case creates no surviving bullets during release stage near cover. Supplemental fixture (1300,1380) keeps gun and travel below cover; use that result for held-fire continuation.",
+    "Only new surviving bullets are sampled in postupdate; destroyed-on-birth bullets are unobserved. Pointer position is from that update, not separately timestamped at fire().",
+    "Page.bringToFront produced visibilitychange events, not window blur events in this headless browser. Stuck input finding applies to hidden-tab return; native OS Alt-Tab needs manual coverage.",
+    "Start and resumed labels precede input dispatch. Pause freeze is measured only on rows where mission.paused is true.",
+    "Loading counts are scene postupdate samples, not video frames or a hardware performance score.",
+    "Original 25 clips cover file URLs. This batch does not claim HTTP, mobile, all weapons or 64 direction-combination runtime acceptance."
+  ]
+}

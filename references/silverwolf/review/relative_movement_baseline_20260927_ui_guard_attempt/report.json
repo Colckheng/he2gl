@@ -1,0 +1,375 @@
+{
+  "created": "2026-09-27T13:00:19.966Z",
+  "scope": "M1-01/02; file protocol; real CDP input; no controller, timeline, animation, collision or physics patch.",
+  "fixture": "Between cases only: body.reset(1300,1200), camera.centerOn, footBefore and locomotionPosition synchronized. Initial stance is default primary. No teleport inside cases. Shared browser helper uses deterministic Math.random seed 7427.",
+  "capture": "Native CDP every third rendered frame, original timestamps in VFR mp4; not a device performance benchmark.",
+  "shotObservation": "New surviving bullets observed in postupdate without wrapping fire(). Bullets destroyed in their creation update are not in the sample. Pointer sampled at observation, not independently at exact fire event.",
+  "sources": [
+    {
+      "file": "public/game.js",
+      "bytes": 81603,
+      "sha256": "bab1bc769a8299999bf93150cd8026c0fcab83e92f96d6d518e5432373975d4b"
+    },
+    {
+      "file": "public/character-3d.js",
+      "bytes": 7374,
+      "sha256": "ee64ea2003e330f182ace19b449b807747da466d9a39e790f0cc96d3c63b4ef6"
+    },
+    {
+      "file": "public/relay-scene.js",
+      "bytes": 21592,
+      "sha256": "9227c08d3ddc0abfcd3d5ddfa31d5cd852b0e3619d99347b539876aa835ffc48"
+    },
+    {
+      "file": "public/relay-ui.js",
+      "bytes": 5332,
+      "sha256": "6cb204d826ac2c6ca28a3260fefda7fde589ca003b20466840feb59beaa3c8e7"
+    },
+    {
+      "file": "public/assets/data/silverwolf_3d_actions.json",
+      "bytes": 648357,
+      "sha256": "ca19e770ac214f67ab2b33007fc5f1e64d1b69d5955c64deb23da9d2f56355b2"
+    }
+  ],
+  "pages": [
+    {
+      "entry": "training",
+      "cases": [
+        {
+          "id": "01_cold_forward_fire",
+          "label": "首次向右移动射击，无额外射击预载",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 61,
+            "durationSeconds": 1.8146419525146484,
+            "meanCaptureFps": 33.064373893072805
+          }
+        },
+        {
+          "id": "01b_warm_forward_fire",
+          "label": "同输入紧接着重复，用于区分首次加载与动作问题",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 60,
+            "durationSeconds": 1.798785924911499,
+            "meanCaptureFps": 32.7999008569643
+          }
+        },
+        {
+          "id": "02_forward",
+          "label": "瞄准右，向右前进",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 57,
+            "durationSeconds": 1.713582992553711,
+            "meanCaptureFps": 32.680062911072994
+          }
+        },
+        {
+          "id": "03_backward_fire",
+          "label": "瞄准右，向左倒退射击",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 58,
+            "durationSeconds": 1.7531960010528564,
+            "meanCaptureFps": 32.51205225529232
+          }
+        },
+        {
+          "id": "04_left_strafe_fire",
+          "label": "瞄准右，向上左侧移射击",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 50,
+            "durationSeconds": 1.4892420768737793,
+            "meanCaptureFps": 32.902642734122125
+          }
+        },
+        {
+          "id": "05_right_strafe_fire",
+          "label": "瞄准右，向下右侧移射击",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 47,
+            "durationSeconds": 1.3818199634552002,
+            "meanCaptureFps": 33.289430762730014
+          }
+        },
+        {
+          "id": "06_circular_aim",
+          "label": "向右移动，鼠标连续绕身瞄准射击",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 22,
+            "durationSeconds": 0.6626639366149902,
+            "meanCaptureFps": 31.690271402533053
+          }
+        }
+      ],
+      "errors": [],
+      "error": "Error: Aim position does not hit canvas: {\"x\":485.20069866055474,\"y\":517.8341301340379,\"target\":\"ASIDE\"}\n    at pointer (D:\\github\\he2gl\\tools\\capture_relative_movement.cjs:63:32)\n    at async hold (D:\\github\\he2gl\\tools\\capture_relative_movement.cjs:98:45)\n    at async D:\\github\\he2gl\\tools\\capture_relative_movement.cjs:114:113\n    at async perform (D:\\github\\he2gl\\tools\\capture_relative_movement.cjs:103:15)\n    at async main (D:\\github\\he2gl\\tools\\capture_relative_movement.cjs:114:9)"
+    },
+    {
+      "entry": "index",
+      "cases": [
+        {
+          "id": "01_cold_forward_fire",
+          "label": "首次向右移动射击，无额外射击预载",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 63,
+            "durationSeconds": 2.066689968109131,
+            "meanCaptureFps": 29.999661757068203
+          }
+        },
+        {
+          "id": "01b_warm_forward_fire",
+          "label": "同输入紧接着重复，用于区分首次加载与动作问题",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 63,
+            "durationSeconds": 2.042189836502075,
+            "meanCaptureFps": 30.359567407403947
+          }
+        },
+        {
+          "id": "02_forward",
+          "label": "瞄准右，向右前进",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 61,
+            "durationSeconds": 2.0520739555358887,
+            "meanCaptureFps": 29.238712297935336
+          }
+        },
+        {
+          "id": "03_backward_fire",
+          "label": "瞄准右，向左倒退射击",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 58,
+            "durationSeconds": 1.962083101272583,
+            "meanCaptureFps": 29.05075731146683
+          }
+        },
+        {
+          "id": "04_left_strafe_fire",
+          "label": "瞄准右，向上左侧移射击",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 49,
+            "durationSeconds": 1.6577370166778564,
+            "meanCaptureFps": 28.95513553542595
+          }
+        },
+        {
+          "id": "05_right_strafe_fire",
+          "label": "瞄准右，向下右侧移射击",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 48,
+            "durationSeconds": 1.5495531558990479,
+            "meanCaptureFps": 30.33132475712373
+          }
+        },
+        {
+          "id": "06_circular_aim",
+          "label": "向右移动，鼠标连续绕身瞄准射击",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 71,
+            "durationSeconds": 2.2928380966186523,
+            "meanCaptureFps": 30.529848620027742
+          }
+        },
+        {
+          "id": "07_direction_boundary",
+          "label": "静止，22.5度方向边界两侧约0.7度往返",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 60,
+            "durationSeconds": 2.01877498626709,
+            "meanCaptureFps": 29.225644463277558
+          }
+        },
+        {
+          "id": "08_near_pointer",
+          "label": "静止，鼠标在角色注册点左右2px往返并射击",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 58,
+            "durationSeconds": 1.9135780334472656,
+            "meanCaptureFps": 29.787131229404764
+          }
+        },
+        {
+          "id": "09_release_move_fire_held",
+          "label": "跑射→松移动键仍按住射击",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 62,
+            "durationSeconds": 2.0254709720611572,
+            "meanCaptureFps": 30.11645234190903
+          }
+        },
+        {
+          "id": "10_release_fire_move_held",
+          "label": "跑射→松射击仍按住移动",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 65,
+            "durationSeconds": 2.1233818531036377,
+            "meanCaptureFps": 30.14059854870404
+          }
+        },
+        {
+          "id": "11_pause_resume",
+          "label": "同时移动射击，Esc暂停，暂停中松键，Esc恢复",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 26,
+            "durationSeconds": 0.7552690505981445,
+            "meanCaptureFps": 33.10078703768008
+          }
+        }
+      ],
+      "errors": [],
+      "error": "Error: Aim position does not hit canvas: {\"x\":880.0325832979331,\"y\":360,\"target\":\"ASIDE\"}\n    at pointer (D:\\github\\he2gl\\tools\\capture_relative_movement.cjs:63:32)\n    at async set (D:\\github\\he2gl\\tools\\capture_relative_movement.cjs:96:11)\n    at async D:\\github\\he2gl\\tools\\capture_relative_movement.cjs:121:30\n    at async perform (D:\\github\\he2gl\\tools\\capture_relative_movement.cjs:103:15)\n    at async main (D:\\github\\he2gl\\tools\\capture_relative_movement.cjs:119:28)"
+    }
+  ],
+  "browser": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+  "toolSuccess": false
+}

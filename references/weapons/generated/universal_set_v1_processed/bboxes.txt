@@ -1,0 +1,4 @@
+source=D:\github\he2gl\references\weapons\generated\universal_set_v1_sprite_sheet_raw\silverwolf_hacker_handcannon_image2_v3_option_1_2172x724.png
+primary_compact_rifle: group=(75,819) tight=(776, 477) normalized_bbox=(193, 72, 831, 440)
+secondary_tactical_pistol: group=(897,1417) tight=(552, 398) normalized_bbox=(252, 81, 773, 431)
+melee_combat_knife: group=(1513,2121) tight=(640, 216) normalized_bbox=(206, 172, 819, 340)

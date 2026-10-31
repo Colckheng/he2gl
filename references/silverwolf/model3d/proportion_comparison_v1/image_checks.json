@@ -1,0 +1,38 @@
+[
+  {
+    "file": "D:\\github\\he2gl\\references\\silverwolf\\model3d\\preview_v1\\silverwolf_down_right.png",
+    "size": [
+      768,
+      768
+    ],
+    "mode": "RGBA",
+    "alpha_bounds": [
+      291,
+      121,
+      479,
+      711
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "D:\\github\\he2gl\\references\\silverwolf\\model3d\\proportion_comparison_v1\\chibi_down_right.png",
+    "size": [
+      768,
+      768
+    ],
+    "mode": "RGBA",
+    "alpha_bounds": [
+      234,
+      112,
+      475,
+      712
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ]
+  }
+]

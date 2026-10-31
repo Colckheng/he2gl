@@ -1,0 +1,174 @@
+{
+  "createdAt": "2026-09-13T08:20:43.527Z",
+  "scope": "Same public build and unchanged artwork. Horizontal manual registration only; no art acceptance.",
+  "checks": [
+    {
+      "id": "registration_browser_20260913_v2:complete_and_passed",
+      "pass": true
+    },
+    {
+      "id": "registration_browser_20260913_v2:sources_match_current",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "registration_player_20260913_v2:complete_and_passed",
+      "pass": true
+    },
+    {
+      "id": "registration_player_20260913_v2:sources_match_current",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "registration_events_20260913_v1:complete_and_passed",
+      "pass": true
+    },
+    {
+      "id": "registration_events_20260913_v1:sources_match_current",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "registration_lab_20260913_v1:complete_and_passed",
+      "pass": true
+    },
+    {
+      "id": "registration_lab_20260913_v1:sources_match_current",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "registration_travel_20260913_v1:complete_and_passed",
+      "pass": true
+    },
+    {
+      "id": "registration_travel_20260913_v1:sources_match_current",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "registration_motion_20260913_v1:complete_and_passed",
+      "pass": true
+    },
+    {
+      "id": "registration_motion_20260913_v1:sources_match_current",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "frozen_baseline_passed",
+      "pass": true
+    },
+    {
+      "id": "entire_snapshot_integrity",
+      "pass": true,
+      "detail": {
+        "files": 244,
+        "broken": []
+      }
+    },
+    {
+      "id": "current_public_matches_frozen_version",
+      "pass": true,
+      "detail": {
+        "files": 161
+      }
+    },
+    {
+      "id": "all_142_public_pngs_unchanged_no_added_or_deleted_pngs",
+      "pass": true,
+      "detail": {
+        "count": 142
+      }
+    },
+    {
+      "id": "only_runtime_config_delta_is_horizontal_registration",
+      "pass": true
+    },
+    {
+      "id": "seven_directions_28_frames_right_down_untouched",
+      "pass": true
+    },
+    {
+      "id": "runtime_matches_reviewed_landmarks_and_source_hashes",
+      "pass": true
+    },
+    {
+      "id": "visual_comparison_uses_same_current_images_and_config",
+      "pass": true
+    },
+    {
+      "id": "saved_node_tests_passed",
+      "pass": true
+    },
+    {
+      "id": "saved_python_tests_passed",
+      "pass": true
+    }
+  ],
+  "evidence": [
+    {
+      "file": "references/silverwolf/review/registration_browser_20260913_v2/report.json",
+      "sha256": "1f899501bc5c5ddd2271fe543b260770a08091cae74574a7b14a2acf1e7e8879",
+      "checks": 60
+    },
+    {
+      "file": "references/silverwolf/review/registration_player_20260913_v2/report.json",
+      "sha256": "195555b3cf2627d93d0becee1371fbd881e35a3ee34d02b9aa5f4adb0f9e6138",
+      "checks": 66
+    },
+    {
+      "file": "references/silverwolf/review/registration_events_20260913_v1/report.json",
+      "sha256": "541949c7cd371520c04eef94e90f762e054fe1c145c439fb6ded058209489cae",
+      "checks": 46
+    },
+    {
+      "file": "references/silverwolf/review/registration_lab_20260913_v1/report.json",
+      "sha256": "8b22320174a5c3ebfc36048b6ede0d921782108fe42acb1cf75234fd5d42a159",
+      "checks": 46
+    },
+    {
+      "file": "references/silverwolf/review/registration_travel_20260913_v1/report.json",
+      "sha256": "24c93d7e1f9543fff65ba65de7594b41b1a307931326ca70c694c083f67d4598",
+      "checks": 62
+    },
+    {
+      "file": "references/silverwolf/review/registration_motion_20260913_v1/report.json",
+      "sha256": "2eeb48887375b17011c336f8a1ed740a5391ad1af4c389c9e9cbf6b98d0ca90b",
+      "checks": 46
+    },
+    {
+      "file": "references/silverwolf/review/registration_20260913_after/node_tests.tap",
+      "sha256": "955ebbbbe2e0f8aca738ff4c530a52880443c938a8f30651b3e4510a986815d2"
+    },
+    {
+      "file": "references/silverwolf/review/registration_20260913_after/python_tests.txt",
+      "sha256": "5453bfc2ceed33edcd3f33497bf59593267f9bdb468524c845f5572261afb6a0"
+    },
+    {
+      "file": "tools/character_registration_landmarks_20260913.json",
+      "sha256": "c39e116d9f6cb76a3d6f541510ff8128c7c10c4223d7c431eace8e6ee7e768ad"
+    },
+    {
+      "file": "references/silverwolf/review/registration_comparison_20260913_v1/report.json",
+      "sha256": "af90dfb2dea93889cc1e746c9eb37b7a56ddca787cd28824ecc1ad149098ca5b"
+    },
+    {
+      "file": "references/silverwolf/review/polish_runtime_20260913_v14/baseline.json",
+      "sha256": "30e048e300ba59088e2e0c0d8fb1593320228ed4d5d19c74264f9f402fe36dcb"
+    },
+    {
+      "file": "references/silverwolf/review/polish_runtime_20260913_v14/snapshot_manifest.json",
+      "sha256": "a675fb9eda7bf930b30540fa28edbdb5672b1313a147da450d8c6878798debdb"
+    }
+  ],
+  "summary": {
+    "checks": 22,
+    "failed": [],
+    "browserChecks": 408,
+    "nodeTests": 43,
+    "pythonTests": 24,
+    "unchangedPublicPngs": 142
+  }
+}

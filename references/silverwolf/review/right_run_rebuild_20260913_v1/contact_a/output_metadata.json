@@ -1,0 +1,42 @@
+[
+  {
+    "path": "references/silverwolf/review/right_run_rebuild_20260913_v1/contact_a/candidate.png",
+    "sha256": "5f8fab77ee220413993c925863687c1b9356c6fc6eede1f5a4282dc83944881f",
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGB",
+    "alpha_extrema": [
+      255,
+      255
+    ],
+    "transparent_fraction": 0.0,
+    "alpha_bboxes": {
+      "1": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "16": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "128": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "255": [
+        0,
+        0,
+        1254,
+        1254
+      ]
+    }
+  }
+]

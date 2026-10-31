@@ -1,0 +1,1531 @@
+{
+  "recipeHash": "f7ab8f965c19fad22be667419215e3649b5098a7d44383dd4fe881fd4225abd7",
+  "scriptHash": "296447e7573972bac676123b68b445509138731a04d2b727f0ab9d63e3cd1d63",
+  "scope": "RGB-preserving source restoration and reviewed background masks",
+  "items": [
+    {
+      "name": "silverwolf_run_down_00_restored_v1.png",
+      "source": "references/silverwolf/generated/run_8dir_v2/frames/silverwolf_run_down_00_v1.png",
+      "before": "public/assets/sprites/silverwolf/run/silverwolf_run_down_00_v1.png",
+      "sha256": "b181260c30a4f5d93ab2f59ec71de75ff4db0e5a2b480da9a22f8460c5c8f28d",
+      "group": "run_down",
+      "region": [
+        [
+          0,
+          500
+        ],
+        [
+          767,
+          500
+        ],
+        [
+          767,
+          767
+        ],
+        [
+          0,
+          767
+        ]
+      ],
+      "seeds": [
+        [
+          440,
+          753
+        ],
+        [
+          576,
+          721
+        ]
+      ],
+      "offset": [
+        0,
+        -48
+      ],
+      "exterior_white_band": 2,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "preserve_points": [
+        [
+          430,
+          612
+        ],
+        [
+          510,
+          617
+        ],
+        [
+          501,
+          704
+        ],
+        [
+          490,
+          481
+        ]
+      ],
+      "outputHash": "74060b3bfda6fb45dc20529384dde5ff4dd878666f2d10ce6ccc26b683d0ee75",
+      "maskHash": "c6ae129fc4569f55176bb9b4fd85439bcba58d8463d0e7f0804f368db7c9bfd5",
+      "removedPixels": 14673,
+      "preserveCheckpoints": 4
+    },
+    {
+      "name": "silverwolf_run_down_01_restored_v1.png",
+      "source": "references/silverwolf/generated/run_8dir_v2/frames/silverwolf_run_down_01_v1.png",
+      "before": "public/assets/sprites/silverwolf/run/silverwolf_run_down_01_v1.png",
+      "sha256": "eb20faf1f8b825465d6905fa759d776b996762fae0cbfa694813d9633f2d5939",
+      "group": "run_down",
+      "region": [
+        [
+          0,
+          500
+        ],
+        [
+          767,
+          500
+        ],
+        [
+          767,
+          767
+        ],
+        [
+          0,
+          767
+        ]
+      ],
+      "seeds": [
+        [
+          526,
+          737
+        ],
+        [
+          379,
+          720
+        ]
+      ],
+      "offset": [
+        0,
+        -48
+      ],
+      "exterior_white_band": 2,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "07d5d6b89a874f4ad77ff00073cf2f9277bd53874d896d9fb722e6faf2ab0c19",
+      "maskHash": "70cf8b61e74452c6b2102ddb7523f5ae131b4f4621611af5dbf9354c16f00377",
+      "removedPixels": 16578,
+      "preserveCheckpoints": 0
+    },
+    {
+      "name": "silverwolf_run_down_02_restored_v1.png",
+      "source": "references/silverwolf/generated/run_8dir_v2/frames/silverwolf_run_down_02_v1.png",
+      "before": "public/assets/sprites/silverwolf/run/silverwolf_run_down_02_v1.png",
+      "sha256": "5f1a1ea2147bec2d1298d620c31e9ddccadd05721ee104710b0b515db321a55e",
+      "group": "run_down",
+      "region": [
+        [
+          0,
+          500
+        ],
+        [
+          767,
+          500
+        ],
+        [
+          767,
+          767
+        ],
+        [
+          0,
+          767
+        ]
+      ],
+      "seeds": [
+        [
+          484,
+          745
+        ],
+        [
+          361,
+          736
+        ]
+      ],
+      "offset": [
+        0,
+        -48
+      ],
+      "exterior_white_band": 2,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "fabac42030803bad8e1b67f827900b05b9cf3963e99cf39d68fb882b308210bb",
+      "maskHash": "d9e2636d9138a898f14eba43c3028816f1fbb08af795d5e2d71b12397bb33784",
+      "removedPixels": 14093,
+      "preserveCheckpoints": 0
+    },
+    {
+      "name": "silverwolf_run_down_03_restored_v1.png",
+      "source": "references/silverwolf/generated/run_8dir_v2/frames/silverwolf_run_down_03_v1.png",
+      "before": "public/assets/sprites/silverwolf/run/silverwolf_run_down_03_v1.png",
+      "sha256": "34de56c87509eebf050b5810fae51e8d1c0c2c6a544562abbaad2accfbca40f8",
+      "group": "run_down",
+      "region": [
+        [
+          0,
+          500
+        ],
+        [
+          767,
+          500
+        ],
+        [
+          767,
+          767
+        ],
+        [
+          0,
+          767
+        ]
+      ],
+      "seeds": [
+        [
+          237,
+          711
+        ],
+        [
+          393,
+          742
+        ]
+      ],
+      "offset": [
+        0,
+        -48
+      ],
+      "exterior_white_band": 2,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "80486be9378465adbd1e557e68194224f989e067fa3bc62cd6d8f1023a7b70c0",
+      "maskHash": "f5b9878c98fae50a20105f4a93656117d99be085f0aa626a683c9e74eaf0c235",
+      "removedPixels": 14448,
+      "preserveCheckpoints": 0
+    },
+    {
+      "name": "silverwolf_run_right_00_restored_v1.png",
+      "source": "references/silverwolf/generated/run_8dir_v2/frames/silverwolf_run_right_00_v1.png",
+      "before": "public/assets/sprites/silverwolf/run/silverwolf_run_right_00_v1.png",
+      "sha256": "b13888c571d592f23203ba7671bccda5790b7f2276f15666e75df84bd58bc266",
+      "group": "run_right",
+      "region": [
+        [
+          0,
+          500
+        ],
+        [
+          767,
+          500
+        ],
+        [
+          767,
+          767
+        ],
+        [
+          0,
+          767
+        ]
+      ],
+      "seeds": [
+        [
+          499,
+          724
+        ]
+      ],
+      "offset": [
+        0,
+        -31
+      ],
+      "exterior_white_band": 2,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "preserve_points": [
+        [
+          478,
+          598
+        ],
+        [
+          590,
+          598
+        ],
+        [
+          647,
+          699
+        ]
+      ],
+      "outputHash": "710be7664d86f2ce28fa5d464dafa6aad5b66aee65268d9655f68baa808b5761",
+      "maskHash": "1bb90145854f89cfde94b83eb6f14ecb2b36f51696d8dc8ffeb2a88756c21ce1",
+      "removedPixels": 31628,
+      "preserveCheckpoints": 3
+    },
+    {
+      "name": "silverwolf_run_right_01_restored_v1.png",
+      "source": "references/silverwolf/generated/run_8dir_v2/frames/silverwolf_run_right_01_v1.png",
+      "before": "public/assets/sprites/silverwolf/run/silverwolf_run_right_01_v1.png",
+      "sha256": "93373354ca4d3ae99312c8b76d351bd1e82ff168f3e307ef0b1fcec4661460e0",
+      "group": "run_right",
+      "region": [
+        [
+          0,
+          500
+        ],
+        [
+          767,
+          500
+        ],
+        [
+          767,
+          767
+        ],
+        [
+          0,
+          767
+        ]
+      ],
+      "seeds": [
+        [
+          441,
+          705
+        ]
+      ],
+      "offset": [
+        0,
+        -34
+      ],
+      "exterior_white_band": 2,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "3ce20f447869099f1d12f30be90681ed328413189caf56eef6895d0beb0b9346",
+      "maskHash": "5320b80fbc5691acebb5e66de80a222ee1212e297f800ac8317b2af80849041a",
+      "removedPixels": 23993,
+      "preserveCheckpoints": 0
+    },
+    {
+      "name": "silverwolf_run_right_02_restored_v1.png",
+      "source": "references/silverwolf/generated/run_8dir_v2/frames/silverwolf_run_right_02_v1.png",
+      "before": "public/assets/sprites/silverwolf/run/silverwolf_run_right_02_v1.png",
+      "sha256": "60f094a47030de54d61b58d10cbd3da5970bb72f06f57fa161d6edf86fd8fd14",
+      "group": "run_right",
+      "region": [
+        [
+          0,
+          500
+        ],
+        [
+          767,
+          500
+        ],
+        [
+          767,
+          767
+        ],
+        [
+          0,
+          767
+        ]
+      ],
+      "seeds": [
+        [
+          493,
+          679
+        ]
+      ],
+      "offset": [
+        0,
+        -21
+      ],
+      "exterior_white_band": 2,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "1d5b253e9943fd45d26b6359af241e3f1f24107e9cae6e24a660c7582c93eb0c",
+      "maskHash": "0b8e36eeb0c0ec50b8a137004b68fd1beb8c798c0e709361df27d4ad042ac62e",
+      "removedPixels": 28752,
+      "preserveCheckpoints": 0
+    },
+    {
+      "name": "silverwolf_run_right_03_restored_v1.png",
+      "source": "references/silverwolf/generated/run_8dir_v2/frames/silverwolf_run_right_03_v1.png",
+      "before": "public/assets/sprites/silverwolf/run/silverwolf_run_right_03_v1.png",
+      "sha256": "04e8da4ce46dab16e04bdb9eef7d3553e9e924184adfae81b7328cd9041d7c2d",
+      "group": "run_right",
+      "region": [
+        [
+          0,
+          500
+        ],
+        [
+          767,
+          500
+        ],
+        [
+          767,
+          767
+        ],
+        [
+          0,
+          767
+        ]
+      ],
+      "seeds": [
+        [
+          334,
+          724
+        ]
+      ],
+      "offset": [
+        0,
+        -33
+      ],
+      "exterior_white_band": 2,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "d204f46ddd9590e92f5e29c3c9903f8d9b3d463aae9b2a1820485bd3446b30fe",
+      "maskHash": "63bafc3847456fa8eb4624c187d7c47a1074aad220c1a201358bd9d61fb5aa5a",
+      "removedPixels": 21114,
+      "preserveCheckpoints": 0
+    },
+    {
+      "name": "silverwolf_run_up_00_restored_v1.png",
+      "source": "references/silverwolf/generated/run_8dir_v2/frames/silverwolf_run_up_00_v1.png",
+      "before": "public/assets/sprites/silverwolf/run/silverwolf_run_up_00_v1.png",
+      "sha256": "f6d8488eb987fb75f4ec0f5dd07c68fbe432f2334bfc746de9773e5268849f47",
+      "group": "run_up",
+      "region": [
+        [
+          0,
+          500
+        ],
+        [
+          767,
+          500
+        ],
+        [
+          767,
+          767
+        ],
+        [
+          0,
+          767
+        ]
+      ],
+      "seeds": [
+        [
+          385,
+          646
+        ]
+      ],
+      "offset": [
+        0,
+        3
+      ],
+      "exterior_white_band": 2,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "5c846229e6523223fe816c7fbc67b5ef8caf35657cd984d161e00158e75c8270",
+      "maskHash": "61863c68914d883f4455e04a62bff3a1db21a7ccdbd2d7681306a4f8c16047a2",
+      "removedPixels": 14841,
+      "preserveCheckpoints": 0
+    },
+    {
+      "name": "silverwolf_run_up_01_restored_v1.png",
+      "source": "references/silverwolf/generated/run_8dir_v2/frames/silverwolf_run_up_01_v1.png",
+      "before": "public/assets/sprites/silverwolf/run/silverwolf_run_up_01_v1.png",
+      "sha256": "2f95145400c1f5d24b248f3a7c1d101c7519db8537c4b358ca66ebe379765700",
+      "group": "run_up",
+      "region": [
+        [
+          0,
+          500
+        ],
+        [
+          767,
+          500
+        ],
+        [
+          767,
+          767
+        ],
+        [
+          0,
+          767
+        ]
+      ],
+      "seeds": [
+        [
+          398,
+          678
+        ]
+      ],
+      "offset": [
+        0,
+        8
+      ],
+      "exterior_white_band": 2,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "dbd1c88409dac8787a9f7508c04124f50884a3a049cfd2390094a65272e64085",
+      "maskHash": "24ff5f7dcbb23d79f2fee80b088ed4955724326bfe12c32774e12dcd810363d7",
+      "removedPixels": 16095,
+      "preserveCheckpoints": 0
+    },
+    {
+      "name": "silverwolf_run_up_02_restored_v1.png",
+      "source": "references/silverwolf/generated/run_8dir_v2/frames/silverwolf_run_up_02_v1.png",
+      "before": "public/assets/sprites/silverwolf/run/silverwolf_run_up_02_v1.png",
+      "sha256": "9e3f1339cb4cb654376eadf000d90d16ba693899bdc9d8420d5235cd94c31d9b",
+      "group": "run_up",
+      "region": [
+        [
+          0,
+          500
+        ],
+        [
+          767,
+          500
+        ],
+        [
+          767,
+          767
+        ],
+        [
+          0,
+          767
+        ]
+      ],
+      "seeds": [
+        [
+          316,
+          674
+        ]
+      ],
+      "offset": [
+        0,
+        14
+      ],
+      "exterior_white_band": 2,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "cb5678a742da4829f6484cc3d03b6765153069abfe9709e86c81eb951f050b15",
+      "maskHash": "1641cd1c3ce1097c89d8799bd00da035423ee3d299102124e809f437828975d5",
+      "removedPixels": 15954,
+      "preserveCheckpoints": 0
+    },
+    {
+      "name": "silverwolf_run_up_03_restored_v1.png",
+      "source": "references/silverwolf/generated/run_8dir_v2/frames/silverwolf_run_up_03_v1.png",
+      "before": "public/assets/sprites/silverwolf/run/silverwolf_run_up_03_v1.png",
+      "sha256": "4fbc9d030cbe6a947746746cfc366080666d987db561cde5a83f63168b711e37",
+      "group": "run_up",
+      "region": [
+        [
+          0,
+          500
+        ],
+        [
+          767,
+          500
+        ],
+        [
+          767,
+          767
+        ],
+        [
+          0,
+          767
+        ]
+      ],
+      "seeds": [
+        [
+          234,
+          661
+        ]
+      ],
+      "offset": [
+        0,
+        8
+      ],
+      "exterior_white_band": 2,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "448575e04997130e9d91e6de9f210a135ce33d2270900243d55304acd7d4a11d",
+      "maskHash": "21e0f0270dbb812709eb940dba8cfd87ab0809ceacad3dccec043c7f26220d77",
+      "removedPixels": 14655,
+      "preserveCheckpoints": 0
+    },
+    {
+      "name": "silverwolf_run_left_00_restored_v1.png",
+      "source": "references/silverwolf/generated/run_8dir_v2/frames/silverwolf_run_left_00_v1.png",
+      "before": "public/assets/sprites/silverwolf/run/silverwolf_run_left_00_v1.png",
+      "sha256": "be8104440c26bc6913667d5339adbc9f5b6e2d5c8633534b03b0b1919e81c6fb",
+      "group": "run_left",
+      "region": [
+        [
+          0,
+          500
+        ],
+        [
+          767,
+          500
+        ],
+        [
+          767,
+          767
+        ],
+        [
+          0,
+          767
+        ]
+      ],
+      "seeds": [],
+      "offset": [
+        0,
+        93
+      ],
+      "exterior_white_band": 2,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "6decd82944fc907b8df4fccd233a1a555b6685a259683a9962c13b7bc3765ecf",
+      "maskHash": "d1b697a65e8cfbde7fe7918c8aa956715392d8daebf5825752e0a7f6a019ff1d",
+      "removedPixels": 5578,
+      "preserveCheckpoints": 0
+    },
+    {
+      "name": "silverwolf_run_left_01_restored_v1.png",
+      "source": "references/silverwolf/generated/run_8dir_v2/frames/silverwolf_run_left_01_v1.png",
+      "before": "public/assets/sprites/silverwolf/run/silverwolf_run_left_01_v1.png",
+      "sha256": "73d83be933be55f7428982e8ab21974b9c3e3dd8177efd6817d9af0cac6c67e4",
+      "group": "run_left",
+      "region": [
+        [
+          0,
+          500
+        ],
+        [
+          767,
+          500
+        ],
+        [
+          767,
+          767
+        ],
+        [
+          0,
+          767
+        ]
+      ],
+      "seeds": [],
+      "offset": [
+        0,
+        83
+      ],
+      "exterior_white_band": 2,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "fa2376f9b102d72ee9b782a8aa7746485f96b08e80278f92ccbaa95c85d40f9d",
+      "maskHash": "cea6eb5c90368d59bd3ac0b8eb95ba9ab17d55f5f87d595a8f9a2618c94813a4",
+      "removedPixels": 6135,
+      "preserveCheckpoints": 0
+    },
+    {
+      "name": "silverwolf_run_left_02_restored_v1.png",
+      "source": "references/silverwolf/generated/run_8dir_v2/frames/silverwolf_run_left_02_v1.png",
+      "before": "public/assets/sprites/silverwolf/run/silverwolf_run_left_02_v1.png",
+      "sha256": "ef643e8d8b587253442aa91ba4945b41d74f9d4432a1ae620fd87b1773e66158",
+      "group": "run_left",
+      "region": [
+        [
+          0,
+          500
+        ],
+        [
+          767,
+          500
+        ],
+        [
+          767,
+          767
+        ],
+        [
+          0,
+          767
+        ]
+      ],
+      "seeds": [],
+      "offset": [
+        0,
+        88
+      ],
+      "exterior_white_band": 2,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "9a05f6afdaca2bc8d05780965279094a4d366e9388fd3e854eaf79abb2706c00",
+      "maskHash": "b7bc7308398bdd6220c23e6bd207f054fc2e6bcedf1ae662244f8b5655e161cb",
+      "removedPixels": 6236,
+      "preserveCheckpoints": 0
+    },
+    {
+      "name": "silverwolf_run_left_03_restored_v1.png",
+      "source": "references/silverwolf/generated/run_8dir_v2/frames/silverwolf_run_left_03_v1.png",
+      "before": "public/assets/sprites/silverwolf/run/silverwolf_run_left_03_v1.png",
+      "sha256": "feb35329f56d4a67f6ad3e86c6e28620320be56fe682f6f42970d3244a6ef442",
+      "group": "run_left",
+      "region": [
+        [
+          0,
+          500
+        ],
+        [
+          767,
+          500
+        ],
+        [
+          767,
+          767
+        ],
+        [
+          0,
+          767
+        ]
+      ],
+      "seeds": [],
+      "offset": [
+        0,
+        81
+      ],
+      "exterior_white_band": 2,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "4abc9bb90c6fb5d276b94de5e581d7555948d228c4ae819895ef954303274b46",
+      "maskHash": "747e7885d7d64f6ef83412ba356ce3658ae68167241fab9aaa8bbcd039feffa5",
+      "removedPixels": 4949,
+      "preserveCheckpoints": 0
+    },
+    {
+      "name": "silverwolf_run_up_right_00_restored_v1.png",
+      "source": "references/silverwolf/generated/run_8dir_v2/frames/silverwolf_run_up_right_00_v1.png",
+      "before": "public/assets/sprites/silverwolf/run/silverwolf_run_up_right_00_v1.png",
+      "sha256": "48e25743d01bf008f2e2ea77a63264f833b4d07385060aa8d454ce0e5da7932d",
+      "group": "run_up_right",
+      "region": [
+        [
+          0,
+          500
+        ],
+        [
+          767,
+          500
+        ],
+        [
+          767,
+          767
+        ],
+        [
+          0,
+          767
+        ]
+      ],
+      "seeds": [
+        [
+          491,
+          674
+        ]
+      ],
+      "offset": [
+        0,
+        -21
+      ],
+      "exterior_white_band": 2,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "2bb25b9b7c41ea00d5489bbbaf188a206bd4c8ac0ea3b226bf711f47ced514f5",
+      "maskHash": "e6b05385b9e7c2e7d90af8767ae3c44eb18fd2f25902b06aab06195634014a7b",
+      "removedPixels": 24789,
+      "preserveCheckpoints": 0
+    },
+    {
+      "name": "silverwolf_run_up_right_01_restored_v1.png",
+      "source": "references/silverwolf/generated/run_8dir_v2/frames/silverwolf_run_up_right_01_v1.png",
+      "before": "public/assets/sprites/silverwolf/run/silverwolf_run_up_right_01_v1.png",
+      "sha256": "9670a65636ee27aa9fac5b6181a983e019fae850af31993e2b315eec12f1ca60",
+      "group": "run_up_right",
+      "region": [
+        [
+          0,
+          500
+        ],
+        [
+          767,
+          500
+        ],
+        [
+          767,
+          767
+        ],
+        [
+          0,
+          767
+        ]
+      ],
+      "seeds": [
+        [
+          428,
+          697
+        ]
+      ],
+      "offset": [
+        0,
+        -42
+      ],
+      "exterior_white_band": 2,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "6523aa09ca9268bf0dfb0956943868b87d1a171d61797964713aa2f1df73b5c1",
+      "maskHash": "749d7f9199a896e5bf807229aba07734ad884d77c5ecaef67245bb37eaf9ff66",
+      "removedPixels": 31351,
+      "preserveCheckpoints": 0
+    },
+    {
+      "name": "silverwolf_run_up_right_02_restored_v1.png",
+      "source": "references/silverwolf/generated/run_8dir_v2/frames/silverwolf_run_up_right_02_v1.png",
+      "before": "public/assets/sprites/silverwolf/run/silverwolf_run_up_right_02_v1.png",
+      "sha256": "2ddbb2a2f812d1cb2dff5c2de006458b9c31859d666314bfccee47e33e5364f4",
+      "group": "run_up_right",
+      "region": [
+        [
+          0,
+          500
+        ],
+        [
+          767,
+          500
+        ],
+        [
+          767,
+          767
+        ],
+        [
+          0,
+          767
+        ]
+      ],
+      "seeds": [
+        [
+          412,
+          705
+        ]
+      ],
+      "offset": [
+        0,
+        -48
+      ],
+      "exterior_white_band": 2,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "9c650cd7802fdec299722434c5d8829c3f3caf643f74f98f3fcfa10064d50e42",
+      "maskHash": "ed5ab00c37d347f0e9c13cc7fb752eeeaf597a2735f66e47f074778a532bad82",
+      "removedPixels": 28820,
+      "preserveCheckpoints": 0
+    },
+    {
+      "name": "silverwolf_run_up_right_03_restored_v1.png",
+      "source": "references/silverwolf/generated/run_8dir_v2/frames/silverwolf_run_up_right_03_v1.png",
+      "before": "public/assets/sprites/silverwolf/run/silverwolf_run_up_right_03_v1.png",
+      "sha256": "eda52fa83f22eeba19c6839cbe186bc9f0f80344e67d7c179fc0462e49fc1d49",
+      "group": "run_up_right",
+      "region": [
+        [
+          0,
+          500
+        ],
+        [
+          767,
+          500
+        ],
+        [
+          767,
+          767
+        ],
+        [
+          0,
+          767
+        ]
+      ],
+      "seeds": [
+        [
+          463,
+          705
+        ]
+      ],
+      "offset": [
+        0,
+        -39
+      ],
+      "exterior_white_band": 2,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "197aef172bc32bbd43dc05c7267f46ae722193cff6aff56914f2636c3a9667b5",
+      "maskHash": "374376ee0b6ba1c816cbb0c0b9a277b7c8f2a6bc861e35611be16d8aa693b311",
+      "removedPixels": 24274,
+      "preserveCheckpoints": 0
+    },
+    {
+      "name": "silverwolf_run_up_left_00_restored_v1.png",
+      "source": "references/silverwolf/generated/run_8dir_v2/frames/silverwolf_run_up_left_00_v1.png",
+      "before": "public/assets/sprites/silverwolf/run/silverwolf_run_up_left_00_v1.png",
+      "sha256": "27c47ffd98192364018c4f4763895cbb42f6b15dcaab102ee28eaca173b5c71f",
+      "group": "run_up_left",
+      "region": [
+        [
+          0,
+          500
+        ],
+        [
+          767,
+          500
+        ],
+        [
+          767,
+          767
+        ],
+        [
+          0,
+          767
+        ]
+      ],
+      "seeds": [
+        [
+          434,
+          705
+        ]
+      ],
+      "offset": [
+        0,
+        -9
+      ],
+      "exterior_white_band": 2,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "3dda6b09dc3fe18274ca3af3702637130db8bb8b165808e191c8e8e10f5eeea7",
+      "maskHash": "b83734402258aabfa2ab054152e68d2f84f19f1f9a6c148ed38939a39e3c3593",
+      "removedPixels": 24440,
+      "preserveCheckpoints": 0
+    },
+    {
+      "name": "silverwolf_run_up_left_01_restored_v1.png",
+      "source": "references/silverwolf/generated/run_8dir_v2/frames/silverwolf_run_up_left_01_v1.png",
+      "before": "public/assets/sprites/silverwolf/run/silverwolf_run_up_left_01_v1.png",
+      "sha256": "ee8ed3a1299bd86016a607b48f0b874ab28d52248945f17d4adf3aaa0868f739",
+      "group": "run_up_left",
+      "region": [
+        [
+          0,
+          500
+        ],
+        [
+          767,
+          500
+        ],
+        [
+          767,
+          767
+        ],
+        [
+          0,
+          767
+        ]
+      ],
+      "seeds": [
+        [
+          464,
+          657
+        ]
+      ],
+      "offset": [
+        0,
+        -4
+      ],
+      "exterior_white_band": 2,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "5b996c107e1d6b448605649442135437ce0d78c1d6806ae9ca315df28ec77759",
+      "maskHash": "2cd5fe31dd7ee63e89dfb5867d7819f96f9523e0a504ba879767656d8d811696",
+      "removedPixels": 27504,
+      "preserveCheckpoints": 0
+    },
+    {
+      "name": "silverwolf_run_up_left_02_restored_v1.png",
+      "source": "references/silverwolf/generated/run_8dir_v2/frames/silverwolf_run_up_left_02_v1.png",
+      "before": "public/assets/sprites/silverwolf/run/silverwolf_run_up_left_02_v1.png",
+      "sha256": "4e5280783d7acc362a6a958af67aedb745a53c120ef867f96a0b56e586e6dfb5",
+      "group": "run_up_left",
+      "region": [
+        [
+          0,
+          500
+        ],
+        [
+          767,
+          500
+        ],
+        [
+          767,
+          767
+        ],
+        [
+          0,
+          767
+        ]
+      ],
+      "seeds": [
+        [
+          310,
+          668
+        ]
+      ],
+      "offset": [
+        0,
+        -10
+      ],
+      "exterior_white_band": 2,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "abaa26b91cc703819f4e71f4b0437484b42a8c675649a76ad05afeac246d0a09",
+      "maskHash": "95d4d36a8d76af2405a6cee5cc855c6798b5580304239f3c5a80607a2a8cd53a",
+      "removedPixels": 22959,
+      "preserveCheckpoints": 0
+    },
+    {
+      "name": "silverwolf_run_up_left_03_restored_v1.png",
+      "source": "references/silverwolf/generated/run_8dir_v2/frames/silverwolf_run_up_left_03_v1.png",
+      "before": "public/assets/sprites/silverwolf/run/silverwolf_run_up_left_03_v1.png",
+      "sha256": "0d53fc14afe4443bdf5c056e314127c52e1c24895ff8b533cb33b8021f277ee0",
+      "group": "run_up_left",
+      "region": [
+        [
+          0,
+          500
+        ],
+        [
+          767,
+          500
+        ],
+        [
+          767,
+          767
+        ],
+        [
+          0,
+          767
+        ]
+      ],
+      "seeds": [
+        [
+          337,
+          650
+        ]
+      ],
+      "offset": [
+        0,
+        -11
+      ],
+      "exterior_white_band": 2,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "5caf00c75e5c8b20846e056b05c7dba474af7954535876d94a9e103585456e77",
+      "maskHash": "9a1ecd1c8ce9cb7bfcfb18b02ac076990df63ea24f7c32d484b2db3c289fa52d",
+      "removedPixels": 23731,
+      "preserveCheckpoints": 0
+    },
+    {
+      "name": "silverwolf_run_down_left_00_restored_v1.png",
+      "source": "references/silverwolf/generated/run_8dir_v2/frames/silverwolf_run_down_left_00_v1.png",
+      "before": "public/assets/sprites/silverwolf/run/silverwolf_run_down_left_00_v1.png",
+      "sha256": "85b5aaa02b2980f33c1dae8b17c41ea97d58695d93f8d3268de1a4326f3fd248",
+      "group": "run_down_left",
+      "region": [
+        [
+          0,
+          500
+        ],
+        [
+          767,
+          500
+        ],
+        [
+          767,
+          767
+        ],
+        [
+          0,
+          767
+        ]
+      ],
+      "seeds": [],
+      "offset": [
+        0,
+        62
+      ],
+      "exterior_white_band": 2,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "5a30f2c7c958e8e49bc32815fce9b06c5d9baf449d0287ce14efa6c3572bacec",
+      "maskHash": "e98538c78167eb2ae1f853e1c2e58ebb97b0cb9ebb6a6c6d3c608ae9e8d94d31",
+      "removedPixels": 5765,
+      "preserveCheckpoints": 0
+    },
+    {
+      "name": "silverwolf_run_down_left_01_restored_v1.png",
+      "source": "references/silverwolf/generated/run_8dir_v2/frames/silverwolf_run_down_left_01_v1.png",
+      "before": "public/assets/sprites/silverwolf/run/silverwolf_run_down_left_01_v1.png",
+      "sha256": "dc3027d983f3aea94da3e1c36bcce418a6d7f498d1e037b02c07f25a37e96e63",
+      "group": "run_down_left",
+      "region": [
+        [
+          0,
+          500
+        ],
+        [
+          767,
+          500
+        ],
+        [
+          767,
+          767
+        ],
+        [
+          0,
+          767
+        ]
+      ],
+      "seeds": [],
+      "offset": [
+        0,
+        57
+      ],
+      "exterior_white_band": 2,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "6dfdd7af783ddc0247d44698e9dac1b6e3d40f2ce28d3de4d62a7a0fc54d4e1e",
+      "maskHash": "953bc399253ae5da6e91c7dc082d1beef7cd11129d6a531a6c2403c384b5e763",
+      "removedPixels": 5516,
+      "preserveCheckpoints": 0
+    },
+    {
+      "name": "silverwolf_run_down_left_02_restored_v1.png",
+      "source": "references/silverwolf/generated/run_8dir_v2/frames/silverwolf_run_down_left_02_v1.png",
+      "before": "public/assets/sprites/silverwolf/run/silverwolf_run_down_left_02_v1.png",
+      "sha256": "cf9dc1cbc5393eb9885ef7beb6977c93e3034f40c399d6be3348a37cbdc6212a",
+      "group": "run_down_left",
+      "region": [
+        [
+          0,
+          500
+        ],
+        [
+          767,
+          500
+        ],
+        [
+          767,
+          767
+        ],
+        [
+          0,
+          767
+        ]
+      ],
+      "seeds": [],
+      "offset": [
+        0,
+        54
+      ],
+      "exterior_white_band": 2,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "c10ae4eb7427371abe722a693893dca874ab817617440a82eedcfc38de3ac303",
+      "maskHash": "87c445c8351feff3d1a7f3ef213495a37fecf9b9e8007c2a9df94b212387cddf",
+      "removedPixels": 6150,
+      "preserveCheckpoints": 0
+    },
+    {
+      "name": "silverwolf_run_down_left_03_restored_v1.png",
+      "source": "references/silverwolf/generated/run_8dir_v2/frames/silverwolf_run_down_left_03_v1.png",
+      "before": "public/assets/sprites/silverwolf/run/silverwolf_run_down_left_03_v1.png",
+      "sha256": "e49a625b3bf33bd8c2d198cff0940c546ef46412b77ce922fce659919648095b",
+      "group": "run_down_left",
+      "region": [
+        [
+          0,
+          500
+        ],
+        [
+          767,
+          500
+        ],
+        [
+          767,
+          767
+        ],
+        [
+          0,
+          767
+        ]
+      ],
+      "seeds": [],
+      "offset": [
+        0,
+        55
+      ],
+      "exterior_white_band": 2,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "694bafb67cebef327b46eb94a3c0f6ad22425114150df1bb7719d97bdd24d7f6",
+      "maskHash": "5dd0c20e4d57d4cd326f911b501afa9a1a1f3e35ddd6b454d4e5d9decd44818c",
+      "removedPixels": 6090,
+      "preserveCheckpoints": 0
+    },
+    {
+      "name": "silverwolf_idle_down_00_restored_v1.png",
+      "source": "references/silverwolf/generated/core_directions_v2/silverwolf_body_core_down_v1.png",
+      "sha256": "7c4428f7ebbc6238e568f16f77ad25f839eb3ae27e0670324bc480b2e6940a65",
+      "group": "idle_cardinal",
+      "region": [
+        [
+          0,
+          500
+        ],
+        [
+          767,
+          500
+        ],
+        [
+          767,
+          767
+        ],
+        [
+          0,
+          767
+        ]
+      ],
+      "seeds": [
+        [
+          357,
+          649
+        ]
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "exterior_white_band": 0,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "875367deeccae8e72c98e8f8501add843df6a6dfb07c91140e8adf3d71ce2ec4",
+      "maskHash": "cad2cbcffef748cd5de9bfcd9194213c58f8cc70878dc44655f0382e69331f68",
+      "removedPixels": 15612,
+      "preserveCheckpoints": 0
+    },
+    {
+      "name": "silverwolf_idle_right_00_restored_v1.png",
+      "source": "references/silverwolf/generated/core_directions_v2/silverwolf_body_core_right_v1.png",
+      "sha256": "926d2427750883794ca8d520c3d4ac5f6be072058d1f7dedf273a66016d81432",
+      "group": "idle_cardinal",
+      "region": [
+        [
+          0,
+          500
+        ],
+        [
+          767,
+          500
+        ],
+        [
+          767,
+          767
+        ],
+        [
+          0,
+          767
+        ]
+      ],
+      "seeds": [
+        [
+          461,
+          636
+        ]
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "exterior_white_band": 0,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "18b5bbc14368c37924f0a2262f3a806f5cc332a5958a838a7ab74ed8708ea52b",
+      "maskHash": "fa6c9435a76a972a16aaa4e6aeaee424413274bfdf4a952ab9fe432da41adad5",
+      "removedPixels": 6450,
+      "preserveCheckpoints": 0
+    },
+    {
+      "name": "silverwolf_idle_up_00_restored_v1.png",
+      "source": "references/silverwolf/generated/core_directions_v2/silverwolf_body_core_up_v1.png",
+      "sha256": "b0f5f873eb5f778b7f899275a07b1cf7a07a2e778fa1cb3fe421029023c42026",
+      "group": "idle_cardinal",
+      "region": [
+        [
+          0,
+          500
+        ],
+        [
+          767,
+          500
+        ],
+        [
+          767,
+          767
+        ],
+        [
+          0,
+          767
+        ]
+      ],
+      "seeds": [
+        [
+          398,
+          655
+        ]
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "exterior_white_band": 0,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "2d46c1787971022f42b7c7f2d23777a15f5c35ef6bb5c883ebd0073bab83901f",
+      "maskHash": "132a6d1f25f8ac8f1dc403da97bc7b12a040b309791cb76b13a51056f97e2235",
+      "removedPixels": 14183,
+      "preserveCheckpoints": 0
+    },
+    {
+      "name": "silverwolf_idle_left_00_restored_v1.png",
+      "source": "references/silverwolf/generated/core_directions_v2/silverwolf_body_core_left_v1.png",
+      "sha256": "e8336deda577cf429e3207ea32750ea99d29d5261d974e4d0002d57841d4b11e",
+      "group": "idle_cardinal",
+      "region": [
+        [
+          0,
+          500
+        ],
+        [
+          767,
+          500
+        ],
+        [
+          767,
+          767
+        ],
+        [
+          0,
+          767
+        ]
+      ],
+      "seeds": [
+        [
+          309,
+          641
+        ]
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "exterior_white_band": 0,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "b34cf22b8b00d805c3c2eae88ddf554987fea5e561fb93770f49c4b3676f5b64",
+      "maskHash": "769b7960bf0bebeadc2deccfc0fed8d7c8ea6e124b8a657d4ed4bfcf9b15640a",
+      "removedPixels": 6128,
+      "preserveCheckpoints": 0
+    },
+    {
+      "name": "silverwolf_idle_down_right_00_restored_v1.png",
+      "source": "references/silverwolf/generated/silverwolf-8dir-body-no-weapon-v1.png",
+      "sha256": "9cb377881826251e0c32d148e8ebd943134b4866b57ba726acc0cb138b711f51",
+      "group": "idle_diagonal",
+      "crop": [
+        384,
+        0,
+        768,
+        512
+      ],
+      "scale": 1.4,
+      "canvas": [
+        768,
+        768
+      ],
+      "offset": [
+        115,
+        0
+      ],
+      "region": [
+        [
+          0,
+          0
+        ],
+        [
+          383,
+          0
+        ],
+        [
+          383,
+          511
+        ],
+        [
+          0,
+          511
+        ]
+      ],
+      "seeds": [
+        [
+          0,
+          0
+        ]
+      ],
+      "min_channel": 60,
+      "max_chroma": 26,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "e841f1f48338c729be6d826153289718fa7477ad0e78461bfc8f25df3629fed6",
+      "maskHash": "65364363093cfab17551db7c5975fcf5b13c5baafc5bfd0f1d6f6d3c2763d2e5",
+      "removedPixels": 146161,
+      "preserveCheckpoints": 0
+    },
+    {
+      "name": "silverwolf_idle_up_right_00_restored_v1.png",
+      "source": "references/silverwolf/generated/silverwolf-8dir-body-no-weapon-v1.png",
+      "sha256": "9cb377881826251e0c32d148e8ebd943134b4866b57ba726acc0cb138b711f51",
+      "group": "idle_diagonal",
+      "crop": [
+        1152,
+        0,
+        1536,
+        512
+      ],
+      "scale": 1.4,
+      "canvas": [
+        768,
+        768
+      ],
+      "offset": [
+        115,
+        0
+      ],
+      "region": [
+        [
+          0,
+          0
+        ],
+        [
+          383,
+          0
+        ],
+        [
+          383,
+          511
+        ],
+        [
+          0,
+          511
+        ]
+      ],
+      "seeds": [
+        [
+          0,
+          0
+        ]
+      ],
+      "min_channel": 60,
+      "max_chroma": 26,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "9ac7a5c71380bf59feb3b6e3d2fcfc76a2de261b801cdce75d57e26306a6fedc",
+      "maskHash": "5de992ff9f65c7fa2667ea145126a7ea78a420eaf2a42b2646740d4b788fdc43",
+      "removedPixels": 159820,
+      "preserveCheckpoints": 0
+    },
+    {
+      "name": "silverwolf_idle_up_left_00_restored_v1.png",
+      "source": "references/silverwolf/generated/silverwolf-8dir-body-no-weapon-v1.png",
+      "sha256": "9cb377881826251e0c32d148e8ebd943134b4866b57ba726acc0cb138b711f51",
+      "group": "idle_diagonal",
+      "crop": [
+        384,
+        512,
+        768,
+        1024
+      ],
+      "scale": 1.4,
+      "canvas": [
+        768,
+        768
+      ],
+      "offset": [
+        115,
+        0
+      ],
+      "region": [
+        [
+          0,
+          0
+        ],
+        [
+          383,
+          0
+        ],
+        [
+          383,
+          511
+        ],
+        [
+          0,
+          511
+        ]
+      ],
+      "seeds": [
+        [
+          0,
+          0
+        ]
+      ],
+      "min_channel": 60,
+      "max_chroma": 26,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "3d6dbad3fea3ec70595a7542bfc1390390ea56522e4730cccdafea1e46097891",
+      "maskHash": "2b4738ea42b70b93f3ee6fae49ee5606f361d88547d2aae09ee1d1ad7d59adfa",
+      "removedPixels": 158277,
+      "preserveCheckpoints": 0
+    },
+    {
+      "name": "silverwolf_idle_down_left_00_restored_v1.png",
+      "source": "references/silverwolf/generated/silverwolf-16dir-body-no-weapon-v1.png",
+      "sha256": "517fd23fddda98c73cf49144a327008ac808ef4884b90a9c7c76666ffd7283a7",
+      "group": "idle_diagonal",
+      "crop": [
+        314,
+        314,
+        627,
+        627
+      ],
+      "scale": 1.9,
+      "canvas": [
+        768,
+        768
+      ],
+      "offset": [
+        87,
+        0
+      ],
+      "region": [
+        [
+          0,
+          0
+        ],
+        [
+          312,
+          0
+        ],
+        [
+          312,
+          312
+        ],
+        [
+          0,
+          312
+        ]
+      ],
+      "seeds": [
+        [
+          0,
+          0
+        ]
+      ],
+      "min_channel": 60,
+      "max_chroma": 26,
+      "reviewStatus": "candidate-needs-per-frame-review",
+      "outputHash": "7d17bfb305c98099ad7614801d53f704f7f0e0fb1438e4592f8e70f25bedec10",
+      "maskHash": "d92b31ba0d8266459921a157b94539305e699bb6622b089817c8e8890ebb01c7",
+      "removedPixels": 78952,
+      "preserveCheckpoints": 0
+    }
+  ]
+}

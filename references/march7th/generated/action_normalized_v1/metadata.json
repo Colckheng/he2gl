@@ -1,0 +1,529 @@
+{
+  "source": "D:\\github\\he2gl\\references\\march7th\\generated\\run_8dir_v2_raw\\chatgpt_generated_option_1_887x1774.png",
+  "source_grid": [
+    7,
+    4
+  ],
+  "canvas": [
+    768,
+    768
+  ],
+  "target_height": 650,
+  "target_bottom": 720,
+  "row_plan": {
+    "right": {
+      "row": 0,
+      "mirror": false
+    },
+    "up_right": {
+      "row": 1,
+      "mirror": false
+    },
+    "up": {
+      "row": 2,
+      "mirror": false
+    },
+    "up_left": {
+      "row": 1,
+      "mirror": true
+    },
+    "left": {
+      "row": 0,
+      "mirror": true
+    },
+    "down_left": {
+      "row": 4,
+      "mirror": true
+    },
+    "down": {
+      "row": 6,
+      "mirror": false
+    },
+    "down_right": {
+      "row": 4,
+      "mirror": false
+    }
+  },
+  "frames": [
+    {
+      "direction": "right",
+      "frame": 0,
+      "source_row": 0,
+      "source_col": 0,
+      "mirrored": false,
+      "file": "D:\\github\\he2gl\\references\\march7th\\generated\\action_normalized_v1\\run\\march7th_run_right_00_v1.png",
+      "public_file": "D:\\github\\he2gl\\public\\assets\\sprites\\march7th\\run\\march7th_run_right_00_v1.png",
+      "bbox": [
+        184,
+        70,
+        583,
+        720
+      ]
+    },
+    {
+      "direction": "right",
+      "frame": 1,
+      "source_row": 0,
+      "source_col": 1,
+      "mirrored": false,
+      "file": "D:\\github\\he2gl\\references\\march7th\\generated\\action_normalized_v1\\run\\march7th_run_right_01_v1.png",
+      "public_file": "D:\\github\\he2gl\\public\\assets\\sprites\\march7th\\run\\march7th_run_right_01_v1.png",
+      "bbox": [
+        184,
+        70,
+        583,
+        720
+      ]
+    },
+    {
+      "direction": "right",
+      "frame": 2,
+      "source_row": 0,
+      "source_col": 2,
+      "mirrored": false,
+      "file": "D:\\github\\he2gl\\references\\march7th\\generated\\action_normalized_v1\\run\\march7th_run_right_02_v1.png",
+      "public_file": "D:\\github\\he2gl\\public\\assets\\sprites\\march7th\\run\\march7th_run_right_02_v1.png",
+      "bbox": [
+        182,
+        70,
+        585,
+        720
+      ]
+    },
+    {
+      "direction": "right",
+      "frame": 3,
+      "source_row": 0,
+      "source_col": 3,
+      "mirrored": false,
+      "file": "D:\\github\\he2gl\\references\\march7th\\generated\\action_normalized_v1\\run\\march7th_run_right_03_v1.png",
+      "public_file": "D:\\github\\he2gl\\public\\assets\\sprites\\march7th\\run\\march7th_run_right_03_v1.png",
+      "bbox": [
+        194,
+        70,
+        575,
+        720
+      ]
+    },
+    {
+      "direction": "up_right",
+      "frame": 0,
+      "source_row": 1,
+      "source_col": 0,
+      "mirrored": false,
+      "file": "D:\\github\\he2gl\\references\\march7th\\generated\\action_normalized_v1\\run\\march7th_run_up_right_00_v1.png",
+      "public_file": "D:\\github\\he2gl\\public\\assets\\sprites\\march7th\\run\\march7th_run_up_right_00_v1.png",
+      "bbox": [
+        190,
+        70,
+        579,
+        720
+      ]
+    },
+    {
+      "direction": "up_right",
+      "frame": 1,
+      "source_row": 1,
+      "source_col": 1,
+      "mirrored": false,
+      "file": "D:\\github\\he2gl\\references\\march7th\\generated\\action_normalized_v1\\run\\march7th_run_up_right_01_v1.png",
+      "public_file": "D:\\github\\he2gl\\public\\assets\\sprites\\march7th\\run\\march7th_run_up_right_01_v1.png",
+      "bbox": [
+        190,
+        70,
+        579,
+        720
+      ]
+    },
+    {
+      "direction": "up_right",
+      "frame": 2,
+      "source_row": 1,
+      "source_col": 2,
+      "mirrored": false,
+      "file": "D:\\github\\he2gl\\references\\march7th\\generated\\action_normalized_v1\\run\\march7th_run_up_right_02_v1.png",
+      "public_file": "D:\\github\\he2gl\\public\\assets\\sprites\\march7th\\run\\march7th_run_up_right_02_v1.png",
+      "bbox": [
+        193,
+        70,
+        575,
+        720
+      ]
+    },
+    {
+      "direction": "up_right",
+      "frame": 3,
+      "source_row": 1,
+      "source_col": 3,
+      "mirrored": false,
+      "file": "D:\\github\\he2gl\\references\\march7th\\generated\\action_normalized_v1\\run\\march7th_run_up_right_03_v1.png",
+      "public_file": "D:\\github\\he2gl\\public\\assets\\sprites\\march7th\\run\\march7th_run_up_right_03_v1.png",
+      "bbox": [
+        190,
+        70,
+        579,
+        720
+      ]
+    },
+    {
+      "direction": "up",
+      "frame": 0,
+      "source_row": 2,
+      "source_col": 0,
+      "mirrored": false,
+      "file": "D:\\github\\he2gl\\references\\march7th\\generated\\action_normalized_v1\\run\\march7th_run_up_00_v1.png",
+      "public_file": "D:\\github\\he2gl\\public\\assets\\sprites\\march7th\\run\\march7th_run_up_00_v1.png",
+      "bbox": [
+        210,
+        70,
+        559,
+        720
+      ]
+    },
+    {
+      "direction": "up",
+      "frame": 1,
+      "source_row": 2,
+      "source_col": 1,
+      "mirrored": false,
+      "file": "D:\\github\\he2gl\\references\\march7th\\generated\\action_normalized_v1\\run\\march7th_run_up_01_v1.png",
+      "public_file": "D:\\github\\he2gl\\public\\assets\\sprites\\march7th\\run\\march7th_run_up_01_v1.png",
+      "bbox": [
+        206,
+        70,
+        561,
+        720
+      ]
+    },
+    {
+      "direction": "up",
+      "frame": 2,
+      "source_row": 2,
+      "source_col": 2,
+      "mirrored": false,
+      "file": "D:\\github\\he2gl\\references\\march7th\\generated\\action_normalized_v1\\run\\march7th_run_up_02_v1.png",
+      "public_file": "D:\\github\\he2gl\\public\\assets\\sprites\\march7th\\run\\march7th_run_up_02_v1.png",
+      "bbox": [
+        212,
+        70,
+        557,
+        720
+      ]
+    },
+    {
+      "direction": "up",
+      "frame": 3,
+      "source_row": 2,
+      "source_col": 3,
+      "mirrored": false,
+      "file": "D:\\github\\he2gl\\references\\march7th\\generated\\action_normalized_v1\\run\\march7th_run_up_03_v1.png",
+      "public_file": "D:\\github\\he2gl\\public\\assets\\sprites\\march7th\\run\\march7th_run_up_03_v1.png",
+      "bbox": [
+        212,
+        70,
+        557,
+        720
+      ]
+    },
+    {
+      "direction": "up_left",
+      "frame": 0,
+      "source_row": 1,
+      "source_col": 0,
+      "mirrored": true,
+      "file": "D:\\github\\he2gl\\references\\march7th\\generated\\action_normalized_v1\\run\\march7th_run_up_left_00_v1.png",
+      "public_file": "D:\\github\\he2gl\\public\\assets\\sprites\\march7th\\run\\march7th_run_up_left_00_v1.png",
+      "bbox": [
+        190,
+        70,
+        579,
+        720
+      ]
+    },
+    {
+      "direction": "up_left",
+      "frame": 1,
+      "source_row": 1,
+      "source_col": 1,
+      "mirrored": true,
+      "file": "D:\\github\\he2gl\\references\\march7th\\generated\\action_normalized_v1\\run\\march7th_run_up_left_01_v1.png",
+      "public_file": "D:\\github\\he2gl\\public\\assets\\sprites\\march7th\\run\\march7th_run_up_left_01_v1.png",
+      "bbox": [
+        190,
+        70,
+        579,
+        720
+      ]
+    },
+    {
+      "direction": "up_left",
+      "frame": 2,
+      "source_row": 1,
+      "source_col": 2,
+      "mirrored": true,
+      "file": "D:\\github\\he2gl\\references\\march7th\\generated\\action_normalized_v1\\run\\march7th_run_up_left_02_v1.png",
+      "public_file": "D:\\github\\he2gl\\public\\assets\\sprites\\march7th\\run\\march7th_run_up_left_02_v1.png",
+      "bbox": [
+        193,
+        70,
+        575,
+        720
+      ]
+    },
+    {
+      "direction": "up_left",
+      "frame": 3,
+      "source_row": 1,
+      "source_col": 3,
+      "mirrored": true,
+      "file": "D:\\github\\he2gl\\references\\march7th\\generated\\action_normalized_v1\\run\\march7th_run_up_left_03_v1.png",
+      "public_file": "D:\\github\\he2gl\\public\\assets\\sprites\\march7th\\run\\march7th_run_up_left_03_v1.png",
+      "bbox": [
+        190,
+        70,
+        579,
+        720
+      ]
+    },
+    {
+      "direction": "left",
+      "frame": 0,
+      "source_row": 0,
+      "source_col": 0,
+      "mirrored": true,
+      "file": "D:\\github\\he2gl\\references\\march7th\\generated\\action_normalized_v1\\run\\march7th_run_left_00_v1.png",
+      "public_file": "D:\\github\\he2gl\\public\\assets\\sprites\\march7th\\run\\march7th_run_left_00_v1.png",
+      "bbox": [
+        184,
+        70,
+        583,
+        720
+      ]
+    },
+    {
+      "direction": "left",
+      "frame": 1,
+      "source_row": 0,
+      "source_col": 1,
+      "mirrored": true,
+      "file": "D:\\github\\he2gl\\references\\march7th\\generated\\action_normalized_v1\\run\\march7th_run_left_01_v1.png",
+      "public_file": "D:\\github\\he2gl\\public\\assets\\sprites\\march7th\\run\\march7th_run_left_01_v1.png",
+      "bbox": [
+        184,
+        70,
+        583,
+        720
+      ]
+    },
+    {
+      "direction": "left",
+      "frame": 2,
+      "source_row": 0,
+      "source_col": 2,
+      "mirrored": true,
+      "file": "D:\\github\\he2gl\\references\\march7th\\generated\\action_normalized_v1\\run\\march7th_run_left_02_v1.png",
+      "public_file": "D:\\github\\he2gl\\public\\assets\\sprites\\march7th\\run\\march7th_run_left_02_v1.png",
+      "bbox": [
+        182,
+        70,
+        585,
+        720
+      ]
+    },
+    {
+      "direction": "left",
+      "frame": 3,
+      "source_row": 0,
+      "source_col": 3,
+      "mirrored": true,
+      "file": "D:\\github\\he2gl\\references\\march7th\\generated\\action_normalized_v1\\run\\march7th_run_left_03_v1.png",
+      "public_file": "D:\\github\\he2gl\\public\\assets\\sprites\\march7th\\run\\march7th_run_left_03_v1.png",
+      "bbox": [
+        194,
+        70,
+        575,
+        720
+      ]
+    },
+    {
+      "direction": "down_left",
+      "frame": 0,
+      "source_row": 4,
+      "source_col": 0,
+      "mirrored": true,
+      "file": "D:\\github\\he2gl\\references\\march7th\\generated\\action_normalized_v1\\run\\march7th_run_down_left_00_v1.png",
+      "public_file": "D:\\github\\he2gl\\public\\assets\\sprites\\march7th\\run\\march7th_run_down_left_00_v1.png",
+      "bbox": [
+        185,
+        70,
+        583,
+        720
+      ]
+    },
+    {
+      "direction": "down_left",
+      "frame": 1,
+      "source_row": 4,
+      "source_col": 1,
+      "mirrored": true,
+      "file": "D:\\github\\he2gl\\references\\march7th\\generated\\action_normalized_v1\\run\\march7th_run_down_left_01_v1.png",
+      "public_file": "D:\\github\\he2gl\\public\\assets\\sprites\\march7th\\run\\march7th_run_down_left_01_v1.png",
+      "bbox": [
+        189,
+        70,
+        579,
+        720
+      ]
+    },
+    {
+      "direction": "down_left",
+      "frame": 2,
+      "source_row": 4,
+      "source_col": 2,
+      "mirrored": true,
+      "file": "D:\\github\\he2gl\\references\\march7th\\generated\\action_normalized_v1\\run\\march7th_run_down_left_02_v1.png",
+      "public_file": "D:\\github\\he2gl\\public\\assets\\sprites\\march7th\\run\\march7th_run_down_left_02_v1.png",
+      "bbox": [
+        194,
+        70,
+        574,
+        720
+      ]
+    },
+    {
+      "direction": "down_left",
+      "frame": 3,
+      "source_row": 4,
+      "source_col": 3,
+      "mirrored": true,
+      "file": "D:\\github\\he2gl\\references\\march7th\\generated\\action_normalized_v1\\run\\march7th_run_down_left_03_v1.png",
+      "public_file": "D:\\github\\he2gl\\public\\assets\\sprites\\march7th\\run\\march7th_run_down_left_03_v1.png",
+      "bbox": [
+        190,
+        70,
+        577,
+        720
+      ]
+    },
+    {
+      "direction": "down",
+      "frame": 0,
+      "source_row": 6,
+      "source_col": 0,
+      "mirrored": false,
+      "file": "D:\\github\\he2gl\\references\\march7th\\generated\\action_normalized_v1\\run\\march7th_run_down_00_v1.png",
+      "public_file": "D:\\github\\he2gl\\public\\assets\\sprites\\march7th\\run\\march7th_run_down_00_v1.png",
+      "bbox": [
+        194,
+        70,
+        575,
+        720
+      ]
+    },
+    {
+      "direction": "down",
+      "frame": 1,
+      "source_row": 6,
+      "source_col": 1,
+      "mirrored": false,
+      "file": "D:\\github\\he2gl\\references\\march7th\\generated\\action_normalized_v1\\run\\march7th_run_down_01_v1.png",
+      "public_file": "D:\\github\\he2gl\\public\\assets\\sprites\\march7th\\run\\march7th_run_down_01_v1.png",
+      "bbox": [
+        192,
+        70,
+        575,
+        720
+      ]
+    },
+    {
+      "direction": "down",
+      "frame": 2,
+      "source_row": 6,
+      "source_col": 2,
+      "mirrored": false,
+      "file": "D:\\github\\he2gl\\references\\march7th\\generated\\action_normalized_v1\\run\\march7th_run_down_02_v1.png",
+      "public_file": "D:\\github\\he2gl\\public\\assets\\sprites\\march7th\\run\\march7th_run_down_02_v1.png",
+      "bbox": [
+        194,
+        70,
+        574,
+        720
+      ]
+    },
+    {
+      "direction": "down",
+      "frame": 3,
+      "source_row": 6,
+      "source_col": 3,
+      "mirrored": false,
+      "file": "D:\\github\\he2gl\\references\\march7th\\generated\\action_normalized_v1\\run\\march7th_run_down_03_v1.png",
+      "public_file": "D:\\github\\he2gl\\public\\assets\\sprites\\march7th\\run\\march7th_run_down_03_v1.png",
+      "bbox": [
+        198,
+        70,
+        571,
+        720
+      ]
+    },
+    {
+      "direction": "down_right",
+      "frame": 0,
+      "source_row": 4,
+      "source_col": 0,
+      "mirrored": false,
+      "file": "D:\\github\\he2gl\\references\\march7th\\generated\\action_normalized_v1\\run\\march7th_run_down_right_00_v1.png",
+      "public_file": "D:\\github\\he2gl\\public\\assets\\sprites\\march7th\\run\\march7th_run_down_right_00_v1.png",
+      "bbox": [
+        185,
+        70,
+        583,
+        720
+      ]
+    },
+    {
+      "direction": "down_right",
+      "frame": 1,
+      "source_row": 4,
+      "source_col": 1,
+      "mirrored": false,
+      "file": "D:\\github\\he2gl\\references\\march7th\\generated\\action_normalized_v1\\run\\march7th_run_down_right_01_v1.png",
+      "public_file": "D:\\github\\he2gl\\public\\assets\\sprites\\march7th\\run\\march7th_run_down_right_01_v1.png",
+      "bbox": [
+        189,
+        70,
+        579,
+        720
+      ]
+    },
+    {
+      "direction": "down_right",
+      "frame": 2,
+      "source_row": 4,
+      "source_col": 2,
+      "mirrored": false,
+      "file": "D:\\github\\he2gl\\references\\march7th\\generated\\action_normalized_v1\\run\\march7th_run_down_right_02_v1.png",
+      "public_file": "D:\\github\\he2gl\\public\\assets\\sprites\\march7th\\run\\march7th_run_down_right_02_v1.png",
+      "bbox": [
+        194,
+        70,
+        574,
+        720
+      ]
+    },
+    {
+      "direction": "down_right",
+      "frame": 3,
+      "source_row": 4,
+      "source_col": 3,
+      "mirrored": false,
+      "file": "D:\\github\\he2gl\\references\\march7th\\generated\\action_normalized_v1\\run\\march7th_run_down_right_03_v1.png",
+      "public_file": "D:\\github\\he2gl\\public\\assets\\sprites\\march7th\\run\\march7th_run_down_right_03_v1.png",
+      "bbox": [
+        190,
+        70,
+        577,
+        720
+      ]
+    }
+  ]
+}

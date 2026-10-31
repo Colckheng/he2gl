@@ -1,0 +1,42 @@
+[
+  {
+    "path": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png",
+    "sha256": "9348e518fcb9c6be1746986a77415edc2e9567b3ccc1f706d6985bd96aba3476",
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "transparent_fraction": 0.7806012784607597,
+    "alpha_bboxes": {
+      "1": [
+        364,
+        66,
+        957,
+        1196
+      ],
+      "16": [
+        364,
+        66,
+        957,
+        1196
+      ],
+      "128": [
+        364,
+        66,
+        957,
+        1196
+      ],
+      "255": [
+        364,
+        66,
+        957,
+        1196
+      ]
+    }
+  }
+]

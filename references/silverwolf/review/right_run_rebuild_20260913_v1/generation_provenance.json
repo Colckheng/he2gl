@@ -1,0 +1,12 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "input": "input_identity.png",
+  "intent": "Fresh rightward running key poses from a unified neutral identity; not edits to old runtime sprites.",
+  "scriptMaskAuthorization": "requested asynchronously; not received at generation time; no new alpha edits performed",
+  "records": [
+    {"pose":"contact_a","originalGeneratedPath":"C:/Users/hengxing/.codex/generated_images/01a06f96-7106-71e2-ad78-9a58ca620569/exec-3d242e34-8498-40c8-b9fd-e37cccd5e57f.png","inputs":["input_identity.png"],"visualAccepted":false,"observation":"Head/style close to neutral; black strap and blue circle mixed on forward thigh. Contact phase identity ambiguous."},
+    {"pose":"contact_b","originalGeneratedPath":"C:/Users/hengxing/.codex/generated_images/01a06f96-7106-71e2-ad78-9a58ca620569/exec-fafb6f95-de94-468a-b312-444533daaa45.png","inputs":["input_identity.png","contact_a/candidate.png"],"visualAccepted":false,"observation":"Near strapped leg back, near silver-backplate glove forward; a clearer opposite-arm contact candidate. Not a full-cycle acceptance."},
+    {"pose":"passing_a","originalGeneratedPath":"C:/Users/hengxing/.codex/generated_images/01a06f96-7106-71e2-ad78-9a58ca620569/exec-5716fed3-2752-49ed-973a-c7639e324418.png","inputs":["input_identity.png"],"visualAccepted":false,"observation":"Distinct single-support compact passing silhouette, but black strap and blue circle again mixed on raised thigh."},
+    {"pose":"passing_b","originalGeneratedPath":"C:/Users/hengxing/.codex/generated_images/01a06f96-7106-71e2-ad78-9a58ca620569/exec-6ebc2cb4-94eb-49d5-89db-1f1eb0396a27.png","inputs":["input_identity.png"],"visualAccepted":false,"observation":"Raised near leg has strap, grounded far leg has circle, but near silver-backplate glove swings back rather than requested forward. Pouch angle also changed."}
+  ]
+}

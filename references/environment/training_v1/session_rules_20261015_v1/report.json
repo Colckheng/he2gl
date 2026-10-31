@@ -1,0 +1,375 @@
+{
+  "scope": "CDP real keys and buttons; labelled position/preload fixtures; blur uses a synthetic window event, not OS switching",
+  "protocols": [
+    {
+      "protocol": "file",
+      "checks": [
+        {
+          "id": "dash_uses_movement_and_shared_cooldown",
+          "pass": true
+        },
+        {
+          "id": "early_second_dash_rejected",
+          "pass": true
+        },
+        {
+          "id": "dash_available_after_cooldown",
+          "pass": true
+        },
+        {
+          "id": "pause_freezes_world_cooldown_and_rejects_inputs",
+          "pass": true,
+          "evidence": {
+            "paused": {
+              "round": {
+                "phase": "paused",
+                "elapsed": 1760.5366666666678,
+                "shots": 0,
+                "hits": 0,
+                "kills": 0
+              },
+              "time": 1760.5366666666678,
+              "hp": 100,
+              "dead": false,
+              "x": 1597.1666666666652,
+              "y": 1094,
+              "dash": 3072.176666666668,
+              "stance": "primary",
+              "bullets": [],
+              "targets": [
+                {
+                  "x": 996,
+                  "y": 942,
+                  "hp": 3,
+                  "respawnAt": 0
+                },
+                {
+                  "x": 1412,
+                  "y": 950,
+                  "hp": 3,
+                  "respawnAt": 0
+                },
+                {
+                  "x": 1796,
+                  "y": 1294,
+                  "hp": 3,
+                  "respawnAt": 0
+                }
+              ],
+              "events": [
+                {
+                  "sequence": 1,
+                  "instanceId": 1,
+                  "actionId": "dash",
+                  "type": "enter",
+                  "at": 253.14000000000007,
+                  "phaseMs": 0,
+                  "processedAt": 253.14000000000007
+                },
+                {
+                  "sequence": 2,
+                  "instanceId": 1,
+                  "actionId": "dash",
+                  "type": "complete",
+                  "phaseMs": 250,
+                  "at": 503.1400000000001,
+                  "processedAt": 506.46333333333314
+                },
+                {
+                  "sequence": 3,
+                  "instanceId": 2,
+                  "actionId": "dash",
+                  "type": "enter",
+                  "at": 1672.1766666666679,
+                  "phaseMs": 0,
+                  "processedAt": 1672.1766666666679
+                },
+                {
+                  "sequence": 4,
+                  "instanceId": 2,
+                  "actionId": "dash",
+                  "type": "cancel",
+                  "at": 1760.5366666666678,
+                  "phaseMs": 88.3599999999999,
+                  "reason": "input_released",
+                  "nextActionId": null,
+                  "processedAt": 1760.5366666666678
+                }
+              ]
+            },
+            "still": {
+              "round": {
+                "phase": "paused",
+                "elapsed": 1760.5366666666678,
+                "shots": 0,
+                "hits": 0,
+                "kills": 0
+              },
+              "time": 1760.5366666666678,
+              "hp": 100,
+              "dead": false,
+              "x": 1597.1666666666652,
+              "y": 1094,
+              "dash": 3072.176666666668,
+              "stance": "primary",
+              "bullets": [],
+              "targets": [
+                {
+                  "x": 996,
+                  "y": 942,
+                  "hp": 3,
+                  "respawnAt": 0
+                },
+                {
+                  "x": 1412,
+                  "y": 950,
+                  "hp": 3,
+                  "respawnAt": 0
+                },
+                {
+                  "x": 1796,
+                  "y": 1294,
+                  "hp": 3,
+                  "respawnAt": 0
+                }
+              ],
+              "events": [
+                {
+                  "sequence": 1,
+                  "instanceId": 1,
+                  "actionId": "dash",
+                  "type": "enter",
+                  "at": 253.14000000000007,
+                  "phaseMs": 0,
+                  "processedAt": 253.14000000000007
+                },
+                {
+                  "sequence": 2,
+                  "instanceId": 1,
+                  "actionId": "dash",
+                  "type": "complete",
+                  "phaseMs": 250,
+                  "at": 503.1400000000001,
+                  "processedAt": 506.46333333333314
+                },
+                {
+                  "sequence": 3,
+                  "instanceId": 2,
+                  "actionId": "dash",
+                  "type": "enter",
+                  "at": 1672.1766666666679,
+                  "phaseMs": 0,
+                  "processedAt": 1672.1766666666679
+                },
+                {
+                  "sequence": 4,
+                  "instanceId": 2,
+                  "actionId": "dash",
+                  "type": "cancel",
+                  "at": 1760.5366666666678,
+                  "phaseMs": 88.3599999999999,
+                  "reason": "input_released",
+                  "nextActionId": null,
+                  "processedAt": 1760.5366666666678
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "resume_does_not_replay_paused_keys",
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "failure": "Error: ReferenceError: silverWolfActionDemo is not defined\n    at <anonymous>:1:1\n    at Object.evaluate (D:\\github\\he2gl\\tools\\capture_silverwolf_baseline.cjs:140:38)\n    at async Object.wait (D:\\github\\he2gl\\tools\\check_relay_scene.cjs:9:28)\n    at async restart (D:\\github\\he2gl\\tools\\test_training_session_browser.cjs:18:112)\n    at async main (D:\\github\\he2gl\\tools\\test_training_session_browser.cjs:36:9)"
+    },
+    {
+      "protocol": "http",
+      "checks": [
+        {
+          "id": "dash_uses_movement_and_shared_cooldown",
+          "pass": true
+        },
+        {
+          "id": "early_second_dash_rejected",
+          "pass": true
+        },
+        {
+          "id": "dash_available_after_cooldown",
+          "pass": true
+        },
+        {
+          "id": "pause_freezes_world_cooldown_and_rejects_inputs",
+          "pass": true,
+          "evidence": {
+            "paused": {
+              "round": {
+                "phase": "paused",
+                "elapsed": 1825.789999999982,
+                "shots": 0,
+                "hits": 0,
+                "kills": 0
+              },
+              "time": 1825.789999999982,
+              "hp": 100,
+              "dead": false,
+              "x": 1597.1666666666652,
+              "y": 1094,
+              "dash": 3149.1299999999837,
+              "stance": "primary",
+              "bullets": [],
+              "targets": [
+                {
+                  "x": 996,
+                  "y": 942,
+                  "hp": 3,
+                  "respawnAt": 0
+                },
+                {
+                  "x": 1412,
+                  "y": 950,
+                  "hp": 3,
+                  "respawnAt": 0
+                },
+                {
+                  "x": 1796,
+                  "y": 1294,
+                  "hp": 3,
+                  "respawnAt": 0
+                }
+              ],
+              "events": [
+                {
+                  "sequence": 1,
+                  "instanceId": 1,
+                  "actionId": "dash",
+                  "type": "enter",
+                  "at": 303.32333333333327,
+                  "phaseMs": 0,
+                  "processedAt": 303.32333333333327
+                },
+                {
+                  "sequence": 2,
+                  "instanceId": 1,
+                  "actionId": "dash",
+                  "type": "complete",
+                  "phaseMs": 250,
+                  "at": 553.3233333333333,
+                  "processedAt": 555.7700000000001
+                },
+                {
+                  "sequence": 3,
+                  "instanceId": 2,
+                  "actionId": "dash",
+                  "type": "enter",
+                  "at": 1749.1299999999837,
+                  "phaseMs": 0,
+                  "processedAt": 1749.1299999999837
+                },
+                {
+                  "sequence": 4,
+                  "instanceId": 2,
+                  "actionId": "dash",
+                  "type": "cancel",
+                  "at": 1825.789999999982,
+                  "phaseMs": 76.65999999999826,
+                  "reason": "input_released",
+                  "nextActionId": null,
+                  "processedAt": 1825.789999999982
+                }
+              ]
+            },
+            "still": {
+              "round": {
+                "phase": "paused",
+                "elapsed": 1825.789999999982,
+                "shots": 0,
+                "hits": 0,
+                "kills": 0
+              },
+              "time": 1825.789999999982,
+              "hp": 100,
+              "dead": false,
+              "x": 1597.1666666666652,
+              "y": 1094,
+              "dash": 3149.1299999999837,
+              "stance": "primary",
+              "bullets": [],
+              "targets": [
+                {
+                  "x": 996,
+                  "y": 942,
+                  "hp": 3,
+                  "respawnAt": 0
+                },
+                {
+                  "x": 1412,
+                  "y": 950,
+                  "hp": 3,
+                  "respawnAt": 0
+                },
+                {
+                  "x": 1796,
+                  "y": 1294,
+                  "hp": 3,
+                  "respawnAt": 0
+                }
+              ],
+              "events": [
+                {
+                  "sequence": 1,
+                  "instanceId": 1,
+                  "actionId": "dash",
+                  "type": "enter",
+                  "at": 303.32333333333327,
+                  "phaseMs": 0,
+                  "processedAt": 303.32333333333327
+                },
+                {
+                  "sequence": 2,
+                  "instanceId": 1,
+                  "actionId": "dash",
+                  "type": "complete",
+                  "phaseMs": 250,
+                  "at": 553.3233333333333,
+                  "processedAt": 555.7700000000001
+                },
+                {
+                  "sequence": 3,
+                  "instanceId": 2,
+                  "actionId": "dash",
+                  "type": "enter",
+                  "at": 1749.1299999999837,
+                  "phaseMs": 0,
+                  "processedAt": 1749.1299999999837
+                },
+                {
+                  "sequence": 4,
+                  "instanceId": 2,
+                  "actionId": "dash",
+                  "type": "cancel",
+                  "at": 1825.789999999982,
+                  "phaseMs": 76.65999999999826,
+                  "reason": "input_released",
+                  "nextActionId": null,
+                  "processedAt": 1825.789999999982
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "resume_does_not_replay_paused_keys",
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "failure": "Error: ReferenceError: silverWolfActionDemo is not defined\n    at <anonymous>:1:1\n    at Object.evaluate (D:\\github\\he2gl\\tools\\capture_silverwolf_baseline.cjs:140:38)\n    at async Object.wait (D:\\github\\he2gl\\tools\\check_relay_scene.cjs:9:28)\n    at async restart (D:\\github\\he2gl\\tools\\test_training_session_browser.cjs:18:112)\n    at async main (D:\\github\\he2gl\\tools\\test_training_session_browser.cjs:36:9)"
+    }
+  ],
+  "failed": [
+    "Error: ReferenceError: silverWolfActionDemo is not defined\n    at <anonymous>:1:1\n    at Object.evaluate (D:\\github\\he2gl\\tools\\capture_silverwolf_baseline.cjs:140:38)\n    at async Object.wait (D:\\github\\he2gl\\tools\\check_relay_scene.cjs:9:28)\n    at async restart (D:\\github\\he2gl\\tools\\test_training_session_browser.cjs:18:112)\n    at async main (D:\\github\\he2gl\\tools\\test_training_session_browser.cjs:36:9)",
+    "Error: ReferenceError: silverWolfActionDemo is not defined\n    at <anonymous>:1:1\n    at Object.evaluate (D:\\github\\he2gl\\tools\\capture_silverwolf_baseline.cjs:140:38)\n    at async Object.wait (D:\\github\\he2gl\\tools\\check_relay_scene.cjs:9:28)\n    at async restart (D:\\github\\he2gl\\tools\\test_training_session_browser.cjs:18:112)\n    at async main (D:\\github\\he2gl\\tools\\test_training_session_browser.cjs:36:9)"
+  ]
+}

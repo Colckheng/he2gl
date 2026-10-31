@@ -1,0 +1,770 @@
+{
+  "run/right/right": {
+    "body": "run_right_right__body",
+    "face": "run_right_right__face",
+    "root": "run_right_right__root",
+    "weapon": "run_right_right__weapon"
+  },
+  "shoot/right/right": {
+    "body": "shoot_right_right__body",
+    "face": "shoot_right_right__face",
+    "root": "shoot_right_right__root",
+    "weapon": "shoot_right_right__weapon"
+  },
+  "run/right/up_right": {
+    "body": "run_right_up_right__body",
+    "face": "run_right_up_right__face",
+    "root": "run_right_up_right__root",
+    "weapon": "run_right_up_right__weapon"
+  },
+  "shoot/right/up_right": {
+    "body": "shoot_right_up_right__body",
+    "face": "shoot_right_up_right__face",
+    "root": "shoot_right_up_right__root",
+    "weapon": "shoot_right_up_right__weapon"
+  },
+  "run/right/up": {
+    "body": "run_right_up__body",
+    "face": "run_right_up__face",
+    "root": "run_right_up__root",
+    "weapon": "run_right_up__weapon"
+  },
+  "shoot/right/up": {
+    "body": "shoot_right_up__body",
+    "face": "shoot_right_up__face",
+    "root": "shoot_right_up__root",
+    "weapon": "shoot_right_up__weapon"
+  },
+  "run/right/up_left": {
+    "body": "run_right_up_left__body",
+    "face": "run_right_up_left__face",
+    "root": "run_right_up_left__root",
+    "weapon": "run_right_up_left__weapon"
+  },
+  "shoot/right/up_left": {
+    "body": "shoot_right_up_left__body",
+    "face": "shoot_right_up_left__face",
+    "root": "shoot_right_up_left__root",
+    "weapon": "shoot_right_up_left__weapon"
+  },
+  "run/right/left": {
+    "body": "run_right_left__body",
+    "face": "run_right_left__face",
+    "root": "run_right_left__root",
+    "weapon": "run_right_left__weapon"
+  },
+  "shoot/right/left": {
+    "body": "shoot_right_left__body",
+    "face": "shoot_right_left__face",
+    "root": "shoot_right_left__root",
+    "weapon": "shoot_right_left__weapon"
+  },
+  "run/right/down_left": {
+    "body": "run_right_down_left__body",
+    "face": "run_right_down_left__face",
+    "root": "run_right_down_left__root",
+    "weapon": "run_right_down_left__weapon"
+  },
+  "shoot/right/down_left": {
+    "body": "shoot_right_down_left__body",
+    "face": "shoot_right_down_left__face",
+    "root": "shoot_right_down_left__root",
+    "weapon": "shoot_right_down_left__weapon"
+  },
+  "run/right/down": {
+    "body": "run_right_down__body",
+    "face": "run_right_down__face",
+    "root": "run_right_down__root",
+    "weapon": "run_right_down__weapon"
+  },
+  "shoot/right/down": {
+    "body": "shoot_right_down__body",
+    "face": "shoot_right_down__face",
+    "root": "shoot_right_down__root",
+    "weapon": "shoot_right_down__weapon"
+  },
+  "run/right/down_right": {
+    "body": "run_right_down_right__body",
+    "face": "run_right_down_right__face",
+    "root": "run_right_down_right__root",
+    "weapon": "run_right_down_right__weapon"
+  },
+  "shoot/right/down_right": {
+    "body": "shoot_right_down_right__body",
+    "face": "shoot_right_down_right__face",
+    "root": "shoot_right_down_right__root",
+    "weapon": "shoot_right_down_right__weapon"
+  },
+  "run/up_right/right": {
+    "body": "run_up_right_right__body",
+    "face": "run_up_right_right__face",
+    "root": "run_up_right_right__root",
+    "weapon": "run_up_right_right__weapon"
+  },
+  "shoot/up_right/right": {
+    "body": "shoot_up_right_right__body",
+    "face": "shoot_up_right_right__face",
+    "root": "shoot_up_right_right__root",
+    "weapon": "shoot_up_right_right__weapon"
+  },
+  "run/up_right/up_right": {
+    "body": "run_up_right_up_right__body",
+    "face": "run_up_right_up_right__face",
+    "root": "run_up_right_up_right__root",
+    "weapon": "run_up_right_up_right__weapon"
+  },
+  "shoot/up_right/up_right": {
+    "body": "shoot_up_right_up_right__body",
+    "face": "shoot_up_right_up_right__face",
+    "root": "shoot_up_right_up_right__root",
+    "weapon": "shoot_up_right_up_right__weapon"
+  },
+  "run/up_right/up": {
+    "body": "run_up_right_up__body",
+    "face": "run_up_right_up__face",
+    "root": "run_up_right_up__root",
+    "weapon": "run_up_right_up__weapon"
+  },
+  "shoot/up_right/up": {
+    "body": "shoot_up_right_up__body",
+    "face": "shoot_up_right_up__face",
+    "root": "shoot_up_right_up__root",
+    "weapon": "shoot_up_right_up__weapon"
+  },
+  "run/up_right/up_left": {
+    "body": "run_up_right_up_left__body",
+    "face": "run_up_right_up_left__face",
+    "root": "run_up_right_up_left__root",
+    "weapon": "run_up_right_up_left__weapon"
+  },
+  "shoot/up_right/up_left": {
+    "body": "shoot_up_right_up_left__body",
+    "face": "shoot_up_right_up_left__face",
+    "root": "shoot_up_right_up_left__root",
+    "weapon": "shoot_up_right_up_left__weapon"
+  },
+  "run/up_right/left": {
+    "body": "run_up_right_left__body",
+    "face": "run_up_right_left__face",
+    "root": "run_up_right_left__root",
+    "weapon": "run_up_right_left__weapon"
+  },
+  "shoot/up_right/left": {
+    "body": "shoot_up_right_left__body",
+    "face": "shoot_up_right_left__face",
+    "root": "shoot_up_right_left__root",
+    "weapon": "shoot_up_right_left__weapon"
+  },
+  "run/up_right/down_left": {
+    "body": "run_up_right_down_left__body",
+    "face": "run_up_right_down_left__face",
+    "root": "run_up_right_down_left__root",
+    "weapon": "run_up_right_down_left__weapon"
+  },
+  "shoot/up_right/down_left": {
+    "body": "shoot_up_right_down_left__body",
+    "face": "shoot_up_right_down_left__face",
+    "root": "shoot_up_right_down_left__root",
+    "weapon": "shoot_up_right_down_left__weapon"
+  },
+  "run/up_right/down": {
+    "body": "run_up_right_down__body",
+    "face": "run_up_right_down__face",
+    "root": "run_up_right_down__root",
+    "weapon": "run_up_right_down__weapon"
+  },
+  "shoot/up_right/down": {
+    "body": "shoot_up_right_down__body",
+    "face": "shoot_up_right_down__face",
+    "root": "shoot_up_right_down__root",
+    "weapon": "shoot_up_right_down__weapon"
+  },
+  "run/up_right/down_right": {
+    "body": "run_up_right_down_right__body",
+    "face": "run_up_right_down_right__face",
+    "root": "run_up_right_down_right__root",
+    "weapon": "run_up_right_down_right__weapon"
+  },
+  "shoot/up_right/down_right": {
+    "body": "shoot_up_right_down_right__body",
+    "face": "shoot_up_right_down_right__face",
+    "root": "shoot_up_right_down_right__root",
+    "weapon": "shoot_up_right_down_right__weapon"
+  },
+  "run/up/right": {
+    "body": "run_up_right__body",
+    "face": "run_up_right__face",
+    "root": "run_up_right__root",
+    "weapon": "run_up_right__weapon"
+  },
+  "shoot/up/right": {
+    "body": "shoot_up_right__body",
+    "face": "shoot_up_right__face",
+    "root": "shoot_up_right__root",
+    "weapon": "shoot_up_right__weapon"
+  },
+  "run/up/up_right": {
+    "body": "run_up_up_right__body",
+    "face": "run_up_up_right__face",
+    "root": "run_up_up_right__root",
+    "weapon": "run_up_up_right__weapon"
+  },
+  "shoot/up/up_right": {
+    "body": "shoot_up_up_right__body",
+    "face": "shoot_up_up_right__face",
+    "root": "shoot_up_up_right__root",
+    "weapon": "shoot_up_up_right__weapon"
+  },
+  "run/up/up": {
+    "body": "run_up_up__body",
+    "face": "run_up_up__face",
+    "root": "run_up_up__root",
+    "weapon": "run_up_up__weapon"
+  },
+  "shoot/up/up": {
+    "body": "shoot_up_up__body",
+    "face": "shoot_up_up__face",
+    "root": "shoot_up_up__root",
+    "weapon": "shoot_up_up__weapon"
+  },
+  "run/up/up_left": {
+    "body": "run_up_up_left__body",
+    "face": "run_up_up_left__face",
+    "root": "run_up_up_left__root",
+    "weapon": "run_up_up_left__weapon"
+  },
+  "shoot/up/up_left": {
+    "body": "shoot_up_up_left__body",
+    "face": "shoot_up_up_left__face",
+    "root": "shoot_up_up_left__root",
+    "weapon": "shoot_up_up_left__weapon"
+  },
+  "run/up/left": {
+    "body": "run_up_left__body",
+    "face": "run_up_left__face",
+    "root": "run_up_left__root",
+    "weapon": "run_up_left__weapon"
+  },
+  "shoot/up/left": {
+    "body": "shoot_up_left__body",
+    "face": "shoot_up_left__face",
+    "root": "shoot_up_left__root",
+    "weapon": "shoot_up_left__weapon"
+  },
+  "run/up/down_left": {
+    "body": "run_up_down_left__body",
+    "face": "run_up_down_left__face",
+    "root": "run_up_down_left__root",
+    "weapon": "run_up_down_left__weapon"
+  },
+  "shoot/up/down_left": {
+    "body": "shoot_up_down_left__body",
+    "face": "shoot_up_down_left__face",
+    "root": "shoot_up_down_left__root",
+    "weapon": "shoot_up_down_left__weapon"
+  },
+  "run/up/down": {
+    "body": "run_up_down__body",
+    "face": "run_up_down__face",
+    "root": "run_up_down__root",
+    "weapon": "run_up_down__weapon"
+  },
+  "shoot/up/down": {
+    "body": "shoot_up_down__body",
+    "face": "shoot_up_down__face",
+    "root": "shoot_up_down__root",
+    "weapon": "shoot_up_down__weapon"
+  },
+  "run/up/down_right": {
+    "body": "run_up_down_right__body",
+    "face": "run_up_down_right__face",
+    "root": "run_up_down_right__root",
+    "weapon": "run_up_down_right__weapon"
+  },
+  "shoot/up/down_right": {
+    "body": "shoot_up_down_right__body",
+    "face": "shoot_up_down_right__face",
+    "root": "shoot_up_down_right__root",
+    "weapon": "shoot_up_down_right__weapon"
+  },
+  "run/up_left/right": {
+    "body": "run_up_left_right__body",
+    "face": "run_up_left_right__face",
+    "root": "run_up_left_right__root",
+    "weapon": "run_up_left_right__weapon"
+  },
+  "shoot/up_left/right": {
+    "body": "shoot_up_left_right__body",
+    "face": "shoot_up_left_right__face",
+    "root": "shoot_up_left_right__root",
+    "weapon": "shoot_up_left_right__weapon"
+  },
+  "run/up_left/up_right": {
+    "body": "run_up_left_up_right__body",
+    "face": "run_up_left_up_right__face",
+    "root": "run_up_left_up_right__root",
+    "weapon": "run_up_left_up_right__weapon"
+  },
+  "shoot/up_left/up_right": {
+    "body": "shoot_up_left_up_right__body",
+    "face": "shoot_up_left_up_right__face",
+    "root": "shoot_up_left_up_right__root",
+    "weapon": "shoot_up_left_up_right__weapon"
+  },
+  "run/up_left/up": {
+    "body": "run_up_left_up__body",
+    "face": "run_up_left_up__face",
+    "root": "run_up_left_up__root",
+    "weapon": "run_up_left_up__weapon"
+  },
+  "shoot/up_left/up": {
+    "body": "shoot_up_left_up__body",
+    "face": "shoot_up_left_up__face",
+    "root": "shoot_up_left_up__root",
+    "weapon": "shoot_up_left_up__weapon"
+  },
+  "run/up_left/up_left": {
+    "body": "run_up_left_up_left__body",
+    "face": "run_up_left_up_left__face",
+    "root": "run_up_left_up_left__root",
+    "weapon": "run_up_left_up_left__weapon"
+  },
+  "shoot/up_left/up_left": {
+    "body": "shoot_up_left_up_left__body",
+    "face": "shoot_up_left_up_left__face",
+    "root": "shoot_up_left_up_left__root",
+    "weapon": "shoot_up_left_up_left__weapon"
+  },
+  "run/up_left/left": {
+    "body": "run_up_left_left__body",
+    "face": "run_up_left_left__face",
+    "root": "run_up_left_left__root",
+    "weapon": "run_up_left_left__weapon"
+  },
+  "shoot/up_left/left": {
+    "body": "shoot_up_left_left__body",
+    "face": "shoot_up_left_left__face",
+    "root": "shoot_up_left_left__root",
+    "weapon": "shoot_up_left_left__weapon"
+  },
+  "run/up_left/down_left": {
+    "body": "run_up_left_down_left__body",
+    "face": "run_up_left_down_left__face",
+    "root": "run_up_left_down_left__root",
+    "weapon": "run_up_left_down_left__weapon"
+  },
+  "shoot/up_left/down_left": {
+    "body": "shoot_up_left_down_left__body",
+    "face": "shoot_up_left_down_left__face",
+    "root": "shoot_up_left_down_left__root",
+    "weapon": "shoot_up_left_down_left__weapon"
+  },
+  "run/up_left/down": {
+    "body": "run_up_left_down__body",
+    "face": "run_up_left_down__face",
+    "root": "run_up_left_down__root",
+    "weapon": "run_up_left_down__weapon"
+  },
+  "shoot/up_left/down": {
+    "body": "shoot_up_left_down__body",
+    "face": "shoot_up_left_down__face",
+    "root": "shoot_up_left_down__root",
+    "weapon": "shoot_up_left_down__weapon"
+  },
+  "run/up_left/down_right": {
+    "body": "run_up_left_down_right__body",
+    "face": "run_up_left_down_right__face",
+    "root": "run_up_left_down_right__root",
+    "weapon": "run_up_left_down_right__weapon"
+  },
+  "shoot/up_left/down_right": {
+    "body": "shoot_up_left_down_right__body",
+    "face": "shoot_up_left_down_right__face",
+    "root": "shoot_up_left_down_right__root",
+    "weapon": "shoot_up_left_down_right__weapon"
+  },
+  "run/left/right": {
+    "body": "run_left_right__body",
+    "face": "run_left_right__face",
+    "root": "run_left_right__root",
+    "weapon": "run_left_right__weapon"
+  },
+  "shoot/left/right": {
+    "body": "shoot_left_right__body",
+    "face": "shoot_left_right__face",
+    "root": "shoot_left_right__root",
+    "weapon": "shoot_left_right__weapon"
+  },
+  "run/left/up_right": {
+    "body": "run_left_up_right__body",
+    "face": "run_left_up_right__face",
+    "root": "run_left_up_right__root",
+    "weapon": "run_left_up_right__weapon"
+  },
+  "shoot/left/up_right": {
+    "body": "shoot_left_up_right__body",
+    "face": "shoot_left_up_right__face",
+    "root": "shoot_left_up_right__root",
+    "weapon": "shoot_left_up_right__weapon"
+  },
+  "run/left/up": {
+    "body": "run_left_up__body",
+    "face": "run_left_up__face",
+    "root": "run_left_up__root",
+    "weapon": "run_left_up__weapon"
+  },
+  "shoot/left/up": {
+    "body": "shoot_left_up__body",
+    "face": "shoot_left_up__face",
+    "root": "shoot_left_up__root",
+    "weapon": "shoot_left_up__weapon"
+  },
+  "run/left/up_left": {
+    "body": "run_left_up_left__body",
+    "face": "run_left_up_left__face",
+    "root": "run_left_up_left__root",
+    "weapon": "run_left_up_left__weapon"
+  },
+  "shoot/left/up_left": {
+    "body": "shoot_left_up_left__body",
+    "face": "shoot_left_up_left__face",
+    "root": "shoot_left_up_left__root",
+    "weapon": "shoot_left_up_left__weapon"
+  },
+  "run/left/left": {
+    "body": "run_left_left__body",
+    "face": "run_left_left__face",
+    "root": "run_left_left__root",
+    "weapon": "run_left_left__weapon"
+  },
+  "shoot/left/left": {
+    "body": "shoot_left_left__body",
+    "face": "shoot_left_left__face",
+    "root": "shoot_left_left__root",
+    "weapon": "shoot_left_left__weapon"
+  },
+  "run/left/down_left": {
+    "body": "run_left_down_left__body",
+    "face": "run_left_down_left__face",
+    "root": "run_left_down_left__root",
+    "weapon": "run_left_down_left__weapon"
+  },
+  "shoot/left/down_left": {
+    "body": "shoot_left_down_left__body",
+    "face": "shoot_left_down_left__face",
+    "root": "shoot_left_down_left__root",
+    "weapon": "shoot_left_down_left__weapon"
+  },
+  "run/left/down": {
+    "body": "run_left_down__body",
+    "face": "run_left_down__face",
+    "root": "run_left_down__root",
+    "weapon": "run_left_down__weapon"
+  },
+  "shoot/left/down": {
+    "body": "shoot_left_down__body",
+    "face": "shoot_left_down__face",
+    "root": "shoot_left_down__root",
+    "weapon": "shoot_left_down__weapon"
+  },
+  "run/left/down_right": {
+    "body": "run_left_down_right__body",
+    "face": "run_left_down_right__face",
+    "root": "run_left_down_right__root",
+    "weapon": "run_left_down_right__weapon"
+  },
+  "shoot/left/down_right": {
+    "body": "shoot_left_down_right__body",
+    "face": "shoot_left_down_right__face",
+    "root": "shoot_left_down_right__root",
+    "weapon": "shoot_left_down_right__weapon"
+  },
+  "run/down_left/right": {
+    "body": "run_down_left_right__body",
+    "face": "run_down_left_right__face",
+    "root": "run_down_left_right__root",
+    "weapon": "run_down_left_right__weapon"
+  },
+  "shoot/down_left/right": {
+    "body": "shoot_down_left_right__body",
+    "face": "shoot_down_left_right__face",
+    "root": "shoot_down_left_right__root",
+    "weapon": "shoot_down_left_right__weapon"
+  },
+  "run/down_left/up_right": {
+    "body": "run_down_left_up_right__body",
+    "face": "run_down_left_up_right__face",
+    "root": "run_down_left_up_right__root",
+    "weapon": "run_down_left_up_right__weapon"
+  },
+  "shoot/down_left/up_right": {
+    "body": "shoot_down_left_up_right__body",
+    "face": "shoot_down_left_up_right__face",
+    "root": "shoot_down_left_up_right__root",
+    "weapon": "shoot_down_left_up_right__weapon"
+  },
+  "run/down_left/up": {
+    "body": "run_down_left_up__body",
+    "face": "run_down_left_up__face",
+    "root": "run_down_left_up__root",
+    "weapon": "run_down_left_up__weapon"
+  },
+  "shoot/down_left/up": {
+    "body": "shoot_down_left_up__body",
+    "face": "shoot_down_left_up__face",
+    "root": "shoot_down_left_up__root",
+    "weapon": "shoot_down_left_up__weapon"
+  },
+  "run/down_left/up_left": {
+    "body": "run_down_left_up_left__body",
+    "face": "run_down_left_up_left__face",
+    "root": "run_down_left_up_left__root",
+    "weapon": "run_down_left_up_left__weapon"
+  },
+  "shoot/down_left/up_left": {
+    "body": "shoot_down_left_up_left__body",
+    "face": "shoot_down_left_up_left__face",
+    "root": "shoot_down_left_up_left__root",
+    "weapon": "shoot_down_left_up_left__weapon"
+  },
+  "run/down_left/left": {
+    "body": "run_down_left_left__body",
+    "face": "run_down_left_left__face",
+    "root": "run_down_left_left__root",
+    "weapon": "run_down_left_left__weapon"
+  },
+  "shoot/down_left/left": {
+    "body": "shoot_down_left_left__body",
+    "face": "shoot_down_left_left__face",
+    "root": "shoot_down_left_left__root",
+    "weapon": "shoot_down_left_left__weapon"
+  },
+  "run/down_left/down_left": {
+    "body": "run_down_left_down_left__body",
+    "face": "run_down_left_down_left__face",
+    "root": "run_down_left_down_left__root",
+    "weapon": "run_down_left_down_left__weapon"
+  },
+  "shoot/down_left/down_left": {
+    "body": "shoot_down_left_down_left__body",
+    "face": "shoot_down_left_down_left__face",
+    "root": "shoot_down_left_down_left__root",
+    "weapon": "shoot_down_left_down_left__weapon"
+  },
+  "run/down_left/down": {
+    "body": "run_down_left_down__body",
+    "face": "run_down_left_down__face",
+    "root": "run_down_left_down__root",
+    "weapon": "run_down_left_down__weapon"
+  },
+  "shoot/down_left/down": {
+    "body": "shoot_down_left_down__body",
+    "face": "shoot_down_left_down__face",
+    "root": "shoot_down_left_down__root",
+    "weapon": "shoot_down_left_down__weapon"
+  },
+  "run/down_left/down_right": {
+    "body": "run_down_left_down_right__body",
+    "face": "run_down_left_down_right__face",
+    "root": "run_down_left_down_right__root",
+    "weapon": "run_down_left_down_right__weapon"
+  },
+  "shoot/down_left/down_right": {
+    "body": "shoot_down_left_down_right__body",
+    "face": "shoot_down_left_down_right__face",
+    "root": "shoot_down_left_down_right__root",
+    "weapon": "shoot_down_left_down_right__weapon"
+  },
+  "run/down/right": {
+    "body": "run_down_right__body",
+    "face": "run_down_right__face",
+    "root": "run_down_right__root",
+    "weapon": "run_down_right__weapon"
+  },
+  "shoot/down/right": {
+    "body": "shoot_down_right__body",
+    "face": "shoot_down_right__face",
+    "root": "shoot_down_right__root",
+    "weapon": "shoot_down_right__weapon"
+  },
+  "run/down/up_right": {
+    "body": "run_down_up_right__body",
+    "face": "run_down_up_right__face",
+    "root": "run_down_up_right__root",
+    "weapon": "run_down_up_right__weapon"
+  },
+  "shoot/down/up_right": {
+    "body": "shoot_down_up_right__body",
+    "face": "shoot_down_up_right__face",
+    "root": "shoot_down_up_right__root",
+    "weapon": "shoot_down_up_right__weapon"
+  },
+  "run/down/up": {
+    "body": "run_down_up__body",
+    "face": "run_down_up__face",
+    "root": "run_down_up__root",
+    "weapon": "run_down_up__weapon"
+  },
+  "shoot/down/up": {
+    "body": "shoot_down_up__body",
+    "face": "shoot_down_up__face",
+    "root": "shoot_down_up__root",
+    "weapon": "shoot_down_up__weapon"
+  },
+  "run/down/up_left": {
+    "body": "run_down_up_left__body",
+    "face": "run_down_up_left__face",
+    "root": "run_down_up_left__root",
+    "weapon": "run_down_up_left__weapon"
+  },
+  "shoot/down/up_left": {
+    "body": "shoot_down_up_left__body",
+    "face": "shoot_down_up_left__face",
+    "root": "shoot_down_up_left__root",
+    "weapon": "shoot_down_up_left__weapon"
+  },
+  "run/down/left": {
+    "body": "run_down_left__body",
+    "face": "run_down_left__face",
+    "root": "run_down_left__root",
+    "weapon": "run_down_left__weapon"
+  },
+  "shoot/down/left": {
+    "body": "shoot_down_left__body",
+    "face": "shoot_down_left__face",
+    "root": "shoot_down_left__root",
+    "weapon": "shoot_down_left__weapon"
+  },
+  "run/down/down_left": {
+    "body": "run_down_down_left__body",
+    "face": "run_down_down_left__face",
+    "root": "run_down_down_left__root",
+    "weapon": "run_down_down_left__weapon"
+  },
+  "shoot/down/down_left": {
+    "body": "shoot_down_down_left__body",
+    "face": "shoot_down_down_left__face",
+    "root": "shoot_down_down_left__root",
+    "weapon": "shoot_down_down_left__weapon"
+  },
+  "run/down/down": {
+    "body": "run_down_down__body",
+    "face": "run_down_down__face",
+    "root": "run_down_down__root",
+    "weapon": "run_down_down__weapon"
+  },
+  "shoot/down/down": {
+    "body": "shoot_down_down__body",
+    "face": "shoot_down_down__face",
+    "root": "shoot_down_down__root",
+    "weapon": "shoot_down_down__weapon"
+  },
+  "run/down/down_right": {
+    "body": "run_down_down_right__body",
+    "face": "run_down_down_right__face",
+    "root": "run_down_down_right__root",
+    "weapon": "run_down_down_right__weapon"
+  },
+  "shoot/down/down_right": {
+    "body": "shoot_down_down_right__body",
+    "face": "shoot_down_down_right__face",
+    "root": "shoot_down_down_right__root",
+    "weapon": "shoot_down_down_right__weapon"
+  },
+  "run/down_right/right": {
+    "body": "run_down_right_right__body",
+    "face": "run_down_right_right__face",
+    "root": "run_down_right_right__root",
+    "weapon": "run_down_right_right__weapon"
+  },
+  "shoot/down_right/right": {
+    "body": "shoot_down_right_right__body",
+    "face": "shoot_down_right_right__face",
+    "root": "shoot_down_right_right__root",
+    "weapon": "shoot_down_right_right__weapon"
+  },
+  "run/down_right/up_right": {
+    "body": "run_down_right_up_right__body",
+    "face": "run_down_right_up_right__face",
+    "root": "run_down_right_up_right__root",
+    "weapon": "run_down_right_up_right__weapon"
+  },
+  "shoot/down_right/up_right": {
+    "body": "shoot_down_right_up_right__body",
+    "face": "shoot_down_right_up_right__face",
+    "root": "shoot_down_right_up_right__root",
+    "weapon": "shoot_down_right_up_right__weapon"
+  },
+  "run/down_right/up": {
+    "body": "run_down_right_up__body",
+    "face": "run_down_right_up__face",
+    "root": "run_down_right_up__root",
+    "weapon": "run_down_right_up__weapon"
+  },
+  "shoot/down_right/up": {
+    "body": "shoot_down_right_up__body",
+    "face": "shoot_down_right_up__face",
+    "root": "shoot_down_right_up__root",
+    "weapon": "shoot_down_right_up__weapon"
+  },
+  "run/down_right/up_left": {
+    "body": "run_down_right_up_left__body",
+    "face": "run_down_right_up_left__face",
+    "root": "run_down_right_up_left__root",
+    "weapon": "run_down_right_up_left__weapon"
+  },
+  "shoot/down_right/up_left": {
+    "body": "shoot_down_right_up_left__body",
+    "face": "shoot_down_right_up_left__face",
+    "root": "shoot_down_right_up_left__root",
+    "weapon": "shoot_down_right_up_left__weapon"
+  },
+  "run/down_right/left": {
+    "body": "run_down_right_left__body",
+    "face": "run_down_right_left__face",
+    "root": "run_down_right_left__root",
+    "weapon": "run_down_right_left__weapon"
+  },
+  "shoot/down_right/left": {
+    "body": "shoot_down_right_left__body",
+    "face": "shoot_down_right_left__face",
+    "root": "shoot_down_right_left__root",
+    "weapon": "shoot_down_right_left__weapon"
+  },
+  "run/down_right/down_left": {
+    "body": "run_down_right_down_left__body",
+    "face": "run_down_right_down_left__face",
+    "root": "run_down_right_down_left__root",
+    "weapon": "run_down_right_down_left__weapon"
+  },
+  "shoot/down_right/down_left": {
+    "body": "shoot_down_right_down_left__body",
+    "face": "shoot_down_right_down_left__face",
+    "root": "shoot_down_right_down_left__root",
+    "weapon": "shoot_down_right_down_left__weapon"
+  },
+  "run/down_right/down": {
+    "body": "run_down_right_down__body",
+    "face": "run_down_right_down__face",
+    "root": "run_down_right_down__root",
+    "weapon": "run_down_right_down__weapon"
+  },
+  "shoot/down_right/down": {
+    "body": "shoot_down_right_down__body",
+    "face": "shoot_down_right_down__face",
+    "root": "shoot_down_right_down__root",
+    "weapon": "shoot_down_right_down__weapon"
+  },
+  "run/down_right/down_right": {
+    "body": "run_down_right_down_right__body",
+    "face": "run_down_right_down_right__face",
+    "root": "run_down_right_down_right__root",
+    "weapon": "run_down_right_down_right__weapon"
+  },
+  "shoot/down_right/down_right": {
+    "body": "shoot_down_right_down_right__body",
+    "face": "shoot_down_right_down_right__face",
+    "root": "shoot_down_right_down_right__root",
+    "weapon": "shoot_down_right_down_right__weapon"
+  }
+}

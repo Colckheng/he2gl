@@ -1,0 +1,663 @@
+{
+  "protocols": [
+    {
+      "protocol": "file",
+      "checks": [
+        {
+          "id": "formal_game_uses_3d_model_and_fixed_foot_collider",
+          "pass": true,
+          "evidence": {
+            "phase": "approach",
+            "hp": 100,
+            "dead": false,
+            "time": 0,
+            "missionTime": 0,
+            "action": "idle_armed_primary",
+            "texture": "sw3d_idle_armed_primary_down",
+            "frame": "0",
+            "x": 530,
+            "y": 1290,
+            "footError": 0,
+            "colliderCenterX": 0,
+            "shadowError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "rotation": 0,
+            "blend": 0,
+            "bullets": 0,
+            "cache": {
+              "loaded": 23,
+              "pending": 0,
+              "limit": 32,
+              "failed": []
+            }
+          }
+        },
+        {
+          "id": "real_keyboard_movement_preserves_scale_and_foot",
+          "pass": true,
+          "evidence": {
+            "phase": "approach",
+            "hp": 100,
+            "dead": false,
+            "time": 286.95666666666665,
+            "missionTime": 286.95666666666665,
+            "action": "run_armed_primary",
+            "texture": "swrel_run_right_right",
+            "frame": "8",
+            "x": 619.25,
+            "y": 1290,
+            "footError": 0,
+            "colliderCenterX": 0,
+            "shadowError": 5.25,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "rotation": 0,
+            "blend": 0,
+            "bullets": 0,
+            "cache": {
+              "loaded": 30,
+              "pending": 0,
+              "limit": 32,
+              "failed": []
+            }
+          }
+        },
+        {
+          "id": "real_space_fires_from_rendered_weapon",
+          "pass": true,
+          "evidence": {
+            "phase": "approach",
+            "hp": 100,
+            "dead": false,
+            "time": 370.53333333333336,
+            "missionTime": 370.53333333333336,
+            "action": "shoot_stand_primary",
+            "texture": "sw3d_shoot_stand_primary_right",
+            "frame": "2",
+            "x": 619.25,
+            "y": 1290,
+            "footError": 0,
+            "colliderCenterX": 0,
+            "shadowError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "rotation": 0,
+            "blend": 0,
+            "bullets": 1,
+            "cache": {
+              "loaded": 31,
+              "pending": 0,
+              "limit": 32,
+              "failed": []
+            }
+          }
+        },
+        {
+          "id": "real_shift_uses_3d_dash_without_resizing",
+          "pass": true,
+          "evidence": {
+            "phase": "approach",
+            "hp": 100,
+            "dead": false,
+            "time": 871.0833333333337,
+            "missionTime": 871.0833333333337,
+            "action": "dash",
+            "texture": "sw3d_dash_right",
+            "frame": "3",
+            "x": 690.9166666666669,
+            "y": 1290,
+            "footError": 0,
+            "colliderCenterX": 0,
+            "shadowError": 14.333333333333371,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "rotation": 0,
+            "blend": 0,
+            "bullets": 4,
+            "cache": {
+              "loaded": 32,
+              "pending": 0,
+              "limit": 32,
+              "failed": []
+            }
+          }
+        },
+        {
+          "id": "new_ground_origin_collides_at_feet",
+          "pass": true,
+          "evidence": {
+            "phase": "approach",
+            "hp": 100,
+            "dead": false,
+            "time": 2443.443333333331,
+            "missionTime": 2443.443333333331,
+            "action": "idle_armed_primary",
+            "texture": "swrel_stop_up_up",
+            "frame": "49",
+            "x": 540,
+            "y": 1126.0004008016033,
+            "footError": 0,
+            "colliderCenterX": 0,
+            "shadowError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "rotation": 0,
+            "blend": 0,
+            "bullets": 0,
+            "cache": {
+              "loaded": 32,
+              "pending": 0,
+              "limit": 32,
+              "failed": []
+            }
+          }
+        },
+        {
+          "id": "death_plays_once_and_holds_while_combat_is_frozen",
+          "pass": true,
+          "evidence": {
+            "lost": {
+              "phase": "lost",
+              "hp": 0,
+              "dead": true,
+              "time": 2449.093333333331,
+              "missionTime": 2449.093333333331,
+              "action": "death",
+              "texture": "sw3d_death_up",
+              "frame": "0",
+              "x": 540,
+              "y": 1126.0004008016033,
+              "footError": 0,
+              "colliderCenterX": 0,
+              "shadowError": 0,
+              "scale": [
+                0.5463414634146342,
+                0.5463414634146342
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "blend": 0,
+              "bullets": 0,
+              "cache": {
+                "loaded": 32,
+                "pending": 0,
+                "limit": 32,
+                "failed": []
+              }
+            },
+            "settled": {
+              "phase": "lost",
+              "hp": 0,
+              "dead": true,
+              "time": 2449.093333333331,
+              "missionTime": 2449.093333333331,
+              "action": "death",
+              "texture": "sw3d_death_up",
+              "frame": "23",
+              "x": 540,
+              "y": 1126.0004008016033,
+              "footError": 0,
+              "colliderCenterX": 0,
+              "shadowError": 0,
+              "scale": [
+                0.5463414634146342,
+                0.5463414634146342
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "blend": 0,
+              "bullets": 0,
+              "cache": {
+                "loaded": 32,
+                "pending": 0,
+                "limit": 32,
+                "failed": []
+              }
+            },
+            "held": {
+              "phase": "lost",
+              "hp": 0,
+              "dead": true,
+              "time": 2449.093333333331,
+              "missionTime": 2449.093333333331,
+              "action": "death",
+              "texture": "sw3d_death_up",
+              "frame": "23",
+              "x": 540,
+              "y": 1126.0004008016033,
+              "footError": 0,
+              "colliderCenterX": 0,
+              "shadowError": 0,
+              "scale": [
+                0.5463414634146342,
+                0.5463414634146342
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "blend": 0,
+              "bullets": 0,
+              "cache": {
+                "loaded": 32,
+                "pending": 0,
+                "limit": 32,
+                "failed": []
+              }
+            }
+          }
+        },
+        {
+          "id": "restart_restores_living_model_and_registration",
+          "pass": true,
+          "evidence": {
+            "phase": "approach",
+            "hp": 100,
+            "dead": false,
+            "time": 14.990000000000055,
+            "missionTime": 14.990000000000055,
+            "action": "idle_armed_primary",
+            "texture": "sw3d_idle_armed_primary_down",
+            "frame": "0",
+            "x": 530,
+            "y": 1290,
+            "footError": 0,
+            "colliderCenterX": 0,
+            "shadowError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "rotation": 0,
+            "blend": 0,
+            "bullets": 0,
+            "cache": {
+              "loaded": 32,
+              "pending": 0,
+              "limit": 32,
+              "failed": []
+            }
+          }
+        },
+        {
+          "id": "no_browser_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "protocol": "http",
+      "checks": [
+        {
+          "id": "formal_game_uses_3d_model_and_fixed_foot_collider",
+          "pass": true,
+          "evidence": {
+            "phase": "approach",
+            "hp": 100,
+            "dead": false,
+            "time": 21.02000000000003,
+            "missionTime": 21.02000000000003,
+            "action": "idle_armed_primary",
+            "texture": "sw3d_idle_armed_primary_down",
+            "frame": "0",
+            "x": 530,
+            "y": 1290,
+            "footError": 0,
+            "colliderCenterX": 0,
+            "shadowError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "rotation": 0,
+            "blend": 0,
+            "bullets": 0,
+            "cache": {
+              "loaded": 23,
+              "pending": 0,
+              "limit": 32,
+              "failed": []
+            }
+          }
+        },
+        {
+          "id": "real_keyboard_movement_preserves_scale_and_foot",
+          "pass": true,
+          "evidence": {
+            "phase": "approach",
+            "hp": 100,
+            "dead": false,
+            "time": 315.03333333333336,
+            "missionTime": 315.03333333333336,
+            "action": "run_armed_primary",
+            "texture": "swrel_run_right_right",
+            "frame": "8",
+            "x": 614,
+            "y": 1290,
+            "footError": 0,
+            "colliderCenterX": 0,
+            "shadowError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "rotation": 0,
+            "blend": 0,
+            "bullets": 0,
+            "cache": {
+              "loaded": 30,
+              "pending": 0,
+              "limit": 32,
+              "failed": []
+            }
+          }
+        },
+        {
+          "id": "real_space_fires_from_rendered_weapon",
+          "pass": true,
+          "evidence": {
+            "phase": "approach",
+            "hp": 100,
+            "dead": false,
+            "time": 373.36666666666656,
+            "missionTime": 373.36666666666656,
+            "action": "shoot_stand_primary",
+            "texture": "sw3d_shoot_stand_primary_right",
+            "frame": "1",
+            "x": 619.25,
+            "y": 1290,
+            "footError": 0,
+            "colliderCenterX": 0,
+            "shadowError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "rotation": 0,
+            "blend": 0,
+            "bullets": 1,
+            "cache": {
+              "loaded": 31,
+              "pending": 0,
+              "limit": 32,
+              "failed": []
+            }
+          }
+        },
+        {
+          "id": "real_shift_uses_3d_dash_without_resizing",
+          "pass": true,
+          "evidence": {
+            "phase": "approach",
+            "hp": 100,
+            "dead": false,
+            "time": 590.0333333333333,
+            "missionTime": 590.0333333333333,
+            "action": "dash",
+            "texture": "sw3d_dash_right",
+            "frame": "2",
+            "x": 676.5833333333335,
+            "y": 1290,
+            "footError": 0,
+            "colliderCenterX": 0,
+            "shadowError": 14.333333333333371,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "rotation": 0,
+            "blend": 0,
+            "bullets": 2,
+            "cache": {
+              "loaded": 32,
+              "pending": 0,
+              "limit": 32,
+              "failed": []
+            }
+          }
+        },
+        {
+          "id": "new_ground_origin_collides_at_feet",
+          "pass": true,
+          "evidence": {
+            "phase": "approach",
+            "hp": 100,
+            "dead": false,
+            "time": 1095.703333333335,
+            "missionTime": 1095.703333333335,
+            "action": "idle_armed_primary",
+            "texture": "swrel_stop_up_up",
+            "frame": "49",
+            "x": 540,
+            "y": 1126.0034,
+            "footError": 0,
+            "colliderCenterX": 0,
+            "shadowError": 1.496599999999944,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "rotation": 0,
+            "blend": 0,
+            "bullets": 2,
+            "cache": {
+              "loaded": 32,
+              "pending": 0,
+              "limit": 32,
+              "failed": []
+            }
+          }
+        },
+        {
+          "id": "death_plays_once_and_holds_while_combat_is_frozen",
+          "pass": true,
+          "evidence": {
+            "lost": {
+              "phase": "lost",
+              "hp": 0,
+              "dead": true,
+              "time": 1116.213333333335,
+              "missionTime": 1116.213333333335,
+              "action": "death",
+              "texture": "sw3d_death_up",
+              "frame": "1",
+              "x": 540,
+              "y": 1126.0034,
+              "footError": 0,
+              "colliderCenterX": 0,
+              "shadowError": 0,
+              "scale": [
+                0.5463414634146342,
+                0.5463414634146342
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "blend": 0,
+              "bullets": 2,
+              "cache": {
+                "loaded": 32,
+                "pending": 0,
+                "limit": 32,
+                "failed": []
+              }
+            },
+            "settled": {
+              "phase": "lost",
+              "hp": 0,
+              "dead": true,
+              "time": 1116.213333333335,
+              "missionTime": 1116.213333333335,
+              "action": "death",
+              "texture": "sw3d_death_up",
+              "frame": "23",
+              "x": 540,
+              "y": 1126.0034,
+              "footError": 0,
+              "colliderCenterX": 0,
+              "shadowError": 0,
+              "scale": [
+                0.5463414634146342,
+                0.5463414634146342
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "blend": 0,
+              "bullets": 2,
+              "cache": {
+                "loaded": 32,
+                "pending": 0,
+                "limit": 32,
+                "failed": []
+              }
+            },
+            "held": {
+              "phase": "lost",
+              "hp": 0,
+              "dead": true,
+              "time": 1116.213333333335,
+              "missionTime": 1116.213333333335,
+              "action": "death",
+              "texture": "sw3d_death_up",
+              "frame": "23",
+              "x": 540,
+              "y": 1126.0034,
+              "footError": 0,
+              "colliderCenterX": 0,
+              "shadowError": 0,
+              "scale": [
+                0.5463414634146342,
+                0.5463414634146342
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "blend": 0,
+              "bullets": 2,
+              "cache": {
+                "loaded": 32,
+                "pending": 0,
+                "limit": 32,
+                "failed": []
+              }
+            }
+          }
+        },
+        {
+          "id": "restart_restores_living_model_and_registration",
+          "pass": true,
+          "evidence": {
+            "phase": "approach",
+            "hp": 100,
+            "dead": false,
+            "time": 45.96000000000013,
+            "missionTime": 45.96000000000013,
+            "action": "idle_armed_primary",
+            "texture": "sw3d_idle_armed_primary_down",
+            "frame": "0",
+            "x": 530,
+            "y": 1290,
+            "footError": 0,
+            "colliderCenterX": 0,
+            "shadowError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "rotation": 0,
+            "blend": 0,
+            "bullets": 0,
+            "cache": {
+              "loaded": 32,
+              "pending": 0,
+              "limit": 32,
+              "failed": []
+            }
+          }
+        },
+        {
+          "id": "no_browser_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "failed": []
+}

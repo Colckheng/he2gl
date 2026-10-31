@@ -1,0 +1,25 @@
+{
+  "source": "references\\silverwolf\\review\\right_run_rebuild_20260913_v1\\contact_b\\candidate.png",
+  "sha256": "a712ab8f1deff2a420fd7431263fb64c2025f170835b6daec8887cd98185da6f",
+  "regions": {
+    "hair": [
+      320,
+      100,
+      970,
+      560
+    ],
+    "body": [
+      470,
+      440,
+      990,
+      900
+    ],
+    "boots": [
+      390,
+      930,
+      980,
+      1220
+    ]
+  },
+  "purpose": "Coordinate review, RGB only; not an alpha or runtime preview."
+}

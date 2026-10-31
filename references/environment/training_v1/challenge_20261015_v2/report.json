@@ -1,0 +1,438 @@
+{
+  "scope": "Unaccelerated full 60-second challenge per protocol, real buttons and keys; read-only event observer, no game-state or clock fixtures",
+  "protocols": [
+    {
+      "protocol": "file",
+      "checks": [
+        {
+          "id": "challenge_opens_frozen_briefing",
+          "pass": true
+        },
+        {
+          "id": "briefing_ignores_combat",
+          "pass": true
+        },
+        {
+          "id": "escape_pauses_countdown",
+          "pass": true
+        },
+        {
+          "id": "countdown_resumes_without_consuming_challenge_time",
+          "pass": true
+        },
+        {
+          "id": "challenge_restricts_weapon_and_demo_keys",
+          "pass": true,
+          "evidence": {
+            "round": {
+              "mode": "challenge",
+              "phase": "running",
+              "duration": 60000,
+              "countdown": 0,
+              "elapsed": 938.3500000000003,
+              "shots": 0,
+              "hits": 0,
+              "kills": 0,
+              "resumePhase": null,
+              "reason": null
+            },
+            "time": 938.3500000000003,
+            "x": 1300,
+            "y": 1094,
+            "hp": 100,
+            "stance": "primary",
+            "dash": 0,
+            "bullets": [],
+            "targets": [
+              {
+                "x": 996,
+                "y": 942,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1412,
+                "y": 950,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1796,
+                "y": 1294,
+                "hp": 3,
+                "respawnAt": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "movement_and_dash_available",
+          "pass": true
+        },
+        {
+          "id": "manual_end_is_not_completion",
+          "pass": true
+        },
+        {
+          "id": "retry_restores_same_layout_and_start",
+          "pass": true,
+          "evidence": {
+            "round": {
+              "mode": "challenge",
+              "phase": "briefing",
+              "duration": 60000,
+              "countdown": 3000,
+              "elapsed": 0,
+              "shots": 0,
+              "hits": 0,
+              "kills": 0,
+              "resumePhase": null,
+              "reason": null
+            },
+            "time": 0,
+            "x": 1300,
+            "y": 1094,
+            "hp": 100,
+            "stance": "primary",
+            "dash": 0,
+            "bullets": [],
+            "targets": [
+              {
+                "x": 996,
+                "y": 942,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1412,
+                "y": 950,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1796,
+                "y": 1294,
+                "hp": 3,
+                "respawnAt": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "pause_freezes_score_timer_and_projectiles",
+          "pass": true
+        },
+        {
+          "id": "resume_does_not_replay_held_fire",
+          "pass": true
+        },
+        {
+          "id": "full_round_ends_exactly_at_60_seconds",
+          "pass": true,
+          "evidence": {
+            "round": {
+              "mode": "challenge",
+              "phase": "ended",
+              "duration": 60000,
+              "countdown": 0,
+              "elapsed": 60000,
+              "shots": 490,
+              "hits": 165,
+              "kills": 55,
+              "resumePhase": null,
+              "reason": "timeout"
+            },
+            "wallMs": 60572
+          }
+        },
+        {
+          "id": "real_fire_scored_hits_and_kills",
+          "pass": true,
+          "evidence": {
+            "mode": "challenge",
+            "phase": "ended",
+            "duration": 60000,
+            "countdown": 0,
+            "elapsed": 60000,
+            "shots": 490,
+            "hits": 165,
+            "kills": 55,
+            "resumePhase": null,
+            "reason": "timeout"
+          }
+        },
+        {
+          "id": "every_kill_requires_three_hits_after_respawn",
+          "pass": true,
+          "evidence": {
+            "mode": "challenge",
+            "phase": "ended",
+            "duration": 60000,
+            "countdown": 0,
+            "elapsed": 60000,
+            "shots": 490,
+            "hits": 165,
+            "kills": 55,
+            "resumePhase": null,
+            "reason": "timeout"
+          }
+        },
+        {
+          "id": "late_round_had_live_projectiles",
+          "pass": true,
+          "evidence": {
+            "shots": 490,
+            "lastFlying": {
+              "elapsed": 59940.5300000002,
+              "bullets": 1
+            }
+          }
+        },
+        {
+          "id": "deadline_freezes_inflight_bullets_and_rejects_late_scoring",
+          "pass": true
+        },
+        {
+          "id": "completion_is_visible",
+          "pass": true
+        },
+        {
+          "id": "completed_retry_clears_score",
+          "pass": true
+        },
+        {
+          "id": "laboratory_aborts_challenge",
+          "pass": true
+        },
+        {
+          "id": "free_mode_restores_demo_controls",
+          "pass": true
+        },
+        {
+          "id": "no_browser_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "errors": [],
+      "roundWallMs": 60572
+    },
+    {
+      "protocol": "http",
+      "checks": [
+        {
+          "id": "challenge_opens_frozen_briefing",
+          "pass": true
+        },
+        {
+          "id": "briefing_ignores_combat",
+          "pass": true
+        },
+        {
+          "id": "escape_pauses_countdown",
+          "pass": true
+        },
+        {
+          "id": "countdown_resumes_without_consuming_challenge_time",
+          "pass": true
+        },
+        {
+          "id": "challenge_restricts_weapon_and_demo_keys",
+          "pass": true,
+          "evidence": {
+            "round": {
+              "mode": "challenge",
+              "phase": "running",
+              "duration": 60000,
+              "countdown": 0,
+              "elapsed": 876.7100000000004,
+              "shots": 0,
+              "hits": 0,
+              "kills": 0,
+              "resumePhase": null,
+              "reason": null
+            },
+            "time": 876.7100000000004,
+            "x": 1300,
+            "y": 1094,
+            "hp": 100,
+            "stance": "primary",
+            "dash": 0,
+            "bullets": [],
+            "targets": [
+              {
+                "x": 996,
+                "y": 942,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1412,
+                "y": 950,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1796,
+                "y": 1294,
+                "hp": 3,
+                "respawnAt": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "movement_and_dash_available",
+          "pass": true
+        },
+        {
+          "id": "manual_end_is_not_completion",
+          "pass": true
+        },
+        {
+          "id": "retry_restores_same_layout_and_start",
+          "pass": true,
+          "evidence": {
+            "round": {
+              "mode": "challenge",
+              "phase": "briefing",
+              "duration": 60000,
+              "countdown": 3000,
+              "elapsed": 0,
+              "shots": 0,
+              "hits": 0,
+              "kills": 0,
+              "resumePhase": null,
+              "reason": null
+            },
+            "time": 0,
+            "x": 1300,
+            "y": 1094,
+            "hp": 100,
+            "stance": "primary",
+            "dash": 0,
+            "bullets": [],
+            "targets": [
+              {
+                "x": 996,
+                "y": 942,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1412,
+                "y": 950,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1796,
+                "y": 1294,
+                "hp": 3,
+                "respawnAt": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "pause_freezes_score_timer_and_projectiles",
+          "pass": true
+        },
+        {
+          "id": "resume_does_not_replay_held_fire",
+          "pass": true
+        },
+        {
+          "id": "full_round_ends_exactly_at_60_seconds",
+          "pass": true,
+          "evidence": {
+            "round": {
+              "mode": "challenge",
+              "phase": "ended",
+              "duration": 60000,
+              "countdown": 0,
+              "elapsed": 60000,
+              "shots": 499,
+              "hits": 168,
+              "kills": 56,
+              "resumePhase": null,
+              "reason": "timeout"
+            },
+            "wallMs": 60536
+          }
+        },
+        {
+          "id": "real_fire_scored_hits_and_kills",
+          "pass": true,
+          "evidence": {
+            "mode": "challenge",
+            "phase": "ended",
+            "duration": 60000,
+            "countdown": 0,
+            "elapsed": 60000,
+            "shots": 499,
+            "hits": 168,
+            "kills": 56,
+            "resumePhase": null,
+            "reason": "timeout"
+          }
+        },
+        {
+          "id": "every_kill_requires_three_hits_after_respawn",
+          "pass": true,
+          "evidence": {
+            "mode": "challenge",
+            "phase": "ended",
+            "duration": 60000,
+            "countdown": 0,
+            "elapsed": 60000,
+            "shots": 499,
+            "hits": 168,
+            "kills": 56,
+            "resumePhase": null,
+            "reason": "timeout"
+          }
+        },
+        {
+          "id": "late_round_had_live_projectiles",
+          "pass": true,
+          "evidence": {
+            "shots": 499,
+            "lastFlying": {
+              "elapsed": 59998.090000001765,
+              "bullets": 1
+            }
+          }
+        },
+        {
+          "id": "deadline_freezes_inflight_bullets_and_rejects_late_scoring",
+          "pass": true
+        },
+        {
+          "id": "completion_is_visible",
+          "pass": true
+        },
+        {
+          "id": "completed_retry_clears_score",
+          "pass": true
+        },
+        {
+          "id": "laboratory_aborts_challenge",
+          "pass": true
+        },
+        {
+          "id": "free_mode_restores_demo_controls",
+          "pass": true
+        },
+        {
+          "id": "no_browser_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "errors": [],
+      "roundWallMs": 60536
+    }
+  ],
+  "failed": []
+}

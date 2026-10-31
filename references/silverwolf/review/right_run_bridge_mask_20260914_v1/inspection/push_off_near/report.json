@@ -1,0 +1,19 @@
+{
+  "sourceSha256": "2530279630e218eb3339b76d9956195b78a731ceb09afb4864f409b8aec71b80",
+  "imageSha256": "347bf60e9250711adcaedf515bfebffbb92d44b4984a6ba4f601fab260e2079a",
+  "maskSha256": "89d092bbd0e4c6910e69d1aa48231beb4742647400b39850e950d28482e29bbf",
+  "checks": {
+    "sameCanvas": true,
+    "rgbExactlyPreserved": true,
+    "unmaskedRgbaExactlyPreserved": true,
+    "allMaskedAlphaZero": true,
+    "alphaChangesExactlyMatchMask": true
+  },
+  "summary": {
+    "checks": 5,
+    "failed": [],
+    "alphaZeroPixels": 1213227,
+    "visiblePixels": 359289
+  },
+  "note": "Pixel preservation checks do not replace visual inspection of background topology and fine character edges."
+}

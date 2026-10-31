@@ -1,0 +1,4531 @@
+{
+  "createdAt": "2026-09-15T04:29:49.295Z",
+  "source": "D:\\github\\he2gl\\public",
+  "sourceHashes": {
+    "training.html": "ae54633644c6521ecacc76619e6fc2506e0a7ef1b67bf4aa548fda64d765dd9e",
+    "styles.css": "baa5d44078044f140f14ce4552dc6415b2daffab60536c96defd2eada6c4cb40",
+    "player-ui.js": "0523d7098e3d08602590fb5b9b5d034dcd34eb42470c63d13c46a87df2bd4b1c",
+    "game.js": "dc3bc854ffd19dfedc8258b4587114a9a694628e87528248ac1dee5da5e68899",
+    "body-animation.js": "22b01db4fa7b0d794f3526898b976547806acc9fb8de1fb09551bfc9823e844a",
+    "action-lab.js": "509a421143cda5c860f188517dfa241d1ee8a1d4e0083c2d421f77c28f4a4d12",
+    "assets/data/silverwolf_runtime_v1.js": "1b75c020b4ee3da0c48ef09d8cf5751ce0bf4cdbf3869901949a97642a7542ac"
+  },
+  "protocols": [
+    {
+      "protocol": "file",
+      "checks": [
+        {
+          "id": "fresh_page_has_chinese_help_and_hidden_developer_panels",
+          "pass": true,
+          "evidence": {
+            "hidden": true,
+            "help": true,
+            "mode": "自由试玩",
+            "textures": true
+          }
+        },
+        {
+          "id": "all_nine_standing_textures_load",
+          "pass": true
+        },
+        {
+          "id": "initial_primary_pose_is_planted",
+          "pass": true,
+          "evidence": {
+            "action": "idle_armed_primary",
+            "texture": "idle_standing_down_0",
+            "direction": "down",
+            "x": 1300,
+            "y": 900,
+            "velocity": [
+              0,
+              0
+            ],
+            "runPhase": 0,
+            "rotation": 0,
+            "blend": 0,
+            "lab": false,
+            "stance": "primary",
+            "bullets": 0,
+            "hits": 0,
+            "clock": 98.65999999983232
+          }
+        },
+        {
+          "id": "help_toggle_returns_keyboard_focus_to_game",
+          "pass": true,
+          "evidence": {
+            "collapsed": true,
+            "focus": "game-root"
+          }
+        },
+        {
+          "id": "moving_works_after_help_click",
+          "pass": true,
+          "evidence": {
+            "action": "idle_armed_primary",
+            "texture": "idle_standing_right_0",
+            "direction": "right",
+            "x": 1326.25,
+            "y": 900,
+            "velocity": [
+              0,
+              0
+            ],
+            "runPhase": 85.87666666641525,
+            "rotation": 0,
+            "blend": 0,
+            "lab": false,
+            "stance": "primary",
+            "bullets": 0,
+            "hits": 0,
+            "clock": 292.07333333288625
+          }
+        },
+        {
+          "id": "right_real_movement_uses_no_overlay",
+          "pass": true,
+          "evidence": [
+            {
+              "action": "run_armed_primary",
+              "texture": "run_right_0",
+              "direction": "right",
+              "x": 1315.75,
+              "y": 900,
+              "velocity": [
+                315,
+                0
+              ],
+              "runPhase": 49.999999999999986,
+              "rotation": 0.00730513714810499,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 137.49999999999997
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_right_0",
+              "direction": "right",
+              "x": 1321,
+              "y": 900,
+              "velocity": [
+                315,
+                0
+              ],
+              "runPhase": 74.99999999999997,
+              "rotation": 0.00997763534763152,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 162.5
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_right_0",
+              "direction": "right",
+              "x": 1326.25,
+              "y": 900,
+              "velocity": [
+                315,
+                0
+              ],
+              "runPhase": 91.66666666666663,
+              "rotation": 0.011184094431392566,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 179.16666666666669
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_right_0",
+              "direction": "right",
+              "x": 1336.75,
+              "y": 900,
+              "velocity": [
+                315,
+                0
+              ],
+              "runPhase": 116.66666666666661,
+              "rotation": 0.011988578658982618,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 204.1666666666667
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_right_0",
+              "direction": "right",
+              "x": 1342,
+              "y": 900,
+              "velocity": [
+                315,
+                0
+              ],
+              "runPhase": 141.66666666666663,
+              "rotation": 0.01152059825263052,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 229.16666666666674
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_right_1",
+              "direction": "right",
+              "x": 1352.5,
+              "y": 900,
+              "velocity": [
+                315,
+                0
+              ],
+              "runPhase": 166.66666666666666,
+              "rotation": 0.009829824531468745,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 254.16666666666677
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_right_1",
+              "direction": "right",
+              "x": 1357.75,
+              "y": 900,
+              "velocity": [
+                315,
+                0
+              ],
+              "runPhase": 183.33333333333334,
+              "rotation": 0.008107082491388695,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 270.8333333333334
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_right_1",
+              "direction": "right",
+              "x": 1368.25,
+              "y": 900,
+              "velocity": [
+                315,
+                0
+              ],
+              "runPhase": 216.60333333333338,
+              "rotation": 0.003617956288451296,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 304.10333333333335
+            }
+          ]
+        },
+        {
+          "id": "right_release_is_stationary_planted_pose",
+          "pass": true,
+          "evidence": {
+            "releaseDirection": "right",
+            "partialRelease": null,
+            "stopped": {
+              "action": "idle_armed_primary",
+              "texture": "idle_standing_right_0",
+              "direction": "right",
+              "x": 1389.25,
+              "y": 900,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 282.7633333333334,
+              "rotation": 0,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 395.1999999999998
+            },
+            "later": {
+              "action": "idle_armed_primary",
+              "texture": "idle_standing_right_0",
+              "direction": "right",
+              "x": 1389.25,
+              "y": 900,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 282.7633333333334,
+              "rotation": 0,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 478.53333333333296
+            }
+          }
+        },
+        {
+          "id": "up_right_real_movement_uses_no_overlay",
+          "pass": true,
+          "evidence": [
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_right_0",
+              "direction": "up_right",
+              "x": 1311.136931803688,
+              "y": 888.863068196312,
+              "velocity": [
+                222.73863607376245,
+                -222.73863607376245
+              ],
+              "runPhase": 57.616666666666674,
+              "rotation": 0.008216473511041045,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 178.6399999999069
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_right_0",
+              "direction": "up_right",
+              "x": 1318.5615530061466,
+              "y": 881.4384469938534,
+              "velocity": [
+                222.73863607376245,
+                -222.73863607376245
+              ],
+              "runPhase": 81.57666666666671,
+              "rotation": 0.010513913950617848,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 202.59999999990694
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_right_0",
+              "direction": "up_right",
+              "x": 1322.273863607376,
+              "y": 877.7261363926241,
+              "velocity": [
+                222.73863607376245,
+                -222.73863607376245
+              ],
+              "runPhase": 105.53666666666675,
+              "rotation": 0.011785578818331643,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 226.55999999990698
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_right_0",
+              "direction": "up_right",
+              "x": 1329.6984848098346,
+              "y": 870.3015151901654,
+              "velocity": [
+                222.73863607376245,
+                -222.73863607376245
+              ],
+              "runPhase": 129.86666666666676,
+              "rotation": 0.011900053948597389,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 250.88999999990702
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_right_1",
+              "direction": "up_right",
+              "x": 1333.4107954110639,
+              "y": 866.5892045889361,
+              "velocity": [
+                222.73863607376245,
+                -222.73863607376245
+              ],
+              "runPhase": 154.8666666666668,
+              "rotation": 0.010771719774176347,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 275.889999999907
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_right_1",
+              "direction": "up_right",
+              "x": 1337.1231060122932,
+              "y": 862.8768939877068,
+              "velocity": [
+                222.73863607376245,
+                -222.73863607376245
+              ],
+              "runPhase": 171.53333333333347,
+              "rotation": 0.009371708847025317,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 292.5566666665736
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_right_1",
+              "direction": "up_right",
+              "x": 1344.5477272147518,
+              "y": 855.4522727852482,
+              "velocity": [
+                222.73863607376245,
+                -222.73863607376245
+              ],
+              "runPhase": 196.5333333333335,
+              "rotation": 0.00646524942008142,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 317.55666666657356
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_right_1",
+              "direction": "up_right",
+              "x": 1351.9723484172105,
+              "y": 848.0276515827895,
+              "velocity": [
+                222.73863607376245,
+                -222.73863607376245
+              ],
+              "runPhase": 229.81333333333353,
+              "rotation": 0.0015953802835415587,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 350.8366666665735
+            }
+          ]
+        },
+        {
+          "id": "up_right_release_is_stationary_planted_pose",
+          "pass": true,
+          "evidence": {
+            "releaseDirection": "right",
+            "partialRelease": {
+              "action": "run_armed_primary",
+              "texture": "run_right_2",
+              "direction": "right",
+              "x": 1362.4723484172105,
+              "y": 848.0276515827895,
+              "velocity": [
+                315,
+                0
+              ],
+              "runPhase": 270.42666666666685,
+              "rotation": -0.004654048245381404,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 391.4499999999067
+            },
+            "stopped": {
+              "action": "idle_armed_primary",
+              "texture": "idle_standing_right_0",
+              "direction": "right",
+              "x": 1362.4723484172105,
+              "y": 848.0276515827895,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 270.42666666666685,
+              "rotation": 0,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 415.1099999999067
+            },
+            "later": {
+              "action": "idle_armed_primary",
+              "texture": "idle_standing_right_0",
+              "direction": "right",
+              "x": 1362.4723484172105,
+              "y": 848.0276515827895,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 270.42666666666685,
+              "rotation": 0,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 496.2133333332401
+            }
+          }
+        },
+        {
+          "id": "up_real_movement_uses_no_overlay",
+          "pass": true,
+          "evidence": [
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_0",
+              "direction": "up",
+              "x": 1300,
+              "y": 889.5,
+              "velocity": [
+                0,
+                -315
+              ],
+              "runPhase": 49.19999999994413,
+              "rotation": 0.00720504270390343,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 176.6999999999441
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_0",
+              "direction": "up",
+              "x": 1300,
+              "y": 884.25,
+              "velocity": [
+                0,
+                -315
+              ],
+              "runPhase": 65.59999999992552,
+              "rotation": 0.009083940667814261,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 193.0999999999255
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_0",
+              "direction": "up",
+              "x": 1300,
+              "y": 873.75,
+              "velocity": [
+                0,
+                -315
+              ],
+              "runPhase": 90.33333333324023,
+              "rotation": 0.011106486048205966,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 217.83333333324023
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_0",
+              "direction": "up",
+              "x": 1300,
+              "y": 868.5,
+              "velocity": [
+                0,
+                -315
+              ],
+              "runPhase": 115.33333333324022,
+              "rotation": 0.01197761758106175,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 242.83333333324026
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_0",
+              "direction": "up",
+              "x": 1300,
+              "y": 858,
+              "velocity": [
+                0,
+                -315
+              ],
+              "runPhase": 140.33333333324023,
+              "rotation": 0.01157744788594961,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 267.83333333324026
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_1",
+              "direction": "up",
+              "x": 1300,
+              "y": 852.75,
+              "velocity": [
+                0,
+                -315
+              ],
+              "runPhase": 156.99999999990692,
+              "rotation": 0.010619851649563472,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 284.4999999999069
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_1",
+              "direction": "up",
+              "x": 1300,
+              "y": 847.5,
+              "velocity": [
+                0,
+                -315
+              ],
+              "runPhase": 181.99999999990695,
+              "rotation": 0.008260254908336151,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 309.49999999990683
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_1",
+              "direction": "up",
+              "x": 1300,
+              "y": 837,
+              "velocity": [
+                0,
+                -315
+              ],
+              "runPhase": 206.99999999990698,
+              "rotation": 0.005023916850461774,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 334.4999999999068
+            }
+          ]
+        },
+        {
+          "id": "up_release_is_stationary_planted_pose",
+          "pass": true,
+          "evidence": {
+            "releaseDirection": "up",
+            "partialRelease": null,
+            "stopped": {
+              "action": "idle_armed_primary",
+              "texture": "idle_standing_up_0",
+              "direction": "up",
+              "x": 1300,
+              "y": 837,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 206.99999999990698,
+              "rotation": 0,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 359.4999999999067
+            },
+            "later": {
+              "action": "idle_armed_primary",
+              "texture": "idle_standing_up_0",
+              "direction": "up",
+              "x": 1300,
+              "y": 837,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 206.99999999990698,
+              "rotation": 0,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 434.49999999990655
+            }
+          }
+        },
+        {
+          "id": "up_left_real_movement_uses_no_overlay",
+          "pass": true,
+          "evidence": [
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_left_0",
+              "direction": "up_left",
+              "x": 1292.5753787975414,
+              "y": 892.5753787975414,
+              "velocity": [
+                -222.73863607376245,
+                -222.73863607376245
+              ],
+              "runPhase": 47.10999999999997,
+              "rotation": 0.006939845649100107,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 214.00666666666655
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_left_0",
+              "direction": "up_left",
+              "x": 1285.1507575950827,
+              "y": 885.1507575950827,
+              "velocity": [
+                -222.73863607376245,
+                -222.73863607376245
+              ],
+              "runPhase": 74.55333333333328,
+              "rotation": 0.009938484974270523,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 241.44999999999987
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_left_0",
+              "direction": "up_left",
+              "x": 1281.4384469938534,
+              "y": 881.4384469938534,
+              "velocity": [
+                -222.73863607376245,
+                -222.73863607376245
+              ],
+              "runPhase": 89.63999999999993,
+              "rotation": 0.011064791134785423,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 256.5366666666665
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_left_0",
+              "direction": "up_left",
+              "x": 1277.726136392624,
+              "y": 877.7261363926241,
+              "velocity": [
+                -222.73863607376245,
+                -222.73863607376245
+              ],
+              "runPhase": 113.55333333333326,
+              "rotation": 0.011957298689317497,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 280.4499999999998
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_left_0",
+              "direction": "up_left",
+              "x": 1270.3015151901654,
+              "y": 870.3015151901654,
+              "velocity": [
+                -222.73863607376245,
+                -222.73863607376245
+              ],
+              "runPhase": 138.2066666666666,
+              "rotation": 0.01166081799087948,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 305.10333333333307
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_left_1",
+              "direction": "up_left",
+              "x": 1266.5892045889361,
+              "y": 866.5892045889361,
+              "velocity": [
+                -222.73863607376245,
+                -222.73863607376245
+              ],
+              "runPhase": 163.20666666666662,
+              "rotation": 0.010131373950937217,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 330.103333333333
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_left_1",
+              "direction": "up_left",
+              "x": 1259.1645833864775,
+              "y": 859.1645833864775,
+              "velocity": [
+                -222.73863607376245,
+                -222.73863607376245
+              ],
+              "runPhase": 188.20666666666665,
+              "rotation": 0.007526588503770526,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 355.10333333333296
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_left_1",
+              "direction": "up_left",
+              "x": 1255.4522727852482,
+              "y": 855.4522727852482,
+              "velocity": [
+                -222.73863607376245,
+                -222.73863607376245
+              ],
+              "runPhase": 204.87333333333333,
+              "rotation": 0.005325301834719909,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 371.7699999999996
+            }
+          ]
+        },
+        {
+          "id": "up_left_release_is_stationary_planted_pose",
+          "pass": true,
+          "evidence": {
+            "releaseDirection": "left",
+            "partialRelease": {
+              "action": "run_armed_primary",
+              "texture": "run_left_1",
+              "direction": "left",
+              "x": 1251.7399621840189,
+              "y": 851.7399621840189,
+              "velocity": [
+                -315,
+                0
+              ],
+              "runPhase": 229.87333333333336,
+              "rotation": 0.0015860386785568892,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 396.7699999999995
+            },
+            "stopped": {
+              "action": "idle_armed_primary",
+              "texture": "idle_standing_left_0",
+              "direction": "left",
+              "x": 1246.4899621840189,
+              "y": 851.7399621840189,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 229.87333333333336,
+              "rotation": 0,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 413.43666666666616
+            },
+            "later": {
+              "action": "idle_armed_primary",
+              "texture": "idle_standing_left_0",
+              "direction": "left",
+              "x": 1246.4899621840189,
+              "y": 851.7399621840189,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 229.87333333333336,
+              "rotation": 0,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 480.10333333333267
+            }
+          }
+        },
+        {
+          "id": "left_real_movement_uses_no_overlay",
+          "pass": true,
+          "evidence": [
+            {
+              "action": "run_armed_primary",
+              "texture": "run_left_0",
+              "direction": "left",
+              "x": 1284.25,
+              "y": 900,
+              "velocity": [
+                -315,
+                0
+              ],
+              "runPhase": 49.860000000167645,
+              "rotation": 0.007287678139903164,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 173.13333333350093
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_left_0",
+              "direction": "left",
+              "x": 1279,
+              "y": 900,
+              "velocity": [
+                -315,
+                0
+              ],
+              "runPhase": 74.79000000025147,
+              "rotation": 0.009959271231867461,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 198.06333333358475
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_left_0",
+              "direction": "left",
+              "x": 1273.75,
+              "y": 900,
+              "velocity": [
+                -315,
+                0
+              ],
+              "runPhase": 91.43333333361274,
+              "rotation": 0.011170758236492162,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 214.70666666694603
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_left_0",
+              "direction": "left",
+              "x": 1263.25,
+              "y": 900,
+              "velocity": [
+                -315,
+                0
+              ],
+              "runPhase": 116.43333333361272,
+              "rotation": 0.011986924007288735,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 239.70666666694606
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_left_0",
+              "direction": "left",
+              "x": 1258,
+              "y": 900,
+              "velocity": [
+                -315,
+                0
+              ],
+              "runPhase": 141.43333333361272,
+              "rotation": 0.011530800768449367,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 264.70666666694603
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_left_1",
+              "direction": "left",
+              "x": 1247.5,
+              "y": 900,
+              "velocity": [
+                -315,
+                0
+              ],
+              "runPhase": 166.43333333361275,
+              "rotation": 0.009850801322411229,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 289.706666666946
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_left_1",
+              "direction": "left",
+              "x": 1242.25,
+              "y": 900,
+              "velocity": [
+                -315,
+                0
+              ],
+              "runPhase": 183.10000000027944,
+              "rotation": 0.008134067260012756,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 306.3733333336126
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_left_1",
+              "direction": "left",
+              "x": 1237,
+              "y": 900,
+              "velocity": [
+                -315,
+                0
+              ],
+              "runPhase": 208.10000000027946,
+              "rotation": 0.004866485600881987,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 331.37333333361255
+            }
+          ]
+        },
+        {
+          "id": "left_release_is_stationary_planted_pose",
+          "pass": true,
+          "evidence": {
+            "releaseDirection": "left",
+            "partialRelease": null,
+            "stopped": {
+              "action": "idle_armed_primary",
+              "texture": "idle_standing_left_0",
+              "direction": "left",
+              "x": 1231.75,
+              "y": 900,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 208.10000000027946,
+              "rotation": 0,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 356.3733333336125
+            },
+            "later": {
+              "action": "idle_armed_primary",
+              "texture": "idle_standing_left_0",
+              "direction": "left",
+              "x": 1231.75,
+              "y": 900,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 208.10000000027946,
+              "rotation": 0,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 431.3733333336123
+            }
+          }
+        },
+        {
+          "id": "down_left_real_movement_uses_no_overlay",
+          "pass": true,
+          "evidence": [
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_left_0",
+              "direction": "down_left",
+              "x": 1292.5753787975414,
+              "y": 907.4246212024586,
+              "velocity": [
+                -222.73863607376245,
+                222.73863607376245
+              ],
+              "runPhase": 46.38000000011177,
+              "rotation": 0.0068459828612379425,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 165.54666666677844
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_left_0",
+              "direction": "down_left",
+              "x": 1285.1507575950827,
+              "y": 914.8492424049173,
+              "velocity": [
+                -222.73863607376245,
+                222.73863607376245
+              ],
+              "runPhase": 69.57000000016765,
+              "rotation": 0.009478971161041017,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 188.73666666683434
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_left_0",
+              "direction": "down_left",
+              "x": 1281.4384469938534,
+              "y": 918.5615530061466,
+              "velocity": [
+                -222.73863607376245,
+                222.73863607376245
+              ],
+              "runPhase": 93.96666666685294,
+              "rotation": 0.011309949007749509,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 213.13333333351966
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_left_0",
+              "direction": "down_left",
+              "x": 1277.726136392624,
+              "y": 922.2738636073759,
+              "velocity": [
+                -222.73863607376245,
+                222.73863607376245
+              ],
+              "runPhase": 110.6333333335196,
+              "rotation": 0.011909914579529612,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 229.80000000018634
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_left_0",
+              "direction": "down_left",
+              "x": 1270.3015151901654,
+              "y": 929.6984848098346,
+              "velocity": [
+                -222.73863607376245,
+                222.73863607376245
+              ],
+              "runPhase": 135.6333333335196,
+              "rotation": 0.011749610817112455,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 254.80000000018637
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_left_1",
+              "direction": "down_left",
+              "x": 1266.5892045889361,
+              "y": 933.4107954110639,
+              "velocity": [
+                -222.73863607376245,
+                222.73863607376245
+              ],
+              "runPhase": 160.63333333351963,
+              "rotation": 0.010342206405601573,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 279.80000000018634
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_left_1",
+              "direction": "down_left",
+              "x": 1259.1645833864775,
+              "y": 940.8354166135225,
+              "velocity": [
+                -222.73863607376245,
+                222.73863607376245
+              ],
+              "runPhase": 185.63333333351966,
+              "rotation": 0.00783708288472873,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 304.8000000001863
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_left_1",
+              "direction": "down_left",
+              "x": 1255.4522727852482,
+              "y": 944.5477272147518,
+              "velocity": [
+                -222.73863607376245,
+                222.73863607376245
+              ],
+              "runPhase": 202.30000000018634,
+              "rotation": 0.005684447798483205,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 321.4666666668529
+            }
+          ]
+        },
+        {
+          "id": "down_left_release_is_stationary_planted_pose",
+          "pass": true,
+          "evidence": {
+            "releaseDirection": "left",
+            "partialRelease": {
+              "action": "run_armed_primary",
+              "texture": "run_left_1",
+              "direction": "left",
+              "x": 1251.7399621840189,
+              "y": 948.2600378159811,
+              "velocity": [
+                -315,
+                0
+              ],
+              "runPhase": 227.30000000018637,
+              "rotation": 0.0019857352609324863,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 346.46666666685286
+            },
+            "stopped": {
+              "action": "idle_armed_primary",
+              "texture": "idle_standing_left_0",
+              "direction": "left",
+              "x": 1246.4899621840189,
+              "y": 948.2600378159811,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 227.30000000018637,
+              "rotation": 0,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 371.4666666668528
+            },
+            "later": {
+              "action": "idle_armed_primary",
+              "texture": "idle_standing_left_0",
+              "direction": "left",
+              "x": 1246.4899621840189,
+              "y": 948.2600378159811,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 227.30000000018637,
+              "rotation": 0,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 446.46666666685263
+            }
+          }
+        },
+        {
+          "id": "down_real_movement_uses_no_overlay",
+          "pass": true,
+          "evidence": [
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_0",
+              "direction": "down",
+              "x": 1300,
+              "y": 915.75,
+              "velocity": [
+                0,
+                315
+              ],
+              "runPhase": 49.999999999999986,
+              "rotation": 0.00730513714810499,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 170.28333333337991
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_0",
+              "direction": "down",
+              "x": 1300,
+              "y": 921,
+              "velocity": [
+                0,
+                315
+              ],
+              "runPhase": 66.66666666666664,
+              "rotation": 0.009192533317428087,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 186.9500000000466
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_0",
+              "direction": "down",
+              "x": 1300,
+              "y": 926.25,
+              "velocity": [
+                0,
+                315
+              ],
+              "runPhase": 91.66666666666663,
+              "rotation": 0.011184094431392566,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 211.95000000004663
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_0",
+              "direction": "down",
+              "x": 1300,
+              "y": 936.75,
+              "velocity": [
+                0,
+                315
+              ],
+              "runPhase": 116.66666666666661,
+              "rotation": 0.011988578658982618,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 236.95000000004666
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_0",
+              "direction": "down",
+              "x": 1300,
+              "y": 942,
+              "velocity": [
+                0,
+                315
+              ],
+              "runPhase": 141.66666666666663,
+              "rotation": 0.01152059825263052,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 261.95000000004666
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_1",
+              "direction": "down",
+              "x": 1300,
+              "y": 947.25,
+              "velocity": [
+                0,
+                315
+              ],
+              "runPhase": 158.33333333333331,
+              "rotation": 0.010520721068489891,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 278.6166666667133
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_1",
+              "direction": "down",
+              "x": 1300,
+              "y": 957.75,
+              "velocity": [
+                0,
+                315
+              ],
+              "runPhase": 183.33333333333334,
+              "rotation": 0.008107082491388695,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 303.61666666671323
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_1",
+              "direction": "down",
+              "x": 1300,
+              "y": 963,
+              "velocity": [
+                0,
+                315
+              ],
+              "runPhase": 200.00000000000003,
+              "rotation": 0.006000000000000227,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 320.28333333337986
+            }
+          ]
+        },
+        {
+          "id": "down_release_is_stationary_planted_pose",
+          "pass": true,
+          "evidence": {
+            "releaseDirection": "down",
+            "partialRelease": null,
+            "stopped": {
+              "action": "idle_armed_primary",
+              "texture": "idle_standing_down_0",
+              "direction": "down",
+              "x": 1300,
+              "y": 963,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 200.00000000000003,
+              "rotation": 0,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 361.7666666667131
+            },
+            "later": {
+              "action": "idle_armed_primary",
+              "texture": "idle_standing_down_0",
+              "direction": "down",
+              "x": 1300,
+              "y": 963,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 200.00000000000003,
+              "rotation": 0,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 459.2833333333797
+            }
+          }
+        },
+        {
+          "id": "down_right_real_movement_uses_no_overlay",
+          "pass": true,
+          "evidence": [
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_right_0",
+              "direction": "down_right",
+              "x": 1307.4246212024586,
+              "y": 907.4246212024586,
+              "velocity": [
+                222.73863607376245,
+                222.73863607376245
+              ],
+              "runPhase": 55.66333333313776,
+              "rotation": 0.0079901893496519,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 182.34333333313776
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_right_0",
+              "direction": "down_right",
+              "x": 1311.136931803688,
+              "y": 911.136931803688,
+              "velocity": [
+                222.73863607376245,
+                222.73863607376245
+              ],
+              "runPhase": 72.0166666664152,
+              "rotation": 0.009709742519618203,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 198.69666666641524
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_right_1",
+              "direction": "down_right",
+              "x": 1318.5615530061466,
+              "y": 918.5615530061466,
+              "velocity": [
+                222.73863607376245,
+                222.73863607376245
+              ],
+              "runPhase": 96.79333333305392,
+              "rotation": 0.011450570743797073,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 223.473333333054
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_right_1",
+              "direction": "down_right",
+              "x": 1322.273863607376,
+              "y": 922.2738636073759,
+              "velocity": [
+                222.73863607376245,
+                222.73863607376245
+              ],
+              "runPhase": 121.79333333305391,
+              "rotation": 0.011996693788665524,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 248.47333333305403
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_right_1",
+              "direction": "down_right",
+              "x": 1329.6984848098346,
+              "y": 929.6984848098346,
+              "velocity": [
+                222.73863607376245,
+                222.73863607376245
+              ],
+              "runPhase": 146.79333333305394,
+              "rotation": 0.0112694908618316,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 273.473333333054
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_right_2",
+              "direction": "down_right",
+              "x": 1333.4107954110639,
+              "y": 933.4107954110639,
+              "velocity": [
+                222.73863607376245,
+                222.73863607376245
+              ],
+              "runPhase": 171.79333333305397,
+              "rotation": 0.0093461470936127,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 298.4733333330539
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_right_2",
+              "direction": "down_right",
+              "x": 1337.1231060122932,
+              "y": 937.1231060122932,
+              "velocity": [
+                222.73863607376245,
+                222.73863607376245
+              ],
+              "runPhase": 188.45999999972065,
+              "rotation": 0.007495554179429931,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 315.13999999972054
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_right_2",
+              "direction": "down_right",
+              "x": 1344.5477272147518,
+              "y": 944.5477272147518,
+              "velocity": [
+                222.73863607376245,
+                222.73863607376245
+              ],
+              "runPhase": 213.45999999972068,
+              "rotation": 0.004085539254468529,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 340.1399999997205
+            }
+          ]
+        },
+        {
+          "id": "down_right_release_is_stationary_planted_pose",
+          "pass": true,
+          "evidence": {
+            "releaseDirection": "right",
+            "partialRelease": {
+              "action": "run_armed_primary",
+              "texture": "run_right_1",
+              "direction": "right",
+              "x": 1349.7977272147518,
+              "y": 944.5477272147518,
+              "velocity": [
+                315,
+                0
+              ],
+              "runPhase": 230.12666666638737,
+              "rotation": 0.0015465856287022461,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 356.8066666663871
+            },
+            "stopped": {
+              "action": "idle_armed_primary",
+              "texture": "idle_standing_right_0",
+              "direction": "right",
+              "x": 1355.0477272147518,
+              "y": 944.5477272147518,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 238.4599999997207,
+              "rotation": 0,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 381.80666666638706
+            },
+            "later": {
+              "action": "idle_armed_primary",
+              "texture": "idle_standing_right_0",
+              "direction": "right",
+              "x": 1355.0477272147518,
+              "y": 944.5477272147518,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 238.4599999997207,
+              "rotation": 0,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 498.1566666663869
+            }
+          }
+        },
+        {
+          "id": "all_48_standing_stance_direction_cases_use_planted_base",
+          "pass": true,
+          "evidence": [
+            {
+              "id": "idle_unarmed",
+              "d": "right",
+              "texture": "idle_standing_right_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_unarmed",
+              "d": "up_right",
+              "texture": "idle_standing_up_right_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_unarmed",
+              "d": "up",
+              "texture": "idle_standing_up_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_unarmed",
+              "d": "up_left",
+              "texture": "idle_standing_up_left_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_unarmed",
+              "d": "left",
+              "texture": "idle_standing_left_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_unarmed",
+              "d": "down_left",
+              "texture": "idle_standing_down_left_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_unarmed",
+              "d": "down",
+              "texture": "idle_standing_down_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_unarmed",
+              "d": "down_right",
+              "texture": "idle_unarmed_down_right_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_primary",
+              "d": "right",
+              "texture": "idle_standing_right_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_primary",
+              "d": "up_right",
+              "texture": "idle_standing_up_right_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_primary",
+              "d": "up",
+              "texture": "idle_standing_up_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_primary",
+              "d": "up_left",
+              "texture": "idle_standing_up_left_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_primary",
+              "d": "left",
+              "texture": "idle_standing_left_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_primary",
+              "d": "down_left",
+              "texture": "idle_standing_down_left_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_primary",
+              "d": "down",
+              "texture": "idle_standing_down_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_primary",
+              "d": "down_right",
+              "texture": "idle_standing_down_right_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_secondary",
+              "d": "right",
+              "texture": "idle_standing_right_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_secondary",
+              "d": "up_right",
+              "texture": "idle_standing_up_right_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_secondary",
+              "d": "up",
+              "texture": "idle_standing_up_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_secondary",
+              "d": "up_left",
+              "texture": "idle_standing_up_left_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_secondary",
+              "d": "left",
+              "texture": "idle_standing_left_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_secondary",
+              "d": "down_left",
+              "texture": "idle_standing_down_left_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_secondary",
+              "d": "down",
+              "texture": "idle_standing_down_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_secondary",
+              "d": "down_right",
+              "texture": "idle_standing_down_right_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_melee",
+              "d": "right",
+              "texture": "idle_standing_right_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_melee",
+              "d": "up_right",
+              "texture": "idle_standing_up_right_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_melee",
+              "d": "up",
+              "texture": "idle_standing_up_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_melee",
+              "d": "up_left",
+              "texture": "idle_standing_up_left_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_melee",
+              "d": "left",
+              "texture": "idle_standing_left_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_melee",
+              "d": "down_left",
+              "texture": "idle_standing_down_left_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_melee",
+              "d": "down",
+              "texture": "idle_standing_down_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_melee",
+              "d": "down_right",
+              "texture": "idle_standing_down_right_0",
+              "blend": 0
+            },
+            {
+              "id": "shoot_stand_primary",
+              "d": "right",
+              "texture": "idle_standing_right_0",
+              "blend": 0
+            },
+            {
+              "id": "shoot_stand_primary",
+              "d": "up_right",
+              "texture": "idle_standing_up_right_0",
+              "blend": 0
+            },
+            {
+              "id": "shoot_stand_primary",
+              "d": "up",
+              "texture": "idle_standing_up_0",
+              "blend": 0
+            },
+            {
+              "id": "shoot_stand_primary",
+              "d": "up_left",
+              "texture": "idle_standing_up_left_0",
+              "blend": 0
+            },
+            {
+              "id": "shoot_stand_primary",
+              "d": "left",
+              "texture": "idle_standing_left_0",
+              "blend": 0
+            },
+            {
+              "id": "shoot_stand_primary",
+              "d": "down_left",
+              "texture": "idle_standing_down_left_0",
+              "blend": 0
+            },
+            {
+              "id": "shoot_stand_primary",
+              "d": "down",
+              "texture": "idle_standing_down_0",
+              "blend": 0
+            },
+            {
+              "id": "shoot_stand_primary",
+              "d": "down_right",
+              "texture": "idle_standing_down_right_0",
+              "blend": 0
+            },
+            {
+              "id": "shoot_stand_secondary",
+              "d": "right",
+              "texture": "idle_standing_right_0",
+              "blend": 0
+            },
+            {
+              "id": "shoot_stand_secondary",
+              "d": "up_right",
+              "texture": "idle_standing_up_right_0",
+              "blend": 0
+            },
+            {
+              "id": "shoot_stand_secondary",
+              "d": "up",
+              "texture": "idle_standing_up_0",
+              "blend": 0
+            },
+            {
+              "id": "shoot_stand_secondary",
+              "d": "up_left",
+              "texture": "idle_standing_up_left_0",
+              "blend": 0
+            },
+            {
+              "id": "shoot_stand_secondary",
+              "d": "left",
+              "texture": "idle_standing_left_0",
+              "blend": 0
+            },
+            {
+              "id": "shoot_stand_secondary",
+              "d": "down_left",
+              "texture": "idle_standing_down_left_0",
+              "blend": 0
+            },
+            {
+              "id": "shoot_stand_secondary",
+              "d": "down",
+              "texture": "idle_standing_down_0",
+              "blend": 0
+            },
+            {
+              "id": "shoot_stand_secondary",
+              "d": "down_right",
+              "texture": "idle_standing_down_right_0",
+              "blend": 0
+            }
+          ]
+        },
+        {
+          "id": "lab_entry_opens_named_panel",
+          "pass": true
+        },
+        {
+          "id": "preview_has_clear_paused_live_and_return_hint",
+          "pass": true
+        },
+        {
+          "id": "preview_pause_freezes_run_clock",
+          "pass": true,
+          "evidence": {
+            "paused": {
+              "action": "run_unarmed",
+              "texture": "run_down_0",
+              "direction": "down",
+              "x": 1300,
+              "y": 900,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 49.999999999999986,
+              "rotation": 0.00730513714810499,
+              "blend": 0,
+              "lab": true,
+              "stance": "unarmed",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 49.999999999999986
+            },
+            "pausedLater": {
+              "action": "run_unarmed",
+              "texture": "run_down_0",
+              "direction": "down",
+              "x": 1300,
+              "y": 900,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 49.999999999999986,
+              "rotation": 0.00730513714810499,
+              "blend": 0,
+              "lab": true,
+              "stance": "unarmed",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 49.999999999999986
+            }
+          }
+        },
+        {
+          "id": "escape_closes_lab_and_returns_game_focus",
+          "pass": true
+        },
+        {
+          "id": "real_movement_recovers_after_leaving_preview",
+          "pass": true
+        },
+        {
+          "id": "switch_secondary_ends_in_planted_pose",
+          "pass": true,
+          "evidence": {
+            "action": "idle_armed_secondary",
+            "texture": "idle_standing_right_0",
+            "direction": "right",
+            "x": 1305.25,
+            "y": 900,
+            "velocity": [
+              0,
+              0
+            ],
+            "runPhase": 16.666666666666664,
+            "rotation": 0,
+            "blend": 0,
+            "lab": false,
+            "stance": "secondary",
+            "bullets": 0,
+            "hits": 0,
+            "clock": 427.4999999999997
+          }
+        },
+        {
+          "id": "switch_melee_ends_in_planted_pose",
+          "pass": true,
+          "evidence": {
+            "action": "idle_armed_melee",
+            "texture": "idle_standing_right_0",
+            "direction": "right",
+            "x": 1305.25,
+            "y": 900,
+            "velocity": [
+              0,
+              0
+            ],
+            "runPhase": 16.666666666666664,
+            "rotation": 0,
+            "blend": 0,
+            "lab": false,
+            "stance": "melee",
+            "bullets": 0,
+            "hits": 0,
+            "clock": 677.5000000000002
+          }
+        },
+        {
+          "id": "switch_unarmed_ends_in_planted_pose",
+          "pass": true,
+          "evidence": {
+            "action": "idle_unarmed",
+            "texture": "idle_standing_right_0",
+            "direction": "right",
+            "x": 1305.25,
+            "y": 900,
+            "velocity": [
+              0,
+              0
+            ],
+            "runPhase": 16.666666666666664,
+            "rotation": 0,
+            "blend": 0,
+            "lab": false,
+            "stance": "unarmed",
+            "bullets": 0,
+            "hits": 0,
+            "clock": 966.4433333333349
+          }
+        },
+        {
+          "id": "switch_primary_ends_in_planted_pose",
+          "pass": true,
+          "evidence": {
+            "action": "idle_armed_primary",
+            "texture": "idle_standing_right_0",
+            "direction": "right",
+            "x": 1305.25,
+            "y": 900,
+            "velocity": [
+              0,
+              0
+            ],
+            "runPhase": 16.666666666666664,
+            "rotation": 0,
+            "blend": 0,
+            "lab": false,
+            "stance": "primary",
+            "bullets": 0,
+            "hits": 0,
+            "clock": 1267.7533333333351
+          }
+        },
+        {
+          "id": "narrow_layout_keeps_player_panels_inside_viewport",
+          "pass": true,
+          "evidence": [
+            {
+              "id": "player-header",
+              "x": 14,
+              "y": 14,
+              "right": 376,
+              "bottom": 69
+            },
+            {
+              "id": "player-status",
+              "x": 14,
+              "y": 90,
+              "right": 376,
+              "bottom": 125
+            },
+            {
+              "id": "player-help",
+              "x": 14,
+              "y": 502.578125,
+              "right": 376,
+              "bottom": 830
+            }
+          ]
+        },
+        {
+          "id": "no_browser_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "protocol": "http",
+      "checks": [
+        {
+          "id": "fresh_page_has_chinese_help_and_hidden_developer_panels",
+          "pass": true,
+          "evidence": {
+            "hidden": true,
+            "help": true,
+            "mode": "自由试玩",
+            "textures": true
+          }
+        },
+        {
+          "id": "all_nine_standing_textures_load",
+          "pass": true
+        },
+        {
+          "id": "initial_primary_pose_is_planted",
+          "pass": true,
+          "evidence": {
+            "action": "idle_armed_primary",
+            "texture": "idle_standing_down_0",
+            "direction": "down",
+            "x": 1300,
+            "y": 900,
+            "velocity": [
+              0,
+              0
+            ],
+            "runPhase": 0,
+            "rotation": 0,
+            "blend": 0,
+            "lab": false,
+            "stance": "primary",
+            "bullets": 0,
+            "hits": 0,
+            "clock": 99.16666666666663
+          }
+        },
+        {
+          "id": "help_toggle_returns_keyboard_focus_to_game",
+          "pass": true,
+          "evidence": {
+            "collapsed": true,
+            "focus": "game-root"
+          }
+        },
+        {
+          "id": "moving_works_after_help_click",
+          "pass": true,
+          "evidence": {
+            "action": "idle_armed_primary",
+            "texture": "idle_standing_right_0",
+            "direction": "right",
+            "x": 1331.5,
+            "y": 900,
+            "velocity": [
+              0,
+              0
+            ],
+            "runPhase": 105.50000000000009,
+            "rotation": 0,
+            "blend": 0,
+            "lab": false,
+            "stance": "primary",
+            "bullets": 0,
+            "hits": 0,
+            "clock": 303.73333333333346
+          }
+        },
+        {
+          "id": "right_real_movement_uses_no_overlay",
+          "pass": true,
+          "evidence": [
+            {
+              "action": "run_armed_primary",
+              "texture": "run_right_0",
+              "direction": "right",
+              "x": 1310.5,
+              "y": 900,
+              "velocity": [
+                315,
+                0
+              ],
+              "runPhase": 41.35000000000002,
+              "rotation": 0.00618270081056238,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 155.71333333333348
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_right_0",
+              "direction": "right",
+              "x": 1315.75,
+              "y": 900,
+              "velocity": [
+                315,
+                0
+              ],
+              "runPhase": 66.35000000000001,
+              "rotation": 0.009160480968036566,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 180.7133333333335
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_right_0",
+              "direction": "right",
+              "x": 1326.25,
+              "y": 900,
+              "velocity": [
+                315,
+                0
+              ],
+              "runPhase": 91.35,
+              "rotation": 0.011165970048036655,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 205.71333333333354
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_right_0",
+              "direction": "right",
+              "x": 1331.5,
+              "y": 900,
+              "velocity": [
+                315,
+                0
+              ],
+              "runPhase": 116.34999999999998,
+              "rotation": 0.011986305959014842,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 230.71333333333357
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_right_0",
+              "direction": "right",
+              "x": 1336.75,
+              "y": 900,
+              "velocity": [
+                315,
+                0
+              ],
+              "runPhase": 133.01666666666665,
+              "rotation": 0.011826229071282057,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 247.38000000000025
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_right_1",
+              "direction": "right",
+              "x": 1347.25,
+              "y": 900,
+              "velocity": [
+                315,
+                0
+              ],
+              "runPhase": 158.01666666666668,
+              "rotation": 0.01054455590226766,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 272.3800000000002
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_right_1",
+              "direction": "right",
+              "x": 1352.5,
+              "y": 900,
+              "velocity": [
+                315,
+                0
+              ],
+              "runPhase": 183.0166666666667,
+              "rotation": 0.00814368630072515,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 297.38000000000017
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_right_1",
+              "direction": "right",
+              "x": 1363,
+              "y": 900,
+              "velocity": [
+                315,
+                0
+              ],
+              "runPhase": 208.01666666666674,
+              "rotation": 0.0048784479443568785,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 322.3800000000001
+            }
+          ]
+        },
+        {
+          "id": "right_release_is_stationary_planted_pose",
+          "pass": true,
+          "evidence": {
+            "releaseDirection": "right",
+            "partialRelease": null,
+            "stopped": {
+              "action": "idle_armed_primary",
+              "texture": "idle_standing_right_0",
+              "direction": "right",
+              "x": 1384,
+              "y": 900,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 266.3500000000001,
+              "rotation": 0,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 405.71333333333325
+            },
+            "later": {
+              "action": "idle_armed_primary",
+              "texture": "idle_standing_right_0",
+              "direction": "right",
+              "x": 1384,
+              "y": 900,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 266.3500000000001,
+              "rotation": 0,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 480.7133333333331
+            }
+          }
+        },
+        {
+          "id": "up_right_real_movement_uses_no_overlay",
+          "pass": true,
+          "evidence": [
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_right_0",
+              "direction": "up_right",
+              "x": 1307.4246212024586,
+              "y": 892.5753787975414,
+              "velocity": [
+                222.73863607376245,
+                -222.73863607376245
+              ],
+              "runPhase": 41.66666666666666,
+              "rotation": 0.006225279097925807,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 155.83333333333331
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_right_0",
+              "direction": "up_right",
+              "x": 1311.136931803688,
+              "y": 888.863068196312,
+              "velocity": [
+                222.73863607376245,
+                -222.73863607376245
+              ],
+              "runPhase": 66.66666666666664,
+              "rotation": 0.009192533317428087,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 180.83333333333334
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_right_0",
+              "direction": "up_right",
+              "x": 1318.5615530061466,
+              "y": 881.4384469938534,
+              "velocity": [
+                222.73863607376245,
+                -222.73863607376245
+              ],
+              "runPhase": 91.66666666666663,
+              "rotation": 0.011184094431392566,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 205.83333333333337
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_right_0",
+              "direction": "up_right",
+              "x": 1322.273863607376,
+              "y": 877.7261363926241,
+              "velocity": [
+                222.73863607376245,
+                -222.73863607376245
+              ],
+              "runPhase": 116.66666666666661,
+              "rotation": 0.011988578658982618,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 230.8333333333334
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_right_0",
+              "direction": "up_right",
+              "x": 1329.6984848098346,
+              "y": 870.3015151901654,
+              "velocity": [
+                222.73863607376245,
+                -222.73863607376245
+              ],
+              "runPhase": 141.66666666666663,
+              "rotation": 0.01152059825263052,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 255.83333333333343
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_right_1",
+              "direction": "up_right",
+              "x": 1333.4107954110639,
+              "y": 866.5892045889361,
+              "velocity": [
+                222.73863607376245,
+                -222.73863607376245
+              ],
+              "runPhase": 158.33333333333331,
+              "rotation": 0.010520721068489891,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 272.50000000000006
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_right_1",
+              "direction": "up_right",
+              "x": 1337.1231060122932,
+              "y": 862.8768939877068,
+              "velocity": [
+                222.73863607376245,
+                -222.73863607376245
+              ],
+              "runPhase": 183.33333333333334,
+              "rotation": 0.008107082491388695,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 297.5
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_right_1",
+              "direction": "up_right",
+              "x": 1344.5477272147518,
+              "y": 855.4522727852482,
+              "velocity": [
+                222.73863607376245,
+                -222.73863607376245
+              ],
+              "runPhase": 208.33333333333337,
+              "rotation": 0.004832960278305265,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 322.49999999999994
+            }
+          ]
+        },
+        {
+          "id": "up_right_release_is_stationary_planted_pose",
+          "pass": true,
+          "evidence": {
+            "releaseDirection": "right",
+            "partialRelease": {
+              "action": "run_armed_primary",
+              "texture": "run_right_1",
+              "direction": "right",
+              "x": 1349.7977272147518,
+              "y": 855.4522727852482,
+              "velocity": [
+                315,
+                0
+              ],
+              "runPhase": 233.3333333333334,
+              "rotation": 0.001045868912971315,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 347.4999999999999
+            },
+            "stopped": {
+              "action": "idle_armed_primary",
+              "texture": "idle_standing_right_0",
+              "direction": "right",
+              "x": 1355.0477272147518,
+              "y": 855.4522727852482,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 233.3333333333334,
+              "rotation": 0,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 364.1666666666665
+            },
+            "later": {
+              "action": "idle_armed_primary",
+              "texture": "idle_standing_right_0",
+              "direction": "right",
+              "x": 1355.0477272147518,
+              "y": 855.4522727852482,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 233.3333333333334,
+              "rotation": 0,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 447.49999999999966
+            }
+          }
+        },
+        {
+          "id": "up_real_movement_uses_no_overlay",
+          "pass": true,
+          "evidence": [
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_0",
+              "direction": "up",
+              "x": 1300,
+              "y": 884.25,
+              "velocity": [
+                0,
+                -315
+              ],
+              "runPhase": 58.333333333333314,
+              "rotation": 0.008298156669386714,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 157.49999999999997
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_0",
+              "direction": "up",
+              "x": 1300,
+              "y": 879,
+              "velocity": [
+                0,
+                -315
+              ],
+              "runPhase": 83.3333333333333,
+              "rotation": 0.010644129998137686,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 182.5
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_0",
+              "direction": "up",
+              "x": 1300,
+              "y": 873.75,
+              "velocity": [
+                0,
+                -315
+              ],
+              "runPhase": 99.99999999999996,
+              "rotation": 0.011591109915467968,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 199.16666666666669
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_0",
+              "direction": "up",
+              "x": 1300,
+              "y": 868.5,
+              "velocity": [
+                0,
+                -315
+              ],
+              "runPhase": 116.66666666666661,
+              "rotation": 0.011988578658982618,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 215.83333333333337
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_0",
+              "direction": "up",
+              "x": 1300,
+              "y": 858,
+              "velocity": [
+                0,
+                -315
+              ],
+              "runPhase": 141.66666666666663,
+              "rotation": 0.01152059825263052,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 240.8333333333334
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_1",
+              "direction": "up",
+              "x": 1300,
+              "y": 852.75,
+              "velocity": [
+                0,
+                -315
+              ],
+              "runPhase": 158.33333333333331,
+              "rotation": 0.010520721068489891,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 257.50000000000006
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_1",
+              "direction": "up",
+              "x": 1300,
+              "y": 847.5,
+              "velocity": [
+                0,
+                -315
+              ],
+              "runPhase": 183.33333333333334,
+              "rotation": 0.008107082491388695,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 282.5
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_1",
+              "direction": "up",
+              "x": 1300,
+              "y": 831.75,
+              "velocity": [
+                0,
+                -315
+              ],
+              "runPhase": 224.13333333333338,
+              "rotation": 0.0024744502247600053,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 323.2999999999999
+            }
+          ]
+        },
+        {
+          "id": "up_release_is_stationary_planted_pose",
+          "pass": true,
+          "evidence": {
+            "releaseDirection": "up",
+            "partialRelease": null,
+            "stopped": {
+              "action": "idle_armed_primary",
+              "texture": "idle_standing_up_0",
+              "direction": "up",
+              "x": 1300,
+              "y": 831.75,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 224.13333333333338,
+              "rotation": 0,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 331.1999999999999
+            },
+            "later": {
+              "action": "idle_armed_primary",
+              "texture": "idle_standing_up_0",
+              "direction": "up",
+              "x": 1300,
+              "y": 831.75,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 224.13333333333338,
+              "rotation": 0,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 442.97999999999973
+            }
+          }
+        },
+        {
+          "id": "up_left_real_movement_uses_no_overlay",
+          "pass": true,
+          "evidence": [
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_left_0",
+              "direction": "up_left",
+              "x": 1292.5753787975414,
+              "y": 892.5753787975414,
+              "velocity": [
+                -222.73863607376245,
+                -222.73863607376245
+              ],
+              "runPhase": 31.30666666666668,
+              "rotation": 0.004781147163406274,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 171.26666666666674
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_left_0",
+              "direction": "up_left",
+              "x": 1288.863068196312,
+              "y": 888.863068196312,
+              "velocity": [
+                -222.73863607376245,
+                -222.73863607376245
+              ],
+              "runPhase": 46.960000000000015,
+              "rotation": 0.006920610221094137,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 186.9200000000001
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_left_0",
+              "direction": "up_left",
+              "x": 1281.4384469938534,
+              "y": 881.4384469938534,
+              "velocity": [
+                -222.73863607376245,
+                -222.73863607376245
+              ],
+              "runPhase": 78.48000000000002,
+              "rotation": 0.010270875212054165,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 218.44000000000014
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_left_0",
+              "direction": "up_left",
+              "x": 1274.0138257913948,
+              "y": 874.0138257913948,
+              "velocity": [
+                -222.73863607376245,
+                -222.73863607376245
+              ],
+              "runPhase": 111.81333333333333,
+              "rotation": 0.011931162186098021,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 251.7733333333335
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_left_1",
+              "direction": "up_left",
+              "x": 1266.5892045889361,
+              "y": 866.5892045889361,
+              "velocity": [
+                -222.73863607376245,
+                -222.73863607376245
+              ],
+              "runPhase": 145.14666666666668,
+              "rotation": 0.01135573518326538,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 285.1066666666668
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_left_1",
+              "direction": "up_left",
+              "x": 1262.8768939877068,
+              "y": 862.8768939877068,
+              "velocity": [
+                -222.73863607376245,
+                -222.73863607376245
+              ],
+              "runPhase": 161.81333333333336,
+              "rotation": 0.010246971870973454,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 301.7733333333334
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_left_1",
+              "direction": "up_left",
+              "x": 1255.4522727852482,
+              "y": 855.4522727852482,
+              "velocity": [
+                -222.73863607376245,
+                -222.73863607376245
+              ],
+              "runPhase": 195.14666666666673,
+              "rotation": 0.006647674836724349,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 335.1066666666667
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_up_left_1",
+              "direction": "up_left",
+              "x": 1248.0276515827895,
+              "y": 848.0276515827895,
+              "velocity": [
+                -222.73863607376245,
+                -222.73863607376245
+              ],
+              "runPhase": 228.4800000000001,
+              "rotation": 0.0018027070694479619,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 368.43999999999994
+            }
+          ]
+        },
+        {
+          "id": "up_left_release_is_stationary_planted_pose",
+          "pass": true,
+          "evidence": {
+            "releaseDirection": "left",
+            "partialRelease": {
+              "action": "run_armed_primary",
+              "texture": "run_left_2",
+              "direction": "left",
+              "x": 1242.7776515827895,
+              "y": 848.0276515827895,
+              "velocity": [
+                -315,
+                0
+              ],
+              "runPhase": 245.1466666666668,
+              "rotation": -0.0008078251094936206,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 385.10666666666657
+            },
+            "stopped": {
+              "action": "idle_armed_primary",
+              "texture": "idle_standing_left_0",
+              "direction": "left",
+              "x": 1242.7776515827895,
+              "y": 848.0276515827895,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 245.1466666666668,
+              "rotation": 0,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 410.1066666666665
+            },
+            "later": {
+              "action": "idle_armed_primary",
+              "texture": "idle_standing_left_0",
+              "direction": "left",
+              "x": 1242.7776515827895,
+              "y": 848.0276515827895,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 245.1466666666668,
+              "rotation": 0,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 493.43999999999966
+            }
+          }
+        },
+        {
+          "id": "left_real_movement_uses_no_overlay",
+          "pass": true,
+          "evidence": [
+            {
+              "action": "run_armed_primary",
+              "texture": "run_left_0",
+              "direction": "left",
+              "x": 1294.75,
+              "y": 900,
+              "velocity": [
+                -315,
+                0
+              ],
+              "runPhase": 22.156666666610754,
+              "rotation": 0.0034317726845731755,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 158.30666666661074
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_left_0",
+              "direction": "left",
+              "x": 1289.5,
+              "y": 900,
+              "velocity": [
+                -315,
+                0
+              ],
+              "runPhase": 45.13666666655486,
+              "rotation": 0.0066846817337733455,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 181.28666666655488
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_left_0",
+              "direction": "left",
+              "x": 1279,
+              "y": 900,
+              "velocity": [
+                -315,
+                0
+              ],
+              "runPhase": 75.77666666648032,
+              "rotation": 0.010044897290541144,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 211.9266666664804
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_left_0",
+              "direction": "left",
+              "x": 1268.5,
+              "y": 900,
+              "velocity": [
+                -315,
+                0
+              ],
+              "runPhase": 100.77666666648031,
+              "rotation": 0.011622085895357515,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 236.92666666648043
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_left_0",
+              "direction": "left",
+              "x": 1263.25,
+              "y": 900,
+              "velocity": [
+                -315,
+                0
+              ],
+              "runPhase": 117.44333333314697,
+              "rotation": 0.011993280511799043,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 253.59333333314711
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_left_0",
+              "direction": "left",
+              "x": 1258,
+              "y": 900,
+              "velocity": [
+                -315,
+                0
+              ],
+              "runPhase": 142.44333333314697,
+              "rotation": 0.011485864745345964,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 278.5933333331471
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_left_1",
+              "direction": "left",
+              "x": 1247.5,
+              "y": 900,
+              "velocity": [
+                -315,
+                0
+              ],
+              "runPhase": 167.443333333147,
+              "rotation": 0.009759342269548554,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 303.59333333314703
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_left_1",
+              "direction": "left",
+              "x": 1237,
+              "y": 900,
+              "velocity": [
+                -315,
+                0
+              ],
+              "runPhase": 200.7666666664803,
+              "rotation": 0.005895406147343962,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 336.9166666664803
+            }
+          ]
+        },
+        {
+          "id": "left_release_is_stationary_planted_pose",
+          "pass": true,
+          "evidence": {
+            "releaseDirection": "left",
+            "partialRelease": null,
+            "stopped": {
+              "action": "idle_armed_primary",
+              "texture": "idle_standing_left_0",
+              "direction": "left",
+              "x": 1237,
+              "y": 900,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 200.7666666664803,
+              "rotation": 0,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 361.90666666648025
+            },
+            "later": {
+              "action": "idle_armed_primary",
+              "texture": "idle_standing_left_0",
+              "direction": "left",
+              "x": 1237,
+              "y": 900,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 200.7666666664803,
+              "rotation": 0,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 469.5933333331469
+            }
+          }
+        },
+        {
+          "id": "down_left_real_movement_uses_no_overlay",
+          "pass": true,
+          "evidence": [
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_left_0",
+              "direction": "down_left",
+              "x": 1292.5753787975414,
+              "y": 907.4246212024586,
+              "velocity": [
+                -222.73863607376245,
+                222.73863607376245
+              ],
+              "runPhase": 41.66666666666666,
+              "rotation": 0.006225279097925807,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 139.99999999999997
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_left_0",
+              "direction": "down_left",
+              "x": 1288.863068196312,
+              "y": 911.136931803688,
+              "velocity": [
+                -222.73863607376245,
+                222.73863607376245
+              ],
+              "runPhase": 66.66666666666664,
+              "rotation": 0.009192533317428087,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 165
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_left_0",
+              "direction": "down_left",
+              "x": 1281.4384469938534,
+              "y": 918.5615530061466,
+              "velocity": [
+                -222.73863607376245,
+                222.73863607376245
+              ],
+              "runPhase": 91.66666666666663,
+              "rotation": 0.011184094431392566,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 190.00000000000003
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_left_0",
+              "direction": "down_left",
+              "x": 1277.726136392624,
+              "y": 922.2738636073759,
+              "velocity": [
+                -222.73863607376245,
+                222.73863607376245
+              ],
+              "runPhase": 116.66666666666661,
+              "rotation": 0.011988578658982618,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 215.00000000000006
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_left_0",
+              "direction": "down_left",
+              "x": 1274.0138257913948,
+              "y": 925.9861742086052,
+              "velocity": [
+                -222.73863607376245,
+                222.73863607376245
+              ],
+              "runPhase": 133.3333333333333,
+              "rotation": 0.011817693036146437,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 231.66666666666674
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_left_1",
+              "direction": "down_left",
+              "x": 1266.5892045889361,
+              "y": 933.4107954110639,
+              "velocity": [
+                -222.73863607376245,
+                222.73863607376245
+              ],
+              "runPhase": 158.33333333333331,
+              "rotation": 0.010520721068489891,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 256.66666666666674
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_left_1",
+              "direction": "down_left",
+              "x": 1262.8768939877068,
+              "y": 937.1231060122932,
+              "velocity": [
+                -222.73863607376245,
+                222.73863607376245
+              ],
+              "runPhase": 183.33333333333334,
+              "rotation": 0.008107082491388695,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 281.6666666666667
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_left_1",
+              "direction": "down_left",
+              "x": 1255.4522727852482,
+              "y": 944.5477272147518,
+              "velocity": [
+                -222.73863607376245,
+                222.73863607376245
+              ],
+              "runPhase": 208.33333333333337,
+              "rotation": 0.004832960278305265,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 306.66666666666663
+            }
+          ]
+        },
+        {
+          "id": "down_left_release_is_stationary_planted_pose",
+          "pass": true,
+          "evidence": {
+            "releaseDirection": "left",
+            "partialRelease": {
+              "action": "run_armed_primary",
+              "texture": "run_left_2",
+              "direction": "left",
+              "x": 1244.9522727852482,
+              "y": 944.5477272147518,
+              "velocity": [
+                -315,
+                0
+              ],
+              "runPhase": 249.00333333333333,
+              "rotation": -0.0014109687375789548,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 347.33666666666664
+            },
+            "stopped": {
+              "action": "idle_armed_primary",
+              "texture": "idle_standing_left_0",
+              "direction": "left",
+              "x": 1239.7022727852482,
+              "y": 944.5477272147518,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 249.00333333333333,
+              "rotation": 0,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 371.3566666666666
+            },
+            "later": {
+              "action": "idle_armed_primary",
+              "texture": "idle_standing_left_0",
+              "direction": "left",
+              "x": 1239.7022727852482,
+              "y": 944.5477272147518,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 249.00333333333333,
+              "rotation": 0,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 453.3999999999999
+            }
+          }
+        },
+        {
+          "id": "down_real_movement_uses_no_overlay",
+          "pass": true,
+          "evidence": [
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_0",
+              "direction": "down",
+              "x": 1300,
+              "y": 910.5,
+              "velocity": [
+                0,
+                315
+              ],
+              "runPhase": 42.24,
+              "rotation": 0.0063020955595352035,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 133.07333333333332
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_0",
+              "direction": "down",
+              "x": 1300,
+              "y": 921,
+              "velocity": [
+                0,
+                315
+              ],
+              "runPhase": 62.160000000000004,
+              "rotation": 0.008721773585843806,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 152.99333333333328
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_0",
+              "direction": "down",
+              "x": 1300,
+              "y": 926.25,
+              "velocity": [
+                0,
+                315
+              ],
+              "runPhase": 84.07999999999998,
+              "rotation": 0.010697777439505174,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 174.91333333333327
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_0",
+              "direction": "down",
+              "x": 1300,
+              "y": 931.5,
+              "velocity": [
+                0,
+                315
+              ],
+              "runPhase": 99.97666666666666,
+              "rotation": 0.011590160753474521,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 190.80999999999995
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_0",
+              "direction": "down",
+              "x": 1300,
+              "y": 936.75,
+              "velocity": [
+                0,
+                315
+              ],
+              "runPhase": 124.73333333333332,
+              "rotation": 0.011976973721594675,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 215.56666666666663
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_1",
+              "direction": "down",
+              "x": 1300,
+              "y": 947.25,
+              "velocity": [
+                0,
+                315
+              ],
+              "runPhase": 149.73333333333335,
+              "rotation": 0.011102516620629999,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 240.56666666666666
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_1",
+              "direction": "down",
+              "x": 1300,
+              "y": 952.5,
+              "velocity": [
+                0,
+                315
+              ],
+              "runPhase": 174.73333333333338,
+              "rotation": 0.009049641280993725,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 265.56666666666666
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_1",
+              "direction": "down",
+              "x": 1300,
+              "y": 963,
+              "velocity": [
+                0,
+                315
+              ],
+              "runPhase": 199.7333333333334,
+              "rotation": 0.006036239359563211,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 290.5666666666666
+            }
+          ]
+        },
+        {
+          "id": "down_release_is_stationary_planted_pose",
+          "pass": true,
+          "evidence": {
+            "releaseDirection": "down",
+            "partialRelease": null,
+            "stopped": {
+              "action": "idle_armed_primary",
+              "texture": "idle_standing_down_0",
+              "direction": "down",
+              "x": 1300,
+              "y": 963,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 199.7333333333334,
+              "rotation": 0,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 307.23333333333323
+            },
+            "later": {
+              "action": "idle_armed_primary",
+              "texture": "idle_standing_down_0",
+              "direction": "down",
+              "x": 1300,
+              "y": 963,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 199.7333333333334,
+              "rotation": 0,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 382.23333333333306
+            }
+          }
+        },
+        {
+          "id": "down_right_real_movement_uses_no_overlay",
+          "pass": true,
+          "evidence": [
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_right_0",
+              "direction": "down_right",
+              "x": 1307.4246212024586,
+              "y": 907.4246212024586,
+              "velocity": [
+                222.73863607376245,
+                222.73863607376245
+              ],
+              "runPhase": 49.80000000011173,
+              "rotation": 0.007280188212037686,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 182.57333333344505
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_right_0",
+              "direction": "down_right",
+              "x": 1314.8492424049173,
+              "y": 914.8492424049173,
+              "velocity": [
+                222.73863607376245,
+                222.73863607376245
+              ],
+              "runPhase": 74.7000000001676,
+              "rotation": 0.00995137785075606,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 207.47333333350093
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_right_1",
+              "direction": "down_right",
+              "x": 1318.5615530061466,
+              "y": 918.5615530061466,
+              "velocity": [
+                222.73863607376245,
+                222.73863607376245
+              ],
+              "runPhase": 99.66666666685289,
+              "rotation": 0.011577447885953163,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 232.44000000018625
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_right_1",
+              "direction": "down_right",
+              "x": 1325.9861742086052,
+              "y": 925.9861742086052,
+              "velocity": [
+                222.73863607376245,
+                222.73863607376245
+              ],
+              "runPhase": 124.66666666685288,
+              "rotation": 0.011977617581059974,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 257.4400000001863
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_right_1",
+              "direction": "down_right",
+              "x": 1333.4107954110639,
+              "y": 933.4107954110639,
+              "velocity": [
+                222.73863607376245,
+                222.73863607376245
+              ],
+              "runPhase": 158.00000000018625,
+              "rotation": 0.010545805351931392,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 290.77333333351953
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_right_2",
+              "direction": "down_right",
+              "x": 1337.1231060122932,
+              "y": 937.1231060122932,
+              "velocity": [
+                222.73863607376245,
+                222.73863607376245
+              ],
+              "runPhase": 183.00000000018628,
+              "rotation": 0.008145608946373173,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 315.7733333335195
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_right_2",
+              "direction": "down_right",
+              "x": 1348.2600378159811,
+              "y": 948.2600378159811,
+              "velocity": [
+                222.73863607376245,
+                222.73863607376245
+              ],
+              "runPhase": 224.1800000001863,
+              "rotation": 0.0024672769180078546,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 356.9533333335195
+            },
+            {
+              "action": "run_armed_primary",
+              "texture": "run_down_right_3",
+              "direction": "down_right",
+              "x": 1355.6846590184398,
+              "y": 955.6846590184398,
+              "velocity": [
+                222.73863607376245,
+                222.73863607376245
+              ],
+              "runPhase": 256.54000000018635,
+              "rotation": -0.0025778466850390203,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 389.3133333335196
+            }
+          ]
+        },
+        {
+          "id": "down_right_release_is_stationary_planted_pose",
+          "pass": true,
+          "evidence": {
+            "releaseDirection": "right",
+            "partialRelease": {
+              "action": "run_armed_primary",
+              "texture": "run_right_2",
+              "direction": "right",
+              "x": 1360.9346590184398,
+              "y": 955.6846590184398,
+              "velocity": [
+                315,
+                0
+              ],
+              "runPhase": 280.81000000018645,
+              "rotation": -0.0061098489871067585,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 413.5833333335197
+            },
+            "stopped": {
+              "action": "idle_armed_primary",
+              "texture": "idle_standing_right_0",
+              "direction": "right",
+              "x": 1366.1846590184398,
+              "y": 955.6846590184398,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 280.81000000018645,
+              "rotation": 0,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 438.34000000018636
+            },
+            "later": {
+              "action": "idle_armed_primary",
+              "texture": "idle_standing_right_0",
+              "direction": "right",
+              "x": 1366.1846590184398,
+              "y": 955.6846590184398,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 280.81000000018645,
+              "rotation": 0,
+              "blend": 0,
+              "lab": false,
+              "stance": "primary",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 521.6733333335196
+            }
+          }
+        },
+        {
+          "id": "all_48_standing_stance_direction_cases_use_planted_base",
+          "pass": true,
+          "evidence": [
+            {
+              "id": "idle_unarmed",
+              "d": "right",
+              "texture": "idle_standing_right_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_unarmed",
+              "d": "up_right",
+              "texture": "idle_standing_up_right_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_unarmed",
+              "d": "up",
+              "texture": "idle_standing_up_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_unarmed",
+              "d": "up_left",
+              "texture": "idle_standing_up_left_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_unarmed",
+              "d": "left",
+              "texture": "idle_standing_left_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_unarmed",
+              "d": "down_left",
+              "texture": "idle_standing_down_left_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_unarmed",
+              "d": "down",
+              "texture": "idle_standing_down_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_unarmed",
+              "d": "down_right",
+              "texture": "idle_unarmed_down_right_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_primary",
+              "d": "right",
+              "texture": "idle_standing_right_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_primary",
+              "d": "up_right",
+              "texture": "idle_standing_up_right_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_primary",
+              "d": "up",
+              "texture": "idle_standing_up_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_primary",
+              "d": "up_left",
+              "texture": "idle_standing_up_left_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_primary",
+              "d": "left",
+              "texture": "idle_standing_left_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_primary",
+              "d": "down_left",
+              "texture": "idle_standing_down_left_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_primary",
+              "d": "down",
+              "texture": "idle_standing_down_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_primary",
+              "d": "down_right",
+              "texture": "idle_standing_down_right_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_secondary",
+              "d": "right",
+              "texture": "idle_standing_right_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_secondary",
+              "d": "up_right",
+              "texture": "idle_standing_up_right_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_secondary",
+              "d": "up",
+              "texture": "idle_standing_up_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_secondary",
+              "d": "up_left",
+              "texture": "idle_standing_up_left_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_secondary",
+              "d": "left",
+              "texture": "idle_standing_left_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_secondary",
+              "d": "down_left",
+              "texture": "idle_standing_down_left_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_secondary",
+              "d": "down",
+              "texture": "idle_standing_down_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_secondary",
+              "d": "down_right",
+              "texture": "idle_standing_down_right_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_melee",
+              "d": "right",
+              "texture": "idle_standing_right_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_melee",
+              "d": "up_right",
+              "texture": "idle_standing_up_right_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_melee",
+              "d": "up",
+              "texture": "idle_standing_up_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_melee",
+              "d": "up_left",
+              "texture": "idle_standing_up_left_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_melee",
+              "d": "left",
+              "texture": "idle_standing_left_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_melee",
+              "d": "down_left",
+              "texture": "idle_standing_down_left_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_melee",
+              "d": "down",
+              "texture": "idle_standing_down_0",
+              "blend": 0
+            },
+            {
+              "id": "idle_armed_melee",
+              "d": "down_right",
+              "texture": "idle_standing_down_right_0",
+              "blend": 0
+            },
+            {
+              "id": "shoot_stand_primary",
+              "d": "right",
+              "texture": "idle_standing_right_0",
+              "blend": 0
+            },
+            {
+              "id": "shoot_stand_primary",
+              "d": "up_right",
+              "texture": "idle_standing_up_right_0",
+              "blend": 0
+            },
+            {
+              "id": "shoot_stand_primary",
+              "d": "up",
+              "texture": "idle_standing_up_0",
+              "blend": 0
+            },
+            {
+              "id": "shoot_stand_primary",
+              "d": "up_left",
+              "texture": "idle_standing_up_left_0",
+              "blend": 0
+            },
+            {
+              "id": "shoot_stand_primary",
+              "d": "left",
+              "texture": "idle_standing_left_0",
+              "blend": 0
+            },
+            {
+              "id": "shoot_stand_primary",
+              "d": "down_left",
+              "texture": "idle_standing_down_left_0",
+              "blend": 0
+            },
+            {
+              "id": "shoot_stand_primary",
+              "d": "down",
+              "texture": "idle_standing_down_0",
+              "blend": 0
+            },
+            {
+              "id": "shoot_stand_primary",
+              "d": "down_right",
+              "texture": "idle_standing_down_right_0",
+              "blend": 0
+            },
+            {
+              "id": "shoot_stand_secondary",
+              "d": "right",
+              "texture": "idle_standing_right_0",
+              "blend": 0
+            },
+            {
+              "id": "shoot_stand_secondary",
+              "d": "up_right",
+              "texture": "idle_standing_up_right_0",
+              "blend": 0
+            },
+            {
+              "id": "shoot_stand_secondary",
+              "d": "up",
+              "texture": "idle_standing_up_0",
+              "blend": 0
+            },
+            {
+              "id": "shoot_stand_secondary",
+              "d": "up_left",
+              "texture": "idle_standing_up_left_0",
+              "blend": 0
+            },
+            {
+              "id": "shoot_stand_secondary",
+              "d": "left",
+              "texture": "idle_standing_left_0",
+              "blend": 0
+            },
+            {
+              "id": "shoot_stand_secondary",
+              "d": "down_left",
+              "texture": "idle_standing_down_left_0",
+              "blend": 0
+            },
+            {
+              "id": "shoot_stand_secondary",
+              "d": "down",
+              "texture": "idle_standing_down_0",
+              "blend": 0
+            },
+            {
+              "id": "shoot_stand_secondary",
+              "d": "down_right",
+              "texture": "idle_standing_down_right_0",
+              "blend": 0
+            }
+          ]
+        },
+        {
+          "id": "lab_entry_opens_named_panel",
+          "pass": true
+        },
+        {
+          "id": "preview_has_clear_paused_live_and_return_hint",
+          "pass": true
+        },
+        {
+          "id": "preview_pause_freezes_run_clock",
+          "pass": true,
+          "evidence": {
+            "paused": {
+              "action": "run_unarmed",
+              "texture": "run_down_0",
+              "direction": "down",
+              "x": 1300,
+              "y": 900,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 74.60333333333331,
+              "rotation": 0.009942884390875761,
+              "blend": 0,
+              "lab": true,
+              "stance": "unarmed",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 74.60333333333331
+            },
+            "pausedLater": {
+              "action": "run_unarmed",
+              "texture": "run_down_0",
+              "direction": "down",
+              "x": 1300,
+              "y": 900,
+              "velocity": [
+                0,
+                0
+              ],
+              "runPhase": 74.60333333333331,
+              "rotation": 0.009942884390875761,
+              "blend": 0,
+              "lab": true,
+              "stance": "unarmed",
+              "bullets": 0,
+              "hits": 0,
+              "clock": 74.60333333333331
+            }
+          }
+        },
+        {
+          "id": "escape_closes_lab_and_returns_game_focus",
+          "pass": true
+        },
+        {
+          "id": "real_movement_recovers_after_leaving_preview",
+          "pass": true
+        },
+        {
+          "id": "switch_secondary_ends_in_planted_pose",
+          "pass": true,
+          "evidence": {
+            "action": "idle_armed_secondary",
+            "texture": "idle_standing_right_0",
+            "direction": "right",
+            "x": 1310.5,
+            "y": 900,
+            "velocity": [
+              0,
+              0
+            ],
+            "runPhase": 32.6,
+            "rotation": 0,
+            "blend": 0,
+            "lab": false,
+            "stance": "secondary",
+            "bullets": 0,
+            "hits": 0,
+            "clock": 531.5300000000002
+          }
+        },
+        {
+          "id": "switch_melee_ends_in_planted_pose",
+          "pass": true,
+          "evidence": {
+            "action": "idle_armed_melee",
+            "texture": "idle_standing_right_0",
+            "direction": "right",
+            "x": 1310.5,
+            "y": 900,
+            "velocity": [
+              0,
+              0
+            ],
+            "runPhase": 32.6,
+            "rotation": 0,
+            "blend": 0,
+            "lab": false,
+            "stance": "melee",
+            "bullets": 0,
+            "hits": 0,
+            "clock": 783.8033333333341
+          }
+        },
+        {
+          "id": "switch_unarmed_ends_in_planted_pose",
+          "pass": true,
+          "evidence": {
+            "action": "idle_unarmed",
+            "texture": "idle_standing_right_0",
+            "direction": "right",
+            "x": 1310.5,
+            "y": 900,
+            "velocity": [
+              0,
+              0
+            ],
+            "runPhase": 32.6,
+            "rotation": 0,
+            "blend": 0,
+            "lab": false,
+            "stance": "unarmed",
+            "bullets": 0,
+            "hits": 0,
+            "clock": 1089.8666666666675
+          }
+        },
+        {
+          "id": "switch_primary_ends_in_planted_pose",
+          "pass": true,
+          "evidence": {
+            "action": "idle_armed_primary",
+            "texture": "idle_standing_right_0",
+            "direction": "right",
+            "x": 1310.5,
+            "y": 900,
+            "velocity": [
+              0,
+              0
+            ],
+            "runPhase": 32.6,
+            "rotation": 0,
+            "blend": 0,
+            "lab": false,
+            "stance": "primary",
+            "bullets": 0,
+            "hits": 0,
+            "clock": 1393.3666666666672
+          }
+        },
+        {
+          "id": "narrow_layout_keeps_player_panels_inside_viewport",
+          "pass": true,
+          "evidence": [
+            {
+              "id": "player-header",
+              "x": 14,
+              "y": 14,
+              "right": 376,
+              "bottom": 69
+            },
+            {
+              "id": "player-status",
+              "x": 14,
+              "y": 90,
+              "right": 376,
+              "bottom": 125
+            },
+            {
+              "id": "player-help",
+              "x": 14,
+              "y": 502.578125,
+              "right": 376,
+              "bottom": 830
+            }
+          ]
+        },
+        {
+          "id": "no_browser_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "summary": {
+    "checks": 66,
+    "failed": []
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "scope": "Readiness audit; real CDP input, no gameplay edits. Only dash clip prewarming.",
+  "observations": {
+    "initial": {
+      "time": 15.026666666666669,
+      "action": "idle_armed_primary",
+      "preview": false,
+      "dead": false,
+      "hp": 100,
+      "hits": 0,
+      "player": {
+        "x": 1300,
+        "y": 900
+      },
+      "targets": [
+        {
+          "id": 0,
+          "x": 880,
+          "y": 600.0392102108194,
+          "hp": 3
+        },
+        {
+          "id": 1,
+          "x": 1680,
+          "y": 640.041420771404,
+          "hp": 3
+        },
+        {
+          "id": 2,
+          "x": 720,
+          "y": 1120.0233687958646,
+          "hp": 3
+        },
+        {
+          "id": 3,
+          "x": 1520,
+          "y": 1180.0085464876247,
+          "hp": 3
+        },
+        {
+          "id": 4,
+          "x": 2020,
+          "y": 939.9969019754649,
+          "hp": 3
+        }
+      ],
+      "bullets": [],
+      "dashEntries": []
+    },
+    "twoDashInputs": {
+      "time": 728.5166666666674,
+      "action": "dash",
+      "preview": false,
+      "dead": false,
+      "hp": 100,
+      "hits": 0,
+      "player": {
+        "x": 1609.083333333332,
+        "y": 900
+      },
+      "targets": [
+        {
+          "id": 0,
+          "x": 880,
+          "y": 601.0417008174051,
+          "hp": 3
+        },
+        {
+          "id": 1,
+          "x": 1680,
+          "y": 640.0057659238461,
+          "hp": 3
+        },
+        {
+          "id": 2,
+          "x": 720,
+          "y": 1121.497434672033,
+          "hp": 3
+        },
+        {
+          "id": 3,
+          "x": 1520,
+          "y": 1178.632342965998,
+          "hp": 3
+        },
+        {
+          "id": 4,
+          "x": 2020,
+          "y": 941.4504852183035,
+          "hp": 3
+        }
+      ],
+      "bullets": [],
+      "dashEntries": [
+        {
+          "sequence": 1,
+          "instanceId": 1,
+          "actionId": "dash",
+          "type": "enter",
+          "at": 246.23999999999998,
+          "phaseMs": 0,
+          "processedAt": 246.23999999999998
+        },
+        {
+          "sequence": 3,
+          "instanceId": 2,
+          "actionId": "dash",
+          "type": "enter",
+          "at": 652.1466666666674,
+          "phaseMs": 0,
+          "processedAt": 652.1466666666674
+        }
+      ]
+    },
+    "beforeEscape": {
+      "time": 1048.496666666668,
+      "action": "idle_armed_primary",
+      "preview": false,
+      "dead": false,
+      "hp": 100,
+      "hits": 0,
+      "player": {
+        "x": 1766.7499999999977,
+        "y": 900
+      },
+      "targets": [
+        {
+          "id": 0,
+          "x": 880,
+          "y": 600.2499388008449,
+          "hp": 3
+        },
+        {
+          "id": 1,
+          "x": 1680,
+          "y": 639.1719828233252,
+          "hp": 3
+        },
+        {
+          "id": 2,
+          "x": 720,
+          "y": 1121.0234593642658,
+          "hp": 3
+        },
+        {
+          "id": 3,
+          "x": 1520,
+          "y": 1178.4635771902622,
+          "hp": 3
+        },
+        {
+          "id": 4,
+          "x": 2020,
+          "y": 941.5093795274242,
+          "hp": 3
+        }
+      ],
+      "bullets": [
+        {
+          "x": 1848.8441999999977,
+          "y": 864,
+          "life": 607.6899999999999
+        }
+      ],
+      "dashEntries": [
+        {
+          "sequence": 1,
+          "instanceId": 1,
+          "actionId": "dash",
+          "type": "enter",
+          "at": 246.23999999999998,
+          "phaseMs": 0,
+          "processedAt": 246.23999999999998
+        },
+        {
+          "sequence": 3,
+          "instanceId": 2,
+          "actionId": "dash",
+          "type": "enter",
+          "at": 652.1466666666674,
+          "phaseMs": 0,
+          "processedAt": 652.1466666666674
+        }
+      ]
+    },
+    "afterEscape": {
+      "time": 1311.5166666666676,
+      "action": "idle_armed_primary",
+      "preview": false,
+      "dead": false,
+      "hp": 100,
+      "hits": 0,
+      "player": {
+        "x": 1766.7499999999977,
+        "y": 900
+      },
+      "targets": [
+        {
+          "id": 0,
+          "x": 880,
+          "y": 599.6510270968149,
+          "hp": 3
+        },
+        {
+          "id": 1,
+          "x": 1680,
+          "y": 639.0043959802598,
+          "hp": 3
+        },
+        {
+          "id": 2,
+          "x": 720,
+          "y": 1120.294076719996,
+          "hp": 3
+        },
+        {
+          "id": 3,
+          "x": 1520,
+          "y": 1179.0105807473853,
+          "hp": 3
+        },
+        {
+          "id": 4,
+          "x": 2020,
+          "y": 940.9054627049993,
+          "hp": 3
+        }
+      ],
+      "bullets": [
+        {
+          "x": 2064.520599999997,
+          "y": 864,
+          "life": 344.6700000000001
+        }
+      ],
+      "dashEntries": [
+        {
+          "sequence": 1,
+          "instanceId": 1,
+          "actionId": "dash",
+          "type": "enter",
+          "at": 246.23999999999998,
+          "phaseMs": 0,
+          "processedAt": 246.23999999999998
+        },
+        {
+          "sequence": 3,
+          "instanceId": 2,
+          "actionId": "dash",
+          "type": "enter",
+          "at": 652.1466666666674,
+          "phaseMs": 0,
+          "processedAt": 652.1466666666674
+        }
+      ]
+    },
+    "buttons": [
+      "动作实验室",
+      "按键帮助",
+      "声音与画面"
+    ],
+    "runtimeErrors": []
+  }
+}

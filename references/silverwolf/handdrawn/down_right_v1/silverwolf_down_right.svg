@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="768"
+   height="768"
+   viewBox="0 0 768 768"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   sodipodi:docname="silverwolf_down_right.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="1"
+     inkscape:cx="384"
+     inkscape:cy="383.5"
+     inkscape:window-width="1920"
+     inkscape:window-height="1051"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer4" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1" />
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="01_hair_back">
+    <path
+       style="fill:#bbb5cb;fill-opacity:1;stroke:#000000;stroke-width:3.02362205;stroke-dasharray:none;stroke-linejoin:round"
+       d="m 394,196 c -26,-9 -69,-8 -108,18 -39,26 -39,57 -34,99 5,42 29,57 29,57 v -32 l 27,25 c 0,0 1,-14 7,-44 6,-30 17,-65 46,-60 29,5 55,2 33,-63 z"
+       id="path1" />
+    <path
+       style="fill:#9086b1;fill-opacity:1;stroke:none;stroke-width:3.02362;stroke-linejoin:round;stroke-dasharray:none"
+       d="m 269,276 c -8,33 12,77 12,77 v -22 l 25,20 c 0,0 2,-18 8,-43 6,-25 35,-49 -45,-32 z"
+       id="path2" />
+    <path
+       style="fill:#716bcd;fill-opacity:1;stroke:none;stroke-width:3.02362;stroke-linejoin:round;stroke-dasharray:none"
+       d="m 257,320 24,30 v -19 l 25,20 5,-27 -14,-11 v 24 z"
+       id="path3" />
+    <path
+       style="fill:#ded8e6;fill-opacity:1;stroke:none;stroke-width:3.02362;stroke-linejoin:round;stroke-dasharray:none"
+       d="m 371,204 c -30,1 -69,8 -86,26 -17,18 -16,69 -16,69 0,0 11,-28 23,-44 12,-16 63,-34 79,-51 z"
+       id="path4" />
+    <path
+       style="fill:#aaa2c4;fill-opacity:1;stroke:none;stroke-width:3.02362;stroke-linejoin:round;stroke-dasharray:none"
+       d="m 378,231 c 0,0 -23,-4 -41,15 -18,19 -33,58 -33,58 0,0 -4,-35 7,-47 11,-12 37,-23 67,-26 z"
+       id="path5" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer3"
+     inkscape:label="02_ribbon_far" />
+  <g
+     inkscape:groupmode="layer"
+     id="layer4"
+     inkscape:label="03_ribbon_near" />
+</svg>

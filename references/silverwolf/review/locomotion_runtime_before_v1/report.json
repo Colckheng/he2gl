@@ -1,0 +1,15 @@
+{
+  "scope": "Actual WASD keyboard, eight directions, release and rapid restart; postupdate observations only",
+  "pages": [
+    {
+      "entry": "training",
+      "errors": [],
+      "error": "TypeError: Cannot convert undefined or null to object\n    at Function.entries (<anonymous>)\n    at main (D:\\github\\he2gl\\tools\\test_locomotion_runtime_browser.cjs:43:47)"
+    },
+    {
+      "entry": "index",
+      "errors": [],
+      "error": "TypeError: Cannot convert undefined or null to object\n    at Function.entries (<anonymous>)\n    at main (D:\\github\\he2gl\\tools\\test_locomotion_runtime_browser.cjs:43:47)"
+    }
+  ]
+}

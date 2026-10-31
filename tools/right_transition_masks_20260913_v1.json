@@ -1,0 +1,53 @@
+[
+  {
+    "name": "right_start_v1_masked.png",
+    "source": "references/silverwolf/review/right_start_20260913_v1/candidate.png",
+    "sha256": "395a8d99ec9c4341721ad21e2865b94c17220c86af4082e888756682b02bfa09",
+    "group": "right_transition",
+    "authorization": "User explicitly allowed bounded alpha-only background masks on this batch's three RGB candidates; retain source RGB and parameters; no runtime replacement.",
+    "region": [[0,0],[1253,0],[1253,1253],[0,1253]],
+    "seeds": [[20,20],[395,370],[413,454],[540,425],[601,678]],
+    "min_channel": 100, "max_chroma": 24, "exterior_white_band": 0,
+    "protect": [
+      [[705,227],[819,236],[889,292],[908,380],[890,464],[852,505],[805,514],[751,490],[677,410],[648,342],[660,280]],
+      [[465,270],[505,225],[580,215],[609,277],[576,329],[541,363],[490,402],[451,408],[428,371],[440,325]],
+      [[613,473],[638,477],[680,503],[716,513],[748,542],[749,556],[714,543],[669,527],[613,510]],
+      [[754,566],[787,566],[806,592],[802,620],[789,647],[765,623]],
+      [[533,637],[555,643],[573,663],[560,682],[529,676]],
+      [[841,650],[858,647],[871,671],[842,685],[833,672]],
+      [[470,1116],[496,1130],[540,1133],[550,1130],[552,1145],[526,1150],[490,1141]],
+      [[783,1106],[815,1118],[831,1125],[834,1135],[802,1133],[780,1122]],
+      [[852,1126],[887,1130],[926,1122],[938,1116],[941,1129],[913,1140],[871,1140],[854,1135]]
+    ],
+    "preserve_points": [[711,296],[513,325],[475,210],[681,523],[841,477],[547,660],[850,666],[931,611],[636,907],[835,908],[513,1141],[896,1136]],
+    "offset": [0,0], "canvas": [1254,1254],
+    "reviewStatus": "candidate-only-not-runtime",
+    "reviewNote": "New source coordinate crops inspected: separate ponytail gaps and inner-arm background seeds. Pale head/collar, skin and two segmented boot soles protected; ambiguous solid pale upper ponytail interior retained. No scale, translation or exterior band. Start step is larger than requested; not animation accepted."
+  },
+  {
+    "name": "right_settle_v1_masked.png",
+    "source": "references/silverwolf/review/right_settle_20260913_v1/candidate.png",
+    "sha256": "20c9cec067e1888b1c5bd479049ca7bd7b1c1290976aa233eece7c27c155cd90",
+    "group": "right_transition",
+    "authorization": "User explicitly allowed bounded alpha-only background masks on this batch's three RGB candidates; retain source RGB and parameters; no runtime replacement.",
+    "region": [[0,0],[1253,0],[1253,1253],[0,1253]],
+    "seeds": [[20,20],[389,357],[411,445],[532,422],[681,680]],
+    "min_channel": 100, "max_chroma": 24, "exterior_white_band": 0,
+    "protect": [
+      [[705,220],[817,235],[887,287],[906,376],[890,455],[852,503],[805,516],[751,491],[677,410],[648,342],[657,273]],
+      [[461,259],[500,222],[582,207],[609,273],[568,326],[532,360],[480,392],[440,394],[419,363],[435,313]],
+      [[612,490],[636,477],[684,508],[724,525],[750,541],[749,554],[710,542],[668,527],[615,521]],
+      [[756,569],[786,565],[812,587],[807,610],[790,631],[772,610]],
+      [[619,693],[642,685],[656,699],[640,715],[629,705]],
+      [[849,711],[861,707],[878,739],[862,747],[851,731]],
+      [[585,1139],[608,1150],[620,1151],[623,1165],[602,1163],[583,1153]],
+      [[644,1161],[678,1167],[716,1156],[733,1153],[734,1169],[701,1180],[667,1177],[645,1170]],
+      [[783,1134],[812,1144],[829,1149],[830,1159],[804,1155],[785,1146]],
+      [[846,1150],[884,1155],[920,1144],[933,1137],[935,1151],[907,1163],[871,1165],[848,1159]]
+    ],
+    "preserve_points": [[711,296],[513,325],[475,210],[681,523],[837,477],[638,697],[864,728],[691,752],[694,922],[836,927],[690,1171],[896,1158]],
+    "offset": [0,0], "canvas": [1254,1254],
+    "reviewStatus": "candidate-only-not-runtime",
+    "reviewNote": "Separately inspected new source coordinate crops; ponytail gaps differ from start and neutral. Background seed between bent arm and torso, protected collar/skin/glove plates/boot soles. No scale, translation or exterior band. Planted settling pose remains an offline candidate."
+  }
+]

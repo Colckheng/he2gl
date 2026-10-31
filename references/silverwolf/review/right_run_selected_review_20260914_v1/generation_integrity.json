@@ -1,0 +1,108 @@
+{
+  "records": [
+    {
+      "candidate": "references/silverwolf/review/right_run_rebuild_20260913_v1/contact_a/candidate.png",
+      "originalPreserved": true,
+      "sha256": "5f8fab77ee220413993c925863687c1b9356c6fc6eede1f5a4282dc83944881f",
+      "promptSha256": "c644706dff7cf1e93c4240488de5df4be95a5e69c5e951078221461fb1ed2cc1",
+      "metadataMatches": true,
+      "inputs": [
+        {
+          "path": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png",
+          "sha256": "9348e518fcb9c6be1746986a77415edc2e9567b3ccc1f706d6985bd96aba3476"
+        }
+      ]
+    },
+    {
+      "candidate": "references/silverwolf/review/right_run_rebuild_20260913_v1/contact_b/candidate.png",
+      "originalPreserved": true,
+      "sha256": "a712ab8f1deff2a420fd7431263fb64c2025f170835b6daec8887cd98185da6f",
+      "promptSha256": "a41ceca0bc7f2d5f626dc78762389fd369c224bbd91a5734d521b556523396da",
+      "metadataMatches": true,
+      "inputs": [
+        {
+          "path": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png",
+          "sha256": "9348e518fcb9c6be1746986a77415edc2e9567b3ccc1f706d6985bd96aba3476"
+        },
+        {
+          "path": "references/silverwolf/review/right_run_rebuild_20260913_v1/contact_a/candidate.png",
+          "sha256": "5f8fab77ee220413993c925863687c1b9356c6fc6eede1f5a4282dc83944881f"
+        }
+      ]
+    },
+    {
+      "candidate": "references/silverwolf/review/right_run_rebuild_20260913_v1/passing_a/candidate.png",
+      "originalPreserved": true,
+      "sha256": "08a5928aa46758cba3df9f9694c83bd149944377373d40ad65cbd7dc9dd0dbfa",
+      "promptSha256": "1bc9a5ffa33fc5fb43f71e17478a101d02923d3d44188e1ceac26f239abce00a",
+      "metadataMatches": true,
+      "inputs": [
+        {
+          "path": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png",
+          "sha256": "9348e518fcb9c6be1746986a77415edc2e9567b3ccc1f706d6985bd96aba3476"
+        }
+      ]
+    },
+    {
+      "candidate": "references/silverwolf/review/right_run_rebuild_20260913_v1/passing_b/candidate.png",
+      "originalPreserved": true,
+      "sha256": "f39cd4c8da828998290e385c8ab767bcfbc606715a5e333281fbaf76e3e50d02",
+      "promptSha256": "c5e61bf3f0b0ecfb1f0e2a0c6893890b0b7d9f8f3dde5d82328a4303a2dfec7e",
+      "metadataMatches": true,
+      "inputs": [
+        {
+          "path": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png",
+          "sha256": "9348e518fcb9c6be1746986a77415edc2e9567b3ccc1f706d6985bd96aba3476"
+        }
+      ]
+    },
+    {
+      "candidate": "references/silverwolf/review/right_run_corrections_20260914_v1/contact_a/candidate.png",
+      "originalPreserved": true,
+      "sha256": "d0868b22675902820ef16594af4e84341e0f6fc5d475b1f2242b41630a4ff4fe",
+      "promptSha256": "df959bc0f8e35580ea46a1a558af6ad5feb2831387b092186082e5f9cfe619b4",
+      "metadataMatches": true,
+      "inputs": [
+        {
+          "path": "references/silverwolf/review/right_run_rebuild_20260913_v1/contact_a/candidate.png",
+          "sha256": "5f8fab77ee220413993c925863687c1b9356c6fc6eede1f5a4282dc83944881f"
+        }
+      ]
+    },
+    {
+      "candidate": "references/silverwolf/review/right_run_corrections_20260914_v1/passing_a/candidate.png",
+      "originalPreserved": true,
+      "sha256": "0e38a201dffc8cb718dde970377ea8d2843dab7a6e6945faf58e2eaeec09aaf8",
+      "promptSha256": "2526a8751d7e314ec8ffa1cb14edb7f4bea2efac9b1530f57afa2568afb842aa",
+      "metadataMatches": true,
+      "inputs": [
+        {
+          "path": "references/silverwolf/review/right_run_rebuild_20260913_v1/passing_a/candidate.png",
+          "sha256": "08a5928aa46758cba3df9f9694c83bd149944377373d40ad65cbd7dc9dd0dbfa"
+        }
+      ]
+    },
+    {
+      "candidate": "references/silverwolf/review/right_run_corrections_20260914_v1/passing_b/candidate.png",
+      "originalPreserved": true,
+      "sha256": "fdcdc34f59e835111f782e18f50bd5dc412d41d660e87283a62f14d0f6280844",
+      "promptSha256": "4ad80b703efb66807b6852b30be7b97b472cd1d455e23365b3d086ad39c1e19e",
+      "metadataMatches": true,
+      "inputs": [
+        {
+          "path": "references/silverwolf/review/right_run_rebuild_20260913_v1/passing_b/candidate.png",
+          "sha256": "f39cd4c8da828998290e385c8ab767bcfbc606715a5e333281fbaf76e3e50d02"
+        },
+        {
+          "path": "references/silverwolf/review/right_run_rebuild_20260913_v1/contact_b/candidate.png",
+          "sha256": "a712ab8f1deff2a420fd7431263fb64c2025f170835b6daec8887cd98185da6f"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "generatedOutputs": 7,
+    "originalsPreserved": true,
+    "metadataMatched": true
+  }
+}

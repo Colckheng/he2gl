@@ -1,0 +1,30 @@
+{
+  "created": "2026-07-31",
+  "out": "D:\\github\\he2gl\\references\\silverwolf\\review\\current_silverwolf_audit",
+  "purpose": "Current Silver Wolf asset and runtime audit package.",
+  "open_first": [
+    "review_board.html",
+    "README.md",
+    "gifs/silverwolf_run_all_directions.gif"
+  ],
+  "directions": [
+    "right",
+    "up_right",
+    "up",
+    "up_left",
+    "left",
+    "down_left",
+    "down",
+    "down_right"
+  ],
+  "frame_variants": {
+    "default": {
+      "count": 4,
+      "version": "v1"
+    },
+    "down_right": {
+      "count": 6,
+      "version": "v2"
+    }
+  }
+}

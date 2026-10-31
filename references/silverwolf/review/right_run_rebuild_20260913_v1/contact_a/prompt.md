@@ -1,0 +1,11 @@
+Use case: stylized-concept
+Asset type: one freshly drawn right-facing running keyframe for a chibi game character.
+Input images: Image 1 is the ONLY authoritative character identity, clothing, proportions, camera and rendering reference. Draw a NEW running pose of this exact character; do not copy a previous running sprite.
+
+Action phase A: The NEAR leg, identified by the black thigh strap and hanging blue-accented pouch, reaches forward toward screen-right and makes a short grounded contact. The FAR leg, identified by the small blue circular thigh mark, trails toward screen-left with its heel lifted. Moderate compact running stride, not a lunge. The NEAR arm, identified by the silver plate on the glove back, swings BACK toward screen-left with elbow bent; the FAR arm swings forward toward screen-right below the chin. Arms oppose the same-side legs. Clearly show this near-leg-forward configuration, not both legs on the same side or both soles floating. Torso leans forward mildly, knees soft; ponytail trails gently left.
+
+Identity lock: exactly the same face, eye, head size, head-to-torso and limb proportions, silver ponytail shape/volume, goggles, violet hair ornament, pale furry collar, cropped black jacket and its purple round sleeve patch, white/blue neckline, belt sections, pouch, black shorts, thigh strap, gloves and purple/black boots as Image 1. Crisp black outlines and the same cel shading, not pixel art, blur, rough repainting or costume redesign.
+
+Camera/framing lock: same square full-canvas framing and character scale as Image 1, slightly elevated three-quarter view facing screen-right. Keep the head and waist near their reference positions; only small natural running bob. Feet use the same imaginary ground height. Keep all hair, fingers and boot soles fully inside with padding. Do not fit the wider pose by shrinking the person or enlarging the head. No change to viewpoint.
+
+One character only. Genuine transparent alpha background and negative spaces, no checkerboard painted into the image, no ground plane, cast shadow, backdrop, text, weapons, props, extra limbs, motion blur, smears or ghost overlays. Preserve all pale hair, skin, collar and shoe soles.

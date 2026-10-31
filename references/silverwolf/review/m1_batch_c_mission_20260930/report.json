@@ -1,0 +1,94 @@
+{
+  "protocols": [
+    {
+      "protocol": "file",
+      "checks": [
+        {
+          "id": "formal_game_uses_3d_model_and_fixed_foot_collider",
+          "pass": true,
+          "evidence": {
+            "phase": "approach",
+            "hp": 100,
+            "dead": false,
+            "time": 14.876666666666681,
+            "missionTime": 14.876666666666681,
+            "action": "idle_armed_primary",
+            "texture": "sw3d_idle_armed_primary_down",
+            "frame": "0",
+            "x": 530,
+            "y": 1290,
+            "footError": 0,
+            "colliderCenterX": 0,
+            "shadowError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "rotation": 0,
+            "blend": 0,
+            "bullets": 0,
+            "cache": {
+              "loaded": 23,
+              "pending": 0,
+              "limit": 32,
+              "failed": []
+            }
+          }
+        }
+      ],
+      "errors": [],
+      "error": "Error: Timeout: neonRelay.getScene().player.x>610&&neonRelay.getScene().player.texture.key.startsWith('sw3d_run_armed_primary_')\n    at Object.wait (D:\\github\\he2gl\\tools\\check_relay_scene.cjs:10:9)\n    at async main (D:\\github\\he2gl\\tools\\test_3d_mission_browser.cjs:33:9)"
+    },
+    {
+      "protocol": "http",
+      "checks": [
+        {
+          "id": "formal_game_uses_3d_model_and_fixed_foot_collider",
+          "pass": true,
+          "evidence": {
+            "phase": "approach",
+            "hp": 100,
+            "dead": false,
+            "time": 22.5,
+            "missionTime": 22.5,
+            "action": "idle_armed_primary",
+            "texture": "sw3d_idle_armed_primary_down",
+            "frame": "0",
+            "x": 530,
+            "y": 1290,
+            "footError": 0,
+            "colliderCenterX": 0,
+            "shadowError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "rotation": 0,
+            "blend": 0,
+            "bullets": 0,
+            "cache": {
+              "loaded": 23,
+              "pending": 0,
+              "limit": 32,
+              "failed": []
+            }
+          }
+        }
+      ],
+      "errors": [],
+      "error": "Error: Timeout: neonRelay.getScene().player.x>610&&neonRelay.getScene().player.texture.key.startsWith('sw3d_run_armed_primary_')\n    at Object.wait (D:\\github\\he2gl\\tools\\check_relay_scene.cjs:10:9)\n    at async main (D:\\github\\he2gl\\tools\\test_3d_mission_browser.cjs:33:9)"
+    }
+  ],
+  "failed": [
+    "file: Error: Timeout: neonRelay.getScene().player.x>610&&neonRelay.getScene().player.texture.key.startsWith('sw3d_run_armed_primary_')\n    at Object.wait (D:\\github\\he2gl\\tools\\check_relay_scene.cjs:10:9)\n    at async main (D:\\github\\he2gl\\tools\\test_3d_mission_browser.cjs:33:9)",
+    "http: Error: Timeout: neonRelay.getScene().player.x>610&&neonRelay.getScene().player.texture.key.startsWith('sw3d_run_armed_primary_')\n    at Object.wait (D:\\github\\he2gl\\tools\\check_relay_scene.cjs:10:9)\n    at async main (D:\\github\\he2gl\\tools\\test_3d_mission_browser.cjs:33:9)"
+  ]
+}

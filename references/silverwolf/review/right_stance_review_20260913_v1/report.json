@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "scope": "Read-only whole-canvas visual inspection; no alpha changes or sprite output.",
+  "configSha256": "3e2e4a2edb5f7c2bdf26a04664f3fa4673ac04874372a3d0dd0364b034b50b7c",
+  "referenceCanvas": 768,
+  "displayScale": 0.32,
+  "records": [
+    {
+      "label": "RUN identity reference",
+      "source": "D:/github/he2gl/public/assets/sprites/silverwolf/run/silverwolf_run_right_00_restored_v1.png",
+      "sha256": "710be7664d86f2ce28fa5d464dafa6aad5b66aee65268d9655f68baa808b5761",
+      "size": [
+        768,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "transparentFraction": 0.7709079318576388,
+      "checks": {
+        "rgbaWithTransparentPixels": true,
+        "hasVisibleContent": true,
+        "runtimeCanvas768": true
+      },
+      "technicalReady": true,
+      "limitedPreparationEligible": true,
+      "visualAccepted": false,
+      "promotion": "review-only",
+      "note": "Technical checks do not prove clean alpha, identity, contact stability or animation quality.",
+      "copy": "source_0.png"
+    },
+    {
+      "label": "CURRENT standing",
+      "source": "D:/github/he2gl/public/assets/sprites/silverwolf/idle/silverwolf_idle_right_00_restored_v1.png",
+      "sha256": "162ecb35503a8d268a9de690e5a2148555cff8425d21fd5c1dba3d828f5287b5",
+      "size": [
+        768,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "transparentFraction": 0.8458387586805556,
+      "checks": {
+        "rgbaWithTransparentPixels": true,
+        "hasVisibleContent": true,
+        "runtimeCanvas768": true
+      },
+      "technicalReady": true,
+      "limitedPreparationEligible": true,
+      "visualAccepted": false,
+      "promotion": "review-only",
+      "note": "Technical checks do not prove clean alpha, identity, contact stability or animation quality.",
+      "copy": "source_1.png"
+    },
+    {
+      "label": "CANDIDATE v1 / RGB rejected",
+      "source": "D:/github/he2gl/references/silverwolf/review/right_stance_20260913_v1/candidate.png",
+      "sha256": "07c377ab667d7a9284d4787fb88c85b5a77af5dce60556343e65896ae82f5268",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "alphaExtrema": [
+        255,
+        255
+      ],
+      "transparentFraction": 0.0,
+      "checks": {
+        "rgbaWithTransparentPixels": false,
+        "hasVisibleContent": true,
+        "runtimeCanvas768": false
+      },
+      "technicalReady": false,
+      "limitedPreparationEligible": false,
+      "visualAccepted": false,
+      "promotion": "review-only",
+      "note": "Technical checks do not prove clean alpha, identity, contact stability or animation quality.",
+      "copy": "source_2.png",
+      "prompt": "prompt_2.md"
+    },
+    {
+      "label": "CANDIDATE v2 / RGB rejected",
+      "source": "D:/github/he2gl/references/silverwolf/review/right_stance_20260913_v2/candidate.png",
+      "sha256": "b8c773b38367fd3a9b893288845c80a4a95ae007cd97fd56dc37768523db4bf2",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "alphaExtrema": [
+        255,
+        255
+      ],
+      "transparentFraction": 0.0,
+      "checks": {
+        "rgbaWithTransparentPixels": false,
+        "hasVisibleContent": true,
+        "runtimeCanvas768": false
+      },
+      "technicalReady": false,
+      "limitedPreparationEligible": false,
+      "visualAccepted": false,
+      "promotion": "review-only",
+      "note": "Technical checks do not prove clean alpha, identity, contact stability or animation quality.",
+      "copy": "source_3.png",
+      "prompt": "prompt_3.md"
+    }
+  ],
+  "runtimeModified": false,
+  "visualAccepted": false,
+  "observations": [
+    "Both candidates are opaque 1254-square RGB images, not genuine transparent sprites.",
+    "Candidate v1 has a planted pose and broadly larger head than the current standing base, but does not preserve every run-reference accessory detail.",
+    "The alpha-only v2 request still produced RGB and also redrew ponytail gaps and the sleeve emblem.",
+    "Do not infer anatomical equality from whole-canvas scaling or use alpha bbox for opaque RGB artwork."
+  ]
+}

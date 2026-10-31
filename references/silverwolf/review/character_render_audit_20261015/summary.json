@@ -1,0 +1,23 @@
+{
+  "movingSourceBounds": [
+    296,
+    226,
+    496,
+    534
+  ],
+  "movingVisibleCssSize": [
+    109.26829268292684,
+    168.27317073170732
+  ],
+  "directions": [
+    "down",
+    "down_left",
+    "down_right",
+    "left",
+    "right",
+    "up",
+    "up_left",
+    "up_right"
+  ],
+  "rightRunPoseHz": 32.69856770833333
+}

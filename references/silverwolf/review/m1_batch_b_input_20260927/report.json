@@ -1,0 +1,754 @@
+{
+  "date": "2026-09-27T14:39:30.948Z",
+  "scope": "file protocol; actual CDP keyboard/pointer/tab switching; no gameplay controller or clock patches",
+  "fixtures": "Before each page: warm rifle stand/run/shoot and charged clips; player/camera placed at clear floor (1300,1380). Shots observed after update; destroyed projectiles excluded. Headless Chromium tab visibility is tested; native OS Alt-Tab is not.",
+  "pages": [
+    {
+      "entry": "training",
+      "checks": [
+        {
+          "id": "first_keyboard_shot_uses_new_move_direction",
+          "pass": true,
+          "evidence": [
+            {
+              "vx": 820,
+              "vy": 0,
+              "bornAt": 173.69333333333344
+            },
+            {
+              "vx": 820,
+              "vy": 0,
+              "bornAt": 294.9233333333336
+            }
+          ]
+        },
+        {
+          "id": "sector_boundary_jitter_does_not_flip_body",
+          "pass": true,
+          "evidence": {
+            "samples": 253,
+            "directions": [
+              "right"
+            ]
+          }
+        },
+        {
+          "id": "continuous_aim_is_not_quantized",
+          "pass": true,
+          "evidence": {
+            "direction": "right",
+            "vector": {
+              "x": 0.9200080242304647,
+              "y": 0.3918995220098603
+            },
+            "target": {
+              "x": 1566,
+              "y": 1462
+            },
+            "near": false
+          }
+        },
+        {
+          "id": "intentional_turn_crosses_hysteresis",
+          "pass": true
+        },
+        {
+          "id": "reverse_boundary_holds_new_sector",
+          "pass": true
+        },
+        {
+          "id": "intentional_reverse_turns_back",
+          "pass": true
+        },
+        {
+          "id": "near_cursor_crossing_holds_aim",
+          "pass": true,
+          "evidence": {
+            "direction": "right",
+            "vector": {
+              "x": 1,
+              "y": 0
+            },
+            "target": null,
+            "near": true
+          }
+        },
+        {
+          "id": "near_zone_exits_at_world_radius_24",
+          "pass": true
+        },
+        {
+          "id": "release_move_stops_but_keeps_fire",
+          "pass": true,
+          "evidence": {
+            "samples": 88,
+            "shots": 3
+          }
+        },
+        {
+          "id": "release_fire_preserves_movement_without_extra_shot",
+          "pass": true,
+          "evidence": {
+            "samples": 51
+          }
+        },
+        {
+          "id": "enter_ui_releases_keyboard_mouse_and_target",
+          "pass": true,
+          "evidence": {
+            "x": 1709.5,
+            "y": 1380,
+            "vx": 0,
+            "vy": 0,
+            "aim": {
+              "direction": "right",
+              "vector": {
+                "x": 1,
+                "y": 0
+              },
+              "target": null,
+              "near": false
+            },
+            "dir": "right",
+            "action": "idle_armed_primary",
+            "valid": false,
+            "held": false,
+            "suspended": true,
+            "shots": [
+              {
+                "vx": 820,
+                "vy": 0,
+                "bornAt": 173.69333333333344
+              },
+              {
+                "vx": 820,
+                "vy": 0,
+                "bornAt": 294.9233333333336
+              },
+              {
+                "vx": 820,
+                "vy": 0,
+                "bornAt": 2878.0699999999997
+              },
+              {
+                "vx": 820,
+                "vy": 0,
+                "bornAt": 2997.3999999999996
+              },
+              {
+                "vx": 820,
+                "vy": 0,
+                "bornAt": 3117.399999999999
+              },
+              {
+                "vx": 820,
+                "vy": 0,
+                "bornAt": 3235.749999999999
+              },
+              {
+                "vx": 820,
+                "vy": 0,
+                "bornAt": 3354.729999999999
+              },
+              {
+                "vx": 820,
+                "vy": 0,
+                "bornAt": 3473.3999999999987
+              },
+              {
+                "vx": 820,
+                "vy": 0,
+                "bornAt": 3593.1199999999985
+              },
+              {
+                "vx": 820,
+                "vy": 0,
+                "bornAt": 3711.45
+              },
+              {
+                "vx": 820,
+                "vy": 0,
+                "bornAt": 4182.8499999999985
+              },
+              {
+                "vx": 820,
+                "vy": 0,
+                "bornAt": 4303.1799999999985
+              },
+              {
+                "vx": 820,
+                "vy": 0,
+                "bornAt": 4424.459999999997
+              }
+            ],
+            "paused": false
+          }
+        },
+        {
+          "id": "os_repeat_cannot_restore_released_key",
+          "pass": true
+        },
+        {
+          "id": "reenter_with_old_mouse_button_does_not_fire",
+          "pass": true
+        },
+        {
+          "id": "hidden_tab_releases_all_input",
+          "pass": true,
+          "evidence": {
+            "state": {
+              "x": 1804,
+              "y": 1380,
+              "vx": 0,
+              "vy": 0,
+              "aim": {
+                "direction": "right",
+                "vector": {
+                  "x": 1,
+                  "y": 0
+                },
+                "target": null,
+                "near": false
+              },
+              "dir": "right",
+              "action": "idle_armed_primary",
+              "valid": false,
+              "held": false,
+              "suspended": true,
+              "shots": [
+                {
+                  "vx": 820,
+                  "vy": 0,
+                  "bornAt": 173.69333333333344
+                },
+                {
+                  "vx": 820,
+                  "vy": 0,
+                  "bornAt": 294.9233333333336
+                },
+                {
+                  "vx": 820,
+                  "vy": 0,
+                  "bornAt": 2878.0699999999997
+                },
+                {
+                  "vx": 820,
+                  "vy": 0,
+                  "bornAt": 2997.3999999999996
+                },
+                {
+                  "vx": 820,
+                  "vy": 0,
+                  "bornAt": 3117.399999999999
+                },
+                {
+                  "vx": 820,
+                  "vy": 0,
+                  "bornAt": 3235.749999999999
+                },
+                {
+                  "vx": 820,
+                  "vy": 0,
+                  "bornAt": 3354.729999999999
+                },
+                {
+                  "vx": 820,
+                  "vy": 0,
+                  "bornAt": 3473.3999999999987
+                },
+                {
+                  "vx": 820,
+                  "vy": 0,
+                  "bornAt": 3593.1199999999985
+                },
+                {
+                  "vx": 820,
+                  "vy": 0,
+                  "bornAt": 3711.45
+                },
+                {
+                  "vx": 820,
+                  "vy": 0,
+                  "bornAt": 4182.8499999999985
+                },
+                {
+                  "vx": 820,
+                  "vy": 0,
+                  "bornAt": 4303.1799999999985
+                },
+                {
+                  "vx": 820,
+                  "vy": 0,
+                  "bornAt": 4424.459999999997
+                },
+                {
+                  "vx": 820,
+                  "vy": 0,
+                  "bornAt": 4989.289999999999
+                },
+                {
+                  "vx": 820,
+                  "vy": 0,
+                  "bornAt": 5109.289999999999
+                },
+                {
+                  "vx": 820,
+                  "vy": 0,
+                  "bornAt": 5228.289999999999
+                }
+              ],
+              "paused": false
+            },
+            "visibility": [
+              true,
+              false
+            ]
+          }
+        },
+        {
+          "id": "return_resume_requires_fresh_input",
+          "pass": true
+        },
+        {
+          "id": "fresh_input_resumes_movement",
+          "pass": true
+        },
+        {
+          "id": "action_timeline_uses_same_near_protected_aim",
+          "pass": true,
+          "evidence": [
+            {
+              "sequence": 2,
+              "instanceId": 1,
+              "actionId": "charged_shot_primary",
+              "type": "fire",
+              "phaseMs": 800,
+              "at": 6865.000000000744,
+              "weaponId": "compact_rifle",
+              "direction": "right",
+              "muzzle": {
+                "x": 1900.3318146341464,
+                "y": 1290.8229229268293
+              },
+              "vector": {
+                "x": 1,
+                "y": 0
+              },
+              "processedAt": 6866.3100000007435
+            }
+          ]
+        },
+        {
+          "id": "dpr2_near_enter_uses_world_pixels",
+          "pass": true,
+          "evidence": {
+            "direction": "right",
+            "vector": {
+              "x": 1,
+              "y": 0
+            },
+            "target": null,
+            "near": true
+          }
+        },
+        {
+          "id": "dpr2_near_exit_uses_world_pixels",
+          "pass": true,
+          "evidence": {
+            "direction": "left",
+            "vector": {
+              "x": -1,
+              "y": 0
+            },
+            "target": {
+              "x": 1815,
+              "y": 1380
+            },
+            "near": false
+          }
+        },
+        {
+          "id": "sprite_scale_origin_remain_constant",
+          "pass": true
+        },
+        {
+          "id": "no_browser_runtime_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "entry": "index",
+      "checks": [
+        {
+          "id": "first_keyboard_shot_uses_new_move_direction",
+          "pass": true,
+          "evidence": [
+            {
+              "vx": 820,
+              "vy": 0,
+              "bornAt": 86.94666666532568
+            },
+            {
+              "vx": 820,
+              "vy": 0,
+              "bornAt": 205.42333333199232
+            }
+          ]
+        },
+        {
+          "id": "sector_boundary_jitter_does_not_flip_body",
+          "pass": true,
+          "evidence": {
+            "samples": 263,
+            "directions": [
+              "right"
+            ]
+          }
+        },
+        {
+          "id": "continuous_aim_is_not_quantized",
+          "pass": true,
+          "evidence": {
+            "direction": "right",
+            "vector": {
+              "x": 0.9203738293810143,
+              "y": 0.39103965807898244
+            },
+            "target": {
+              "x": 1566.4999999999989,
+              "y": 1462
+            },
+            "near": false
+          }
+        },
+        {
+          "id": "intentional_turn_crosses_hysteresis",
+          "pass": true
+        },
+        {
+          "id": "reverse_boundary_holds_new_sector",
+          "pass": true
+        },
+        {
+          "id": "intentional_reverse_turns_back",
+          "pass": true
+        },
+        {
+          "id": "near_cursor_crossing_holds_aim",
+          "pass": true,
+          "evidence": {
+            "direction": "right",
+            "vector": {
+              "x": 1,
+              "y": 0
+            },
+            "target": null,
+            "near": true
+          }
+        },
+        {
+          "id": "near_zone_exits_at_world_radius_24",
+          "pass": true
+        },
+        {
+          "id": "release_move_stops_but_keeps_fire",
+          "pass": true,
+          "evidence": {
+            "samples": 101,
+            "shots": 3
+          }
+        },
+        {
+          "id": "release_fire_preserves_movement_without_extra_shot",
+          "pass": true,
+          "evidence": {
+            "samples": 79
+          }
+        },
+        {
+          "id": "enter_ui_releases_keyboard_mouse_and_target",
+          "pass": true,
+          "evidence": {
+            "x": 1693.75,
+            "y": 1380,
+            "vx": 0,
+            "vy": 0,
+            "aim": {
+              "direction": "right",
+              "vector": {
+                "x": 1,
+                "y": 0
+              },
+              "target": null,
+              "near": false
+            },
+            "dir": "right",
+            "action": "idle_armed_primary",
+            "valid": false,
+            "held": false,
+            "suspended": true,
+            "shots": [
+              {
+                "vx": 820,
+                "vy": 0,
+                "bornAt": 86.94666666532568
+              },
+              {
+                "vx": 820,
+                "vy": 0,
+                "bornAt": 205.42333333199232
+              },
+              {
+                "vx": 710.3187343691294,
+                "vy": 409.6917080003426,
+                "bornAt": 2710.656666665312
+              },
+              {
+                "vx": 697.9067645979547,
+                "vy": 430.49523566285256,
+                "bornAt": 2830.666666665313
+              },
+              {
+                "vx": 697.1260321474132,
+                "vy": 431.7583760651365,
+                "bornAt": 2950.6566666653134
+              },
+              {
+                "vx": 700.6796293749601,
+                "vy": 425.96720176437134,
+                "bornAt": 3070.6766666653143
+              },
+              {
+                "vx": 705.031240730822,
+                "vy": 418.7253868510455,
+                "bornAt": 3190.6666666653146
+              },
+              {
+                "vx": 705.3451378661624,
+                "vy": 418.19640898573516,
+                "bornAt": 3310.6466666653155
+              },
+              {
+                "vx": 710.3183916097231,
+                "vy": 409.69230227205384,
+                "bornAt": 3430.6666666653164
+              },
+              {
+                "vx": 695.7187130646582,
+                "vy": 434.02243293596683,
+                "bornAt": 3550.6566666653166
+              },
+              {
+                "vx": 703.4993089588878,
+                "vy": 421.2941042720243,
+                "bornAt": 3991.6966666653193
+              },
+              {
+                "vx": 707.8482182392738,
+                "vy": 413.9455277394424,
+                "bornAt": 4110.6866666653195
+              },
+              {
+                "vx": 708.3052122674817,
+                "vy": 413.1630746747799,
+                "bornAt": 4229.3966666653205
+              }
+            ],
+            "paused": false
+          }
+        },
+        {
+          "id": "os_repeat_cannot_restore_released_key",
+          "pass": true
+        },
+        {
+          "id": "reenter_with_old_mouse_button_does_not_fire",
+          "pass": true
+        },
+        {
+          "id": "hidden_tab_releases_all_input",
+          "pass": true,
+          "evidence": {
+            "state": {
+              "x": 1788.25,
+              "y": 1380,
+              "vx": 0,
+              "vy": 0,
+              "aim": {
+                "direction": "right",
+                "vector": {
+                  "x": 1,
+                  "y": 0
+                },
+                "target": null,
+                "near": false
+              },
+              "dir": "right",
+              "action": "shoot_run_primary",
+              "valid": false,
+              "held": false,
+              "suspended": true,
+              "shots": [
+                {
+                  "vx": 820,
+                  "vy": 0,
+                  "bornAt": 86.94666666532568
+                },
+                {
+                  "vx": 820,
+                  "vy": 0,
+                  "bornAt": 205.42333333199232
+                },
+                {
+                  "vx": 710.3187343691294,
+                  "vy": 409.6917080003426,
+                  "bornAt": 2710.656666665312
+                },
+                {
+                  "vx": 697.9067645979547,
+                  "vy": 430.49523566285256,
+                  "bornAt": 2830.666666665313
+                },
+                {
+                  "vx": 697.1260321474132,
+                  "vy": 431.7583760651365,
+                  "bornAt": 2950.6566666653134
+                },
+                {
+                  "vx": 700.6796293749601,
+                  "vy": 425.96720176437134,
+                  "bornAt": 3070.6766666653143
+                },
+                {
+                  "vx": 705.031240730822,
+                  "vy": 418.7253868510455,
+                  "bornAt": 3190.6666666653146
+                },
+                {
+                  "vx": 705.3451378661624,
+                  "vy": 418.19640898573516,
+                  "bornAt": 3310.6466666653155
+                },
+                {
+                  "vx": 710.3183916097231,
+                  "vy": 409.69230227205384,
+                  "bornAt": 3430.6666666653164
+                },
+                {
+                  "vx": 695.7187130646582,
+                  "vy": 434.02243293596683,
+                  "bornAt": 3550.6566666653166
+                },
+                {
+                  "vx": 703.4993089588878,
+                  "vy": 421.2941042720243,
+                  "bornAt": 3991.6966666653193
+                },
+                {
+                  "vx": 707.8482182392738,
+                  "vy": 413.9455277394424,
+                  "bornAt": 4110.6866666653195
+                },
+                {
+                  "vx": 708.3052122674817,
+                  "vy": 413.1630746747799,
+                  "bornAt": 4229.3966666653205
+                },
+                {
+                  "vx": 705.3560033301852,
+                  "vy": 418.178082359738,
+                  "bornAt": 4797.36666666532
+                },
+                {
+                  "vx": 694.465005466345,
+                  "vy": 436.0256370703786,
+                  "bornAt": 4917.36666666532
+                },
+                {
+                  "vx": 688.3038785534507,
+                  "vy": 445.6879746731748,
+                  "bornAt": 5037.346666665319
+                }
+              ],
+              "paused": true
+            },
+            "visibility": [
+              true,
+              false
+            ]
+          }
+        },
+        {
+          "id": "mission_auto_pauses_on_hidden_tab",
+          "pass": true
+        },
+        {
+          "id": "return_resume_requires_fresh_input",
+          "pass": true
+        },
+        {
+          "id": "fresh_input_resumes_movement",
+          "pass": true
+        },
+        {
+          "id": "pause_freezes_clock",
+          "pass": true
+        },
+        {
+          "id": "holding_escape_does_not_toggle_pause",
+          "pass": true
+        },
+        {
+          "id": "pause_resume_does_not_restore_move_or_fire",
+          "pass": true
+        },
+        {
+          "id": "dpr2_near_enter_uses_world_pixels",
+          "pass": true,
+          "evidence": {
+            "direction": "right",
+            "vector": {
+              "x": 1,
+              "y": 0
+            },
+            "target": null,
+            "near": true
+          }
+        },
+        {
+          "id": "dpr2_near_exit_uses_world_pixels",
+          "pass": true,
+          "evidence": {
+            "direction": "left",
+            "vector": {
+              "x": -1,
+              "y": 0
+            },
+            "target": {
+              "x": 1873,
+              "y": 1380
+            },
+            "near": false
+          }
+        },
+        {
+          "id": "sprite_scale_origin_remain_constant",
+          "pass": true
+        },
+        {
+          "id": "no_browser_runtime_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "summary": {
+    "checks": 45,
+    "failed": []
+  }
+}

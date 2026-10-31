@@ -1,0 +1,681 @@
+{
+  "createdAt": "2026-09-27T14:41:23.972Z",
+  "scope": "Isolated Phaser review, file protocol, real control clicks; no game integration, collision or eight-facing acceptance.",
+  "checks": [
+    {
+      "id": "all_five_atlases_registered",
+      "pass": true,
+      "evidence": [
+        {
+          "texture": "old_forward",
+          "count": 24,
+          "frameSize": 768,
+          "scale": 0.5463414634146342,
+          "origin": {
+            "x": 0.5,
+            "y": 0.7
+          },
+          "packedFrame": {
+            "x": 292,
+            "y": 217,
+            "width": 213,
+            "height": 338
+          },
+          "registered": true,
+          "sourceSize": {
+            "width": 768,
+            "height": 768
+          }
+        },
+        {
+          "texture": "sample_forward",
+          "count": 24,
+          "frameSize": 768,
+          "scale": 0.5463414634146342,
+          "origin": {
+            "x": 0.5,
+            "y": 0.7
+          },
+          "packedFrame": {
+            "x": 292,
+            "y": 217,
+            "width": 213,
+            "height": 338
+          },
+          "registered": true,
+          "sourceSize": {
+            "width": 768,
+            "height": 768
+          }
+        },
+        {
+          "texture": "sample_backward",
+          "count": 24,
+          "frameSize": 768,
+          "scale": 0.5463414634146342,
+          "origin": {
+            "x": 0.5,
+            "y": 0.7
+          },
+          "packedFrame": {
+            "x": 292,
+            "y": 217,
+            "width": 208,
+            "height": 338
+          },
+          "registered": true,
+          "sourceSize": {
+            "width": 768,
+            "height": 768
+          }
+        },
+        {
+          "texture": "sample_strafe_left",
+          "count": 24,
+          "frameSize": 768,
+          "scale": 0.5463414634146342,
+          "origin": {
+            "x": 0.5,
+            "y": 0.7
+          },
+          "packedFrame": {
+            "x": 292,
+            "y": 217,
+            "width": 208,
+            "height": 370
+          },
+          "registered": true,
+          "sourceSize": {
+            "width": 768,
+            "height": 768
+          }
+        },
+        {
+          "texture": "sample_strafe_right",
+          "count": 24,
+          "frameSize": 768,
+          "scale": 0.5463414634146342,
+          "origin": {
+            "x": 0.5,
+            "y": 0.7
+          },
+          "packedFrame": {
+            "x": 292,
+            "y": 217,
+            "width": 208,
+            "height": 371
+          },
+          "registered": true,
+          "sourceSize": {
+            "width": 768,
+            "height": 768
+          }
+        }
+      ]
+    },
+    {
+      "id": "original_canvas_origin_scale_preserved",
+      "pass": true
+    },
+    {
+      "id": "canvas_css_world_scale_one",
+      "pass": true,
+      "evidence": {
+        "width": 1130,
+        "height": 370,
+        "cssWidth": 1130,
+        "cssHeight": 370
+      }
+    },
+    {
+      "id": "forward_selected_registered",
+      "pass": true
+    },
+    {
+      "id": "forward_distance_phase_advance",
+      "pass": true,
+      "evidence": {
+        "before": {
+          "distance": 56.90054999978876,
+          "oldPhase": 0.2975141921393016,
+          "newPhase": 0.2975142042379834
+        },
+        "after": {
+          "distance": 115.69529999978883,
+          "oldPhase": 0.6049325307730615,
+          "newPhase": 0.6049325553731854
+        }
+      }
+    },
+    {
+      "id": "forward_correct_movement",
+      "pass": true,
+      "evidence": {
+        "dx": 58.79475000000007,
+        "dy": 0
+      }
+    },
+    {
+      "id": "forward_sprites_keep_registration",
+      "pass": true
+    },
+    {
+      "id": "backward_selected_registered",
+      "pass": true
+    },
+    {
+      "id": "backward_distance_phase_advance",
+      "pass": true,
+      "evidence": {
+        "before": {
+          "distance": 59.86574999999998,
+          "oldPhase": 0.3130182440790029,
+          "newPhase": 0.4280301077382592
+        },
+        "after": {
+          "distance": 118.6636500000001,
+          "oldPhase": 0.6204530530228962,
+          "newPhase": 0.8484252664355681
+        }
+      }
+    },
+    {
+      "id": "backward_correct_movement",
+      "pass": true,
+      "evidence": {
+        "dx": -58.797900000000126,
+        "dy": 0
+      }
+    },
+    {
+      "id": "backward_sprites_keep_registration",
+      "pass": true
+    },
+    {
+      "id": "strafe_left_selected_registered",
+      "pass": true
+    },
+    {
+      "id": "strafe_left_distance_phase_advance",
+      "pass": true,
+      "evidence": {
+        "before": {
+          "distance": 59.834249999999976,
+          "oldPhase": 0.31285354097767226,
+          "newPhase": 0.6654742702261691
+        },
+        "after": {
+          "distance": 119.69055000000003,
+          "oldPhase": 0.6258223741262764,
+          "newPhase": 0.33119377972012426
+        }
+      }
+    },
+    {
+      "id": "strafe_left_correct_movement",
+      "pass": true,
+      "evidence": {
+        "dx": 0,
+        "dy": -59.856300000000054
+      }
+    },
+    {
+      "id": "strafe_left_sprites_keep_registration",
+      "pass": true
+    },
+    {
+      "id": "strafe_right_selected_registered",
+      "pass": true
+    },
+    {
+      "id": "strafe_right_distance_phase_advance",
+      "pass": true,
+      "evidence": {
+        "before": {
+          "distance": 58.81049999999996,
+          "oldPhase": 0.3075006901844243,
+          "newPhase": 0.6540881613647053
+        },
+        "after": {
+          "distance": 117.60524999999991,
+          "oldPhase": 0.6149190288181832,
+          "newPhase": 0.30800115182384963
+        }
+      }
+    },
+    {
+      "id": "strafe_right_correct_movement",
+      "pass": true,
+      "evidence": {
+        "dx": 0,
+        "dy": 58.79474999999995
+      }
+    },
+    {
+      "id": "strafe_right_sprites_keep_registration",
+      "pass": true
+    },
+    {
+      "id": "pause_freezes_displacement_and_both_phases",
+      "pass": true
+    },
+    {
+      "id": "slow_rate_control",
+      "pass": true,
+      "evidence": 0.25
+    },
+    {
+      "id": "grid_control",
+      "pass": true
+    },
+    {
+      "id": "resume_advances_at_slow_rate",
+      "pass": true,
+      "evidence": {
+        "before": 58.79789999999997,
+        "after": 78.90277499999985
+      }
+    },
+    {
+      "id": "dpr_two_keeps_css_world_scale",
+      "pass": true,
+      "evidence": {
+        "width": 2260,
+        "height": 740,
+        "cssWidth": 1130,
+        "cssHeight": 370
+      }
+    },
+    {
+      "id": "no_horizontal_overflow",
+      "pass": true
+    },
+    {
+      "id": "no_runtime_errors",
+      "pass": true,
+      "evidence": []
+    },
+    {
+      "id": "side_step_contact_frames_loaded",
+      "pass": true,
+      "evidence": []
+    }
+  ],
+  "errors": [],
+  "initial": {
+    "ready": true,
+    "selected": "backward",
+    "paused": false,
+    "rate": 1,
+    "grid": true,
+    "world": {
+      "x": -35.10149999999999,
+      "y": 0
+    },
+    "distance": 35.10149999999999,
+    "oldPhase": 0.1835341559161812,
+    "newPhase": 0.2509698588387266,
+    "deltaMs": 3.3300000000000067,
+    "density": 1,
+    "logicalCanvas": {
+      "width": 1130,
+      "height": 370
+    },
+    "renderer": 1,
+    "canvas": {
+      "width": 1130,
+      "height": 370,
+      "cssWidth": 1130,
+      "cssHeight": 370
+    },
+    "clips": [
+      {
+        "texture": "old_forward",
+        "count": 24,
+        "frameSize": 768,
+        "scale": 0.5463414634146342,
+        "origin": {
+          "x": 0.5,
+          "y": 0.7
+        },
+        "packedFrame": {
+          "x": 292,
+          "y": 217,
+          "width": 213,
+          "height": 338
+        },
+        "registered": true,
+        "sourceSize": {
+          "width": 768,
+          "height": 768
+        }
+      },
+      {
+        "texture": "sample_forward",
+        "count": 24,
+        "frameSize": 768,
+        "scale": 0.5463414634146342,
+        "origin": {
+          "x": 0.5,
+          "y": 0.7
+        },
+        "packedFrame": {
+          "x": 292,
+          "y": 217,
+          "width": 213,
+          "height": 338
+        },
+        "registered": true,
+        "sourceSize": {
+          "width": 768,
+          "height": 768
+        }
+      },
+      {
+        "texture": "sample_backward",
+        "count": 24,
+        "frameSize": 768,
+        "scale": 0.5463414634146342,
+        "origin": {
+          "x": 0.5,
+          "y": 0.7
+        },
+        "packedFrame": {
+          "x": 292,
+          "y": 217,
+          "width": 208,
+          "height": 338
+        },
+        "registered": true,
+        "sourceSize": {
+          "width": 768,
+          "height": 768
+        }
+      },
+      {
+        "texture": "sample_strafe_left",
+        "count": 24,
+        "frameSize": 768,
+        "scale": 0.5463414634146342,
+        "origin": {
+          "x": 0.5,
+          "y": 0.7
+        },
+        "packedFrame": {
+          "x": 292,
+          "y": 217,
+          "width": 208,
+          "height": 370
+        },
+        "registered": true,
+        "sourceSize": {
+          "width": 768,
+          "height": 768
+        }
+      },
+      {
+        "texture": "sample_strafe_right",
+        "count": 24,
+        "frameSize": 768,
+        "scale": 0.5463414634146342,
+        "origin": {
+          "x": 0.5,
+          "y": 0.7
+        },
+        "packedFrame": {
+          "x": 292,
+          "y": 217,
+          "width": 208,
+          "height": 371
+        },
+        "registered": true,
+        "sourceSize": {
+          "width": 768,
+          "height": 768
+        }
+      }
+    ],
+    "sprites": [
+      {
+        "texture": "old_forward",
+        "frame": "4",
+        "scaleX": 0.5463414634146342,
+        "scaleY": 0.5463414634146342,
+        "originX": 0.5,
+        "originY": 0.7,
+        "x": 282.5,
+        "y": 267
+      },
+      {
+        "texture": "sample_backward",
+        "frame": "6",
+        "scaleX": 0.5463414634146342,
+        "scaleY": 0.5463414634146342,
+        "originX": 0.5,
+        "originY": 0.7,
+        "x": 847.5,
+        "y": 267
+      }
+    ]
+  },
+  "final": {
+    "ready": true,
+    "selected": "backward",
+    "paused": false,
+    "rate": 1,
+    "grid": true,
+    "world": {
+      "x": -8.8221,
+      "y": 0
+    },
+    "distance": 8.8221,
+    "oldPhase": 0.04612784857935253,
+    "newPhase": 0.06307654065100153,
+    "deltaMs": 14.003333333333334,
+    "density": 2,
+    "logicalCanvas": {
+      "width": 1130,
+      "height": 370
+    },
+    "renderer": 1,
+    "canvas": {
+      "width": 2260,
+      "height": 740,
+      "cssWidth": 1130,
+      "cssHeight": 370
+    },
+    "clips": [
+      {
+        "texture": "old_forward",
+        "count": 24,
+        "frameSize": 768,
+        "scale": 0.5463414634146342,
+        "origin": {
+          "x": 0.5,
+          "y": 0.7
+        },
+        "packedFrame": {
+          "x": 292,
+          "y": 217,
+          "width": 213,
+          "height": 338
+        },
+        "registered": true,
+        "sourceSize": {
+          "width": 768,
+          "height": 768
+        }
+      },
+      {
+        "texture": "sample_forward",
+        "count": 24,
+        "frameSize": 768,
+        "scale": 0.5463414634146342,
+        "origin": {
+          "x": 0.5,
+          "y": 0.7
+        },
+        "packedFrame": {
+          "x": 292,
+          "y": 217,
+          "width": 213,
+          "height": 338
+        },
+        "registered": true,
+        "sourceSize": {
+          "width": 768,
+          "height": 768
+        }
+      },
+      {
+        "texture": "sample_backward",
+        "count": 24,
+        "frameSize": 768,
+        "scale": 0.5463414634146342,
+        "origin": {
+          "x": 0.5,
+          "y": 0.7
+        },
+        "packedFrame": {
+          "x": 292,
+          "y": 217,
+          "width": 208,
+          "height": 338
+        },
+        "registered": true,
+        "sourceSize": {
+          "width": 768,
+          "height": 768
+        }
+      },
+      {
+        "texture": "sample_strafe_left",
+        "count": 24,
+        "frameSize": 768,
+        "scale": 0.5463414634146342,
+        "origin": {
+          "x": 0.5,
+          "y": 0.7
+        },
+        "packedFrame": {
+          "x": 292,
+          "y": 217,
+          "width": 208,
+          "height": 370
+        },
+        "registered": true,
+        "sourceSize": {
+          "width": 768,
+          "height": 768
+        }
+      },
+      {
+        "texture": "sample_strafe_right",
+        "count": 24,
+        "frameSize": 768,
+        "scale": 0.5463414634146342,
+        "origin": {
+          "x": 0.5,
+          "y": 0.7
+        },
+        "packedFrame": {
+          "x": 292,
+          "y": 217,
+          "width": 208,
+          "height": 371
+        },
+        "registered": true,
+        "sourceSize": {
+          "width": 768,
+          "height": 768
+        }
+      }
+    ],
+    "sprites": [
+      {
+        "texture": "old_forward",
+        "frame": "1",
+        "scaleX": 0.5463414634146342,
+        "scaleY": 0.5463414634146342,
+        "originX": 0.5,
+        "originY": 0.7,
+        "x": 282.5,
+        "y": 267
+      },
+      {
+        "texture": "sample_backward",
+        "frame": "1",
+        "scaleX": 0.5463414634146342,
+        "scaleY": 0.5463414634146342,
+        "originX": 0.5,
+        "originY": 0.7,
+        "x": 847.5,
+        "y": 267
+      }
+    ]
+  },
+  "contactFrames": [
+    {
+      "gait": "strafe_left",
+      "requestedPhase": 0.125,
+      "capturedPhase": 0.22701273506175415,
+      "frame": "5",
+      "path": "review/strafe_left_125.png"
+    },
+    {
+      "gait": "strafe_left",
+      "requestedPhase": 0.375,
+      "capturedPhase": 0.4255426808792927,
+      "frame": "10",
+      "path": "review/strafe_left_375.png"
+    },
+    {
+      "gait": "strafe_left",
+      "requestedPhase": 0.625,
+      "capturedPhase": 0.7204341418459274,
+      "frame": "17",
+      "path": "review/strafe_left_625.png"
+    },
+    {
+      "gait": "strafe_left",
+      "requestedPhase": 0.875,
+      "capturedPhase": 0.9218982003316102,
+      "frame": "22",
+      "path": "review/strafe_left_875.png"
+    },
+    {
+      "gait": "strafe_right",
+      "requestedPhase": 0.125,
+      "capturedPhase": 0.21546897238528556,
+      "frame": "5",
+      "path": "review/strafe_right_125.png"
+    },
+    {
+      "gait": "strafe_right",
+      "requestedPhase": 0.375,
+      "capturedPhase": 0.4198408679032831,
+      "frame": "10",
+      "path": "review/strafe_right_375.png"
+    },
+    {
+      "gait": "strafe_right",
+      "requestedPhase": 0.625,
+      "capturedPhase": 0.7117544234753812,
+      "frame": "17",
+      "path": "review/strafe_right_625.png"
+    },
+    {
+      "gait": "strafe_right",
+      "requestedPhase": 0.875,
+      "capturedPhase": 0.9131746892346742,
+      "frame": "21",
+      "path": "review/strafe_right_875.png"
+    }
+  ],
+  "browserErrors": [],
+  "summary": {
+    "checks": 27,
+    "failed": [],
+    "errors": 0
+  }
+}

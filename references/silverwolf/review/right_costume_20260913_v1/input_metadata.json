@@ -1,0 +1,82 @@
+[
+  {
+    "path": "references/silverwolf/review/right_costume_20260913_v1/input_stance.png",
+    "sha256": "916e9215afad9d10517b426b018c7882f857d87129bf5fe0a958c4c2916a3ac0",
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "transparent_fraction": 0.7809790170656451,
+    "alpha_bboxes": {
+      "1": [
+        364,
+        66,
+        956,
+        1197
+      ],
+      "16": [
+        364,
+        66,
+        956,
+        1197
+      ],
+      "128": [
+        364,
+        66,
+        956,
+        1197
+      ],
+      "255": [
+        364,
+        66,
+        956,
+        1197
+      ]
+    }
+  },
+  {
+    "path": "references/silverwolf/review/right_costume_20260913_v1/input_run.png",
+    "sha256": "710be7664d86f2ce28fa5d464dafa6aad5b66aee65268d9655f68baa808b5761",
+    "size": [
+      768,
+      768
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "transparent_fraction": 0.7709079318576388,
+    "alpha_bboxes": {
+      "1": [
+        283,
+        50,
+        691,
+        722
+      ],
+      "16": [
+        288,
+        55,
+        686,
+        697
+      ],
+      "128": [
+        288,
+        56,
+        685,
+        697
+      ],
+      "255": [
+        289,
+        57,
+        684,
+        697
+      ]
+    }
+  }
+]

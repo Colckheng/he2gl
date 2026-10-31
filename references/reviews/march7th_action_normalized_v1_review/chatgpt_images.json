@@ -1,0 +1,38 @@
+[
+  {
+    "index": 0,
+    "src": "https://cdn.auth0.com/avatars/hd.png",
+    "alt": "个人资料图片",
+    "naturalWidth": 120,
+    "naturalHeight": 120,
+    "width": 24,
+    "height": 24
+  },
+  {
+    "index": 1,
+    "src": "https://chatgpt.com/backend-api/estuary/content?id=file-28vZ8N7w9U1vN3DJbMYn1P&gizmo_id=g-h8l4uLHFQ&ts=494464&p=gpp&cid=1&sig=f49007b931c34c2ce4b3440b48c0bef29c6f2622ca763928301202d84811cc47&v=0",
+    "alt": "",
+    "naturalWidth": 512,
+    "naturalHeight": 512,
+    "width": 20,
+    "height": 20
+  },
+  {
+    "index": 2,
+    "src": "https://cdn.auth0.com/avatars/hd.png",
+    "alt": "个人资料图片",
+    "naturalWidth": 120,
+    "naturalHeight": 120,
+    "width": 24,
+    "height": 24
+  },
+  {
+    "index": 3,
+    "src": "https://chatgpt.com/backend-api/estuary/content?id=file_000000005dc47206ae43630a33943ae2&fn=march7th_action_normalized_8dir_contact_v1.png&cd=attachment&ts=494464&p=fs&cid=1&sig=bca198b5659330b3b2209eb914c31b10254131dbda5dce351bdabed70ca5ae10&v=0",
+    "alt": "march7th_action_normalized_8dir_contact_v1.png",
+    "naturalWidth": 732,
+    "naturalHeight": 1280,
+    "width": 220,
+    "height": 384
+  }
+]

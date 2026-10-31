@@ -1,0 +1,510 @@
+{
+  "createdAt": "2026-09-08T13:26:40.236Z",
+  "source": "D:\\github\\he2gl\\references\\silverwolf\\review\\idle_breath_review_20260908_v1",
+  "protocols": [
+    {
+      "protocol": "file",
+      "checks": [
+        {
+          "id": "review_ready",
+          "pass": true
+        },
+        {
+          "id": "four_original_sources_and_default_game_scale",
+          "pass": true,
+          "evidence": {
+            "selected": 0,
+            "frame": 0,
+            "playing": false,
+            "scale": 0.32,
+            "background": "dark",
+            "drawRect": [
+              24,
+              24,
+              245.76,
+              245.76
+            ],
+            "source": "candidate_01.png",
+            "sources": [
+              {
+                "file": "base.png",
+                "size": [
+                  768,
+                  768
+                ],
+                "sha256": "17221cb698116909e3bf00c7afc63b0074b47d264cb40055592e1a043acff266"
+              },
+              {
+                "file": "candidate_01.png",
+                "size": [
+                  1254,
+                  1254
+                ],
+                "sha256": "84baff216ead05b8fc6a323c46c34b529ec5447cf7d7f89d4f5d93dff5a15cd5"
+              },
+              {
+                "file": "candidate_02.png",
+                "size": [
+                  1254,
+                  1254
+                ],
+                "sha256": "8b158e5a02a5930c89ccf3c6c953c10feb85b47f84cebd701c86608355f2edb6"
+              },
+              {
+                "file": "candidate_03.png",
+                "size": [
+                  1254,
+                  1254
+                ],
+                "sha256": "d96bda132f2e52cd48ffd9cd7ad5a291721d2c3906f72d85193cc91c76af5ebd"
+              }
+            ],
+            "runtimeModified": false
+          }
+        },
+        {
+          "id": "rgb_candidates_fail_without_visual_promotion",
+          "pass": true
+        },
+        {
+          "id": "default_paused_neutral_frame",
+          "pass": true
+        },
+        {
+          "id": "paused_frame_stable",
+          "pass": true
+        },
+        {
+          "id": "manual_switch_and_pause",
+          "pass": true
+        },
+        {
+          "id": "manual_return_to_base",
+          "pass": true
+        },
+        {
+          "id": "play_alternates_without_blending",
+          "pass": true
+        },
+        {
+          "id": "candidate_selection_resets_and_pauses",
+          "pass": true
+        },
+        {
+          "id": "one_to_one_full_canvas_with_no_auto_crop",
+          "pass": true
+        },
+        {
+          "id": "background_control_and_actual_scale_dimensions",
+          "pass": true
+        },
+        {
+          "id": "fixed_whole_canvas_destination_every_draw",
+          "pass": true
+        },
+        {
+          "id": "invalid_inputs_do_not_mutate_state",
+          "pass": true
+        },
+        {
+          "id": "metadata_and_original_prompt_links_present",
+          "pass": true
+        },
+        {
+          "id": "no_game_or_storage_mutation",
+          "pass": true
+        },
+        {
+          "id": "no_browser_errors",
+          "pass": true,
+          "evidence": []
+        },
+        {
+          "id": "missing_asset_fails_visibly_and_controls_stay_disabled",
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "expectedMissingAssetErrors": [
+        {
+          "kind": "network",
+          "requestId": "16324.7",
+          "timestamp": 8190.001059,
+          "type": "Image",
+          "errorText": "net::ERR_FILE_NOT_FOUND",
+          "canceled": false
+        },
+        {
+          "kind": "console",
+          "args": [
+            {
+              "type": "object",
+              "subtype": "error",
+              "className": "Error",
+              "description": "Error: 无法读取：candidate_01.png\n    at image.onerror (file:///D:/github/he2gl/references/silverwolf/review/polish_idle_candidates_20260908_v9/missing_asset_fixture/review.js:12:34)",
+              "objectId": "7285368568369833575.2.1",
+              "preview": {
+                "type": "object",
+                "subtype": "error",
+                "description": "Error: 无法读取：candidate_01.png\n    at image.onerror (file:///D:/github/he2gl/references/silverwolf/review/polish_idle_candidates_20260908_v9/missing_asset_fixture/review.js:12:34)",
+                "overflow": false,
+                "properties": [
+                  {
+                    "name": "stack",
+                    "type": "string",
+                    "value": "Error: 无法读取：candidate_01.png\n    at image.onerror …0260908_v9/missing_asset_fixture/review.js:12:34)"
+                  },
+                  {
+                    "name": "message",
+                    "type": "string",
+                    "value": "无法读取：candidate_01.png"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "protocol": "http",
+      "checks": [
+        {
+          "id": "review_ready",
+          "pass": true
+        },
+        {
+          "id": "four_original_sources_and_default_game_scale",
+          "pass": true,
+          "evidence": {
+            "selected": 0,
+            "frame": 0,
+            "playing": false,
+            "scale": 0.32,
+            "background": "dark",
+            "drawRect": [
+              24,
+              24,
+              245.76,
+              245.76
+            ],
+            "source": "candidate_01.png",
+            "sources": [
+              {
+                "file": "base.png",
+                "size": [
+                  768,
+                  768
+                ],
+                "sha256": "17221cb698116909e3bf00c7afc63b0074b47d264cb40055592e1a043acff266"
+              },
+              {
+                "file": "candidate_01.png",
+                "size": [
+                  1254,
+                  1254
+                ],
+                "sha256": "84baff216ead05b8fc6a323c46c34b529ec5447cf7d7f89d4f5d93dff5a15cd5"
+              },
+              {
+                "file": "candidate_02.png",
+                "size": [
+                  1254,
+                  1254
+                ],
+                "sha256": "8b158e5a02a5930c89ccf3c6c953c10feb85b47f84cebd701c86608355f2edb6"
+              },
+              {
+                "file": "candidate_03.png",
+                "size": [
+                  1254,
+                  1254
+                ],
+                "sha256": "d96bda132f2e52cd48ffd9cd7ad5a291721d2c3906f72d85193cc91c76af5ebd"
+              }
+            ],
+            "runtimeModified": false
+          }
+        },
+        {
+          "id": "rgb_candidates_fail_without_visual_promotion",
+          "pass": true
+        },
+        {
+          "id": "default_paused_neutral_frame",
+          "pass": true
+        },
+        {
+          "id": "paused_frame_stable",
+          "pass": true
+        },
+        {
+          "id": "manual_switch_and_pause",
+          "pass": true
+        },
+        {
+          "id": "manual_return_to_base",
+          "pass": true
+        },
+        {
+          "id": "play_alternates_without_blending",
+          "pass": true
+        },
+        {
+          "id": "candidate_selection_resets_and_pauses",
+          "pass": true
+        },
+        {
+          "id": "one_to_one_full_canvas_with_no_auto_crop",
+          "pass": true
+        },
+        {
+          "id": "background_control_and_actual_scale_dimensions",
+          "pass": true
+        },
+        {
+          "id": "fixed_whole_canvas_destination_every_draw",
+          "pass": true
+        },
+        {
+          "id": "invalid_inputs_do_not_mutate_state",
+          "pass": true
+        },
+        {
+          "id": "metadata_and_original_prompt_links_present",
+          "pass": true
+        },
+        {
+          "id": "no_game_or_storage_mutation",
+          "pass": true
+        },
+        {
+          "id": "no_browser_errors",
+          "pass": true,
+          "evidence": []
+        },
+        {
+          "id": "missing_asset_fails_visibly_and_controls_stay_disabled",
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "expectedMissingAssetErrors": [
+        {
+          "kind": "console",
+          "args": [
+            {
+              "type": "object",
+              "subtype": "error",
+              "className": "Error",
+              "description": "Error: 无法读取：candidate_01.png\n    at image.onerror (http://127.0.0.1:36981/review.js:12:34)",
+              "objectId": "-5377013881132466926.2.1",
+              "preview": {
+                "type": "object",
+                "subtype": "error",
+                "description": "Error: 无法读取：candidate_01.png\n    at image.onerror (http://127.0.0.1:36981/review.js:12:34)",
+                "overflow": false,
+                "properties": [
+                  {
+                    "name": "stack",
+                    "type": "string",
+                    "value": "Error: 无法读取：candidate_01.png\n    at image.onerror (http://127.0.0.1:36981/review.js:12:34)"
+                  },
+                  {
+                    "name": "message",
+                    "type": "string",
+                    "value": "无法读取：candidate_01.png"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "bundleChecks": [
+    {
+      "file": "base.png",
+      "pass": true
+    },
+    {
+      "file": "candidate_01.png",
+      "pass": true
+    },
+    {
+      "file": "candidate_02.png",
+      "pass": true
+    },
+    {
+      "file": "candidate_03.png",
+      "pass": true
+    },
+    {
+      "file": "index.html",
+      "pass": true
+    },
+    {
+      "file": "prompt_01.md",
+      "pass": true
+    },
+    {
+      "file": "prompt_02.md",
+      "pass": true
+    },
+    {
+      "file": "prompt_03.md",
+      "pass": true
+    },
+    {
+      "file": "report.json",
+      "pass": true
+    },
+    {
+      "file": "review-data.js",
+      "pass": true
+    },
+    {
+      "file": "review.js",
+      "pass": true
+    }
+  ],
+  "publicIntegrity": {
+    "reference": "references/silverwolf/review/polish_runtime_20260908_v8/snapshot_manifest.json",
+    "files": 123,
+    "changed": [],
+    "added": [],
+    "removed": [],
+    "hashes": {
+      "public/action-lab.js": "b6d729b116af2490e98a59b5956ee59e44a0d22af62696154830001fb2cfb774",
+      "public/action-rules.js": "48c1de16386c797827be389ad8ca12ae0f8e4c6f4cf8b15a63438bcc2b260aa9",
+      "public/action-timeline.js": "0a2326148b1279cdcb590975f22b6842c59181b3cedfcab81bab8b398f043985",
+      "public/assets/backgrounds/starfield.png": "7ed77960ad450d3774f33cf957f75bcbe600ddd1ff2d585420cac9f307458265",
+      "public/assets/data/silverwolf_action_manifest_v1.json": "814e20fb83e39029637b33c46364de238d0f257c0a2bdadf9f3b41995bbd07f8",
+      "public/assets/data/silverwolf_runtime_v1.js": "2250410226c5e993fa5968211b464e8ad4f2c99566434271974ddc537935c487",
+      "public/assets/data/silverwolf_runtime_v1.json": "9570f66d90d414a697a532d8b242034cf6a119e7cca62496c2422edfc0c8095e",
+      "public/assets/data/weapon_rig_manifest_v1.json": "a7842782cbe50588b918299374c32d565e364f497d86f60722e9ae20ff7e96d6",
+      "public/assets/source/generated-sprite-atlas-alpha.png": "21c0341664cb5c47989c7161027194d87a6511f2b9696ea4684cfb017e8a6917",
+      "public/assets/source/generated-sprite-atlas.png": "8ff612826bff6f0a58c843c191326e59e9138feb39f45d1aea688f105766f8c4",
+      "public/assets/sprites/march7th/run/march7th_run_down_00_v1.png": "79bc0ed8382ed33d8ea88cef9a74a674929c6a0b23b6738394f9347d092fafd6",
+      "public/assets/sprites/march7th/run/march7th_run_down_01_v1.png": "3addcda5b62d46830821a861e7a850b620bf5e3d8f2f2b810797bba049c7092a",
+      "public/assets/sprites/march7th/run/march7th_run_down_02_v1.png": "78df32d9861d6667c587b316d84adf9421db27d24d5e34fd77d8b66bbe76ec62",
+      "public/assets/sprites/march7th/run/march7th_run_down_03_v1.png": "02ff52bb472cbcd81634c4ce60d596772dac513b509332376f096f08d9a26404",
+      "public/assets/sprites/march7th/run/march7th_run_down_left_00_v1.png": "4c7477c0a5bd30101018f5d66dbef8411aeadcd688e0473711e674bd65875935",
+      "public/assets/sprites/march7th/run/march7th_run_down_left_01_v1.png": "496eb8f290e4b0bd8995688d7af515b83c0fd5ab3e4ef6334913f6935e92346f",
+      "public/assets/sprites/march7th/run/march7th_run_down_left_02_v1.png": "9fbc8f7016f30c4998a159892aeae2dd70f78d5304cc934f7fcc7ae0087ccaea",
+      "public/assets/sprites/march7th/run/march7th_run_down_left_03_v1.png": "4fefccfeac66ecb0c04bd795d78f0fc65b35b27297f22490d5880b2152f9d698",
+      "public/assets/sprites/march7th/run/march7th_run_down_right_00_v1.png": "5b2ec7cb2c5e2bdf94e98a8064bfd3da003d752b64968dd492bd324b4351de55",
+      "public/assets/sprites/march7th/run/march7th_run_down_right_01_v1.png": "2574ca38a22ba2a829fbb6d3974ff27edcd133b3ff0861895807f8c7bde41d34",
+      "public/assets/sprites/march7th/run/march7th_run_down_right_02_v1.png": "1432232d9808eca78a969eab0ae13faf0dcf3ba332cbcee1f348952a81614caa",
+      "public/assets/sprites/march7th/run/march7th_run_down_right_03_v1.png": "40f14df6861ed2db1f5d369cffe89c0d7a43cb1da65c04e68e6a065f17f035e3",
+      "public/assets/sprites/march7th/run/march7th_run_left_00_v1.png": "53c28396e5820c25277cf6d4dda032f21b4ef09ac0eabc371ca28edcfd88634e",
+      "public/assets/sprites/march7th/run/march7th_run_left_01_v1.png": "f83fcb266bbe1b849dd61d5540207632b99fd93ea128ad2c6ee049ce6825aec4",
+      "public/assets/sprites/march7th/run/march7th_run_left_02_v1.png": "cd2d24b9bc75366f43b3a798b96766ba3f23de1d80d59f2dffbb8ad5b1c25556",
+      "public/assets/sprites/march7th/run/march7th_run_left_03_v1.png": "35722bd73b6498e62ddd1bd5819b13579a57a8662f75b3d1ff7dbffb2d343c85",
+      "public/assets/sprites/march7th/run/march7th_run_right_00_v1.png": "f936afa911301bc60952e8f7278655cf827b0d7259fe3c7344bfcb66daccd00d",
+      "public/assets/sprites/march7th/run/march7th_run_right_01_v1.png": "e8e0c16637082695c968f739bfb2af6863ca353627a6edfd023aac2aaafbfef5",
+      "public/assets/sprites/march7th/run/march7th_run_right_02_v1.png": "c21ef1df6ebdeeff4553eecbee2898580137cfe3809f7868cd04675582228e91",
+      "public/assets/sprites/march7th/run/march7th_run_right_03_v1.png": "6bd5d61d7e606e5894dcbf7ff680fc255b92d25acea00f72d9976e76d32a9c57",
+      "public/assets/sprites/march7th/run/march7th_run_up_00_v1.png": "3b73beafafb61024f24e05bdd8ef0f18a030b4c66b0df5fe6eedcde21f696aa2",
+      "public/assets/sprites/march7th/run/march7th_run_up_01_v1.png": "6ac9ac2ad56ed46e2ec5197c255adda61ef6862e2015fd24e3b97364a62cf4de",
+      "public/assets/sprites/march7th/run/march7th_run_up_02_v1.png": "4206a1771b3308f09fefd14924f6251561760f944faa8cd3c654ed18e8266ca5",
+      "public/assets/sprites/march7th/run/march7th_run_up_03_v1.png": "a8b28c7e5c29974ba87aa972b8fb7cb7d51c12eecc868f6cfa3512280880749d",
+      "public/assets/sprites/march7th/run/march7th_run_up_left_00_v1.png": "355b2cc9f09caeeb07b6140afe8767841e55509ee1c4d53e0c0faf975c2aeb9e",
+      "public/assets/sprites/march7th/run/march7th_run_up_left_01_v1.png": "16f4f576c5a0072a33f7124920ce61ad0e3ad22b34b266cfc8c2027ef96b9044",
+      "public/assets/sprites/march7th/run/march7th_run_up_left_02_v1.png": "3e732bc409429b78eb377eab373055d971acf23e0be22df05e1a64d1e12fcd54",
+      "public/assets/sprites/march7th/run/march7th_run_up_left_03_v1.png": "bb762bd28bf74e51396b9ad6497bae7611c841abedd1eb927175448881e446fb",
+      "public/assets/sprites/march7th/run/march7th_run_up_right_00_v1.png": "65a386144fb01999af7aeb6edff450f4d4e073c8dfc18e4c91f223f35a8f2c54",
+      "public/assets/sprites/march7th/run/march7th_run_up_right_01_v1.png": "2b97f8cfa6815815d71c3db769709bc26d53b5bb677c6cb960e176c5285e58cb",
+      "public/assets/sprites/march7th/run/march7th_run_up_right_02_v1.png": "a78105c96dffcc9cdf5b8872b9ed30961659c89ebea9509c7a09f15252747c9e",
+      "public/assets/sprites/march7th/run/march7th_run_up_right_03_v1.png": "9e9b2ed4e57ef46889afba42791a4b9c2c611a9c0030c0a235875d4d0c5168b7",
+      "public/assets/sprites/silverwolf/idle/silverwolf_idle_down_right_00_v1.png": "17221cb698116909e3bf00c7afc63b0074b47d264cb40055592e1a043acff266",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_down_00_v1.png": "b2f5b9cdb52d83c776cec3c2a562e08138ab0c8fb531a53757914f2a2715dc5b",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_down_01_v1.png": "b7f52b04aacbd66bac66eb0590951c53f75699beef44f99006123577dd52107d",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_down_02_v1.png": "09a876c4a8d79d1e30996232d97354bf3d34c801507b6f23a4c194f4467d3abb",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_down_03_v1.png": "16c04316e53ea179393d592e1ff3fbc23ca47f918a37b1c544bbc1e6b44d742c",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_down_left_00_v1.png": "03f9f2036209ecc7e1d93fe6cceaaa78faa6fb99ffda989e4fab2ab9ef1658ec",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_down_left_01_v1.png": "ad0632579d8ad73d95d203d078c499ed49ca8ecbd4d83246b112049d296b6346",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_down_left_02_v1.png": "6853d2ecb6a1aa04905d94a3c628601ed7641aa7471c2eb702b6b05a58aba87d",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_down_left_03_v1.png": "6a184eb8c161c1f926897b71bea5e690504795de3677987c265b368c4dbf968a",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_down_right_00_v1.png": "ec1e066d59b30466b6e41a5648eb5853fca3741570cc3f6aeea31f0e7f9d7a9a",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_down_right_00_v2.png": "b52c370eff5c04481f8166a21d0a87516e046a3aeb37661db39ab0899396bd62",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_down_right_01_v1.png": "d7065fb25a55aafa1c99642c8bc9a379461c90596584f61918d5297c973b4225",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_down_right_01_v2.png": "a909f8573b12effba19292de87e95b308212c0ecaa06d8e368d5a0deda0801ca",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_down_right_02_v1.png": "b9d550265c9537e810542fdd1de9a373c9c72f27b17ce3569e5da72b55c89879",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_down_right_02_v2.png": "3e6982551654646b35faad594ed8716ef468398519c06f20a04943afec10da0a",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_down_right_03_v1.png": "92311277ad6d971d5e05acede24cb0b6a0512674fd022333d5558998b5c29750",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_down_right_03_v2.png": "97dd70a81d25b0dd997aff260981a25182b2575297a50d1dd2996bf3d147aa85",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_down_right_04_v2.png": "7962aee9438c23a8d9c22e49201257e9f76e814de1e4a7ac13077a37429a1e11",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_down_right_05_v2.png": "a82faaa254d41c0fe8e83b6f377d81615688b402ec6db4410e7ef0fa1b46206b",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_left_00_v1.png": "a8260a1e4e8941c2f67dc31abe9462fc19b78345e57c119359fb2751800cbbe9",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_left_01_v1.png": "87b7824b11228682fa5f2484a40ebed03639e84c0cb9cde44691c14b0d422d2a",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_left_02_v1.png": "124fa760dc56ffa71fb822600deda95313b2127680175be0335aad87b266e607",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_left_03_v1.png": "097f3f729dfb600b93724c1cd9f4b550a8a175293e17898a031fc1b76a468ff0",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_right_00_v1.png": "b1ac93744af19dc09735a8a9e996f2186d98bf78d6819d6a4e13f2c8b48d0a0b",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_right_01_v1.png": "f5168d5489c0d38cb3e8abed2e7a737667a562cfc81d29379fbc276f09bca167",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_right_02_v1.png": "3c3b00183089eb30a659dc774daafa451f18b0b22a1eec238c137787d2d6c7ea",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_right_03_v1.png": "52b29ef861bb3f2c25a319b162e81fe45edea5b5d170d79cb046f1f3ca2f34eb",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_up_00_v1.png": "1999ae1a12cc18002640b3170cf9ef681ccb89152c922c1b811a2476cd49a7da",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_up_01_v1.png": "46cdde4684035119296acbb0333871af68b80c538042a7f003b9bb009453ffc6",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_up_02_v1.png": "0266b5f31d8d394ec1b77ce82b5ae8eb68d6ec401f32cb24c881bb87152863b9",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_up_03_v1.png": "d706bd3abdf808e7a7aa8b3fbe7eec1415ed9271a8defc89cf1f47c4f2d9013e",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_up_left_00_v1.png": "a6173834b17720da79a54f0ef999b09550b95be06a6dc90955f472a6597ccad2",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_up_left_01_v1.png": "d21d0bb943e65f294ca8993a18367539736d2d064fbc01291100482e2346c486",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_up_left_02_v1.png": "761d08b6780c0e4226bea8226eb5064979cf86259982f1153374fcdb2e245879",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_up_left_03_v1.png": "7174c202f00355edaadaa0510f02f96fb78a7c0b662e6ec0e351773dd5787e8b",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_up_right_00_v1.png": "93d16e49dd052fa38bb94bc5b042977e1b71433b148c91ce61d25ff1a74e821a",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_up_right_01_v1.png": "ef2f4ef716333380de6c11409511671e1b6d96141fbedf1b246838a699504b4b",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_up_right_02_v1.png": "caf2b0b19820f1396c825822f02203fe27274a09923a375856939edb96b37701",
+      "public/assets/sprites/silverwolf/run/silverwolf_run_up_right_03_v1.png": "cdaacfd89e584074239aff2c896e0f67016588238b49088b1197af50b6834223",
+      "public/assets/sprites/silverwolf/shoot/manifest.json": "b9b0129d0cee445cda25a20af0adb6a9db3b6ff29371a0c96baca80238be2524",
+      "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_00_v1.png": "6f19f52b14b13d6fbdee0518df01a0a6a3f89bea59ae59ac1aec2e61d8434363",
+      "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_01_v1.png": "f6a92d36a7cc3f32d36a11061d1ffa0d4698d2232d609bd9e7431a7433c422e4",
+      "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_02_v1.png": "4d3400203d1cfc11a1b622e8db148c9c071abaa6d8f41a60c38b40e5f1920d32",
+      "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_left_00_v1.png": "2c96ccb27a30589aa4c95f67ecdc2f217a4f9db30025f1dfdd21f0abf4c264d8",
+      "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_left_01_v1.png": "3498455dd324bacf523b79b5c5951a463b328d3356d899eca39c6d18d24f9fc8",
+      "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_left_02_v1.png": "5d88803a536a0bc5ceb85834d0474706ab1769e2acf595bba8c77a3be5177be8",
+      "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_right_00_v1.png": "2e44f91a6b1dd4011df181e06f15e4a680ac1ea6214c1bf3fd5718d2fdc576b5",
+      "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_right_00_v2.png": "99596a3d9b314477c5ef8036eff98d72ec97e321eddcc6c781c42b535f21b20d",
+      "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_right_01_v1.png": "c60a2786e9a175c4447496f3b54ff414342a18f1a721499b8b147f3b7150fb0b",
+      "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_right_01_v2.png": "82f5455e6bb6934b7bab102bf3a92c5539c4f7d7355d8a7978cd44bb3773081f",
+      "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_right_02_v1.png": "c9c7fb051da9659405920b8f732e30b920c495c23e5281aa1abb735c1373ce73",
+      "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_right_02_v2.png": "d48a74e8164b6b9577c50001cb2def0d6cded5f5a15e553daf703eeded9de8ad",
+      "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_right_03_v2.png": "052f19efd9bfb7c0d65cb63c209f939fa817c841ec9d852a7a20abfaf248e81d",
+      "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_right_04_v2.png": "907de01eeb16161de9b7fa6020ed5fca9d8d29121aa88e991b6de6d4ff85c1ac",
+      "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_left_00_v1.png": "a4258181f7b723c25bbf6d192bd1d9e6838df5613481820dd70a6223cec576f4",
+      "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_left_01_v1.png": "49f98914e93a575f79cdf94536c39e98eaa2febdfc7e4ec49c562f74be4ab80b",
+      "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_left_02_v1.png": "da64d754c57fc6b3ea226d23cc0fce4d3c7624655699cc9ff4e4c7cefa2c8889",
+      "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_right_00_v1.png": "ceb0f980fae145ac0a4bef6c92247e772589e07a4dbe6b7d3dcd8f82aafde1be",
+      "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_right_01_v1.png": "10afce97955335500df84b5bb92f92e068344e5ccc33ef5918942dbe7d36445f",
+      "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_right_02_v1.png": "f7e66f10faba3f4ef0fa5f3c625f132571112d9f304239991ccedc6ead5b45ef",
+      "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_up_00_v1.png": "89b75b1edde99b4166c659378f3a2a352d3719afa1e92b67b091c492ff875d41",
+      "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_up_01_v1.png": "d3de69d9fba04f910c2b78bd957a26b21d32c7ce7e3cac557ab30d1bf648c02c",
+      "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_up_02_v1.png": "2030f79b1c9e4c22bbcf21db2ebea607c0fa594b4e85781825116d999b7132ff",
+      "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_up_left_00_v1.png": "d16bbdd4c8a2d50465232e9398de207393575ef2000d6c62a63e8f3595dcd3bf",
+      "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_up_left_01_v1.png": "8a5bfd0cd6fc767eb2d4cc8e4ea9047217f5957c5e481716df4dd5986f6b9f87",
+      "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_up_left_02_v1.png": "d0702b271eb48d8b2d14e4e44d915696828a77c928f5a4f82da41f7631e09290",
+      "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_up_right_00_v1.png": "436dab0c57b2baef5945c5a0640d941a9c3c334b61f3d0176553f4c8aa1b0f6a",
+      "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_up_right_01_v1.png": "1dc98dc4e7449508a8351f967f641a4ca283a337037c47484fe23f56e3f1334a",
+      "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_up_right_02_v1.png": "03850bbbf586580bf90eae6d5868c251b16a042e6a1c223208b9f1bb9403a409",
+      "public/assets/sprites/weapons/universal_set_v1/universal_melee_combat_knife_right_v1.png": "2c330fe043d8bf38ba3dddb1dc4a11f3c2508bd0d07593490548d47f2b19519a",
+      "public/assets/sprites/weapons/universal_set_v1/universal_primary_compact_rifle_right_v1.png": "cf97a0db971fb6b913d9ca4f7143b608aba959b91eb6ce31a3370b95c69a1174",
+      "public/assets/sprites/weapons/universal_set_v1/universal_secondary_tactical_pistol_right_v1.png": "6863d2197aadc0a387361d808024d6105921f8f602a5d1050665d30c9c8c06b1",
+      "public/body-animation.js": "c26d6791c8cefe450e194a67c31a243db9484261442f3a4edf97f99fdb40e560",
+      "public/game.js": "d6f42357aebab0ca64ae05f634ae3790ffcc36160bbe646abfc6b3b3dfb698fe",
+      "public/index.html": "3a2ac4d521015c9827a42fe7b5c94a0be644bc414882bdb32d645b4eb1a34438",
+      "public/motion-review.html": "b5fe7b7adcb7e962259249c1abe0b562a195a2a211a3cdf13c784a441584c836",
+      "public/motion-review.js": "83961a03f6883b495161f597828e33612c3c5e9c50956d09909ea020a5b4f36c",
+      "public/README.md": "c64554998ae5a50a42f50f0dba7a0ba7f0f18af20f53dc4a8d0236508aff7b0d",
+      "public/replay-rules.js": "b4c02a2daea05437a45aac3a5737c8a7714be87a8a74a7eae88b92d898aa84dd",
+      "public/styles.css": "eb192df68859cf816823a04c64e9e0e31cb1d6d518bdf5598c8a4c5ae1ede973",
+      "public/vendor/phaser.min.js": "e92ddef111ba42e92d316979c732311757093688ea1810591cb7aa2858eba7a7"
+    }
+  },
+  "summary": {
+    "checks": 34,
+    "failed": [],
+    "bundleHashesValid": true,
+    "publicUnchanged": true
+  }
+}

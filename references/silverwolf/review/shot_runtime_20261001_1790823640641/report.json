@@ -1,0 +1,2440 @@
+{
+  "date": "2026-10-01T03:00:40.645Z",
+  "scope": "M1-05 real keyboard/mouse firing in training and formal mission; creation-time weaponfire event and postupdate observations",
+  "exclusions": "No controller/clock/collision patches; no 64-combination matrix; stationary enemies and player positions are explicit fixtures, not a natural mission playthrough.",
+  "sourceHashes": {
+    "public/game.js": "6db286ed119f32a0243c1c5073f6e3c6f76adeaf3a91643d664840cfc47d06d5",
+    "public/relay-scene.js": "5a5f685bcb7eccfc0ff10b46cb8838ab31d5ebf6d4e143df36cc54c9e09d1bd0",
+    "public/aim-input.js": "b484b5acb0ea453bba5f041b3412f9c695738896cce2b122a494339c1b38f766",
+    "public/relay-rules.js": "25bb5976db90e0ff3c12dc15609019e23d53a6c7b67ba7b3f963a15b6aa49a1f",
+    "tools/test_shot_runtime_browser.cjs": "08ae791ec00c9f058059c4fa9c90d2206d4bab76fddf0571fff97136ecc36e92"
+  },
+  "pages": [
+    {
+      "entry": "training",
+      "protocol": "file",
+      "url": "file:///D:/github/he2gl/public/training.html",
+      "checks": [
+        {
+          "id": "standing_muzzle_origin_and_all_effects_share_target_ray",
+          "pass": true,
+          "evidence": [
+            {
+              "id": 1,
+              "reason": "target",
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 1.2412670766236366e-16,
+                "speedError": 1.1368683772161603e-13,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 1.0007415106216803e-15,
+                "flashDirectionError": 4.6287779645732766e-15,
+                "targetDirectionError": 1.2412670766236366e-16
+              }
+            },
+            {
+              "id": 2,
+              "reason": "target",
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 1.5700924586837752e-16,
+                "speedError": 1.1368683772161603e-13,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 2.0014830212433607e-16,
+                "flashDirectionError": 1.942097114741681e-15,
+                "targetDirectionError": 1.5700924586837752e-16
+              }
+            },
+            {
+              "id": 3,
+              "reason": "target",
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 1.5700924586837752e-16,
+                "speedError": 1.1368683772161603e-13,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 2.0014830212433607e-16,
+                "flashDirectionError": 1.942097114741681e-15,
+                "targetDirectionError": 1.5700924586837752e-16
+              }
+            }
+          ]
+        },
+        {
+          "id": "standing_fixture_exposes_player_to_muzzle_offset",
+          "pass": true,
+          "evidence": [
+            {
+              "player": {
+                "x": 1300,
+                "y": 1380,
+                "vx": 0,
+                "vy": 0
+              },
+              "muzzle": {
+                "x": 1355.385912195122,
+                "y": 1290.8229775609757
+              },
+              "target": {
+                "x": 1560,
+                "y": 1380
+              }
+            },
+            {
+              "player": {
+                "x": 1300,
+                "y": 1380,
+                "vx": 0,
+                "vy": 0
+              },
+              "muzzle": {
+                "x": 1359.5818146341464,
+                "y": 1290.8229229268293
+              },
+              "target": {
+                "x": 1560,
+                "y": 1380
+              }
+            },
+            {
+              "player": {
+                "x": 1300,
+                "y": 1380,
+                "vx": 0,
+                "vy": 0
+              },
+              "muzzle": {
+                "x": 1359.5818146341464,
+                "y": 1290.8229229268293
+              },
+              "target": {
+                "x": 1560,
+                "y": 1380
+              }
+            }
+          ]
+        },
+        {
+          "id": "oblique_shot_keeps_continuous_target_ray",
+          "pass": true,
+          "evidence": [
+            {
+              "id": 4,
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 0,
+                "speedError": 0,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 2.1210781103223385e-15,
+                "flashDirectionError": 2.9057317281871776e-15,
+                "targetDirectionError": 0
+              },
+              "vector": {
+                "x": 0.684093597270142,
+                "y": 0.729394235084153
+              }
+            },
+            {
+              "id": 5,
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 0,
+                "speedError": 0,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 2.220446049250313e-16,
+                "flashDirectionError": 1.4936523181711916e-15,
+                "targetDirectionError": 0
+              },
+              "vector": {
+                "x": 0.6751988475858341,
+                "y": 0.7376357612119694
+              }
+            },
+            {
+              "id": 6,
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 0,
+                "speedError": 0,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 2.220446049250313e-16,
+                "flashDirectionError": 1.4936523181711916e-15,
+                "targetDirectionError": 0
+              },
+              "vector": {
+                "x": 0.6751988475858341,
+                "y": 0.7376357612119694
+              }
+            }
+          ]
+        },
+        {
+          "id": "running_fire_uses_each_current_frame_muzzle",
+          "pass": true,
+          "evidence": [
+            {
+              "id": 7,
+              "action": "shoot_run_primary",
+              "frame": 0,
+              "player": {
+                "x": 1300,
+                "y": 1380,
+                "vx": 315,
+                "vy": 0
+              },
+              "muzzle": {
+                "x": 1359.5818146341464,
+                "y": 1290.8229229268293
+              },
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 0,
+                "speedError": 0,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 2.286089127109703e-15,
+                "flashDirectionError": 1.2008898127460164e-15,
+                "targetDirectionError": 0
+              }
+            },
+            {
+              "id": 8,
+              "action": "shoot_run_primary",
+              "frame": 3,
+              "player": {
+                "x": 1336.75,
+                "y": 1380,
+                "vx": 315,
+                "vy": 0
+              },
+              "muzzle": {
+                "x": 1394.1739297560976,
+                "y": 1290.8229229268293
+              },
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 1.1102230246251565e-16,
+                "speedError": 1.1368683772161603e-13,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 1.7554167342883505e-15,
+                "flashDirectionError": 9.550499576785472e-16,
+                "targetDirectionError": 1.1102230246251565e-16
+              }
+            },
+            {
+              "id": 9,
+              "action": "shoot_run_primary",
+              "frame": 8,
+              "player": {
+                "x": 1378.75,
+                "y": 1380,
+                "vx": 315,
+                "vy": 0
+              },
+              "muzzle": {
+                "x": 1438.3318146341464,
+                "y": 1290.8229229268293
+              },
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 0,
+                "speedError": 0,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 1.1801832636420706e-15,
+                "flashDirectionError": 1.9100999153570945e-15,
+                "targetDirectionError": 0
+              }
+            },
+            {
+              "id": 10,
+              "action": "shoot_run_primary",
+              "frame": 11,
+              "player": {
+                "x": 1415.5,
+                "y": 1380,
+                "vx": 315,
+                "vy": 0
+              },
+              "muzzle": {
+                "x": 1475.0818146341464,
+                "y": 1290.8229229268293
+              },
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 1.1102230246251565e-16,
+                "speedError": 1.1368683772161603e-13,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 3.486171011448121e-15,
+                "flashDirectionError": 1.1801832636420706e-15,
+                "targetDirectionError": 1.1102230246251565e-16
+              }
+            },
+            {
+              "id": 11,
+              "action": "shoot_run_primary",
+              "frame": 16,
+              "player": {
+                "x": 1457.5,
+                "y": 1380,
+                "vx": 315,
+                "vy": 0
+              },
+              "muzzle": {
+                "x": 1516.399051707317,
+                "y": 1290.8229229268293
+              },
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 1.5700924586837752e-16,
+                "speedError": 1.1368683772161603e-13,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 5.9787339602818175e-16,
+                "flashDirectionError": 4.965068306494546e-16,
+                "targetDirectionError": 1.5700924586837752e-16
+              }
+            }
+          ]
+        },
+        {
+          "id": "near_cursor_preserves_forward_continuous_aim",
+          "pass": true,
+          "evidence": [
+            {
+              "id": 12,
+              "reason": "near",
+              "aim": {
+                "direction": "right",
+                "vector": {
+                  "x": 1,
+                  "y": 0
+                },
+                "target": null,
+                "near": true
+              },
+              "vector": {
+                "x": 1,
+                "y": 0
+              },
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 0,
+                "speedError": 0,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 0,
+                "flashDirectionError": 0,
+                "targetDirectionError": null
+              }
+            },
+            {
+              "id": 13,
+              "reason": "near",
+              "aim": {
+                "direction": "right",
+                "vector": {
+                  "x": 1,
+                  "y": 0
+                },
+                "target": null,
+                "near": true
+              },
+              "vector": {
+                "x": 1,
+                "y": 0
+              },
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 0,
+                "speedError": 0,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 0,
+                "flashDirectionError": 0,
+                "targetDirectionError": null
+              }
+            },
+            {
+              "id": 14,
+              "reason": "near",
+              "aim": {
+                "direction": "right",
+                "vector": {
+                  "x": 1,
+                  "y": 0
+                },
+                "target": null,
+                "near": true
+              },
+              "vector": {
+                "x": 1,
+                "y": 0
+              },
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 0,
+                "speedError": 0,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 0,
+                "flashDirectionError": 0,
+                "targetDirectionError": null
+              }
+            },
+            {
+              "id": 15,
+              "reason": "near",
+              "aim": {
+                "direction": "right",
+                "vector": {
+                  "x": 1,
+                  "y": 0
+                },
+                "target": null,
+                "near": true
+              },
+              "vector": {
+                "x": 1,
+                "y": 0
+              },
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 0,
+                "speedError": 0,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 0,
+                "flashDirectionError": 0,
+                "targetDirectionError": null
+              }
+            }
+          ]
+        },
+        {
+          "id": "cursor_behind_muzzle_never_reverses_fire",
+          "pass": true,
+          "evidence": [
+            {
+              "id": 16,
+              "reason": "behind-muzzle",
+              "aim": {
+                "direction": "right",
+                "vector": {
+                  "x": 1,
+                  "y": 0
+                },
+                "target": {
+                  "x": 1325,
+                  "y": 1380
+                },
+                "near": false
+              },
+              "muzzle": {
+                "x": 1355.385912195122,
+                "y": 1290.8229775609757
+              },
+              "vector": {
+                "x": 1,
+                "y": 0
+              },
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 0,
+                "speedError": 0,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 0,
+                "flashDirectionError": 0,
+                "targetDirectionError": null
+              }
+            },
+            {
+              "id": 17,
+              "reason": "behind-muzzle",
+              "aim": {
+                "direction": "right",
+                "vector": {
+                  "x": 1,
+                  "y": 0
+                },
+                "target": {
+                  "x": 1325,
+                  "y": 1380
+                },
+                "near": false
+              },
+              "muzzle": {
+                "x": 1359.5818146341464,
+                "y": 1290.8229229268293
+              },
+              "vector": {
+                "x": 1,
+                "y": 0
+              },
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 0,
+                "speedError": 0,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 0,
+                "flashDirectionError": 0,
+                "targetDirectionError": null
+              }
+            },
+            {
+              "id": 18,
+              "reason": "behind-muzzle",
+              "aim": {
+                "direction": "right",
+                "vector": {
+                  "x": 1,
+                  "y": 0
+                },
+                "target": {
+                  "x": 1325,
+                  "y": 1380
+                },
+                "near": false
+              },
+              "muzzle": {
+                "x": 1359.5818146341464,
+                "y": 1290.8229229268293
+              },
+              "vector": {
+                "x": 1,
+                "y": 0
+              },
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 0,
+                "speedError": 0,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 0,
+                "flashDirectionError": 0,
+                "targetDirectionError": null
+              }
+            },
+            {
+              "id": 19,
+              "reason": "behind-muzzle",
+              "aim": {
+                "direction": "right",
+                "vector": {
+                  "x": 1,
+                  "y": 0
+                },
+                "target": {
+                  "x": 1325,
+                  "y": 1380
+                },
+                "near": false
+              },
+              "muzzle": {
+                "x": 1355.385912195122,
+                "y": 1290.8229775609757
+              },
+              "vector": {
+                "x": 1,
+                "y": 0
+              },
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 0,
+                "speedError": 0,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 0,
+                "flashDirectionError": 0,
+                "targetDirectionError": null
+              }
+            }
+          ]
+        },
+        {
+          "id": "rapid_release_press_respects_weapon_interval",
+          "pass": true,
+          "evidence": {
+            "count": 8,
+            "intervals": [
+              {
+                "from": 20,
+                "to": 21,
+                "elapsed": 118.69000000000005,
+                "required": 118
+              },
+              {
+                "from": 21,
+                "to": 22,
+                "elapsed": 129.30000000000018,
+                "required": 118
+              },
+              {
+                "from": 22,
+                "to": 23,
+                "elapsed": 127.88000000000056,
+                "required": 118
+              },
+              {
+                "from": 23,
+                "to": 24,
+                "elapsed": 126.32000000000016,
+                "required": 118
+              },
+              {
+                "from": 24,
+                "to": 25,
+                "elapsed": 124.74999999999955,
+                "required": 118
+              },
+              {
+                "from": 25,
+                "to": 26,
+                "elapsed": 123.01999999999998,
+                "required": 118
+              },
+              {
+                "from": 26,
+                "to": 27,
+                "elapsed": 132.03999999999905,
+                "required": 118
+              }
+            ]
+          }
+        },
+        {
+          "id": "charged_event_uses_real_projectile_vector",
+          "pass": true,
+          "evidence": {
+            "shots": [
+              {
+                "id": 28,
+                "errors": {
+                  "spawnError": 0,
+                  "originError": 0,
+                  "velocityError": 0,
+                  "speedError": 0,
+                  "trailOriginError": 0,
+                  "flashOriginError": 0,
+                  "trailDirectionError": 1.6653345369377348e-15,
+                  "flashDirectionError": 3.1401849173675503e-16,
+                  "targetDirectionError": 0
+                },
+                "shot": {
+                  "vector": {
+                    "x": 0.7871956107740173,
+                    "y": 0.6167033893032546
+                  },
+                  "target": {
+                    "x": 1550,
+                    "y": 1440
+                  },
+                  "reason": "target",
+                  "origin": {
+                    "x": 1359.5818146341464,
+                    "y": 1290.8229229268293
+                  },
+                  "blockedAt": null
+                }
+              }
+            ],
+            "events": [
+              {
+                "sequence": 2,
+                "instanceId": 1,
+                "actionId": "charged_shot_primary",
+                "type": "fire",
+                "phaseMs": 800,
+                "at": 5262.286666666668,
+                "weaponId": "compact_rifle",
+                "direction": "right",
+                "muzzle": {
+                  "x": 1359.5818146341464,
+                  "y": 1290.8229229268293
+                },
+                "vector": {
+                  "x": 0.7871956107740173,
+                  "y": 0.6167033893032546
+                },
+                "target": {
+                  "x": 1550,
+                  "y": 1440
+                },
+                "shotReason": "target",
+                "blockedAt": null,
+                "processedAt": 5273.656666666669
+              }
+            ]
+          }
+        },
+        {
+          "id": "one_projectile_settles_exactly_one_hit_on_overlapping_targets",
+          "pass": true,
+          "evidence": {
+            "shots": [
+              {
+                "id": 29,
+                "label": "single_hit_two_targets",
+                "time": 5518.676666666668,
+                "frame": 474,
+                "player": {
+                  "x": 1300,
+                  "y": 1380,
+                  "vx": 0,
+                  "vy": 0
+                },
+                "action": "shoot_stand_primary",
+                "displayFrame": 0,
+                "aim": {
+                  "direction": "right",
+                  "vector": {
+                    "x": 0.9728062146853668,
+                    "y": -0.23162052730603971
+                  },
+                  "target": {
+                    "x": 1510,
+                    "y": 1330
+                  },
+                  "near": false
+                },
+                "pose": {
+                  "muzzle": {
+                    "x": 1355.385912195122,
+                    "y": 1290.8229775609757
+                  },
+                  "grip": {
+                    "x": 1318.5818380487806,
+                    "y": 1297.467527804878
+                  },
+                  "vector": {
+                    "x": 0.9728062146853668,
+                    "y": -0.23162052730603971
+                  },
+                  "frame": 0
+                },
+                "weapon": {
+                  "id": "compact_rifle",
+                  "shotInterval": 118,
+                  "bulletSpeed": 820
+                },
+                "bullet": {
+                  "spawn": {
+                    "x": 1355.385912195122,
+                    "y": 1290.8229775609757
+                  },
+                  "position": {
+                    "x": 1355.385912195122,
+                    "y": 1290.8229775609757
+                  },
+                  "velocity": {
+                    "x": 794.8795597330559,
+                    "y": 201.41123483704453
+                  },
+                  "bornAt": 5518.676666666668,
+                  "life": 620,
+                  "visible": true
+                },
+                "shot": {
+                  "vector": {
+                    "x": 0.9693653167476292,
+                    "y": 0.245623457118347
+                  },
+                  "target": {
+                    "x": 1510,
+                    "y": 1330
+                  },
+                  "reason": "target",
+                  "origin": {
+                    "x": 1355.385912195122,
+                    "y": 1290.8229775609757
+                  },
+                  "blockedAt": null
+                },
+                "trail": {
+                  "from": {
+                    "x": 1355.385912195122,
+                    "y": 1290.8229775609757
+                  },
+                  "to": {
+                    "x": 1318.5500301587122,
+                    "y": 1281.4892861904784
+                  }
+                },
+                "flash": {
+                  "from": {
+                    "x": 1355.385912195122,
+                    "y": 1290.8229775609757
+                  },
+                  "to": {
+                    "x": 1382.5281410640557,
+                    "y": 1297.7004343602894
+                  }
+                },
+                "removed": {
+                  "time": 5682.596666666668,
+                  "frame": 487,
+                  "sameFrame": false
+                }
+              }
+            ],
+            "before": {
+              "time": 5505.566666666668,
+              "x": 1300,
+              "y": 1380,
+              "vx": 0,
+              "vy": 0,
+              "hits": 0,
+              "nextShotAt": 5391.656666666669,
+              "paused": false,
+              "held": false,
+              "aim": {
+                "direction": "right",
+                "vector": {
+                  "x": 0.9728062146853668,
+                  "y": -0.23162052730603971
+                },
+                "target": {
+                  "x": 1510,
+                  "y": 1330
+                },
+                "near": false
+              },
+              "muzzle": {
+                "x": 1354.240179512195,
+                "y": 1311.8429190243903
+              },
+              "bullets": [],
+              "targets": [
+                {
+                  "id": 9000,
+                  "x": 1510,
+                  "y": 1330.1680909899487,
+                  "hp": 10,
+                  "active": true
+                },
+                {
+                  "id": 9001,
+                  "x": 1510,
+                  "y": 1330.1680909899487,
+                  "hp": 10,
+                  "active": true
+                }
+              ],
+              "count": 28
+            },
+            "after": {
+              "time": 6149.816666666669,
+              "x": 1300,
+              "y": 1380,
+              "vx": 0,
+              "vy": 0,
+              "hits": 1,
+              "nextShotAt": 5636.676666666668,
+              "paused": false,
+              "held": false,
+              "aim": {
+                "direction": "right",
+                "vector": {
+                  "x": 0.9728062146853668,
+                  "y": -0.23162052730603971
+                },
+                "target": {
+                  "x": 1510,
+                  "y": 1330
+                },
+                "near": false
+              },
+              "muzzle": {
+                "x": 1354.240179512195,
+                "y": 1311.842864390244
+              },
+              "bullets": [],
+              "targets": [
+                {
+                  "id": 9000,
+                  "x": 1510,
+                  "y": 1331.5170417754703,
+                  "hp": 9,
+                  "active": true
+                },
+                {
+                  "id": 9001,
+                  "x": 1510,
+                  "y": 1331.5170417754703,
+                  "hp": 10,
+                  "active": true
+                }
+              ],
+              "count": 29
+            }
+          }
+        },
+        {
+          "id": "no_browser_runtime_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "errors": [],
+      "fixtures": [
+        {
+          "type": "asset_warming_and_empty_floor",
+          "actions": [
+            "idle",
+            "run",
+            "shoot_stand",
+            "shoot_run",
+            "charged"
+          ],
+          "directions": [
+            "right",
+            "down_right",
+            "left"
+          ]
+        },
+        {
+          "type": "player_position",
+          "x": 1300,
+          "y": 1380
+        },
+        {
+          "type": "player_position",
+          "x": 1300,
+          "y": 1380
+        },
+        {
+          "type": "player_position",
+          "x": 1300,
+          "y": 1380
+        },
+        {
+          "type": "player_position",
+          "x": 1300,
+          "y": 1380
+        },
+        {
+          "type": "stationary_targets",
+          "points": [
+            {
+              "x": 1510,
+              "y": 1330
+            },
+            {
+              "x": 1510,
+              "y": 1330
+            }
+          ],
+          "hp": 10,
+          "notes": "Real scene targets; no movement route or attacks in this isolated collision fixture."
+        }
+      ],
+      "traceFile": "file_training_trace.json",
+      "shotCount": 29,
+      "frameCount": 519
+    },
+    {
+      "entry": "index",
+      "protocol": "file",
+      "url": "file:///D:/github/he2gl/public/index.html",
+      "checks": [
+        {
+          "id": "standing_muzzle_origin_and_all_effects_share_target_ray",
+          "pass": true,
+          "evidence": [
+            {
+              "id": 1,
+              "reason": "target",
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 1.2412670766236366e-16,
+                "speedError": 1.1368683772161603e-13,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 1.0007415106216803e-15,
+                "flashDirectionError": 4.6287779645732766e-15,
+                "targetDirectionError": 1.2412670766236366e-16
+              }
+            },
+            {
+              "id": 2,
+              "reason": "target",
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 1.5700924586837752e-16,
+                "speedError": 1.1368683772161603e-13,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 2.0014830212433607e-16,
+                "flashDirectionError": 1.942097114741681e-15,
+                "targetDirectionError": 1.5700924586837752e-16
+              }
+            },
+            {
+              "id": 3,
+              "reason": "target",
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 1.5700924586837752e-16,
+                "speedError": 1.1368683772161603e-13,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 2.0014830212433607e-16,
+                "flashDirectionError": 1.942097114741681e-15,
+                "targetDirectionError": 1.5700924586837752e-16
+              }
+            }
+          ]
+        },
+        {
+          "id": "standing_fixture_exposes_player_to_muzzle_offset",
+          "pass": true,
+          "evidence": [
+            {
+              "player": {
+                "x": 1300,
+                "y": 1380,
+                "vx": 0,
+                "vy": 0
+              },
+              "muzzle": {
+                "x": 1355.385912195122,
+                "y": 1290.8229775609757
+              },
+              "target": {
+                "x": 1560,
+                "y": 1380
+              }
+            },
+            {
+              "player": {
+                "x": 1300,
+                "y": 1380,
+                "vx": 0,
+                "vy": 0
+              },
+              "muzzle": {
+                "x": 1359.5818146341464,
+                "y": 1290.8229229268293
+              },
+              "target": {
+                "x": 1560,
+                "y": 1380
+              }
+            },
+            {
+              "player": {
+                "x": 1300,
+                "y": 1380,
+                "vx": 0,
+                "vy": 0
+              },
+              "muzzle": {
+                "x": 1359.5818146341464,
+                "y": 1290.8229229268293
+              },
+              "target": {
+                "x": 1560,
+                "y": 1380
+              }
+            }
+          ]
+        },
+        {
+          "id": "oblique_shot_keeps_continuous_target_ray",
+          "pass": true,
+          "evidence": [
+            {
+              "id": 4,
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 0,
+                "speedError": 0,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 2.1210781103223385e-15,
+                "flashDirectionError": 2.9057317281871776e-15,
+                "targetDirectionError": 0
+              },
+              "vector": {
+                "x": 0.684093597270142,
+                "y": 0.729394235084153
+              }
+            },
+            {
+              "id": 5,
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 0,
+                "speedError": 0,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 2.220446049250313e-16,
+                "flashDirectionError": 1.4936523181711916e-15,
+                "targetDirectionError": 0
+              },
+              "vector": {
+                "x": 0.6751988475858341,
+                "y": 0.7376357612119694
+              }
+            }
+          ]
+        },
+        {
+          "id": "running_fire_uses_each_current_frame_muzzle",
+          "pass": true,
+          "evidence": [
+            {
+              "id": 6,
+              "action": "shoot_run_primary",
+              "frame": 0,
+              "player": {
+                "x": 1300,
+                "y": 1380,
+                "vx": 315,
+                "vy": 0
+              },
+              "muzzle": {
+                "x": 1359.5818146341464,
+                "y": 1290.8229229268293
+              },
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 0,
+                "speedError": 0,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 2.286089127109703e-15,
+                "flashDirectionError": 1.2008898127460164e-15,
+                "targetDirectionError": 0
+              }
+            },
+            {
+              "id": 7,
+              "action": "shoot_run_primary",
+              "frame": 3,
+              "player": {
+                "x": 1336.75,
+                "y": 1380,
+                "vx": 315,
+                "vy": 0
+              },
+              "muzzle": {
+                "x": 1394.1739297560976,
+                "y": 1290.8229229268293
+              },
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 1.1102230246251565e-16,
+                "speedError": 1.1368683772161603e-13,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 4.0029660424867215e-16,
+                "flashDirectionError": 2.956196833035906e-15,
+                "targetDirectionError": 1.1102230246251565e-16
+              }
+            },
+            {
+              "id": 8,
+              "action": "shoot_run_primary",
+              "frame": 7,
+              "player": {
+                "x": 1373.5,
+                "y": 1380,
+                "vx": 315,
+                "vy": 0
+              },
+              "muzzle": {
+                "x": 1433.0818146341464,
+                "y": 1290.8229229268293
+              },
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 1.5700924586837752e-16,
+                "speedError": 1.1368683772161603e-13,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 2.0651342011721887e-15,
+                "flashDirectionError": 5.551115123125783e-16,
+                "targetDirectionError": 1.5700924586837752e-16
+              }
+            },
+            {
+              "id": 9,
+              "action": "shoot_run_primary",
+              "frame": 11,
+              "player": {
+                "x": 1410.25,
+                "y": 1380,
+                "vx": 315,
+                "vy": 0
+              },
+              "muzzle": {
+                "x": 1469.8318146341464,
+                "y": 1290.8229229268293
+              },
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 0,
+                "speedError": 0,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 7.850462293418876e-16,
+                "flashDirectionError": 3.7105374255538066e-15,
+                "targetDirectionError": 0
+              }
+            }
+          ]
+        },
+        {
+          "id": "near_cursor_preserves_forward_continuous_aim",
+          "pass": true,
+          "evidence": [
+            {
+              "id": 10,
+              "reason": "near",
+              "aim": {
+                "direction": "right",
+                "vector": {
+                  "x": 1,
+                  "y": 0
+                },
+                "target": null,
+                "near": true
+              },
+              "vector": {
+                "x": 1,
+                "y": 0
+              },
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 0,
+                "speedError": 0,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 0,
+                "flashDirectionError": 0,
+                "targetDirectionError": null
+              }
+            },
+            {
+              "id": 11,
+              "reason": "near",
+              "aim": {
+                "direction": "right",
+                "vector": {
+                  "x": 1,
+                  "y": 0
+                },
+                "target": null,
+                "near": true
+              },
+              "vector": {
+                "x": 1,
+                "y": 0
+              },
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 0,
+                "speedError": 0,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 0,
+                "flashDirectionError": 0,
+                "targetDirectionError": null
+              }
+            },
+            {
+              "id": 12,
+              "reason": "near",
+              "aim": {
+                "direction": "right",
+                "vector": {
+                  "x": 1,
+                  "y": 0
+                },
+                "target": null,
+                "near": true
+              },
+              "vector": {
+                "x": 1,
+                "y": 0
+              },
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 0,
+                "speedError": 0,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 0,
+                "flashDirectionError": 0,
+                "targetDirectionError": null
+              }
+            },
+            {
+              "id": 13,
+              "reason": "near",
+              "aim": {
+                "direction": "right",
+                "vector": {
+                  "x": 1,
+                  "y": 0
+                },
+                "target": null,
+                "near": true
+              },
+              "vector": {
+                "x": 1,
+                "y": 0
+              },
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 0,
+                "speedError": 0,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 0,
+                "flashDirectionError": 0,
+                "targetDirectionError": null
+              }
+            }
+          ]
+        },
+        {
+          "id": "cursor_behind_muzzle_never_reverses_fire",
+          "pass": true,
+          "evidence": [
+            {
+              "id": 14,
+              "reason": "behind-muzzle",
+              "aim": {
+                "direction": "right",
+                "vector": {
+                  "x": 1,
+                  "y": 0
+                },
+                "target": {
+                  "x": 1325,
+                  "y": 1380
+                },
+                "near": false
+              },
+              "muzzle": {
+                "x": 1355.385912195122,
+                "y": 1290.8229775609757
+              },
+              "vector": {
+                "x": 1,
+                "y": 0
+              },
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 0,
+                "speedError": 0,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 0,
+                "flashDirectionError": 0,
+                "targetDirectionError": null
+              }
+            },
+            {
+              "id": 15,
+              "reason": "behind-muzzle",
+              "aim": {
+                "direction": "right",
+                "vector": {
+                  "x": 1,
+                  "y": 0
+                },
+                "target": {
+                  "x": 1325,
+                  "y": 1380
+                },
+                "near": false
+              },
+              "muzzle": {
+                "x": 1359.5818146341464,
+                "y": 1290.8229229268293
+              },
+              "vector": {
+                "x": 1,
+                "y": 0
+              },
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 0,
+                "speedError": 0,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 0,
+                "flashDirectionError": 0,
+                "targetDirectionError": null
+              }
+            },
+            {
+              "id": 16,
+              "reason": "behind-muzzle",
+              "aim": {
+                "direction": "right",
+                "vector": {
+                  "x": 1,
+                  "y": 0
+                },
+                "target": {
+                  "x": 1325,
+                  "y": 1380
+                },
+                "near": false
+              },
+              "muzzle": {
+                "x": 1359.5818146341464,
+                "y": 1290.8229229268293
+              },
+              "vector": {
+                "x": 1,
+                "y": 0
+              },
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 0,
+                "speedError": 0,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 0,
+                "flashDirectionError": 0,
+                "targetDirectionError": null
+              }
+            },
+            {
+              "id": 17,
+              "reason": "behind-muzzle",
+              "aim": {
+                "direction": "right",
+                "vector": {
+                  "x": 1,
+                  "y": 0
+                },
+                "target": {
+                  "x": 1325,
+                  "y": 1380
+                },
+                "near": false
+              },
+              "muzzle": {
+                "x": 1355.385912195122,
+                "y": 1290.8229775609757
+              },
+              "vector": {
+                "x": 1,
+                "y": 0
+              },
+              "errors": {
+                "spawnError": 0,
+                "originError": 0,
+                "velocityError": 0,
+                "speedError": 0,
+                "trailOriginError": 0,
+                "flashOriginError": 0,
+                "trailDirectionError": 0,
+                "flashDirectionError": 0,
+                "targetDirectionError": null
+              }
+            }
+          ]
+        },
+        {
+          "id": "rapid_release_press_respects_weapon_interval",
+          "pass": true,
+          "evidence": {
+            "count": 8,
+            "intervals": [
+              {
+                "from": 18,
+                "to": 19,
+                "elapsed": 123.27000000000044,
+                "required": 118
+              },
+              {
+                "from": 19,
+                "to": 20,
+                "elapsed": 132.67999999999938,
+                "required": 118
+              },
+              {
+                "from": 20,
+                "to": 21,
+                "elapsed": 130.80000000000064,
+                "required": 118
+              },
+              {
+                "from": 21,
+                "to": 22,
+                "elapsed": 119.16000000000031,
+                "required": 118
+              },
+              {
+                "from": 22,
+                "to": 23,
+                "elapsed": 118.87000000000035,
+                "required": 118
+              },
+              {
+                "from": 23,
+                "to": 24,
+                "elapsed": 128.28999999999996,
+                "required": 118
+              },
+              {
+                "from": 24,
+                "to": 25,
+                "elapsed": 126.76000000000022,
+                "required": 118
+              }
+            ]
+          }
+        },
+        {
+          "id": "formal_pause_freezes_simulation_and_projectiles",
+          "pass": true,
+          "evidence": {
+            "paused": {
+              "time": 4088.8566666665774,
+              "x": 1315.75,
+              "y": 1380,
+              "vx": 0,
+              "vy": 0,
+              "hits": 0,
+              "nextShotAt": 4167.156666666578,
+              "paused": true,
+              "held": false,
+              "aim": {
+                "direction": "right",
+                "vector": {
+                  "x": 1,
+                  "y": 0
+                },
+                "target": null,
+                "near": false
+              },
+              "muzzle": {
+                "x": 1370.0734009756097,
+                "y": 1290.8229229268293
+              },
+              "bullets": [
+                {
+                  "x": 2045.3346581289784,
+                  "y": 1591.5235571642409,
+                  "life": 32.160000000000316,
+                  "bornAt": 3171.0166666665764
+                },
+                {
+                  "x": 1945.5978852595197,
+                  "y": 1548.0552479798937,
+                  "life": 164.8400000000005,
+                  "bornAt": 3303.6966666665758
+                },
+                {
+                  "x": 1847.274325632408,
+                  "y": 1505.2028599687949,
+                  "life": 295.64000000000027,
+                  "bornAt": 3434.4966666665764
+                },
+                {
+                  "x": 1757.700660761103,
+                  "y": 1466.1639413495093,
+                  "life": 414.8000000000002,
+                  "bornAt": 3553.6566666665767
+                },
+                {
+                  "x": 1668.3449915495219,
+                  "y": 1427.2200318473735,
+                  "life": 533.6700000000004,
+                  "bornAt": 3672.526666666577
+                },
+                {
+                  "x": 1571.9082219427773,
+                  "y": 1385.18996412609,
+                  "life": 661.9600000000004,
+                  "bornAt": 3800.816666666577
+                },
+                {
+                  "x": 1476.6215673683682,
+                  "y": 1343.661151402184,
+                  "life": 788.7200000000001,
+                  "bornAt": 3927.5766666665772
+                },
+                {
+                  "x": 1388.6583083172955,
+                  "y": 1304.0194968011897,
+                  "life": 910.3000000000001,
+                  "bornAt": 4049.1566666665776
+                }
+              ],
+              "targets": [],
+              "count": 26
+            },
+            "frozen": {
+              "time": 4088.8566666665774,
+              "x": 1315.75,
+              "y": 1380,
+              "vx": 0,
+              "vy": 0,
+              "hits": 0,
+              "nextShotAt": 4167.156666666578,
+              "paused": true,
+              "held": false,
+              "aim": {
+                "direction": "right",
+                "vector": {
+                  "x": 1,
+                  "y": 0
+                },
+                "target": null,
+                "near": false
+              },
+              "muzzle": {
+                "x": 1370.0734009756097,
+                "y": 1290.8229229268293
+              },
+              "bullets": [
+                {
+                  "x": 2045.3346581289784,
+                  "y": 1591.5235571642409,
+                  "life": 32.160000000000316,
+                  "bornAt": 3171.0166666665764
+                },
+                {
+                  "x": 1945.5978852595197,
+                  "y": 1548.0552479798937,
+                  "life": 164.8400000000005,
+                  "bornAt": 3303.6966666665758
+                },
+                {
+                  "x": 1847.274325632408,
+                  "y": 1505.2028599687949,
+                  "life": 295.64000000000027,
+                  "bornAt": 3434.4966666665764
+                },
+                {
+                  "x": 1757.700660761103,
+                  "y": 1466.1639413495093,
+                  "life": 414.8000000000002,
+                  "bornAt": 3553.6566666665767
+                },
+                {
+                  "x": 1668.3449915495219,
+                  "y": 1427.2200318473735,
+                  "life": 533.6700000000004,
+                  "bornAt": 3672.526666666577
+                },
+                {
+                  "x": 1571.9082219427773,
+                  "y": 1385.18996412609,
+                  "life": 661.9600000000004,
+                  "bornAt": 3800.816666666577
+                },
+                {
+                  "x": 1476.6215673683682,
+                  "y": 1343.661151402184,
+                  "life": 788.7200000000001,
+                  "bornAt": 3927.5766666665772
+                },
+                {
+                  "x": 1388.6583083172955,
+                  "y": 1304.0194968011897,
+                  "life": 910.3000000000001,
+                  "bornAt": 4049.1566666665776
+                }
+              ],
+              "targets": [],
+              "count": 26
+            }
+          }
+        },
+        {
+          "id": "formal_resume_does_not_restore_old_fire_or_movement",
+          "pass": true,
+          "evidence": {
+            "time": 4486.096666666579,
+            "x": 1315.75,
+            "y": 1380,
+            "vx": 0,
+            "vy": 0,
+            "hits": 0,
+            "nextShotAt": 4167.156666666578,
+            "paused": false,
+            "held": false,
+            "aim": {
+              "direction": "right",
+              "vector": {
+                "x": 1,
+                "y": 0
+              },
+              "target": null,
+              "near": false
+            },
+            "muzzle": {
+              "x": 1369.990179512195,
+              "y": 1311.842864390244
+            },
+            "bullets": [
+              {
+                "x": 2056.3096120323107,
+                "y": 1596.3067747862765,
+                "life": 17.560000000000024,
+                "bornAt": 3553.6566666665767
+              },
+              {
+                "x": 1966.9539428207295,
+                "y": 1557.3628652841408,
+                "life": 136.43000000000012,
+                "bornAt": 3672.526666666577
+              },
+              {
+                "x": 1870.5171732139852,
+                "y": 1515.3327975628572,
+                "life": 264.7200000000001,
+                "bornAt": 3800.816666666577
+              },
+              {
+                "x": 1775.230518639576,
+                "y": 1473.8039848389512,
+                "life": 391.47999999999985,
+                "bornAt": 3927.5766666665772
+              },
+              {
+                "x": 1686.4307792429352,
+                "y": 1436.0650133213637,
+                "life": 513.0599999999998,
+                "bornAt": 4049.1566666665776
+              }
+            ],
+            "targets": [],
+            "count": 26
+          }
+        },
+        {
+          "id": "wall_blocks_real_mouse_projectile_before_target",
+          "pass": true,
+          "evidence": {
+            "shots": [
+              {
+                "id": 27,
+                "label": "wall_travel",
+                "time": 4730.1666666665815,
+                "frame": 454,
+                "player": {
+                  "x": 800,
+                  "y": 1150,
+                  "vx": 0,
+                  "vy": 0
+                },
+                "action": "shoot_stand_primary",
+                "displayFrame": 0,
+                "aim": {
+                  "direction": "right",
+                  "vector": {
+                    "x": 0.9933073803012537,
+                    "y": -0.11550085817456437
+                  },
+                  "target": {
+                    "x": 1230,
+                    "y": 1100
+                  },
+                  "near": false
+                },
+                "pose": {
+                  "muzzle": {
+                    "x": 855.3859121951219,
+                    "y": 1060.8229775609757
+                  },
+                  "grip": {
+                    "x": 818.5818380487805,
+                    "y": 1067.467527804878
+                  },
+                  "vector": {
+                    "x": 0.9933073803012537,
+                    "y": -0.11550085817456437
+                  },
+                  "frame": 0
+                },
+                "weapon": {
+                  "id": "compact_rifle",
+                  "shotInterval": 118,
+                  "bulletSpeed": 820
+                },
+                "bullet": {
+                  "spawn": {
+                    "x": 855.3859121951219,
+                    "y": 1060.8229775609757
+                  },
+                  "position": {
+                    "x": 855.3859121951219,
+                    "y": 1060.8229775609757
+                  },
+                  "velocity": {
+                    "x": 815.5523167492793,
+                    "y": 85.29020251402495
+                  },
+                  "bornAt": 4730.1666666665815,
+                  "life": 620,
+                  "visible": true
+                },
+                "shot": {
+                  "vector": {
+                    "x": 0.9945759960357065,
+                    "y": 0.10401244209027434
+                  },
+                  "target": {
+                    "x": 1230,
+                    "y": 1100
+                  },
+                  "reason": "target",
+                  "origin": {
+                    "x": 855.3859121951219,
+                    "y": 1060.8229775609757
+                  },
+                  "blockedAt": null
+                },
+                "trail": {
+                  "from": {
+                    "x": 855.3859121951219,
+                    "y": 1060.8229775609757
+                  },
+                  "to": {
+                    "x": 817.5920243457651,
+                    "y": 1056.8705047615454
+                  }
+                },
+                "flash": {
+                  "from": {
+                    "x": 855.3859121951219,
+                    "y": 1060.8229775609757
+                  },
+                  "to": {
+                    "x": 883.2340400841217,
+                    "y": 1063.7353259395034
+                  }
+                },
+                "removed": {
+                  "time": 4803.636666666581,
+                  "frame": 461,
+                  "sameFrame": false
+                }
+              }
+            ],
+            "before": {
+              "time": 4719.586666666582,
+              "x": 800,
+              "y": 1150,
+              "vx": 0,
+              "vy": 0,
+              "hits": 0,
+              "nextShotAt": 4167.156666666578,
+              "paused": false,
+              "held": false,
+              "aim": {
+                "direction": "right",
+                "vector": {
+                  "x": 0.9933073803012537,
+                  "y": -0.11550085817456437
+                },
+                "target": {
+                  "x": 1230,
+                  "y": 1100
+                },
+                "near": false
+              },
+              "muzzle": {
+                "x": 854.2401795121951,
+                "y": 1081.842864390244
+              },
+              "bullets": [],
+              "targets": [
+                {
+                  "id": 1,
+                  "x": 1230,
+                  "y": 1128,
+                  "hp": 10,
+                  "active": true
+                }
+              ],
+              "count": 26
+            },
+            "after": {
+              "time": 5048.996666666582,
+              "x": 800,
+              "y": 1150,
+              "vx": 0,
+              "vy": 0,
+              "hits": 0,
+              "nextShotAt": 4848.1666666665815,
+              "paused": false,
+              "held": false,
+              "aim": {
+                "direction": "right",
+                "vector": {
+                  "x": 0.9933073803012537,
+                  "y": -0.11550085817456437
+                },
+                "target": {
+                  "x": 1230,
+                  "y": 1100
+                },
+                "near": false
+              },
+              "muzzle": {
+                "x": 854.2401795121951,
+                "y": 1081.8429190243903
+              },
+              "bullets": [],
+              "targets": [
+                {
+                  "id": 1,
+                  "x": 1230,
+                  "y": 1128,
+                  "hp": 10,
+                  "active": true
+                }
+              ],
+              "count": 27
+            }
+          }
+        },
+        {
+          "id": "obstructed_muzzle_has_no_flash_trail_or_damage",
+          "pass": true,
+          "evidence": {
+            "shots": [
+              {
+                "id": 28,
+                "label": "muzzle_in_cover",
+                "time": 5298.9966666665805,
+                "frame": 504,
+                "player": {
+                  "x": 900,
+                  "y": 1140,
+                  "vx": 0,
+                  "vy": 0
+                },
+                "action": "shoot_stand_primary",
+                "displayFrame": 0,
+                "aim": {
+                  "direction": "right",
+                  "vector": {
+                    "x": 0.9838699100999075,
+                    "y": -0.1788854381999832
+                  },
+                  "target": {
+                    "x": 1230,
+                    "y": 1080
+                  },
+                  "near": false
+                },
+                "pose": {
+                  "muzzle": {
+                    "x": 955.3859121951219,
+                    "y": 1050.8229775609757
+                  },
+                  "grip": {
+                    "x": 918.5818380487805,
+                    "y": 1057.467527804878
+                  },
+                  "vector": {
+                    "x": 0.9838699100999075,
+                    "y": -0.1788854381999832
+                  },
+                  "frame": 0
+                },
+                "weapon": {
+                  "id": "compact_rifle",
+                  "shotInterval": 118,
+                  "bulletSpeed": 820
+                },
+                "bullet": {
+                  "spawn": {
+                    "x": 955.3859121951219,
+                    "y": 1050.8229775609757
+                  },
+                  "position": {
+                    "x": 955.3859121951219,
+                    "y": 1050.8229775609757
+                  },
+                  "velocity": {
+                    "x": 815.4105339942354,
+                    "y": 86.63521830777682
+                  },
+                  "bornAt": 5298.9966666665805,
+                  "life": 0,
+                  "visible": false
+                },
+                "shot": {
+                  "vector": {
+                    "x": 0.9944030902368725,
+                    "y": 0.10565270525338637
+                  },
+                  "target": {
+                    "x": 1230,
+                    "y": 1080
+                  },
+                  "reason": "target",
+                  "origin": {
+                    "x": 955.3859121951219,
+                    "y": 1050.8229775609757
+                  },
+                  "blockedAt": {
+                    "x": 915,
+                    "y": 1067.5936954752146
+                  }
+                },
+                "trail": null,
+                "flash": null,
+                "removed": {
+                  "time": 5298.9966666665805,
+                  "frame": 504,
+                  "sameFrame": true
+                }
+              }
+            ],
+            "before": {
+              "time": 5287.426666666581,
+              "x": 900,
+              "y": 1140,
+              "vx": 0,
+              "vy": 0,
+              "hits": 0,
+              "nextShotAt": 4848.1666666665815,
+              "paused": false,
+              "held": false,
+              "aim": {
+                "direction": "right",
+                "vector": {
+                  "x": 0.9838699100999075,
+                  "y": -0.1788854381999832
+                },
+                "target": {
+                  "x": 1230,
+                  "y": 1080
+                },
+                "near": false
+              },
+              "muzzle": {
+                "x": 954.2401795121951,
+                "y": 1071.842864390244
+              },
+              "bullets": [],
+              "targets": [
+                {
+                  "id": 5,
+                  "x": 1230,
+                  "y": 1108,
+                  "hp": 10,
+                  "active": true
+                }
+              ],
+              "count": 27
+            },
+            "after": {
+              "time": 5481.99666666658,
+              "x": 900,
+              "y": 1140,
+              "vx": 0,
+              "vy": 0,
+              "hits": 0,
+              "nextShotAt": 5416.9966666665805,
+              "paused": false,
+              "held": false,
+              "aim": {
+                "direction": "right",
+                "vector": {
+                  "x": 0.9838699100999075,
+                  "y": -0.1788854381999832
+                },
+                "target": {
+                  "x": 1230,
+                  "y": 1080
+                },
+                "near": false
+              },
+              "muzzle": {
+                "x": 954.2401795121951,
+                "y": 1071.842864390244
+              },
+              "bullets": [],
+              "targets": [
+                {
+                  "id": 5,
+                  "x": 1230,
+                  "y": 1108,
+                  "hp": 10,
+                  "active": true
+                }
+              ],
+              "count": 28
+            }
+          }
+        },
+        {
+          "id": "creation_observer_captures_same_frame_destroyed_bullet",
+          "pass": true,
+          "evidence": [
+            {
+              "id": 28,
+              "createdFrame": 504,
+              "removed": {
+                "time": 5298.9966666665805,
+                "frame": 504,
+                "sameFrame": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "one_projectile_settles_exactly_one_hit_on_overlapping_targets",
+          "pass": true,
+          "evidence": {
+            "shots": [
+              {
+                "id": 29,
+                "label": "single_hit_two_targets",
+                "time": 5728.106666666578,
+                "frame": 542,
+                "player": {
+                  "x": 1300,
+                  "y": 1380,
+                  "vx": 0,
+                  "vy": 0
+                },
+                "action": "shoot_stand_primary",
+                "displayFrame": 0,
+                "aim": {
+                  "direction": "right",
+                  "vector": {
+                    "x": 0.9728062146853668,
+                    "y": -0.23162052730603971
+                  },
+                  "target": {
+                    "x": 1510,
+                    "y": 1330
+                  },
+                  "near": false
+                },
+                "pose": {
+                  "muzzle": {
+                    "x": 1355.385912195122,
+                    "y": 1290.8229775609757
+                  },
+                  "grip": {
+                    "x": 1318.5818380487806,
+                    "y": 1297.467527804878
+                  },
+                  "vector": {
+                    "x": 0.9728062146853668,
+                    "y": -0.23162052730603971
+                  },
+                  "frame": 0
+                },
+                "weapon": {
+                  "id": "compact_rifle",
+                  "shotInterval": 118,
+                  "bulletSpeed": 820
+                },
+                "bullet": {
+                  "spawn": {
+                    "x": 1355.385912195122,
+                    "y": 1290.8229775609757
+                  },
+                  "position": {
+                    "x": 1355.385912195122,
+                    "y": 1290.8229775609757
+                  },
+                  "velocity": {
+                    "x": 794.8795597330559,
+                    "y": 201.41123483704453
+                  },
+                  "bornAt": 5728.106666666578,
+                  "life": 620,
+                  "visible": true
+                },
+                "shot": {
+                  "vector": {
+                    "x": 0.9693653167476292,
+                    "y": 0.245623457118347
+                  },
+                  "target": {
+                    "x": 1510,
+                    "y": 1330
+                  },
+                  "reason": "target",
+                  "origin": {
+                    "x": 1355.385912195122,
+                    "y": 1290.8229775609757
+                  },
+                  "blockedAt": null
+                },
+                "trail": {
+                  "from": {
+                    "x": 1355.385912195122,
+                    "y": 1290.8229775609757
+                  },
+                  "to": {
+                    "x": 1318.5500301587122,
+                    "y": 1281.4892861904784
+                  }
+                },
+                "flash": {
+                  "from": {
+                    "x": 1355.385912195122,
+                    "y": 1290.8229775609757
+                  },
+                  "to": {
+                    "x": 1382.5281410640557,
+                    "y": 1297.7004343602894
+                  }
+                },
+                "removed": {
+                  "time": 5888.546666666578,
+                  "frame": 557,
+                  "sameFrame": false
+                }
+              }
+            ],
+            "before": {
+              "time": 5716.9066666665785,
+              "x": 1300,
+              "y": 1380,
+              "vx": 0,
+              "vy": 0,
+              "hits": 0,
+              "nextShotAt": 5416.9966666665805,
+              "paused": false,
+              "held": false,
+              "aim": {
+                "direction": "right",
+                "vector": {
+                  "x": 0.9728062146853668,
+                  "y": -0.23162052730603971
+                },
+                "target": {
+                  "x": 1510,
+                  "y": 1330
+                },
+                "near": false
+              },
+              "muzzle": {
+                "x": 1354.240179512195,
+                "y": 1311.842864390244
+              },
+              "bullets": [],
+              "targets": [
+                {
+                  "id": 9,
+                  "x": 1510,
+                  "y": 1358,
+                  "hp": 10,
+                  "active": true
+                },
+                {
+                  "id": 10,
+                  "x": 1510,
+                  "y": 1358,
+                  "hp": 10,
+                  "active": true
+                }
+              ],
+              "count": 28
+            },
+            "after": {
+              "time": 6345.796666666579,
+              "x": 1300,
+              "y": 1380,
+              "vx": 0,
+              "vy": 0,
+              "hits": 1,
+              "nextShotAt": 5846.106666666578,
+              "paused": false,
+              "held": false,
+              "aim": {
+                "direction": "right",
+                "vector": {
+                  "x": 0.9728062146853668,
+                  "y": -0.23162052730603971
+                },
+                "target": {
+                  "x": 1510,
+                  "y": 1330
+                },
+                "near": false
+              },
+              "muzzle": {
+                "x": 1354.240179512195,
+                "y": 1311.842864390244
+              },
+              "bullets": [],
+              "targets": [
+                {
+                  "id": 9,
+                  "x": 1510,
+                  "y": 1358,
+                  "hp": 9,
+                  "active": true
+                },
+                {
+                  "id": 10,
+                  "x": 1510,
+                  "y": 1358,
+                  "hp": 10,
+                  "active": true
+                }
+              ],
+              "count": 29
+            }
+          }
+        },
+        {
+          "id": "no_browser_runtime_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "errors": [],
+      "fixtures": [
+        {
+          "type": "asset_warming_and_empty_floor",
+          "actions": [
+            "idle",
+            "run",
+            "shoot_stand",
+            "shoot_run",
+            "charged"
+          ],
+          "directions": [
+            "right",
+            "down_right",
+            "left"
+          ]
+        },
+        {
+          "type": "player_position",
+          "x": 1300,
+          "y": 1380
+        },
+        {
+          "type": "player_position",
+          "x": 1300,
+          "y": 1380
+        },
+        {
+          "type": "player_position",
+          "x": 1300,
+          "y": 1380
+        },
+        {
+          "type": "player_position",
+          "x": 800,
+          "y": 1150
+        },
+        {
+          "type": "stationary_targets",
+          "points": [
+            {
+              "x": 1230,
+              "y": 1100
+            }
+          ],
+          "hp": 10,
+          "notes": "Real scene targets; no movement route or attacks in this isolated collision fixture."
+        },
+        {
+          "type": "player_position",
+          "x": 900,
+          "y": 1140
+        },
+        {
+          "type": "stationary_targets",
+          "points": [
+            {
+              "x": 1230,
+              "y": 1080
+            }
+          ],
+          "hp": 10,
+          "notes": "Real scene targets; no movement route or attacks in this isolated collision fixture."
+        },
+        {
+          "type": "player_position",
+          "x": 1300,
+          "y": 1380
+        },
+        {
+          "type": "stationary_targets",
+          "points": [
+            {
+              "x": 1510,
+              "y": 1330
+            },
+            {
+              "x": 1510,
+              "y": 1330
+            }
+          ],
+          "hp": 10,
+          "notes": "Real scene targets; no movement route or attacks in this isolated collision fixture."
+        }
+      ],
+      "traceFile": "file_index_trace.json",
+      "shotCount": 29,
+      "frameCount": 619
+    }
+  ],
+  "summary": {
+    "checks": 24,
+    "shots": 58,
+    "failed": []
+  }
+}

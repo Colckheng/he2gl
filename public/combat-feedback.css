@@ -1,0 +1,36 @@
+.feedback-settings {
+  color: #c7dbe4;
+  font: 12px/1.5 'Microsoft YaHei', 'PingFang SC', system-ui, sans-serif;
+}
+.feedback-settings h2 { margin: 0 0 12px; color: #9db8c6; font-size: 13px; font-weight: 500; letter-spacing: 1px; }
+.feedback-settings .feedback-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 18px; }
+.feedback-settings .feedback-slider { display: grid; grid-template-columns: 1fr auto; gap: 5px 8px; align-items: center; }
+.feedback-settings .feedback-slider input { grid-column: 1 / -1; width: 100%; min-width: 0; margin: 3px 0; cursor: pointer; }
+.feedback-settings output { color: #83e9d1; font-size: 11px; font-variant-numeric: tabular-nums; }
+.feedback-settings .feedback-check { display: flex; align-items: center; gap: 8px; cursor: pointer; }
+.feedback-settings input { accent-color: #81f2da; }
+.feedback-settings input[type='checkbox'] { width: 15px; height: 15px; margin: 0; }
+.feedback-settings input:focus-visible, .feedback-settings summary:focus-visible { outline: 2px solid #81f2da; outline-offset: 4px; }
+.feedback-settings .feedback-note { margin: 10px 0 0; color: #859fae; font-size: 10px; }
+#feedback-mission-settings { border-top: 1px solid #355162; padding-top: 15px; }
+.relay-right:has(#feedback-mission-settings) { gap: 18px; }
+.relay-right:has(#feedback-mission-settings) .relay-schematic { height: 170px; flex-shrink: 0; }
+#feedback-training-settings {
+  position: fixed; right: 28px; bottom: 24px; z-index: 6;
+  width: 250px; max-width: calc(100vw - 28px); border: 1px solid #334b5d;
+  border-radius: 7px; background: #0b1624ed; box-shadow: 0 8px 28px #0003;
+}
+#feedback-training-settings > summary { cursor: pointer; padding: 11px 14px; color: #9de6d7; user-select: none; }
+#feedback-training-settings > .feedback-content { border-top: 1px solid #2b4153; padding: 13px 14px; }
+@media (max-width: 850px) {
+  .relay-right:has(#feedback-mission-settings) { gap: 14px; }
+  .relay-right:has(#feedback-mission-settings) .relay-schematic { height: 130px; }
+}
+@media (max-width: 720px) {
+  #feedback-training-settings { right: 14px; top: 138px; bottom: auto; width: 230px; }
+  #feedback-training-settings > .feedback-content { max-height: calc(100vh - 200px); overflow-y: auto; }
+}
+@media (max-width: 600px) {
+  #feedback-mission-settings { padding-top: 11px; }
+  .feedback-settings .feedback-grid { gap: 10px 14px; }
+}

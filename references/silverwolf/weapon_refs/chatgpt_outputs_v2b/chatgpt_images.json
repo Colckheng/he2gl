@@ -1,0 +1,74 @@
+[
+  {
+    "index": 0,
+    "src": "https://cdn.auth0.com/avatars/hd.png",
+    "alt": "个人资料图片",
+    "naturalWidth": 120,
+    "naturalHeight": 120,
+    "width": 24,
+    "height": 24
+  },
+  {
+    "index": 1,
+    "src": "https://chatgpt.com/backend-api/estuary/content?id=file-28vZ8N7w9U1vN3DJbMYn1P&gizmo_id=g-h8l4uLHFQ&ts=494429&p=gpp&cid=1&sig=6718d95c518ec0b6e50572399ad109fc934db471c0267bd91217bed8ac48f974&v=0",
+    "alt": "",
+    "naturalWidth": 512,
+    "naturalHeight": 512,
+    "width": 20,
+    "height": 20
+  },
+  {
+    "index": 2,
+    "src": "https://cdn.auth0.com/avatars/hd.png",
+    "alt": "个人资料图片",
+    "naturalWidth": 120,
+    "naturalHeight": 120,
+    "width": 24,
+    "height": 24
+  },
+  {
+    "index": 3,
+    "src": "https://chatgpt.com/backend-api/estuary/content?id=file_000000009e807206811c09b46a6de544&ts=494429&p=fs&cid=1&sig=6a97190195d5117284c19e0c4b7a84f0c0614a17851c6d6c78164c8a48b63bc8&v=0",
+    "alt": "01_official_splash_large_handcannon.png",
+    "naturalWidth": 1184,
+    "naturalHeight": 649,
+    "width": 128,
+    "height": 128
+  },
+  {
+    "index": 4,
+    "src": "https://chatgpt.com/backend-api/estuary/content?id=file_00000000150c7206aa2c1bdea1e0b5c7&ts=494429&p=fs&cid=1&sig=2925e7b3bb2dd1dc0ff331e3aa2f5656b3e9873dbd9dbd2f51846dfdb192ef46&v=0",
+    "alt": "02_official_preview_large_handcannon.png",
+    "naturalWidth": 804,
+    "naturalHeight": 399,
+    "width": 128,
+    "height": 128
+  },
+  {
+    "index": 5,
+    "src": "https://chatgpt.com/backend-api/estuary/content?id=file_00000000d0807206b3f06bbb89582778&ts=494429&p=fs&cid=1&sig=43557da4f5b31d823d081714bec8633df7af0ce48c54e04864b0e88bb154196f&v=0",
+    "alt": "03_user_gameplay_rear_side_weapon.png",
+    "naturalWidth": 315,
+    "naturalHeight": 367,
+    "width": 128,
+    "height": 128
+  },
+  {
+    "index": 6,
+    "src": "https://chatgpt.com/backend-api/estuary/content?id=file_00000000002c72069108a0d5c5c93890&ts=494429&p=fs&cid=1&sig=04c6ed17240dca4fb74efb39e61848299b2072a4b770221f177e2a1d7963132e&v=0",
+    "alt": "04_user_gameplay_energy_blade_close.png",
+    "naturalWidth": 409,
+    "naturalHeight": 553,
+    "width": 128,
+    "height": 128
+  },
+  {
+    "index": 7,
+    "src": "https://chatgpt.com/backend-api/estuary/content?id=file_00000000e4447206b17e19f9e5b857d3&ts=494429&p=fs&cid=1&sig=c3c93c6898f9fdbf4a1b224e217f7590823d4e29d722cf75c41a805cb8328282&v=0",
+    "alt": "05_style_reference_game_sprite.png",
+    "naturalWidth": 1254,
+    "naturalHeight": 1254,
+    "width": 128,
+    "height": 128
+  }
+]

@@ -1,0 +1,116 @@
+{
+  "createdAt": "2026-09-08T08:03:05.535Z",
+  "source": "D:\\github\\he2gl\\public",
+  "sourceHashes": {
+    "index.html": "3a2ac4d521015c9827a42fe7b5c94a0be644bc414882bdb32d645b4eb1a34438",
+    "styles.css": "eb192df68859cf816823a04c64e9e0e31cb1d6d518bdf5598c8a4c5ae1ede973",
+    "game.js": "66fc3d6090c64484b148721b7d2bc4e3cd3ea3e9e056cb0efdb0a8f3e1317b03",
+    "body-animation.js": "f97435a7edcd0e8a673a60628632bcdcce82b2b553097013aaa0c37bcca92b72",
+    "motion-review.html": "e22236b6216dcd7409eeefa3f0488e96d1f4ca412c3b46143dc7a3baf48af480",
+    "motion-review.js": "4561594ff6057ef6386e39a745d551ad19c8f44435989807da08c20d5ac77012",
+    "assets/data/silverwolf_runtime_v1.js": "24738b9e8645c08c8ea6e1042b897c77bbe976bc53e8eb15f6d0245f2cc43c16",
+    "assets/sprites/silverwolf/run/silverwolf_run_down_right_00_v2.png": "b52c370eff5c04481f8166a21d0a87516e046a3aeb37661db39ab0899396bd62",
+    "assets/sprites/silverwolf/run/silverwolf_run_down_right_01_v2.png": "a909f8573b12effba19292de87e95b308212c0ecaa06d8e368d5a0deda0801ca",
+    "assets/sprites/silverwolf/run/silverwolf_run_down_right_02_v2.png": "3e6982551654646b35faad594ed8716ef468398519c06f20a04943afec10da0a",
+    "assets/sprites/silverwolf/run/silverwolf_run_down_right_03_v2.png": "97dd70a81d25b0dd997aff260981a25182b2575297a50d1dd2996bf3d147aa85",
+    "assets/sprites/silverwolf/run/silverwolf_run_down_right_04_v2.png": "7962aee9438c23a8d9c22e49201257e9f76e814de1e4a7ac13077a37429a1e11",
+    "assets/sprites/silverwolf/run/silverwolf_run_down_right_05_v2.png": "a82faaa254d41c0fe8e83b6f377d81615688b402ec6db4410e7ef0fa1b46206b"
+  },
+  "protocols": [
+    {
+      "protocol": "file",
+      "checks": [
+        {
+          "id": "review_loads_six_fixed_canvas_sources",
+          "pass": true
+        },
+        {
+          "id": "default_paused_and_no_procedural_transforms",
+          "pass": true,
+          "evidence": {
+            "time": 72,
+            "playing": false,
+            "polish": false,
+            "samples": [
+              {
+                "frame": 0,
+                "nextFrame": 1,
+                "blend": 0.6639231824417003,
+                "overlayAlpha": 0.36515775034293524,
+                "profileId": "legacy-overlay"
+              },
+              {
+                "frame": 0,
+                "nextFrame": 1,
+                "blend": 0.6639231824417003,
+                "overlayAlpha": 0.13278463648834007,
+                "profileId": "legacy-overlay"
+              },
+              {
+                "frame": 0,
+                "nextFrame": 1,
+                "blend": 0.6639231824417003,
+                "overlayAlpha": 0,
+                "profileId": "down-right-unarmed-crisp-v1"
+              }
+            ],
+            "sources": [
+              "assets/sprites/silverwolf/run/silverwolf_run_down_right_00_v2.png",
+              "assets/sprites/silverwolf/run/silverwolf_run_down_right_01_v2.png",
+              "assets/sprites/silverwolf/run/silverwolf_run_down_right_02_v2.png",
+              "assets/sprites/silverwolf/run/silverwolf_run_down_right_03_v2.png",
+              "assets/sprites/silverwolf/run/silverwolf_run_down_right_04_v2.png",
+              "assets/sprites/silverwolf/run/silverwolf_run_down_right_05_v2.png"
+            ],
+            "canvasSize": 768,
+            "scale": 0.44
+          }
+        },
+        {
+          "id": "three_columns_share_phase_but_different_overlay",
+          "pass": true,
+          "evidence": [
+            {
+              "frame": 0,
+              "nextFrame": 1,
+              "blend": 0.6639231824417003,
+              "overlayAlpha": 0.36515775034293524,
+              "profileId": "legacy-overlay"
+            },
+            {
+              "frame": 0,
+              "nextFrame": 1,
+              "blend": 0.6639231824417003,
+              "overlayAlpha": 0.13278463648834007,
+              "profileId": "legacy-overlay"
+            },
+            {
+              "frame": 0,
+              "nextFrame": 1,
+              "blend": 0.6639231824417003,
+              "overlayAlpha": 0,
+              "profileId": "down-right-unarmed-crisp-v1"
+            }
+          ]
+        },
+        {
+          "id": "paused_phase_does_not_advance",
+          "pass": true
+        },
+        {
+          "id": "step_advances_one_sixtieth",
+          "pass": true
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "video": {
+    "status": "not_requested"
+  },
+  "error": "Error: SyntaxError: Illegal return statement\n    at Object.evaluate (D:\\github\\he2gl\\tools\\capture_silverwolf_baseline.cjs:140:38)\n    at async main (D:\\github\\he2gl\\tools\\test_motion_review_browser.cjs:37:42)",
+  "summary": {
+    "checks": 5,
+    "failed": []
+  }
+}

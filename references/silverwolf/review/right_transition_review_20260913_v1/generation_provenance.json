@@ -1,0 +1,42 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "authorization": "User allowed bounded alpha-only masks for this batch of at most three new RGB costume/start/settle candidates; no runtime installation.",
+  "records": [
+    {
+      "role": "costume",
+      "candidate": "references/silverwolf/review/right_costume_20260913_v1/candidate.png",
+      "originalGeneratedPath": "C:/Users/hengxing/.codex/generated_images/01a06f96-7106-71e2-ad78-9a58ca620569/exec-a20615f0-a817-4826-ad3d-7254e625cdf0.png",
+      "prompt": "references/silverwolf/review/right_costume_20260913_v1/prompt.md",
+      "inputs": [
+        "references/silverwolf/review/right_costume_20260913_v1/input_stance.png",
+        "references/silverwolf/review/right_costume_20260913_v1/input_run.png"
+      ],
+      "originalOutputTechnicalAccepted": false,
+      "visualAccepted": false,
+      "reason": "RGB checkerboard; sleeve patch and pouch still not exact run-reference details. Whole-character outline broadly stable, not a pixel-local edit."
+    },
+    {
+      "role": "start",
+      "candidate": "references/silverwolf/review/right_start_20260913_v1/candidate.png",
+      "originalGeneratedPath": "C:/Users/hengxing/.codex/generated_images/01a06f96-7106-71e2-ad78-9a58ca620569/exec-a0ff78e1-8bd3-4170-a24c-158ac27c3ed2.png",
+      "prompt": "references/silverwolf/review/right_start_20260913_v1/prompt.md",
+      "inputs": [
+        "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+        "references/silverwolf/review/right_costume_20260913_v1/input_run.png"
+      ],
+      "originalOutputTechnicalAccepted": false,
+      "visualAccepted": false,
+      "reason": "RGB checkerboard; start stride wider than requested and nearer arm pumps backward, not forward as requested. Needs continuity correction."
+    },
+    {
+      "role": "settle",
+      "candidate": "references/silverwolf/review/right_settle_20260913_v1/candidate.png",
+      "originalGeneratedPath": "C:/Users/hengxing/.codex/generated_images/01a06f96-7106-71e2-ad78-9a58ca620569/exec-1ad62a27-6cee-4734-addf-02c7ba821a17.png",
+      "prompt": "references/silverwolf/review/right_settle_20260913_v1/prompt.md",
+      "inputs": ["references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png"],
+      "originalOutputTechnicalAccepted": false,
+      "visualAccepted": false,
+      "reason": "RGB checkerboard; planted, softened knees and lowered arm provide a distinct settling pose, but head/torso continuity to old run remains unresolved."
+    }
+  ]
+}

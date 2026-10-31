@@ -1,0 +1,229 @@
+{
+  "scope": "Environment sample, real input with explicit position/target and asset warm-up fixtures",
+  "protocols": [
+    {
+      "protocol": "file",
+      "url": "file:///D:/github/he2gl/public/training.html",
+      "checks": [
+        {
+          "id": "all_five_blender_modules_loaded",
+          "pass": true
+        },
+        {
+          "id": "player_uses_fixed_scale_and_foot_registration",
+          "pass": false,
+          "evidence": {
+            "x": 1300,
+            "y": 1150,
+            "depth": 215,
+            "footError": 0.7999999999999545,
+            "centerError": 0.599999999999909,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "time": 569.7500000000003,
+            "hits": 0,
+            "action": "idle_armed_primary",
+            "texture": "sw3d_idle_armed_primary_down",
+            "targets": [
+              {
+                "x": 996,
+                "y": 942,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1412,
+                "y": 950,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1796,
+                "y": 1294,
+                "hp": 3,
+                "respawnAt": 0
+              }
+            ],
+            "props": [
+              {
+                "id": "north-0",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-1",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-2",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-3",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "west-0",
+                "depth": 195,
+                "scale": 0.5
+              },
+              {
+                "id": "west-1",
+                "depth": 211,
+                "scale": 0.5
+              },
+              {
+                "id": "west-2",
+                "depth": 227,
+                "scale": 0.5
+              },
+              {
+                "id": "west-3",
+                "depth": 243,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-a",
+                "depth": 222.6,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-b",
+                "depth": 235.4,
+                "scale": 0.5
+              },
+              {
+                "id": "console-a",
+                "depth": 210.6,
+                "scale": 0.5
+              }
+            ]
+          }
+        }
+      ],
+      "fixtures": [],
+      "errors": [],
+      "failure": "Error: player_uses_fixed_scale_and_foot_registration\n    at check (D:\\github\\he2gl\\tools\\test_training_environment_browser.cjs:16:99)\n    at main (D:\\github\\he2gl\\tools\\test_training_environment_browser.cjs:56:9)"
+    },
+    {
+      "protocol": "http",
+      "url": "http://127.0.0.1:58455/training.html",
+      "checks": [
+        {
+          "id": "all_five_blender_modules_loaded",
+          "pass": true
+        },
+        {
+          "id": "player_uses_fixed_scale_and_foot_registration",
+          "pass": false,
+          "evidence": {
+            "x": 1300,
+            "y": 1150,
+            "depth": 215,
+            "footError": 0.7999999999999545,
+            "centerError": 0.599999999999909,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "time": 636.3366666666665,
+            "hits": 0,
+            "action": "idle_armed_primary",
+            "texture": "sw3d_idle_armed_primary_down",
+            "targets": [
+              {
+                "x": 996,
+                "y": 942,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1412,
+                "y": 950,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1796,
+                "y": 1294,
+                "hp": 3,
+                "respawnAt": 0
+              }
+            ],
+            "props": [
+              {
+                "id": "north-0",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-1",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-2",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-3",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "west-0",
+                "depth": 195,
+                "scale": 0.5
+              },
+              {
+                "id": "west-1",
+                "depth": 211,
+                "scale": 0.5
+              },
+              {
+                "id": "west-2",
+                "depth": 227,
+                "scale": 0.5
+              },
+              {
+                "id": "west-3",
+                "depth": 243,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-a",
+                "depth": 222.6,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-b",
+                "depth": 235.4,
+                "scale": 0.5
+              },
+              {
+                "id": "console-a",
+                "depth": 210.6,
+                "scale": 0.5
+              }
+            ]
+          }
+        }
+      ],
+      "fixtures": [],
+      "errors": [],
+      "failure": "Error: player_uses_fixed_scale_and_foot_registration\n    at check (D:\\github\\he2gl\\tools\\test_training_environment_browser.cjs:16:99)\n    at main (D:\\github\\he2gl\\tools\\test_training_environment_browser.cjs:56:9)"
+    }
+  ],
+  "failed": [
+    "file:player_uses_fixed_scale_and_foot_registration",
+    "Error: player_uses_fixed_scale_and_foot_registration\n    at check (D:\\github\\he2gl\\tools\\test_training_environment_browser.cjs:16:99)\n    at main (D:\\github\\he2gl\\tools\\test_training_environment_browser.cjs:56:9)",
+    "http:player_uses_fixed_scale_and_foot_registration",
+    "Error: player_uses_fixed_scale_and_foot_registration\n    at check (D:\\github\\he2gl\\tools\\test_training_environment_browser.cjs:16:99)\n    at main (D:\\github\\he2gl\\tools\\test_training_environment_browser.cjs:56:9)"
+  ]
+}

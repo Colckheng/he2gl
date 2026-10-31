@@ -1,0 +1,42 @@
+[
+  {
+    "view": "down",
+    "frames": 41,
+    "allInsideFixedCrop": true,
+    "footIKMaxWorldDrift": 0.0,
+    "leftWristMaxTargetError": 2.951587375045727e-07,
+    "rightWristMaxTargetError": 2.530525289188153e-07,
+    "muzzleMaxFrameStepSourcePixels": 5.188600000000008,
+    "endpointPixelsIdentical": false
+  },
+  {
+    "view": "right",
+    "frames": 41,
+    "allInsideFixedCrop": true,
+    "footIKMaxWorldDrift": 0.0,
+    "leftWristMaxTargetError": 3.357931296773245e-07,
+    "rightWristMaxTargetError": 2.0560936532549967e-07,
+    "muzzleMaxFrameStepSourcePixels": 4.9962844154431085,
+    "endpointPixelsIdentical": true
+  },
+  {
+    "view": "down_right",
+    "frames": 41,
+    "allInsideFixedCrop": true,
+    "footIKMaxWorldDrift": 0.0,
+    "leftWristMaxTargetError": 2.5282792172648057e-07,
+    "rightWristMaxTargetError": 2.3973371919871767e-07,
+    "muzzleMaxFrameStepSourcePixels": 5.1356950269656645,
+    "endpointPixelsIdentical": false
+  },
+  {
+    "view": "up",
+    "frames": 41,
+    "allInsideFixedCrop": true,
+    "footIKMaxWorldDrift": 0.0,
+    "leftWristMaxTargetError": 2.6688689230710766e-07,
+    "rightWristMaxTargetError": 2.2996125283059094e-07,
+    "muzzleMaxFrameStepSourcePixels": 4.768500000000017,
+    "endpointPixelsIdentical": false
+  }
+]

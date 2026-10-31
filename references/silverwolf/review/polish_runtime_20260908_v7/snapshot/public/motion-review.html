@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>银狼 · 右下跑步样板对照</title><link rel="icon" href="data:,">
+  <style>
+    :root{color-scheme:dark;font-family:system-ui,sans-serif;background:#101725;color:#e1e9f4}
+    body{max-width:1120px;margin:28px auto;padding:0 20px}h1{font-size:25px;margin-bottom:8px}
+    p{color:#acbdd3;line-height:1.65}a{color:#8ee6d4}button,select{padding:9px 14px;background:#25334b;color:#fff;border:1px solid #506079;border-radius:5px}
+    button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #8ee6d4;outline-offset:3px}
+    .controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:18px 0}input[type=range]{flex:1;min-width:150px}
+    canvas{display:block;width:100%;height:auto;border:1px solid #36455c;border-radius:8px}output{font-variant-numeric:tabular-nums;min-width:88px}
+    .strip{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}.strip img{width:100%;display:block;background:#1d293b}.strip figure{margin:0}
+    figcaption{font-size:12px;line-height:1.6;color:#b8c8df;padding:6px 0}.notice{border-left:3px solid #e8be79;padding-left:14px}
+    @media(max-width:680px){.strip{grid-template-columns:repeat(3,1fr)}body{margin:16px auto}h1{font-size:22px}}
+  </style>
+</head>
+<body>
+  <a href="./index.html">← 返回 Action Lab</a>
+  <h1>右下跑步 · 同相位对照</h1>
+  <p>三栏共用原始六帧、480 ms 周期、画布比例与采样器，仅叠加透明度不同。右栏是当前右下徒手 run 样板；其他动作/方向未改动。</p>
+  <div class="controls">
+    <button id="play" type="button" disabled>播放</button><button id="step" type="button" disabled>步进 1/60 s</button>
+    <label for="speed">速度</label><select id="speed"><option value="1">1×</option><option value="0.25">0.25×</option></select>
+    <input id="phase" aria-label="循环相位（毫秒）" type="range" min="0" max="480" step="0.001" value="72">
+    <output id="time">加载中</output><label><input id="polish" type="checkbox">共用原有身体摆动</label>
+  </div>
+  <canvas id="comparison" width="1120" height="440" aria-label="旧混合、低混合、当前无混合的角色同相位对照"></canvas>
+  <p id="status" role="status">正在加载原始透明 PNG…</p>
+  <p class="notice">无混合消除了叠出的第二轮廓，但六帧姿态跳变仍在。虚线 y=720 是图像边界参考，不是已验证的脚底接触线；十字为运行时原点。此页仅审查身体，未渲染武器、阴影或战斗。</p>
+  <h2>六张原图 · 不裁边、不逐帧对齐</h2>
+  <div id="strip" class="strip"></div>
+  <p>接触判读为人工观察，并非动作标签：多数帧为相似抬膝姿态，第 3 帧腿部展开较大；尚不能确认完整的左右脚交替接触顺序。不得把 alpha 下边界一致当作无滑步的证据。</p>
+  <p>待机仍复用跑步第 0 帧。新中性站姿候选尚未通过透明背景与画布检查，未接入正式资源。60 Hz 步进或离线视频不代表 60 张独立美术帧，也不代表实机性能达标。</p>
+  <script src="./assets/data/silverwolf_runtime_v1.js"></script>
+  <script src="./body-animation.js"></script><script src="./motion-review.js"></script>
+</body>
+</html>

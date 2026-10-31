@@ -1,0 +1,229 @@
+{
+  "scope": "New mission, local isolated Chromium, actual DOM/input plus explicitly marked state checks",
+  "protocols": [
+    {
+      "protocol": "file",
+      "url": "file:///D:/github/he2gl/public/index.html",
+      "checks": [
+        {
+          "id": "briefing_ready_no_errors",
+          "pass": true,
+          "evidence": []
+        },
+        {
+          "id": "real_buttons_and_content",
+          "pass": true
+        },
+        {
+          "id": "briefing_safe",
+          "pass": true
+        },
+        {
+          "id": "start_does_not_fire",
+          "pass": true
+        },
+        {
+          "id": "move_then_standing_no_blend",
+          "pass": true
+        },
+        {
+          "id": "remote_terminal_rejected",
+          "pass": true
+        },
+        {
+          "id": "training_cheats_not_bound",
+          "pass": true
+        },
+        {
+          "id": "pause_freezes_clock",
+          "pass": true
+        },
+        {
+          "id": "actual_route_activates_first_wave",
+          "pass": true
+        },
+        {
+          "id": "no_runtime_errors",
+          "pass": true,
+          "evidence": []
+        },
+        {
+          "id": "narrow_start_is_visible",
+          "pass": true,
+          "evidence": [
+            {
+              "id": "relay-primary",
+              "x": 40,
+              "y": 430.6875,
+              "right": 175.46875,
+              "bottom": 480.6875
+            },
+            {
+              "id": "relay-title",
+              "x": 40,
+              "y": 199.3125,
+              "right": 350,
+              "bottom": 239.3125
+            }
+          ]
+        }
+      ],
+      "state": {
+        "mission": {
+          "phase": "upload",
+          "paused": false,
+          "elapsed": 4992.793333333331,
+          "upload": 665.04,
+          "wave": 1,
+          "remaining": 4,
+          "between": 0,
+          "kills": 0,
+          "hp": 100,
+          "invulnerable": 0
+        },
+        "player": {
+          "x": 1301.75,
+          "y": 885.75,
+          "texture": "idle_standing_right_0"
+        },
+        "targets": [
+          {
+            "x": 360,
+            "y": 350,
+            "hp": 5
+          },
+          {
+            "x": 2240,
+            "y": 920,
+            "hp": 4
+          },
+          {
+            "x": 740,
+            "y": 1490,
+            "hp": 5
+          },
+          {
+            "x": 1470,
+            "y": 330,
+            "hp": 4
+          }
+        ],
+        "children": 49
+      }
+    },
+    {
+      "protocol": "http",
+      "url": "http://127.0.0.1:45498/index.html",
+      "checks": [
+        {
+          "id": "briefing_ready_no_errors",
+          "pass": true,
+          "evidence": []
+        },
+        {
+          "id": "real_buttons_and_content",
+          "pass": true
+        },
+        {
+          "id": "briefing_safe",
+          "pass": true
+        },
+        {
+          "id": "start_does_not_fire",
+          "pass": true
+        },
+        {
+          "id": "move_then_standing_no_blend",
+          "pass": true
+        },
+        {
+          "id": "remote_terminal_rejected",
+          "pass": true
+        },
+        {
+          "id": "training_cheats_not_bound",
+          "pass": true
+        },
+        {
+          "id": "pause_freezes_clock",
+          "pass": true
+        },
+        {
+          "id": "actual_route_activates_first_wave",
+          "pass": true
+        },
+        {
+          "id": "no_runtime_errors",
+          "pass": true,
+          "evidence": []
+        },
+        {
+          "id": "narrow_start_is_visible",
+          "pass": true,
+          "evidence": [
+            {
+              "id": "relay-primary",
+              "x": 40,
+              "y": 430.6875,
+              "right": 175.46875,
+              "bottom": 480.6875
+            },
+            {
+              "id": "relay-title",
+              "x": 40,
+              "y": 199.3125,
+              "right": 350,
+              "bottom": 239.3125
+            }
+          ]
+        }
+      ],
+      "state": {
+        "mission": {
+          "phase": "upload",
+          "paused": false,
+          "elapsed": 4966.77,
+          "upload": 740.6799999999998,
+          "wave": 1,
+          "remaining": 4,
+          "between": 0,
+          "kills": 0,
+          "hp": 100,
+          "invulnerable": 0
+        },
+        "player": {
+          "x": 1301.75,
+          "y": 870,
+          "texture": "idle_standing_right_0"
+        },
+        "targets": [
+          {
+            "x": 360,
+            "y": 350,
+            "hp": 5
+          },
+          {
+            "x": 2240,
+            "y": 920,
+            "hp": 4
+          },
+          {
+            "x": 740,
+            "y": 1490,
+            "hp": 5
+          },
+          {
+            "x": 1470,
+            "y": 330,
+            "hp": 4
+          }
+        ],
+        "children": 49
+      }
+    }
+  ],
+  "summary": {
+    "checks": 22,
+    "failed": []
+  }
+}

@@ -1,0 +1,2218 @@
+{
+  "scope": "Published native 768 assets; effective final verification; all original reports retained",
+  "sources": [
+    "locomotion_runtime_hd_20260926_v1/report.json",
+    "locomotion_runtime_hd_http_20260926_v2/report.json",
+    "mission_hd_20260926_v1/report.json",
+    "trimmed_3d_browser_hd_v2/report.json"
+  ],
+  "locomotion": [
+    {
+      "protocol": "file",
+      "entry": "training",
+      "summary": {
+        "frames": 2702,
+        "runFrames": 1403,
+        "loadingRunFrames": 0,
+        "loadingSimulationMs": 0,
+        "directions": [
+          "right",
+          "up_right",
+          "up",
+          "up_left",
+          "left",
+          "down_left",
+          "down",
+          "down_right"
+        ],
+        "constantScale": true,
+        "zeroRotationBlend": true,
+        "idleAfterStop": "idle_armed_primary",
+        "stopFrames": 767,
+        "stopMisses": 0
+      },
+      "checks": [
+        {
+          "id": "eight_directions_have_no_loading_fallback",
+          "pass": true,
+          "evidence": {
+            "frames": 2702,
+            "runFrames": 1403,
+            "loadingRunFrames": 0,
+            "loadingSimulationMs": 0,
+            "directions": [
+              "right",
+              "up_right",
+              "up",
+              "up_left",
+              "left",
+              "down_left",
+              "down",
+              "down_right"
+            ],
+            "constantScale": true,
+            "zeroRotationBlend": true,
+            "idleAfterStop": "idle_armed_primary",
+            "stopFrames": 767,
+            "stopMisses": 0
+          }
+        },
+        {
+          "id": "no_scale_rotation_or_overlay_change",
+          "pass": true
+        },
+        {
+          "id": "trimmed_atlas_preserves_virtual_canvas_and_registration",
+          "pass": true,
+          "evidence": {
+            "sourceSize": [
+              768,
+              768
+            ],
+            "trim": [
+              317,
+              184,
+              130,
+              366
+            ],
+            "collider": [
+              35.2,
+              41.6
+            ],
+            "footOffset": -11.071999999999976
+          }
+        },
+        {
+          "id": "weapon_sockets_keep_logical_coordinates_after_crop",
+          "pass": true,
+          "evidence": {
+            "samples": 2033,
+            "maxError": 2.1482170038296686e-13
+          }
+        },
+        {
+          "id": "every_release_has_a_ready_settle_clip",
+          "pass": true,
+          "evidence": {
+            "misses": 0
+          }
+        },
+        {
+          "id": "distance_driven_phase_survives_turns_and_actions",
+          "pass": true,
+          "evidence": {
+            "samples": 1374,
+            "maxError": 1.1102230246251565e-16
+          }
+        },
+        {
+          "id": "release_uses_authored_stop_before_idle",
+          "pass": true,
+          "evidence": [
+            {
+              "elapsed": 0,
+              "frame": "14"
+            },
+            {
+              "elapsed": 5.6400000000000095,
+              "frame": "14"
+            },
+            {
+              "elapsed": 11.64000000000001,
+              "frame": "14"
+            },
+            {
+              "elapsed": 17.319999999999983,
+              "frame": "14"
+            },
+            {
+              "elapsed": 22.980000000000018,
+              "frame": "15"
+            },
+            {
+              "elapsed": 28.980000000000018,
+              "frame": "15"
+            },
+            {
+              "elapsed": 35.31999999999998,
+              "frame": "15"
+            },
+            {
+              "elapsed": 41.65,
+              "frame": "16"
+            },
+            {
+              "elapsed": 47.97999999999997,
+              "frame": "16"
+            },
+            {
+              "elapsed": 54.3,
+              "frame": "16"
+            },
+            {
+              "elapsed": 60.30999999999999,
+              "frame": "17"
+            },
+            {
+              "elapsed": 65.65999999999998,
+              "frame": "17"
+            },
+            {
+              "elapsed": 70.99999999999994,
+              "frame": "17"
+            },
+            {
+              "elapsed": 75.98999999999995,
+              "frame": "17"
+            },
+            {
+              "elapsed": 81.32999999999991,
+              "frame": "18"
+            },
+            {
+              "elapsed": 86.65999999999993,
+              "frame": "18"
+            },
+            {
+              "elapsed": 91.64999999999993,
+              "frame": "18"
+            },
+            {
+              "elapsed": 96.65999999999993,
+              "frame": "18"
+            },
+            {
+              "elapsed": 101.65999999999993,
+              "frame": "19"
+            },
+            {
+              "elapsed": 106.65999999999993,
+              "frame": "19"
+            },
+            {
+              "elapsed": 111.64999999999993,
+              "frame": "19"
+            },
+            {
+              "elapsed": 116.64999999999993,
+              "frame": "19"
+            }
+          ]
+        },
+        {
+          "id": "stop_never_adds_physical_velocity",
+          "pass": true
+        },
+        {
+          "id": "short_restart_cancels_stop_on_first_movement_frame",
+          "pass": true
+        },
+        {
+          "id": "shoot_input_cancels_active_settle_without_lock",
+          "pass": true,
+          "evidence": {
+            "settleFrames": 11,
+            "attackFrames": 19
+          }
+        },
+        {
+          "id": "unarmed_eight_directions_ready",
+          "pass": true
+        },
+        {
+          "id": "unarmed_eight_directions_play_stop",
+          "pass": true
+        },
+        {
+          "id": "secondary_eight_directions_ready",
+          "pass": true
+        },
+        {
+          "id": "secondary_eight_directions_play_stop",
+          "pass": true
+        },
+        {
+          "id": "melee_eight_directions_ready",
+          "pass": true
+        },
+        {
+          "id": "melee_eight_directions_play_stop",
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "maximumCache": 32
+    },
+    {
+      "protocol": "file",
+      "entry": "index",
+      "summary": {
+        "frames": 1437,
+        "runFrames": 1028,
+        "loadingRunFrames": 0,
+        "loadingSimulationMs": 0,
+        "directions": [
+          "right",
+          "up_right",
+          "up",
+          "up_left",
+          "left",
+          "down_left",
+          "down",
+          "down_right"
+        ],
+        "constantScale": true,
+        "zeroRotationBlend": true,
+        "idleAfterStop": "idle_armed_primary",
+        "stopFrames": 157,
+        "stopMisses": 0
+      },
+      "checks": [
+        {
+          "id": "eight_directions_have_no_loading_fallback",
+          "pass": true,
+          "evidence": {
+            "frames": 1437,
+            "runFrames": 1028,
+            "loadingRunFrames": 0,
+            "loadingSimulationMs": 0,
+            "directions": [
+              "right",
+              "up_right",
+              "up",
+              "up_left",
+              "left",
+              "down_left",
+              "down",
+              "down_right"
+            ],
+            "constantScale": true,
+            "zeroRotationBlend": true,
+            "idleAfterStop": "idle_armed_primary",
+            "stopFrames": 157,
+            "stopMisses": 0
+          }
+        },
+        {
+          "id": "no_scale_rotation_or_overlay_change",
+          "pass": true
+        },
+        {
+          "id": "trimmed_atlas_preserves_virtual_canvas_and_registration",
+          "pass": true,
+          "evidence": {
+            "sourceSize": [
+              768,
+              768
+            ],
+            "trim": [
+              317,
+              184,
+              130,
+              366
+            ],
+            "collider": [
+              35.2,
+              41.6
+            ],
+            "footOffset": 0
+          }
+        },
+        {
+          "id": "weapon_sockets_keep_logical_coordinates_after_crop",
+          "pass": true,
+          "evidence": {
+            "samples": 1437,
+            "maxError": 1.8474111129762605e-13
+          }
+        },
+        {
+          "id": "every_release_has_a_ready_settle_clip",
+          "pass": true,
+          "evidence": {
+            "misses": 0
+          }
+        },
+        {
+          "id": "distance_driven_phase_survives_turns_and_actions",
+          "pass": true,
+          "evidence": {
+            "samples": 1022,
+            "maxError": 1.1102230246251565e-16
+          }
+        },
+        {
+          "id": "release_uses_authored_stop_before_idle",
+          "pass": true,
+          "evidence": [
+            {
+              "elapsed": 0,
+              "frame": "21"
+            },
+            {
+              "elapsed": 6.330000000000018,
+              "frame": "21"
+            },
+            {
+              "elapsed": 12.65999999999999,
+              "frame": "21"
+            },
+            {
+              "elapsed": 19.330000000000016,
+              "frame": "21"
+            },
+            {
+              "elapsed": 25.99000000000001,
+              "frame": "22"
+            },
+            {
+              "elapsed": 32.65,
+              "frame": "22"
+            },
+            {
+              "elapsed": 39.33000000000002,
+              "frame": "22"
+            },
+            {
+              "elapsed": 45.99000000000001,
+              "frame": "23"
+            },
+            {
+              "elapsed": 52.65,
+              "frame": "23"
+            },
+            {
+              "elapsed": 59.30999999999999,
+              "frame": "23"
+            },
+            {
+              "elapsed": 65.98000000000002,
+              "frame": "24"
+            },
+            {
+              "elapsed": 69.65,
+              "frame": "24"
+            },
+            {
+              "elapsed": 73.32000000000004,
+              "frame": "24"
+            },
+            {
+              "elapsed": 76.66000000000004,
+              "frame": "24"
+            },
+            {
+              "elapsed": 80.00000000000004,
+              "frame": "25"
+            },
+            {
+              "elapsed": 83.33000000000006,
+              "frame": "25"
+            },
+            {
+              "elapsed": 86.65000000000003,
+              "frame": "25"
+            },
+            {
+              "elapsed": 89.99000000000004,
+              "frame": "25"
+            },
+            {
+              "elapsed": 93.32000000000005,
+              "frame": "25"
+            },
+            {
+              "elapsed": 96.65000000000002,
+              "frame": "25"
+            },
+            {
+              "elapsed": 99.97999999999999,
+              "frame": "25"
+            },
+            {
+              "elapsed": 103.31,
+              "frame": "26"
+            },
+            {
+              "elapsed": 106.65,
+              "frame": "26"
+            },
+            {
+              "elapsed": 109.97999999999998,
+              "frame": "26"
+            },
+            {
+              "elapsed": 113.30999999999999,
+              "frame": "26"
+            },
+            {
+              "elapsed": 116.63999999999996,
+              "frame": "26"
+            },
+            {
+              "elapsed": 119.96999999999997,
+              "frame": "26"
+            }
+          ]
+        },
+        {
+          "id": "stop_never_adds_physical_velocity",
+          "pass": true
+        },
+        {
+          "id": "short_restart_cancels_stop_on_first_movement_frame",
+          "pass": true
+        },
+        {
+          "id": "shoot_input_cancels_active_settle_without_lock",
+          "pass": true,
+          "evidence": {
+            "settleFrames": 18,
+            "attackFrames": 34
+          }
+        },
+        {
+          "id": "wall_contact_freezes_distance_driven_gait",
+          "pass": true,
+          "evidence": [
+            {
+              "label": "wall_hold",
+              "time": 4875.0199999999995,
+              "action": "run_armed_primary",
+              "stance": "primary",
+              "direction": "up",
+              "x": 540,
+              "y": 1126.0004008016033,
+              "vx": 0,
+              "vy": -315,
+              "elapsed": 703.350000000001,
+              "phase": 0.050499671857402895,
+              "cycle": 303.5765543941154,
+              "stride": 95.62661463414635,
+              "stop": null,
+              "stopMisses": 0,
+              "texture": "sw3d_run_armed_primary_up",
+              "frame": "1",
+              "loading": false,
+              "scale": [
+                0.5463414634146342,
+                0.5463414634146342
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "blend": 0,
+              "bullets": 0,
+              "shadow": [
+                0,
+                0
+              ],
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "cache": 32,
+              "sourceSize": [
+                768,
+                768
+              ],
+              "expectedSourceSize": 768,
+              "trim": [
+                321,
+                228,
+                132,
+                351
+              ],
+              "expectedTrim": [
+                321,
+                228,
+                132,
+                351
+              ],
+              "footOffset": 0,
+              "socketError": 3.907985046680551e-14
+            },
+            {
+              "label": "wall_hold",
+              "time": 4878.349999999999,
+              "action": "run_armed_primary",
+              "stance": "primary",
+              "direction": "up",
+              "x": 540,
+              "y": 1126.0004008016033,
+              "vx": 0,
+              "vy": -315,
+              "elapsed": 706.6800000000011,
+              "phase": 0.050499671857402895,
+              "cycle": 303.5765543941154,
+              "stride": 95.62661463414635,
+              "stop": null,
+              "stopMisses": 0,
+              "texture": "sw3d_run_armed_primary_up",
+              "frame": "1",
+              "loading": false,
+              "scale": [
+                0.5463414634146342,
+                0.5463414634146342
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "blend": 0,
+              "bullets": 0,
+              "shadow": [
+                0,
+                0
+              ],
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "cache": 32,
+              "sourceSize": [
+                768,
+                768
+              ],
+              "expectedSourceSize": 768,
+              "trim": [
+                321,
+                228,
+                132,
+                351
+              ],
+              "expectedTrim": [
+                321,
+                228,
+                132,
+                351
+              ],
+              "footOffset": 0,
+              "socketError": 3.907985046680551e-14
+            },
+            {
+              "label": "wall_hold",
+              "time": 4881.69,
+              "action": "run_armed_primary",
+              "stance": "primary",
+              "direction": "up",
+              "x": 540,
+              "y": 1126.0004008016033,
+              "vx": 0,
+              "vy": -315,
+              "elapsed": 710.020000000001,
+              "phase": 0.050499671857402895,
+              "cycle": 303.5765543941154,
+              "stride": 95.62661463414635,
+              "stop": null,
+              "stopMisses": 0,
+              "texture": "sw3d_run_armed_primary_up",
+              "frame": "1",
+              "loading": false,
+              "scale": [
+                0.5463414634146342,
+                0.5463414634146342
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "blend": 0,
+              "bullets": 0,
+              "shadow": [
+                0,
+                0
+              ],
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "cache": 32,
+              "sourceSize": [
+                768,
+                768
+              ],
+              "expectedSourceSize": 768,
+              "trim": [
+                321,
+                228,
+                132,
+                351
+              ],
+              "expectedTrim": [
+                321,
+                228,
+                132,
+                351
+              ],
+              "footOffset": 0,
+              "socketError": 3.907985046680551e-14
+            }
+          ]
+        }
+      ],
+      "errors": [],
+      "maximumCache": 32
+    },
+    {
+      "protocol": "http",
+      "entry": "training",
+      "summary": {
+        "frames": 3348,
+        "runFrames": 1684,
+        "loadingRunFrames": 0,
+        "loadingSimulationMs": 0,
+        "directions": [
+          "right",
+          "up_right",
+          "up",
+          "up_left",
+          "left",
+          "down_left",
+          "down",
+          "down_right"
+        ],
+        "constantScale": true,
+        "zeroRotationBlend": true,
+        "idleAfterStop": "idle_armed_primary",
+        "stopFrames": 940,
+        "stopMisses": 0
+      },
+      "checks": [
+        {
+          "id": "eight_directions_have_no_loading_fallback",
+          "pass": true,
+          "evidence": {
+            "frames": 3348,
+            "runFrames": 1684,
+            "loadingRunFrames": 0,
+            "loadingSimulationMs": 0,
+            "directions": [
+              "right",
+              "up_right",
+              "up",
+              "up_left",
+              "left",
+              "down_left",
+              "down",
+              "down_right"
+            ],
+            "constantScale": true,
+            "zeroRotationBlend": true,
+            "idleAfterStop": "idle_armed_primary",
+            "stopFrames": 940,
+            "stopMisses": 0
+          }
+        },
+        {
+          "id": "no_scale_rotation_or_overlay_change",
+          "pass": true
+        },
+        {
+          "id": "trimmed_atlas_preserves_virtual_canvas_and_registration",
+          "pass": true,
+          "evidence": {
+            "sourceSize": [
+              768,
+              768
+            ],
+            "trim": [
+              317,
+              184,
+              130,
+              366
+            ],
+            "collider": [
+              35.2,
+              41.6
+            ],
+            "footOffset": -11.071999999999976
+          }
+        },
+        {
+          "id": "weapon_sockets_keep_logical_coordinates_after_crop",
+          "pass": true,
+          "evidence": {
+            "samples": 2491,
+            "maxError": 1.9990921304056115e-13
+          }
+        },
+        {
+          "id": "every_release_has_a_ready_settle_clip",
+          "pass": true,
+          "evidence": {
+            "misses": 0
+          }
+        },
+        {
+          "id": "distance_driven_phase_survives_turns_and_actions",
+          "pass": true,
+          "evidence": {
+            "samples": 1655,
+            "maxError": 1.1102230246251565e-16
+          }
+        },
+        {
+          "id": "release_uses_authored_stop_before_idle",
+          "pass": true,
+          "evidence": [
+            {
+              "elapsed": 0,
+              "frame": "21"
+            },
+            {
+              "elapsed": 3.340000000000009,
+              "frame": "21"
+            },
+            {
+              "elapsed": 6.680000000000018,
+              "frame": "21"
+            },
+            {
+              "elapsed": 10.020000000000028,
+              "frame": "21"
+            },
+            {
+              "elapsed": 13.380000000000019,
+              "frame": "21"
+            },
+            {
+              "elapsed": 16.7,
+              "frame": "21"
+            },
+            {
+              "elapsed": 20.03000000000002,
+              "frame": "22"
+            },
+            {
+              "elapsed": 23.36000000000004,
+              "frame": "22"
+            },
+            {
+              "elapsed": 27.03000000000002,
+              "frame": "22"
+            },
+            {
+              "elapsed": 30.700000000000045,
+              "frame": "22"
+            },
+            {
+              "elapsed": 34.360000000000035,
+              "frame": "22"
+            },
+            {
+              "elapsed": 38.020000000000024,
+              "frame": "22"
+            },
+            {
+              "elapsed": 41.680000000000014,
+              "frame": "23"
+            },
+            {
+              "elapsed": 45.34,
+              "frame": "23"
+            },
+            {
+              "elapsed": 48.98000000000001,
+              "frame": "23"
+            },
+            {
+              "elapsed": 52.66000000000003,
+              "frame": "23"
+            },
+            {
+              "elapsed": 56.32000000000002,
+              "frame": "23"
+            },
+            {
+              "elapsed": 59.97000000000002,
+              "frame": "23"
+            },
+            {
+              "elapsed": 63.29,
+              "frame": "24"
+            },
+            {
+              "elapsed": 66.61999999999998,
+              "frame": "24"
+            },
+            {
+              "elapsed": 69.95999999999998,
+              "frame": "24"
+            },
+            {
+              "elapsed": 73.29999999999998,
+              "frame": "24"
+            },
+            {
+              "elapsed": 76.64999999999998,
+              "frame": "24"
+            },
+            {
+              "elapsed": 79.99999999999997,
+              "frame": "25"
+            },
+            {
+              "elapsed": 83.33999999999997,
+              "frame": "25"
+            },
+            {
+              "elapsed": 86.65999999999995,
+              "frame": "25"
+            },
+            {
+              "elapsed": 89.99999999999996,
+              "frame": "25"
+            },
+            {
+              "elapsed": 93.33999999999996,
+              "frame": "25"
+            },
+            {
+              "elapsed": 96.66999999999997,
+              "frame": "25"
+            },
+            {
+              "elapsed": 99.99999999999999,
+              "frame": "26"
+            },
+            {
+              "elapsed": 103.33999999999999,
+              "frame": "26"
+            },
+            {
+              "elapsed": 106.67999999999995,
+              "frame": "26"
+            },
+            {
+              "elapsed": 110.01999999999995,
+              "frame": "26"
+            },
+            {
+              "elapsed": 113.34999999999997,
+              "frame": "26"
+            },
+            {
+              "elapsed": 116.67999999999994,
+              "frame": "26"
+            }
+          ]
+        },
+        {
+          "id": "stop_never_adds_physical_velocity",
+          "pass": true
+        },
+        {
+          "id": "short_restart_cancels_stop_on_first_movement_frame",
+          "pass": true
+        },
+        {
+          "id": "shoot_input_cancels_active_settle_without_lock",
+          "pass": true,
+          "evidence": {
+            "settleFrames": 17,
+            "attackFrames": 35
+          }
+        },
+        {
+          "id": "unarmed_eight_directions_ready",
+          "pass": true
+        },
+        {
+          "id": "unarmed_all_eight_movement_releases_play_stop",
+          "pass": true,
+          "evidence": {
+            "releaseStages": [
+              "unarmed_right_stop",
+              "unarmed_up_right_stop",
+              "unarmed_up_stop",
+              "unarmed_up_left_stop",
+              "unarmed_left_stop",
+              "unarmed_down_left_stop",
+              "unarmed_down_stop",
+              "unarmed_down_right_stop"
+            ],
+            "stopDirections": [
+              "right",
+              "up_right",
+              "up",
+              "up_left",
+              "left",
+              "down_left",
+              "down",
+              "down_right"
+            ]
+          }
+        },
+        {
+          "id": "secondary_eight_directions_ready",
+          "pass": true
+        },
+        {
+          "id": "secondary_all_eight_movement_releases_play_stop",
+          "pass": true,
+          "evidence": {
+            "releaseStages": [
+              "secondary_right_stop",
+              "secondary_up_right_stop",
+              "secondary_up_stop",
+              "secondary_up_left_stop",
+              "secondary_left_stop",
+              "secondary_down_left_stop",
+              "secondary_down_stop",
+              "secondary_down_right_stop"
+            ],
+            "stopDirections": [
+              "right",
+              "up_right",
+              "up",
+              "up_left",
+              "left",
+              "down_left",
+              "down",
+              "down_right"
+            ]
+          }
+        },
+        {
+          "id": "melee_eight_directions_ready",
+          "pass": true
+        },
+        {
+          "id": "melee_all_eight_movement_releases_play_stop",
+          "pass": true,
+          "evidence": {
+            "releaseStages": [
+              "melee_right_stop",
+              "melee_up_right_stop",
+              "melee_up_stop",
+              "melee_up_left_stop",
+              "melee_left_stop",
+              "melee_down_left_stop",
+              "melee_down_stop",
+              "melee_down_right_stop"
+            ],
+            "stopDirections": [
+              "right",
+              "up_right",
+              "up",
+              "up_left",
+              "left",
+              "down_left",
+              "down",
+              "down_right"
+            ]
+          }
+        }
+      ],
+      "errors": [],
+      "maximumCache": 32
+    },
+    {
+      "protocol": "http",
+      "entry": "index",
+      "summary": {
+        "frames": 252,
+        "runFrames": 171,
+        "loadingRunFrames": 0,
+        "loadingSimulationMs": 0,
+        "directions": [
+          "right",
+          "up_right",
+          "up",
+          "up_left",
+          "left",
+          "down_left",
+          "down",
+          "down_right"
+        ],
+        "constantScale": true,
+        "zeroRotationBlend": true,
+        "idleAfterStop": "idle_armed_primary",
+        "stopFrames": 41,
+        "stopMisses": 0
+      },
+      "checks": [
+        {
+          "id": "eight_directions_have_no_loading_fallback",
+          "pass": true,
+          "evidence": {
+            "frames": 252,
+            "runFrames": 171,
+            "loadingRunFrames": 0,
+            "loadingSimulationMs": 0,
+            "directions": [
+              "right",
+              "up_right",
+              "up",
+              "up_left",
+              "left",
+              "down_left",
+              "down",
+              "down_right"
+            ],
+            "constantScale": true,
+            "zeroRotationBlend": true,
+            "idleAfterStop": "idle_armed_primary",
+            "stopFrames": 41,
+            "stopMisses": 0
+          }
+        },
+        {
+          "id": "no_scale_rotation_or_overlay_change",
+          "pass": true
+        },
+        {
+          "id": "trimmed_atlas_preserves_virtual_canvas_and_registration",
+          "pass": true,
+          "evidence": {
+            "sourceSize": [
+              768,
+              768
+            ],
+            "trim": [
+              317,
+              184,
+              130,
+              366
+            ],
+            "collider": [
+              35.2,
+              41.6
+            ],
+            "footOffset": 0
+          }
+        },
+        {
+          "id": "weapon_sockets_keep_logical_coordinates_after_crop",
+          "pass": true,
+          "evidence": {
+            "samples": 252,
+            "maxError": 1.8474111129762605e-13
+          }
+        },
+        {
+          "id": "every_release_has_a_ready_settle_clip",
+          "pass": true,
+          "evidence": {
+            "misses": 0
+          }
+        },
+        {
+          "id": "distance_driven_phase_survives_turns_and_actions",
+          "pass": true,
+          "evidence": {
+            "samples": 165,
+            "maxError": 1.1102230246251565e-16
+          }
+        },
+        {
+          "id": "release_uses_authored_stop_before_idle",
+          "pass": true,
+          "evidence": [
+            {
+              "elapsed": 0,
+              "frame": "7"
+            },
+            {
+              "elapsed": 8.333333333333332,
+              "frame": "7"
+            },
+            {
+              "elapsed": 16.666666666666664,
+              "frame": "7"
+            },
+            {
+              "elapsed": 24.999999999999996,
+              "frame": "8"
+            },
+            {
+              "elapsed": 33.33333333333333,
+              "frame": "8"
+            },
+            {
+              "elapsed": 41.66666666666666,
+              "frame": "9"
+            },
+            {
+              "elapsed": 49.999999999999986,
+              "frame": "9"
+            },
+            {
+              "elapsed": 58.333333333333314,
+              "frame": "9"
+            },
+            {
+              "elapsed": 66.66666666666664,
+              "frame": "10"
+            },
+            {
+              "elapsed": 74.99999999999997,
+              "frame": "10"
+            },
+            {
+              "elapsed": 83.3333333333333,
+              "frame": "11"
+            },
+            {
+              "elapsed": 91.66666666666663,
+              "frame": "11"
+            },
+            {
+              "elapsed": 99.99999999999996,
+              "frame": "12"
+            },
+            {
+              "elapsed": 108.33333333333329,
+              "frame": "12"
+            },
+            {
+              "elapsed": 116.66666666666661,
+              "frame": "12"
+            }
+          ]
+        },
+        {
+          "id": "stop_never_adds_physical_velocity",
+          "pass": true
+        },
+        {
+          "id": "short_restart_cancels_stop_on_first_movement_frame",
+          "pass": true
+        },
+        {
+          "id": "shoot_input_cancels_active_settle_without_lock",
+          "pass": true,
+          "evidence": {
+            "settleFrames": 3,
+            "attackFrames": 5
+          }
+        },
+        {
+          "id": "wall_contact_freezes_distance_driven_gait",
+          "pass": true,
+          "evidence": [
+            {
+              "label": "wall_hold",
+              "time": 3766.1666666666706,
+              "action": "run_armed_primary",
+              "stance": "primary",
+              "direction": "up",
+              "x": 540,
+              "y": 1126.0004008016033,
+              "vx": 0,
+              "vy": -315,
+              "elapsed": 618.1199999999999,
+              "phase": 0.09099925179387158,
+              "cycle": 303.5765543941154,
+              "stride": 95.62661463414635,
+              "stop": null,
+              "stopMisses": 0,
+              "texture": "sw3d_run_armed_primary_up",
+              "frame": "2",
+              "loading": false,
+              "scale": [
+                0.5463414634146342,
+                0.5463414634146342
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "blend": 0,
+              "bullets": 0,
+              "shadow": [
+                0,
+                0
+              ],
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "cache": 32,
+              "sourceSize": [
+                768,
+                768
+              ],
+              "expectedSourceSize": 768,
+              "trim": [
+                321,
+                228,
+                132,
+                351
+              ],
+              "expectedTrim": [
+                321,
+                228,
+                132,
+                351
+              ],
+              "footOffset": 0,
+              "socketError": 7.105427357601002e-14
+            },
+            {
+              "label": "wall_hold",
+              "time": 3790.1666666666706,
+              "action": "run_armed_primary",
+              "stance": "primary",
+              "direction": "up",
+              "x": 540,
+              "y": 1126.0004008016033,
+              "vx": 0,
+              "vy": 0,
+              "elapsed": 642.1199999999999,
+              "phase": 0.09099925179387158,
+              "cycle": 303.5765543941154,
+              "stride": 95.62661463414635,
+              "stop": null,
+              "stopMisses": 0,
+              "texture": "sw3d_run_armed_primary_up",
+              "frame": "2",
+              "loading": false,
+              "scale": [
+                0.5463414634146342,
+                0.5463414634146342
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "blend": 0,
+              "bullets": 0,
+              "shadow": [
+                0,
+                0
+              ],
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "cache": 32,
+              "sourceSize": [
+                768,
+                768
+              ],
+              "expectedSourceSize": 768,
+              "trim": [
+                321,
+                228,
+                132,
+                351
+              ],
+              "expectedTrim": [
+                321,
+                228,
+                132,
+                351
+              ],
+              "footOffset": 0,
+              "socketError": 7.105427357601002e-14
+            },
+            {
+              "label": "wall_hold",
+              "time": 3814.176666666671,
+              "action": "run_armed_primary",
+              "stance": "primary",
+              "direction": "up",
+              "x": 540,
+              "y": 1126.0004008016033,
+              "vx": 0,
+              "vy": -315,
+              "elapsed": 666.1299999999999,
+              "phase": 0.09099925179387158,
+              "cycle": 303.5765543941154,
+              "stride": 95.62661463414635,
+              "stop": null,
+              "stopMisses": 0,
+              "texture": "sw3d_run_armed_primary_up",
+              "frame": "2",
+              "loading": false,
+              "scale": [
+                0.5463414634146342,
+                0.5463414634146342
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "blend": 0,
+              "bullets": 0,
+              "shadow": [
+                0,
+                0
+              ],
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "cache": 32,
+              "sourceSize": [
+                768,
+                768
+              ],
+              "expectedSourceSize": 768,
+              "trim": [
+                321,
+                228,
+                132,
+                351
+              ],
+              "expectedTrim": [
+                321,
+                228,
+                132,
+                351
+              ],
+              "footOffset": 0,
+              "socketError": 7.105427357601002e-14
+            }
+          ]
+        }
+      ],
+      "errors": [],
+      "maximumCache": 32
+    }
+  ],
+  "mission": [
+    {
+      "protocol": "file",
+      "checks": [
+        {
+          "id": "formal_game_uses_3d_model_and_fixed_foot_collider",
+          "pass": true,
+          "evidence": {
+            "phase": "approach",
+            "hp": 100,
+            "dead": false,
+            "time": 0,
+            "missionTime": 0,
+            "action": "idle_armed_primary",
+            "texture": "sw3d_idle_armed_primary_down",
+            "frame": "0",
+            "x": 530,
+            "y": 1290,
+            "footError": 0,
+            "colliderCenterX": 0,
+            "shadowError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "rotation": 0,
+            "blend": 0,
+            "bullets": 0,
+            "cache": {
+              "loaded": 32,
+              "pending": 0,
+              "limit": 32,
+              "failed": []
+            }
+          }
+        },
+        {
+          "id": "real_keyboard_movement_preserves_scale_and_foot",
+          "pass": true,
+          "evidence": {
+            "phase": "approach",
+            "hp": 100,
+            "dead": false,
+            "time": 304.07333333333315,
+            "missionTime": 304.07333333333315,
+            "action": "run_armed_primary",
+            "texture": "sw3d_run_armed_primary_right",
+            "frame": "11",
+            "x": 624.5,
+            "y": 1290,
+            "footError": 0,
+            "colliderCenterX": 0,
+            "shadowError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "rotation": 0,
+            "blend": 0,
+            "bullets": 0,
+            "cache": {
+              "loaded": 32,
+              "pending": 0,
+              "limit": 32,
+              "failed": []
+            }
+          }
+        },
+        {
+          "id": "real_space_fires_from_rendered_weapon",
+          "pass": true,
+          "evidence": {
+            "phase": "approach",
+            "hp": 100,
+            "dead": false,
+            "time": 374.12,
+            "missionTime": 374.12,
+            "action": "shoot_stand_primary",
+            "texture": "sw3d_shoot_stand_primary_right",
+            "frame": "2",
+            "x": 624.5,
+            "y": 1290,
+            "footError": 0,
+            "colliderCenterX": 0,
+            "shadowError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "rotation": 0,
+            "blend": 0,
+            "bullets": 1,
+            "cache": {
+              "loaded": 32,
+              "pending": 0,
+              "limit": 32,
+              "failed": []
+            }
+          }
+        },
+        {
+          "id": "real_shift_uses_3d_dash_without_resizing",
+          "pass": true,
+          "evidence": {
+            "phase": "approach",
+            "hp": 100,
+            "dead": false,
+            "time": 754.1700000000014,
+            "missionTime": 754.1700000000014,
+            "action": "dash",
+            "texture": "sw3d_dash_right",
+            "frame": "3",
+            "x": 710.5000000000002,
+            "y": 1290,
+            "footError": 0,
+            "colliderCenterX": 0,
+            "shadowError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "rotation": 0,
+            "blend": 0,
+            "bullets": 3,
+            "cache": {
+              "loaded": 32,
+              "pending": 0,
+              "limit": 32,
+              "failed": []
+            }
+          }
+        },
+        {
+          "id": "new_ground_origin_collides_at_feet",
+          "pass": true,
+          "evidence": {
+            "phase": "approach",
+            "hp": 100,
+            "dead": false,
+            "time": 2024.1399999999842,
+            "missionTime": 2024.1399999999842,
+            "action": "idle_armed_primary",
+            "texture": "sw3d_stop_primary_up",
+            "frame": "0",
+            "x": 540,
+            "y": 1126.0004008016033,
+            "footError": 0,
+            "colliderCenterX": 0,
+            "shadowError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "rotation": 0,
+            "blend": 0,
+            "bullets": 0,
+            "cache": {
+              "loaded": 32,
+              "pending": 0,
+              "limit": 32,
+              "failed": []
+            }
+          }
+        },
+        {
+          "id": "death_plays_once_and_holds_while_combat_is_frozen",
+          "pass": true,
+          "evidence": {
+            "lost": {
+              "phase": "lost",
+              "hp": 0,
+              "dead": true,
+              "time": 2029.8099999999843,
+              "missionTime": 2029.8099999999843,
+              "action": "death",
+              "texture": "sw3d_death_up",
+              "frame": "1",
+              "x": 540,
+              "y": 1126.0004008016033,
+              "footError": 0,
+              "colliderCenterX": 0,
+              "shadowError": 0,
+              "scale": [
+                0.5463414634146342,
+                0.5463414634146342
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "blend": 0,
+              "bullets": 0,
+              "cache": {
+                "loaded": 32,
+                "pending": 0,
+                "limit": 32,
+                "failed": []
+              }
+            },
+            "settled": {
+              "phase": "lost",
+              "hp": 0,
+              "dead": true,
+              "time": 2029.8099999999843,
+              "missionTime": 2029.8099999999843,
+              "action": "death",
+              "texture": "sw3d_death_up",
+              "frame": "23",
+              "x": 540,
+              "y": 1126.0004008016033,
+              "footError": 0,
+              "colliderCenterX": 0,
+              "shadowError": 0,
+              "scale": [
+                0.5463414634146342,
+                0.5463414634146342
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "blend": 0,
+              "bullets": 0,
+              "cache": {
+                "loaded": 32,
+                "pending": 0,
+                "limit": 32,
+                "failed": []
+              }
+            },
+            "held": {
+              "phase": "lost",
+              "hp": 0,
+              "dead": true,
+              "time": 2029.8099999999843,
+              "missionTime": 2029.8099999999843,
+              "action": "death",
+              "texture": "sw3d_death_up",
+              "frame": "23",
+              "x": 540,
+              "y": 1126.0004008016033,
+              "footError": 0,
+              "colliderCenterX": 0,
+              "shadowError": 0,
+              "scale": [
+                0.5463414634146342,
+                0.5463414634146342
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "blend": 0,
+              "bullets": 0,
+              "cache": {
+                "loaded": 32,
+                "pending": 0,
+                "limit": 32,
+                "failed": []
+              }
+            }
+          }
+        },
+        {
+          "id": "restart_restores_living_model_and_registration",
+          "pass": true,
+          "evidence": {
+            "phase": "approach",
+            "hp": 100,
+            "dead": false,
+            "time": 7.669999999999982,
+            "missionTime": 7.669999999999982,
+            "action": "idle_armed_primary",
+            "texture": "sw3d_idle_armed_primary_down",
+            "frame": "0",
+            "x": 530,
+            "y": 1290,
+            "footError": 0,
+            "colliderCenterX": 0,
+            "shadowError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "rotation": 0,
+            "blend": 0,
+            "bullets": 0,
+            "cache": {
+              "loaded": 32,
+              "pending": 0,
+              "limit": 32,
+              "failed": []
+            }
+          }
+        },
+        {
+          "id": "no_browser_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "protocol": "http",
+      "checks": [
+        {
+          "id": "formal_game_uses_3d_model_and_fixed_foot_collider",
+          "pass": true,
+          "evidence": {
+            "phase": "approach",
+            "hp": 100,
+            "dead": false,
+            "time": 39.036666666666726,
+            "missionTime": 39.036666666666726,
+            "action": "idle_armed_primary",
+            "texture": "sw3d_idle_armed_primary_down",
+            "frame": "0",
+            "x": 530,
+            "y": 1290,
+            "footError": 0,
+            "colliderCenterX": 0,
+            "shadowError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "rotation": 0,
+            "blend": 0,
+            "bullets": 0,
+            "cache": {
+              "loaded": 32,
+              "pending": 0,
+              "limit": 32,
+              "failed": []
+            }
+          }
+        },
+        {
+          "id": "real_keyboard_movement_preserves_scale_and_foot",
+          "pass": true,
+          "evidence": {
+            "phase": "approach",
+            "hp": 100,
+            "dead": false,
+            "time": 344.5433333333333,
+            "missionTime": 344.5433333333333,
+            "action": "run_armed_primary",
+            "texture": "sw3d_run_armed_primary_right",
+            "frame": "11",
+            "x": 619.25,
+            "y": 1290,
+            "footError": 0,
+            "colliderCenterX": 0,
+            "shadowError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "rotation": 0,
+            "blend": 0,
+            "bullets": 0,
+            "cache": {
+              "loaded": 32,
+              "pending": 0,
+              "limit": 32,
+              "failed": []
+            }
+          }
+        },
+        {
+          "id": "real_space_fires_from_rendered_weapon",
+          "pass": true,
+          "evidence": {
+            "phase": "approach",
+            "hp": 100,
+            "dead": false,
+            "time": 386.20999999999987,
+            "missionTime": 386.20999999999987,
+            "action": "shoot_stand_primary",
+            "texture": "sw3d_shoot_stand_primary_right",
+            "frame": "0",
+            "x": 624.5,
+            "y": 1290,
+            "footError": 0,
+            "colliderCenterX": 0,
+            "shadowError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "rotation": 0,
+            "blend": 0,
+            "bullets": 1,
+            "cache": {
+              "loaded": 32,
+              "pending": 0,
+              "limit": 32,
+              "failed": []
+            }
+          }
+        },
+        {
+          "id": "real_shift_uses_3d_dash_without_resizing",
+          "pass": true,
+          "evidence": {
+            "phase": "approach",
+            "hp": 100,
+            "dead": false,
+            "time": 577.8766666666666,
+            "missionTime": 577.8766666666666,
+            "action": "dash",
+            "texture": "sw3d_dash_right",
+            "frame": "1",
+            "x": 653.1666666666667,
+            "y": 1290,
+            "footError": 0,
+            "colliderCenterX": 0,
+            "shadowError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "rotation": 0,
+            "blend": 0,
+            "bullets": 2,
+            "cache": {
+              "loaded": 32,
+              "pending": 0,
+              "limit": 32,
+              "failed": []
+            }
+          }
+        },
+        {
+          "id": "new_ground_origin_collides_at_feet",
+          "pass": true,
+          "evidence": {
+            "phase": "approach",
+            "hp": 100,
+            "dead": false,
+            "time": 1432.6766666666674,
+            "missionTime": 1432.6766666666674,
+            "action": "idle_armed_primary",
+            "texture": "sw3d_stop_primary_up",
+            "frame": "0",
+            "x": 540,
+            "y": 1126.0004008016033,
+            "footError": 0,
+            "colliderCenterX": 0,
+            "shadowError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "rotation": 0,
+            "blend": 0,
+            "bullets": 1,
+            "cache": {
+              "loaded": 32,
+              "pending": 0,
+              "limit": 32,
+              "failed": []
+            }
+          }
+        },
+        {
+          "id": "death_plays_once_and_holds_while_combat_is_frozen",
+          "pass": true,
+          "evidence": {
+            "lost": {
+              "phase": "lost",
+              "hp": 0,
+              "dead": true,
+              "time": 1449.0166666666673,
+              "missionTime": 1449.0166666666673,
+              "action": "death",
+              "texture": "sw3d_death_up",
+              "frame": "0",
+              "x": 540,
+              "y": 1126.0004008016033,
+              "footError": 0,
+              "colliderCenterX": 0,
+              "shadowError": 0,
+              "scale": [
+                0.5463414634146342,
+                0.5463414634146342
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "blend": 0,
+              "bullets": 0,
+              "cache": {
+                "loaded": 32,
+                "pending": 0,
+                "limit": 32,
+                "failed": []
+              }
+            },
+            "settled": {
+              "phase": "lost",
+              "hp": 0,
+              "dead": true,
+              "time": 1449.0166666666673,
+              "missionTime": 1449.0166666666673,
+              "action": "death",
+              "texture": "sw3d_death_up",
+              "frame": "23",
+              "x": 540,
+              "y": 1126.0004008016033,
+              "footError": 0,
+              "colliderCenterX": 0,
+              "shadowError": 0,
+              "scale": [
+                0.5463414634146342,
+                0.5463414634146342
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "blend": 0,
+              "bullets": 0,
+              "cache": {
+                "loaded": 32,
+                "pending": 0,
+                "limit": 32,
+                "failed": []
+              }
+            },
+            "held": {
+              "phase": "lost",
+              "hp": 0,
+              "dead": true,
+              "time": 1449.0166666666673,
+              "missionTime": 1449.0166666666673,
+              "action": "death",
+              "texture": "sw3d_death_up",
+              "frame": "23",
+              "x": 540,
+              "y": 1126.0004008016033,
+              "footError": 0,
+              "colliderCenterX": 0,
+              "shadowError": 0,
+              "scale": [
+                0.5463414634146342,
+                0.5463414634146342
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "blend": 0,
+              "bullets": 0,
+              "cache": {
+                "loaded": 32,
+                "pending": 0,
+                "limit": 32,
+                "failed": []
+              }
+            }
+          }
+        },
+        {
+          "id": "restart_restores_living_model_and_registration",
+          "pass": true,
+          "evidence": {
+            "phase": "approach",
+            "hp": 100,
+            "dead": false,
+            "time": 34.98999999999978,
+            "missionTime": 34.98999999999978,
+            "action": "idle_armed_primary",
+            "texture": "sw3d_idle_armed_primary_down",
+            "frame": "0",
+            "x": 530,
+            "y": 1290,
+            "footError": 0,
+            "colliderCenterX": 0,
+            "shadowError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "rotation": 0,
+            "blend": 0,
+            "bullets": 0,
+            "cache": {
+              "loaded": 32,
+              "pending": 0,
+              "limit": 32,
+              "failed": []
+            }
+          }
+        },
+        {
+          "id": "no_browser_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "trimmed": [
+    {
+      "name": "Canvas",
+      "errors": [],
+      "result": {
+        "renderer": 1,
+        "metadata": [
+          {
+            "size": [
+              768,
+              768
+            ],
+            "display": [
+              419.59024390243906,
+              419.59024390243906
+            ],
+            "real": [
+              768,
+              768
+            ],
+            "trim": [
+              0,
+              0,
+              768,
+              768
+            ],
+            "footError": 0,
+            "collider": [
+              35.2,
+              41.6
+            ],
+            "bounds": {
+              "x": 90.20487804878047,
+              "y": 126.2868292682927,
+              "width": 419.59024390243906,
+              "height": 419.5902439024391
+            }
+          },
+          {
+            "size": [
+              768,
+              768
+            ],
+            "display": [
+              419.59024390243906,
+              419.59024390243906
+            ],
+            "real": [
+              768,
+              768
+            ],
+            "trim": [
+              112,
+              156,
+              544,
+              512
+            ],
+            "footError": 0,
+            "collider": [
+              35.2,
+              41.6
+            ],
+            "bounds": {
+              "x": 90.20487804878047,
+              "y": 126.2868292682927,
+              "width": 419.59024390243906,
+              "height": 419.5902439024391
+            }
+          }
+        ],
+        "maxChannelDifference": 0,
+        "differentChannels": 0,
+        "sockets": [
+          {
+            "x": 350.26341463414633,
+            "y": 306.579512195122
+          },
+          {
+            "x": 350.26341463414633,
+            "y": 306.579512195122
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "WebGL",
+      "errors": [],
+      "result": {
+        "renderer": 2,
+        "metadata": [
+          {
+            "size": [
+              768,
+              768
+            ],
+            "display": [
+              419.59024390243906,
+              419.59024390243906
+            ],
+            "real": [
+              768,
+              768
+            ],
+            "trim": [
+              0,
+              0,
+              768,
+              768
+            ],
+            "footError": 0,
+            "collider": [
+              35.2,
+              41.6
+            ],
+            "bounds": {
+              "x": 90.20487804878047,
+              "y": 126.2868292682927,
+              "width": 419.59024390243906,
+              "height": 419.5902439024391
+            }
+          },
+          {
+            "size": [
+              768,
+              768
+            ],
+            "display": [
+              419.59024390243906,
+              419.59024390243906
+            ],
+            "real": [
+              768,
+              768
+            ],
+            "trim": [
+              112,
+              156,
+              544,
+              512
+            ],
+            "footError": 0,
+            "collider": [
+              35.2,
+              41.6
+            ],
+            "bounds": {
+              "x": 90.20487804878047,
+              "y": 126.2868292682927,
+              "width": 419.59024390243906,
+              "height": 419.5902439024391
+            }
+          }
+        ],
+        "maxChannelDifference": 1,
+        "differentChannels": 146,
+        "sockets": [
+          {
+            "x": 350.26341463414633,
+            "y": 306.579512195122
+          },
+          {
+            "x": 350.26341463414633,
+            "y": 306.579512195122
+          }
+        ]
+      },
+      "pass": true
+    }
+  ],
+  "notes": [
+    "HTTP v1 strict eight stop-facing assertion treated valid sequential diagonal-key release as failure. Revised harness requires all eight movement release stages to settle at zero velocity; HTTP v2 passed without app changes.",
+    "WebGL pixel comparison accepts up to one 8-bit channel quantization step in 0.1 percent of channels. Canvas stays exact."
+  ],
+  "pass": true
+}

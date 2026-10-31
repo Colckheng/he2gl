@@ -1,0 +1,106 @@
+[
+  {
+    "action": "idle_armed_primary",
+    "view": "down",
+    "identicalPixels": false,
+    "identicalAlpha": true,
+    "boundsEqual": true,
+    "meanAbsoluteChannelDifference0to255": [
+      0.013078477647569444,
+      0.012839423285590278,
+      0.0145111083984375,
+      0.0
+    ]
+  },
+  {
+    "action": "idle_armed_primary",
+    "view": "right",
+    "identicalPixels": false,
+    "identicalAlpha": false,
+    "boundsEqual": true,
+    "meanAbsoluteChannelDifference0to255": [
+      0.013673570421006944,
+      0.012574937608506944,
+      0.014080471462673612,
+      2.712673611111111e-05
+    ]
+  },
+  {
+    "action": "idle_armed_primary",
+    "view": "down_right",
+    "identicalPixels": false,
+    "identicalAlpha": true,
+    "boundsEqual": true,
+    "meanAbsoluteChannelDifference0to255": [
+      0.012249416775173612,
+      0.011688232421875,
+      0.011316935221354166,
+      0.0
+    ]
+  },
+  {
+    "action": "idle_armed_primary",
+    "view": "up",
+    "identicalPixels": false,
+    "identicalAlpha": true,
+    "boundsEqual": true,
+    "meanAbsoluteChannelDifference0to255": [
+      0.012103610568576388,
+      0.011411878797743056,
+      0.010982937282986112,
+      0.0
+    ]
+  },
+  {
+    "action": "aim_hold_primary",
+    "view": "down",
+    "identicalPixels": false,
+    "identicalAlpha": true,
+    "boundsEqual": true,
+    "meanAbsoluteChannelDifference0to255": [
+      0.013712565104166666,
+      0.013434516059027778,
+      0.014979044596354166,
+      0.0
+    ]
+  },
+  {
+    "action": "aim_hold_primary",
+    "view": "right",
+    "identicalPixels": false,
+    "identicalAlpha": false,
+    "boundsEqual": true,
+    "meanAbsoluteChannelDifference0to255": [
+      0.014131334092881944,
+      0.012803819444444444,
+      0.014253404405381944,
+      2.712673611111111e-05
+    ]
+  },
+  {
+    "action": "aim_hold_primary",
+    "view": "down_right",
+    "identicalPixels": false,
+    "identicalAlpha": true,
+    "boundsEqual": true,
+    "meanAbsoluteChannelDifference0to255": [
+      0.012201944986979166,
+      0.011562771267361112,
+      0.010842217339409722,
+      0.0
+    ]
+  },
+  {
+    "action": "aim_hold_primary",
+    "view": "up",
+    "identicalPixels": false,
+    "identicalAlpha": true,
+    "boundsEqual": true,
+    "meanAbsoluteChannelDifference0to255": [
+      0.011928982204861112,
+      0.011381361219618056,
+      0.01104736328125,
+      0.0
+    ]
+  }
+]

@@ -1,0 +1,744 @@
+{
+  "checks": [
+    {
+      "id": "silverwolf_run_down_00_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_down_00_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_down_00_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_down_00_restored_v1.png:all_unmasked_source_pixels_exact",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_down_01_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_down_01_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_down_01_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_down_01_restored_v1.png:all_unmasked_source_pixels_exact",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_down_02_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_down_02_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_down_02_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_down_02_restored_v1.png:all_unmasked_source_pixels_exact",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_down_03_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_down_03_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_down_03_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_down_03_restored_v1.png:all_unmasked_source_pixels_exact",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_right_00_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_right_00_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_right_00_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_right_00_restored_v1.png:all_unmasked_source_pixels_exact",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_right_01_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_right_01_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_right_01_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_right_01_restored_v1.png:all_unmasked_source_pixels_exact",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_right_02_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_right_02_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_right_02_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_right_02_restored_v1.png:all_unmasked_source_pixels_exact",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_right_03_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_right_03_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_right_03_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_right_03_restored_v1.png:all_unmasked_source_pixels_exact",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_00_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_00_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_00_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_00_restored_v1.png:all_unmasked_source_pixels_exact",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_01_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_01_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_01_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_01_restored_v1.png:all_unmasked_source_pixels_exact",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_02_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_02_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_02_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_02_restored_v1.png:all_unmasked_source_pixels_exact",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_03_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_03_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_03_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_03_restored_v1.png:all_unmasked_source_pixels_exact",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_left_00_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_left_00_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_left_00_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_left_00_restored_v1.png:all_unmasked_source_pixels_exact",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_left_01_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_left_01_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_left_01_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_left_01_restored_v1.png:all_unmasked_source_pixels_exact",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_left_02_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_left_02_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_left_02_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_left_02_restored_v1.png:all_unmasked_source_pixels_exact",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_left_03_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_left_03_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_left_03_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_left_03_restored_v1.png:all_unmasked_source_pixels_exact",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_right_00_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_right_00_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_right_00_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_right_00_restored_v1.png:all_unmasked_source_pixels_exact",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_right_01_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_right_01_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_right_01_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_right_01_restored_v1.png:all_unmasked_source_pixels_exact",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_right_02_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_right_02_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_right_02_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_right_02_restored_v1.png:all_unmasked_source_pixels_exact",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_right_03_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_right_03_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_right_03_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_right_03_restored_v1.png:all_unmasked_source_pixels_exact",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_left_00_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_left_00_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_left_00_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_left_00_restored_v1.png:all_unmasked_source_pixels_exact",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_left_01_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_left_01_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_left_01_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_left_01_restored_v1.png:all_unmasked_source_pixels_exact",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_left_02_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_left_02_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_left_02_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_left_02_restored_v1.png:all_unmasked_source_pixels_exact",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_left_03_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_left_03_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_left_03_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_up_left_03_restored_v1.png:all_unmasked_source_pixels_exact",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_down_left_00_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_down_left_00_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_down_left_00_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_down_left_00_restored_v1.png:all_unmasked_source_pixels_exact",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_down_left_01_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_down_left_01_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_down_left_01_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_down_left_01_restored_v1.png:all_unmasked_source_pixels_exact",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_down_left_02_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_down_left_02_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_down_left_02_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_down_left_02_restored_v1.png:all_unmasked_source_pixels_exact",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_down_left_03_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_down_left_03_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_down_left_03_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_run_down_left_03_restored_v1.png:all_unmasked_source_pixels_exact",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_idle_down_00_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_idle_down_00_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_idle_down_00_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_idle_right_00_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_idle_right_00_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_idle_right_00_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_idle_up_00_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_idle_up_00_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_idle_up_00_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_idle_left_00_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_idle_left_00_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_idle_left_00_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_idle_down_right_00_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_idle_down_right_00_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_idle_down_right_00_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_idle_up_right_00_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_idle_up_right_00_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_idle_up_right_00_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_idle_up_left_00_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_idle_up_left_00_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_idle_up_left_00_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_idle_down_left_00_restored_v1.png:source_and_backup_unchanged",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_idle_down_left_00_restored_v1.png:installed_is_reviewed_output",
+      "pass": true
+    },
+    {
+      "id": "silverwolf_idle_down_left_00_restored_v1.png:recipe_reproduces_pixels",
+      "pass": true
+    },
+    {
+      "id": "all_historical_public_pngs_unchanged",
+      "pass": true
+    },
+    {
+      "id": "exactly_28_run_and_8_standing_outputs",
+      "pass": true
+    }
+  ],
+  "items": [
+    {
+      "name": "silverwolf_run_down_00_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 11643,
+      "removedOpaqueBackgroundPixels": 14673
+    },
+    {
+      "name": "silverwolf_run_down_01_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 10588,
+      "removedOpaqueBackgroundPixels": 16578
+    },
+    {
+      "name": "silverwolf_run_down_02_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 10382,
+      "removedOpaqueBackgroundPixels": 14093
+    },
+    {
+      "name": "silverwolf_run_down_03_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 11401,
+      "removedOpaqueBackgroundPixels": 14448
+    },
+    {
+      "name": "silverwolf_run_right_00_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 13007,
+      "removedOpaqueBackgroundPixels": 31628
+    },
+    {
+      "name": "silverwolf_run_right_01_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 14007,
+      "removedOpaqueBackgroundPixels": 23993
+    },
+    {
+      "name": "silverwolf_run_right_02_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 12477,
+      "removedOpaqueBackgroundPixels": 28752
+    },
+    {
+      "name": "silverwolf_run_right_03_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 10502,
+      "removedOpaqueBackgroundPixels": 21114
+    },
+    {
+      "name": "silverwolf_run_up_00_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 5050,
+      "removedOpaqueBackgroundPixels": 14841
+    },
+    {
+      "name": "silverwolf_run_up_01_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 5473,
+      "removedOpaqueBackgroundPixels": 16095
+    },
+    {
+      "name": "silverwolf_run_up_02_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 4642,
+      "removedOpaqueBackgroundPixels": 15954
+    },
+    {
+      "name": "silverwolf_run_up_03_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 4854,
+      "removedOpaqueBackgroundPixels": 14655
+    },
+    {
+      "name": "silverwolf_run_left_00_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 1673,
+      "removedOpaqueBackgroundPixels": 17567
+    },
+    {
+      "name": "silverwolf_run_left_01_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 1653,
+      "removedOpaqueBackgroundPixels": 18970
+    },
+    {
+      "name": "silverwolf_run_left_02_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 1475,
+      "removedOpaqueBackgroundPixels": 20510
+    },
+    {
+      "name": "silverwolf_run_left_03_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 2217,
+      "removedOpaqueBackgroundPixels": 24204
+    },
+    {
+      "name": "silverwolf_run_up_right_00_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 7178,
+      "removedOpaqueBackgroundPixels": 24789
+    },
+    {
+      "name": "silverwolf_run_up_right_01_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 13207,
+      "removedOpaqueBackgroundPixels": 31351
+    },
+    {
+      "name": "silverwolf_run_up_right_02_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 10464,
+      "removedOpaqueBackgroundPixels": 28820
+    },
+    {
+      "name": "silverwolf_run_up_right_03_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 9970,
+      "removedOpaqueBackgroundPixels": 24274
+    },
+    {
+      "name": "silverwolf_run_up_left_00_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 5828,
+      "removedOpaqueBackgroundPixels": 24440
+    },
+    {
+      "name": "silverwolf_run_up_left_01_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 8439,
+      "removedOpaqueBackgroundPixels": 27504
+    },
+    {
+      "name": "silverwolf_run_up_left_02_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 8789,
+      "removedOpaqueBackgroundPixels": 22959
+    },
+    {
+      "name": "silverwolf_run_up_left_03_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 6704,
+      "removedOpaqueBackgroundPixels": 23731
+    },
+    {
+      "name": "silverwolf_run_down_left_00_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 985,
+      "removedOpaqueBackgroundPixels": 23061
+    },
+    {
+      "name": "silverwolf_run_down_left_01_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 1752,
+      "removedOpaqueBackgroundPixels": 19689
+    },
+    {
+      "name": "silverwolf_run_down_left_02_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 2373,
+      "removedOpaqueBackgroundPixels": 23823
+    },
+    {
+      "name": "silverwolf_run_down_left_03_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 2097,
+      "removedOpaqueBackgroundPixels": 22937
+    },
+    {
+      "name": "silverwolf_idle_down_00_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 0,
+      "removedOpaqueBackgroundPixels": 15612
+    },
+    {
+      "name": "silverwolf_idle_right_00_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 0,
+      "removedOpaqueBackgroundPixels": 6450
+    },
+    {
+      "name": "silverwolf_idle_up_00_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 0,
+      "removedOpaqueBackgroundPixels": 14183
+    },
+    {
+      "name": "silverwolf_idle_left_00_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 0,
+      "removedOpaqueBackgroundPixels": 6128
+    },
+    {
+      "name": "silverwolf_idle_down_right_00_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 0,
+      "removedOpaqueBackgroundPixels": 145859
+    },
+    {
+      "name": "silverwolf_idle_up_right_00_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 0,
+      "removedOpaqueBackgroundPixels": 154858
+    },
+    {
+      "name": "silverwolf_idle_up_left_00_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 0,
+      "removedOpaqueBackgroundPixels": 158198
+    },
+    {
+      "name": "silverwolf_idle_down_left_00_restored_v1.png",
+      "restoredPreviouslyMissingPixels": 0,
+      "removedOpaqueBackgroundPixels": 64548
+    }
+  ],
+  "summary": {
+    "checks": 138,
+    "failed": [],
+    "historicalPngsPreserved": 106,
+    "restoredPreviouslyMissingPixels": 198830
+  }
+}

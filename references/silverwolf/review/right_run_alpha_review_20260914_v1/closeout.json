@@ -1,0 +1,30 @@
+{
+  "date": "2026-09-14",
+  "kind": "read-only-closeout",
+  "runtimeModified": false,
+  "method": "PowerShell Get-FileHash SHA256 against frozen bundle manifests, source metadata and public hashes; Test-Path for local Markdown links. All checks executed after report/README/plan edits.",
+  "checks": [
+    {"id":"right_run_selected_review_20260914_v1_frozen_files","files":13,"pass":true,"failed":[]},
+    {"id":"right_run_alpha_review_20260914_v1_frozen_files","files":36,"pass":true,"failed":[]},
+    {"id":"right_run_rebuild_20260913_v1_contact_a_original","sha256":"5f8fab77ee220413993c925863687c1b9356c6fc6eede1f5a4282dc83944881f","pass":true},
+    {"id":"right_run_rebuild_20260913_v1_contact_b_original","sha256":"a712ab8f1deff2a420fd7431263fb64c2025f170835b6daec8887cd98185da6f","pass":true},
+    {"id":"right_run_rebuild_20260913_v1_passing_a_original","sha256":"08a5928aa46758cba3df9f9694c83bd149944377373d40ad65cbd7dc9dd0dbfa","pass":true},
+    {"id":"right_run_rebuild_20260913_v1_passing_b_original","sha256":"f39cd4c8da828998290e385c8ab767bcfbc606715a5e333281fbaf76e3e50d02","pass":true},
+    {"id":"right_run_corrections_20260914_v1_contact_a_original","sha256":"d0868b22675902820ef16594af4e84341e0f6fc5d475b1f2242b41630a4ff4fe","pass":true},
+    {"id":"right_run_corrections_20260914_v1_passing_a_original","sha256":"0e38a201dffc8cb718dde970377ea8d2843dab7a6e6945faf58e2eaeec09aaf8","pass":true},
+    {"id":"right_run_corrections_20260914_v1_passing_b_original","sha256":"fdcdc34f59e835111f782e18f50bd5dc412d41d660e87283a62f14d0f6280844","pass":true},
+    {"id":"public_still_identical_after_documentation","files":161,"pass":true,"failed":[]},
+    {"id":"docs/SILVERWOLF_THIRTEENTH_BATCH_REPORT.md_local_links","pass":true,"broken":[]},
+    {"id":"docs/plans/2026-09-14-right-run-alpha-review.md_local_links","pass":true,"broken":[]},
+    {"id":"docs/SILVERWOLF_POLISH_EXECUTION_PLAN.md_local_links","pass":true,"broken":[]},
+    {"id":"references/silverwolf/review/right_run_alpha_review_20260914_v1/README.md_local_links","pass":true,"broken":[]}
+  ],
+  "documentationHashes": {
+    "references/silverwolf/review/right_run_alpha_review_20260914_v1/README.md":"1acb01deb19b63fbbb17967a23c8271d9616caf69e42892490b560fd1862df48",
+    "docs/plans/2026-09-14-right-run-alpha-review.md":"24802b37f703997c8362d48ac65d97bfdea2691009406d28a388bbd4be203ed7",
+    "docs/SILVERWOLF_POLISH_EXECUTION_PLAN.md":"f11d671e260a7fdda5a091f40fe90afb3c1ec200c10efc619ebd2e59130f15b2",
+    "docs/SILVERWOLF_THIRTEENTH_BATCH_REPORT.md":"fbc29fa17d0d4ec3699b3c236351de1859fd059d237fa2f042107301c54dccdd"
+  },
+  "summary": {"checks":14,"failed":[]},
+  "note": "Original generated paths are recorded in each generation_provenance.json; every original file, working copy and metadata SHA256 matched. All sources and historical failed candidates are retained. This closeout and README were added after build and are not entries in bundle_hashes.json. Pixel/motion limitations remain in the batch report."
+}

@@ -1,0 +1,2341 @@
+{
+  "clips": 4,
+  "nativeFrames": 96,
+  "frameSize": 768,
+  "totalAtlasBytes": 5914681,
+  "records": {
+    "forward": {
+      "clip": "forward",
+      "status": "valid",
+      "sourceFingerprint": "67df486a7f57d1cae195301dadebccbf82b66beced7ea99ae5dcc053a6b63f69",
+      "path": "atlases/forward.png",
+      "count": 24,
+      "frameSize": 768,
+      "packedFrame": {
+        "x": 292,
+        "y": 217,
+        "width": 213,
+        "height": 338
+      },
+      "unionAlphaBounds": [
+        296,
+        221,
+        501,
+        551
+      ],
+      "outsideReferenceBounds": false,
+      "columns": 4,
+      "rows": 6,
+      "atlasSize": [
+        852,
+        2028
+      ],
+      "bytes": 1505834,
+      "sha256": "6e10109efbbb1df5354c2385dae933304ae425ee06b3f68e287d2f2e4befab5d",
+      "frames": [
+        {
+          "index": 0,
+          "bounds": [
+            297,
+            227,
+            495,
+            536
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            226,
+            496,
+            537
+          ],
+          "sha256": "1dbdb7f01528b2b29dd49ab740aa806307a86d1c35b38dea4da3e4bdb53e3a75",
+          "packedPixelsSha256": "f6a43040141ff25f160375a8e558fbecaeb57e1cd572a456cdfd9d2a2a1caf29",
+          "margins": {
+            "left": 5,
+            "top": 10,
+            "right": 10,
+            "bottom": 19
+          }
+        },
+        {
+          "index": 1,
+          "bounds": [
+            297,
+            228,
+            495,
+            534
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            227,
+            496,
+            534
+          ],
+          "sha256": "80f69a38f055caf930d10e5d000a696ae5c466564aed0ec1b54972599366517b",
+          "packedPixelsSha256": "b19b7f77ee90fea5f5c7b94c5010c12a69b8390d1efb53425b3580a48c17acc4",
+          "margins": {
+            "left": 5,
+            "top": 11,
+            "right": 10,
+            "bottom": 21
+          }
+        },
+        {
+          "index": 2,
+          "bounds": [
+            297,
+            228,
+            494,
+            534
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            227,
+            495,
+            534
+          ],
+          "sha256": "3ca841dc9011d727eb58a8a3f662ac4b0e00387b89c29e42e4055c09daa2e520",
+          "packedPixelsSha256": "72e39e30e52b05d48493bcbe0f3b28b166d9de694a0bd233ecaaf0865996d144",
+          "margins": {
+            "left": 5,
+            "top": 11,
+            "right": 11,
+            "bottom": 21
+          }
+        },
+        {
+          "index": 3,
+          "bounds": [
+            297,
+            229,
+            491,
+            534
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            228,
+            492,
+            534
+          ],
+          "sha256": "ef09144f0465ddc5734bbd62916b7f837c6c97ca8eec81466e777e28c4ce1c8b",
+          "packedPixelsSha256": "1afbfda54f1315cdd3d6b0d08d9a0645489b5035b176cdaaab34a04516c91e9d",
+          "margins": {
+            "left": 5,
+            "top": 12,
+            "right": 14,
+            "bottom": 21
+          }
+        },
+        {
+          "index": 4,
+          "bounds": [
+            297,
+            228,
+            494,
+            534
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            227,
+            495,
+            534
+          ],
+          "sha256": "ffbad4498a8feebef89ba569cf1551598a2e10aaad5d135fdbf00c592f75c880",
+          "packedPixelsSha256": "1e4ee9cc0e1adfb2c392f18787443b8a901d382290b7b5b90c1f6be717445134",
+          "margins": {
+            "left": 5,
+            "top": 11,
+            "right": 11,
+            "bottom": 21
+          }
+        },
+        {
+          "index": 5,
+          "bounds": [
+            297,
+            227,
+            495,
+            534
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            226,
+            496,
+            534
+          ],
+          "sha256": "8b4fea75df2fd85edc89e62a8aa730aaa48d1f7f229d184c41c7a562e49b67df",
+          "packedPixelsSha256": "634d960b7433a5872d0ff8f72ba1247dc0011a541cd008e189132e78bcb9a25d",
+          "margins": {
+            "left": 5,
+            "top": 10,
+            "right": 10,
+            "bottom": 21
+          }
+        },
+        {
+          "index": 6,
+          "bounds": [
+            297,
+            225,
+            495,
+            534
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            224,
+            496,
+            534
+          ],
+          "sha256": "157df7b269036bcc446cf4130ee08525c4fdac84aa7f742c068f2ba6c2b0c656",
+          "packedPixelsSha256": "dfba9df6b56b7dee78437b1882a95821c2232fec4d715403a286d68a28d5dfb9",
+          "margins": {
+            "left": 5,
+            "top": 8,
+            "right": 10,
+            "bottom": 21
+          }
+        },
+        {
+          "index": 7,
+          "bounds": [
+            297,
+            224,
+            495,
+            534
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            223,
+            496,
+            534
+          ],
+          "sha256": "9e2e0ed41a2416fef62a681842aebf9c5b5c444ceef120ed21ee648440a99322",
+          "packedPixelsSha256": "2518a5d37c2eaa6ac8171b4e19e6412956b298c8a023e079fd8298da61dbd95a",
+          "margins": {
+            "left": 5,
+            "top": 7,
+            "right": 10,
+            "bottom": 21
+          }
+        },
+        {
+          "index": 8,
+          "bounds": [
+            297,
+            222,
+            495,
+            534
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            222,
+            496,
+            534
+          ],
+          "sha256": "c9441aeef286f05a493d4c6ae0f702d3bedf1f6d65543c98700cf183694cc172",
+          "packedPixelsSha256": "3276f298ce836b0d171deaaed6b1d16326cec1d336dc89d0fdb377adc7fdc8cc",
+          "margins": {
+            "left": 5,
+            "top": 5,
+            "right": 10,
+            "bottom": 21
+          }
+        },
+        {
+          "index": 9,
+          "bounds": [
+            297,
+            222,
+            496,
+            539
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            221,
+            497,
+            539
+          ],
+          "sha256": "de009025e916ef597851c14fe03103ee63c9bac29c3a11cfcbfb7861c6a5c8e9",
+          "packedPixelsSha256": "a615bcdf9691dfae5653c57a9e1a665b241b19cd2ec8c74f9aab4748c833ad60",
+          "margins": {
+            "left": 5,
+            "top": 5,
+            "right": 9,
+            "bottom": 16
+          }
+        },
+        {
+          "index": 10,
+          "bounds": [
+            297,
+            222,
+            500,
+            545
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            222,
+            501,
+            546
+          ],
+          "sha256": "0e3907e72af378c5094f9d4e2bb9f6aa4f0292692ce7db3fe7bc5fa1daea3cb8",
+          "packedPixelsSha256": "7dbf87017c323c9b335989dca6a0f93e69022376868ce873449b90d4bd828965",
+          "margins": {
+            "left": 5,
+            "top": 5,
+            "right": 5,
+            "bottom": 10
+          }
+        },
+        {
+          "index": 11,
+          "bounds": [
+            297,
+            223,
+            498,
+            549
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            222,
+            498,
+            550
+          ],
+          "sha256": "78f1cca23aab7700d4d49a2fdbc39820cde953127d2b9a7e773bc9f4cf45e05b",
+          "packedPixelsSha256": "039162efbac046b5ee87446ea293dd4118322b04dfe7154dbc52d895b016af02",
+          "margins": {
+            "left": 5,
+            "top": 6,
+            "right": 7,
+            "bottom": 6
+          }
+        },
+        {
+          "index": 12,
+          "bounds": [
+            297,
+            224,
+            495,
+            551
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            224,
+            496,
+            551
+          ],
+          "sha256": "df1cf800b3733da491cbd51d5f4e030acac0055482b1892e011114f44aeedad0",
+          "packedPixelsSha256": "988e6b578b534e73990a25f196759a22861017aea88f5cb8e1957857ccbc9d85",
+          "margins": {
+            "left": 5,
+            "top": 7,
+            "right": 10,
+            "bottom": 4
+          }
+        },
+        {
+          "index": 13,
+          "bounds": [
+            297,
+            225,
+            495,
+            551
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            224,
+            496,
+            551
+          ],
+          "sha256": "121143a5e1e55b6cf8a4c661b268841b38cc3ddce4f2c447d08abd68959bbe2d",
+          "packedPixelsSha256": "795f74e151c88fadc37dc312e71d547d919e9c3c010ef50bb49bface34f8360d",
+          "margins": {
+            "left": 5,
+            "top": 8,
+            "right": 10,
+            "bottom": 4
+          }
+        },
+        {
+          "index": 14,
+          "bounds": [
+            297,
+            226,
+            494,
+            551
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            226,
+            495,
+            551
+          ],
+          "sha256": "791a73808646be3973c94154c42cb9b26ae7f59eddf6e8e106cc19fd955b704d",
+          "packedPixelsSha256": "1eb4951e9dfa6430923d8036c7e954e7a3316666c807d4b33bc2a6fc6debf1d7",
+          "margins": {
+            "left": 5,
+            "top": 9,
+            "right": 11,
+            "bottom": 4
+          }
+        },
+        {
+          "index": 15,
+          "bounds": [
+            297,
+            227,
+            491,
+            551
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            226,
+            492,
+            551
+          ],
+          "sha256": "3eabe17283ca1ff0a1d2e8ef0e865859e0c68547b31f66ad0f183d8c5c75d768",
+          "packedPixelsSha256": "a3e11c3fff675c07b95158990f8ae314374e3f255084622750cf56dfd9425f8f",
+          "margins": {
+            "left": 5,
+            "top": 10,
+            "right": 14,
+            "bottom": 4
+          }
+        },
+        {
+          "index": 16,
+          "bounds": [
+            297,
+            226,
+            494,
+            551
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            226,
+            495,
+            551
+          ],
+          "sha256": "2cd0d74c6ebf9b2169c9fa19247920e2265ea003319d48acc33e51933cff8311",
+          "packedPixelsSha256": "712be3b9890924404dc807a38087dea3396fe3aac8dcf505ca35a708add588a1",
+          "margins": {
+            "left": 5,
+            "top": 9,
+            "right": 11,
+            "bottom": 4
+          }
+        },
+        {
+          "index": 17,
+          "bounds": [
+            297,
+            226,
+            495,
+            551
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            225,
+            496,
+            551
+          ],
+          "sha256": "521cdb63a028e03421a7db459da1a2591966c0f526537e715a12d4ea7dea7ba7",
+          "packedPixelsSha256": "cc8875bd0e6fe897dd7dfc8c16c292d0ffc9745171cbd015af2434b6c927f3a6",
+          "margins": {
+            "left": 5,
+            "top": 9,
+            "right": 10,
+            "bottom": 4
+          }
+        },
+        {
+          "index": 18,
+          "bounds": [
+            297,
+            225,
+            495,
+            551
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            224,
+            496,
+            551
+          ],
+          "sha256": "cb1136d3192bbaf89d5170f395709d3b421b95c865f1eac3e6fa2c0a27c4c2f5",
+          "packedPixelsSha256": "64193e5cee915fc776b45aa24f76c3ff4e8b73ee5f502d7cb13dba76f84c4243",
+          "margins": {
+            "left": 5,
+            "top": 8,
+            "right": 10,
+            "bottom": 4
+          }
+        },
+        {
+          "index": 19,
+          "bounds": [
+            297,
+            224,
+            495,
+            551
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            224,
+            496,
+            551
+          ],
+          "sha256": "92656bc7d8b7fe1e4d6bbf647d8a1430ab1c2d8fe9f0feb15e571d9afcb2d603",
+          "packedPixelsSha256": "3666a752cb22f51595ec359eefd71fad8db84b2cb8fed419ee4a93f26ccb9caa",
+          "margins": {
+            "left": 5,
+            "top": 7,
+            "right": 10,
+            "bottom": 4
+          }
+        },
+        {
+          "index": 20,
+          "bounds": [
+            297,
+            223,
+            495,
+            551
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            223,
+            496,
+            551
+          ],
+          "sha256": "94ef6083d38475586e6ae578a7ebc1c02ab5f47f8858f4ae5badf9c1867f0181",
+          "packedPixelsSha256": "31716ac184d6fec2f4aa8f0277b7fef0f5e7bbc5fc842fb984cac96d88edff79",
+          "margins": {
+            "left": 5,
+            "top": 6,
+            "right": 10,
+            "bottom": 4
+          }
+        },
+        {
+          "index": 21,
+          "bounds": [
+            297,
+            224,
+            496,
+            551
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            223,
+            497,
+            551
+          ],
+          "sha256": "d6ad89354cfeaf001f4c42afe471630b113485c6f40eb2ad756a96cd657ccaab",
+          "packedPixelsSha256": "27062f48b8c7d429e98bdc70b68f29409a4790c7f7a564757874548bfcfd6023",
+          "margins": {
+            "left": 5,
+            "top": 7,
+            "right": 9,
+            "bottom": 4
+          }
+        },
+        {
+          "index": 22,
+          "bounds": [
+            297,
+            224,
+            500,
+            548
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            223,
+            501,
+            548
+          ],
+          "sha256": "478fd7879f1f971f3feeb24a071f9b2918e9de36053f8fb36fc3d37817d7ba4f",
+          "packedPixelsSha256": "6ea30b30b4c27e432478eb804e1f634c84dc8552d64f92cb55489611bd87cc8d",
+          "margins": {
+            "left": 5,
+            "top": 7,
+            "right": 5,
+            "bottom": 7
+          }
+        },
+        {
+          "index": 23,
+          "bounds": [
+            297,
+            225,
+            498,
+            543
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            225,
+            498,
+            544
+          ],
+          "sha256": "2d44ed53c763b6a76edce90cc5f1e5c78026a76b98e0486f777628e78e97c2e4",
+          "packedPixelsSha256": "8191d0928b0852caf129b8c32253e06352198cd050b2821ecbca15eda1cd7a23",
+          "margins": {
+            "left": 5,
+            "top": 8,
+            "right": 7,
+            "bottom": 12
+          }
+        }
+      ]
+    },
+    "backward": {
+      "clip": "backward",
+      "status": "valid",
+      "sourceFingerprint": "bb6000c8c4d0ae7486f8253efe4283b87e18081ee3a8c8f4ee6c16457da05d3e",
+      "path": "atlases/backward.png",
+      "count": 24,
+      "frameSize": 768,
+      "packedFrame": {
+        "x": 292,
+        "y": 217,
+        "width": 208,
+        "height": 338
+      },
+      "unionAlphaBounds": [
+        296,
+        221,
+        496,
+        551
+      ],
+      "outsideReferenceBounds": false,
+      "columns": 4,
+      "rows": 6,
+      "atlasSize": [
+        832,
+        2028
+      ],
+      "bytes": 1492575,
+      "sha256": "8f16c3f45f73992b99ce07995271722b40e58a64c69227cd545ab01b23bdeb09",
+      "frames": [
+        {
+          "index": 0,
+          "bounds": [
+            297,
+            227,
+            495,
+            547
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            226,
+            496,
+            547
+          ],
+          "sha256": "075962f284def3705738422146ce1ca17d02d5a121a678ee62146ca1207f9fad",
+          "packedPixelsSha256": "3cb77507f2cb51fad9ec4f123836a771def4397d751c322bb39736e64bf8270b",
+          "margins": {
+            "left": 5,
+            "top": 10,
+            "right": 5,
+            "bottom": 8
+          }
+        },
+        {
+          "index": 1,
+          "bounds": [
+            297,
+            228,
+            495,
+            542
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            227,
+            496,
+            543
+          ],
+          "sha256": "4ca32d9a9e1890f9f4f1a225668509e657daf669bfcc856eed8694dc1f7f1967",
+          "packedPixelsSha256": "709c5c9dae24ac113cf8c44db021c991d5bd6f67de10b2bf213150cfe70bff78",
+          "margins": {
+            "left": 5,
+            "top": 11,
+            "right": 5,
+            "bottom": 13
+          }
+        },
+        {
+          "index": 2,
+          "bounds": [
+            297,
+            228,
+            494,
+            537
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            227,
+            495,
+            537
+          ],
+          "sha256": "6f6ade31a6f767047bae31ac74326a2308e631c82c8e7eb7a691a4f5d5f8d9f9",
+          "packedPixelsSha256": "7f9a69e9e2b5693a8634b3e1c467bad12ca6f70c20385c697ba884cc0389baca",
+          "margins": {
+            "left": 5,
+            "top": 11,
+            "right": 6,
+            "bottom": 18
+          }
+        },
+        {
+          "index": 3,
+          "bounds": [
+            297,
+            229,
+            491,
+            534
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            228,
+            492,
+            534
+          ],
+          "sha256": "f70f5837b42393a5ff074106169c578f7644c9551f3f85d14cd785d267c5ab30",
+          "packedPixelsSha256": "ff50b197c0490a8a6c169a5d2332c778d9f3a8670bd058fa72e1c0c7d4d7bdf3",
+          "margins": {
+            "left": 5,
+            "top": 12,
+            "right": 9,
+            "bottom": 21
+          }
+        },
+        {
+          "index": 4,
+          "bounds": [
+            297,
+            228,
+            494,
+            534
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            227,
+            495,
+            534
+          ],
+          "sha256": "f977d957195e919fa6202a1f5bbacd57cce1ba36d2a459f2b95677f0d85cba8a",
+          "packedPixelsSha256": "00ec404451a04d8dbf07e5d3a7720372c2180d0e6edd3f9a961548bbd1f33a8e",
+          "margins": {
+            "left": 5,
+            "top": 11,
+            "right": 6,
+            "bottom": 21
+          }
+        },
+        {
+          "index": 5,
+          "bounds": [
+            297,
+            227,
+            495,
+            534
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            226,
+            496,
+            534
+          ],
+          "sha256": "80e3ca42800f15c6a8024fc38ecf8484f74d82bfbabccad4d62aeabfc8dc8503",
+          "packedPixelsSha256": "2d47c29a33de3c2e8d7caaedcd8a6256183a1b68e1360de2cd8430203f35744d",
+          "margins": {
+            "left": 5,
+            "top": 10,
+            "right": 5,
+            "bottom": 21
+          }
+        },
+        {
+          "index": 6,
+          "bounds": [
+            297,
+            225,
+            495,
+            534
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            224,
+            496,
+            534
+          ],
+          "sha256": "146df908374ec62adc0d54ebbb764ee701fd60b04fb4f413059e55f87069cb7f",
+          "packedPixelsSha256": "3dbcd2ba0a008b38ab55f7422996392482b711a89af9a47fe1d34dec1aabc592",
+          "margins": {
+            "left": 5,
+            "top": 8,
+            "right": 5,
+            "bottom": 21
+          }
+        },
+        {
+          "index": 7,
+          "bounds": [
+            297,
+            224,
+            495,
+            534
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            223,
+            496,
+            534
+          ],
+          "sha256": "933e6b310d3eb19536c68fe40ee19c453cab655745bf5c56affaf1a3aa6cad9b",
+          "packedPixelsSha256": "38f4d7c31b6922b63e1805d9a77fe6e9aa7419b3ebc8ee666a37b2868db42939",
+          "margins": {
+            "left": 5,
+            "top": 7,
+            "right": 5,
+            "bottom": 21
+          }
+        },
+        {
+          "index": 8,
+          "bounds": [
+            297,
+            222,
+            495,
+            536
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            222,
+            496,
+            537
+          ],
+          "sha256": "c8835e38da41e2efda38fe09ecc33fd4270467379712b7ba0065a3d9ff04820f",
+          "packedPixelsSha256": "c29df5f05a5497010f44b18ef11e8e2c51353d3bed9743286f9943ac94bd23b6",
+          "margins": {
+            "left": 5,
+            "top": 5,
+            "right": 5,
+            "bottom": 19
+          }
+        },
+        {
+          "index": 9,
+          "bounds": [
+            297,
+            222,
+            495,
+            542
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            221,
+            496,
+            542
+          ],
+          "sha256": "328b204bbb876301aa8769b8e0afca91f4afb5747669915216bb01d8e01c5877",
+          "packedPixelsSha256": "2c7d5d9f27facd37d6c74612d3e41487defed5bb91feabf2d646e448f70b006b",
+          "margins": {
+            "left": 5,
+            "top": 5,
+            "right": 5,
+            "bottom": 13
+          }
+        },
+        {
+          "index": 10,
+          "bounds": [
+            297,
+            222,
+            495,
+            546
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            222,
+            496,
+            547
+          ],
+          "sha256": "bf5e5263942c37049b1e6099e28e2e64666967cecd8d8c61b28b3628c50c6647",
+          "packedPixelsSha256": "66cf146d52cbb37b1d3c26a28b5ae65a6af32498f67bd075498c8d7866e471ac",
+          "margins": {
+            "left": 5,
+            "top": 5,
+            "right": 5,
+            "bottom": 9
+          }
+        },
+        {
+          "index": 11,
+          "bounds": [
+            297,
+            223,
+            495,
+            550
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            222,
+            496,
+            550
+          ],
+          "sha256": "4ccc0312a02b5ba5f2904bcbc0c35c840b4a0a20fa5db121f08220f511470953",
+          "packedPixelsSha256": "0b0f8831fcb3b034406f862cfffb54b04cde98626e29272f7ce84ad60eab9c27",
+          "margins": {
+            "left": 5,
+            "top": 6,
+            "right": 5,
+            "bottom": 5
+          }
+        },
+        {
+          "index": 12,
+          "bounds": [
+            297,
+            224,
+            495,
+            551
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            224,
+            496,
+            551
+          ],
+          "sha256": "8534c4b9c61725eb946a06d14d5e8e10fcbaec5e361fc96bc97d77326601178e",
+          "packedPixelsSha256": "a038017e9178d4268907f2a257a2ae33c718f3715536d9d1baa956cf799ec9c5",
+          "margins": {
+            "left": 5,
+            "top": 7,
+            "right": 5,
+            "bottom": 4
+          }
+        },
+        {
+          "index": 13,
+          "bounds": [
+            297,
+            225,
+            495,
+            551
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            224,
+            496,
+            551
+          ],
+          "sha256": "d9b0e87ced71b640c097b0b42e8ca69cf703b8e9c27e998cdd63a517fa185691",
+          "packedPixelsSha256": "1010e57da2ad85e0fbeac4a971b4424eec7c18839e21981c3d12bd5fb83d019b",
+          "margins": {
+            "left": 5,
+            "top": 8,
+            "right": 5,
+            "bottom": 4
+          }
+        },
+        {
+          "index": 14,
+          "bounds": [
+            297,
+            226,
+            494,
+            551
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            226,
+            495,
+            551
+          ],
+          "sha256": "d5c2cd4caf92dc9cb27be4345b8b46aba3b7873bf8c764db2857657a30e570af",
+          "packedPixelsSha256": "6729147bdb9bf3cd0d53569eb3ec0d56f77242b30b1fda53b4d80c89d8ac65bf",
+          "margins": {
+            "left": 5,
+            "top": 9,
+            "right": 6,
+            "bottom": 4
+          }
+        },
+        {
+          "index": 15,
+          "bounds": [
+            297,
+            227,
+            491,
+            551
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            226,
+            492,
+            551
+          ],
+          "sha256": "72aeb5eed439e9755738db47bd3b2a38ea7217c0ad2f9972b88d29eff71ddb64",
+          "packedPixelsSha256": "998296073d77d44f823e21ed285998781f2b0f98ad9be2658f0125b696366e4a",
+          "margins": {
+            "left": 5,
+            "top": 10,
+            "right": 9,
+            "bottom": 4
+          }
+        },
+        {
+          "index": 16,
+          "bounds": [
+            297,
+            226,
+            494,
+            551
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            226,
+            495,
+            551
+          ],
+          "sha256": "4416b97d75fc357c4ea44d3f71baae9b9cdc4d01e92d165a5aa66dc4e9c8b10a",
+          "packedPixelsSha256": "d4a5aea2548132d6ea9308df1e295e6fc4a04337ae6037d3cf1541d8afe69d10",
+          "margins": {
+            "left": 5,
+            "top": 9,
+            "right": 6,
+            "bottom": 4
+          }
+        },
+        {
+          "index": 17,
+          "bounds": [
+            297,
+            226,
+            495,
+            551
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            225,
+            496,
+            551
+          ],
+          "sha256": "0739befe0a9201b5d2e0055460a7d8cc92f1603273790ff05f2c6dc0ea5b6ece",
+          "packedPixelsSha256": "2e35240a617197f91c16975213158a2025afd0bbbc627c0984faab8667fbf6cb",
+          "margins": {
+            "left": 5,
+            "top": 9,
+            "right": 5,
+            "bottom": 4
+          }
+        },
+        {
+          "index": 18,
+          "bounds": [
+            297,
+            225,
+            495,
+            551
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            224,
+            496,
+            551
+          ],
+          "sha256": "178af1f17d190a6101afd88abf19a320b6096e92e4661a358f8bade318f11c39",
+          "packedPixelsSha256": "93dcdecbe8798327e3150fd9d7b56954e66ba7e5f0495d6b295090537ef9caca",
+          "margins": {
+            "left": 5,
+            "top": 8,
+            "right": 5,
+            "bottom": 4
+          }
+        },
+        {
+          "index": 19,
+          "bounds": [
+            297,
+            224,
+            495,
+            551
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            224,
+            496,
+            551
+          ],
+          "sha256": "7dca9f18b3b9b66a54ad7d99cb4eb7e6a09efd717b2bfb307becb02491684ba9",
+          "packedPixelsSha256": "d98069e50c40d0c9730845dd822d5b7e12e0aad4abd5363efdcabc53503fe3fa",
+          "margins": {
+            "left": 5,
+            "top": 7,
+            "right": 5,
+            "bottom": 4
+          }
+        },
+        {
+          "index": 20,
+          "bounds": [
+            297,
+            223,
+            495,
+            551
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            223,
+            496,
+            551
+          ],
+          "sha256": "3ea0371d537b1b2cd7d9b9bd9b08348e9c792bb5da2e98fb67415c15d5c90ad6",
+          "packedPixelsSha256": "16cf4ebbb7f3062db11301f59d691202c5c769117f8b939baa411a9ed41255c7",
+          "margins": {
+            "left": 5,
+            "top": 6,
+            "right": 5,
+            "bottom": 4
+          }
+        },
+        {
+          "index": 21,
+          "bounds": [
+            297,
+            224,
+            495,
+            551
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            223,
+            496,
+            551
+          ],
+          "sha256": "cc3e361f82fa6d57bf25839ece71e2de4c8e163b494d2f367e3b82c9a4a2aa16",
+          "packedPixelsSha256": "ecc8dd6145cea5e37312c38b2c915046137ac646fd637ebefb4563b876098561",
+          "margins": {
+            "left": 5,
+            "top": 7,
+            "right": 5,
+            "bottom": 4
+          }
+        },
+        {
+          "index": 22,
+          "bounds": [
+            297,
+            224,
+            495,
+            551
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            223,
+            496,
+            551
+          ],
+          "sha256": "e85e29b1c9499c0a8de3e4096b62c612fbc268d738d224d3c8870533ded06771",
+          "packedPixelsSha256": "a44616b07424303dd496cef305916c86d31aa3ff33f2fd204e904ef541601397",
+          "margins": {
+            "left": 5,
+            "top": 7,
+            "right": 5,
+            "bottom": 4
+          }
+        },
+        {
+          "index": 23,
+          "bounds": [
+            297,
+            225,
+            495,
+            550
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            225,
+            496,
+            550
+          ],
+          "sha256": "a9dbb3f5a9a9720c92bc01e5a02585819092780f0446303592f8e37c5b141ccd",
+          "packedPixelsSha256": "942828b17a188b31c062c46f708f2bdb629a8add5a9a7625cc7f5b825119741a",
+          "margins": {
+            "left": 5,
+            "top": 8,
+            "right": 5,
+            "bottom": 5
+          }
+        }
+      ]
+    },
+    "strafe_left": {
+      "clip": "strafe_left",
+      "status": "valid",
+      "sourceFingerprint": "bc8c566c3d5a6600989d06803d2ed96527ff78736995830fcd66722887351383",
+      "path": "atlases/strafe_left.png",
+      "count": 24,
+      "frameSize": 768,
+      "packedFrame": {
+        "x": 292,
+        "y": 217,
+        "width": 208,
+        "height": 370
+      },
+      "unionAlphaBounds": [
+        296,
+        221,
+        496,
+        583
+      ],
+      "outsideReferenceBounds": false,
+      "columns": 4,
+      "rows": 6,
+      "atlasSize": [
+        832,
+        2220
+      ],
+      "bytes": 1458991,
+      "sha256": "2ff96d111734a5399f1eb26e89b62e912f5316a64b7fabda024838f21f57287b",
+      "frames": [
+        {
+          "index": 0,
+          "bounds": [
+            297,
+            227,
+            495,
+            569
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            226,
+            496,
+            569
+          ],
+          "sha256": "580e3e1308f78d7dbabafcf29d84ddbb9c309551c58bc8ff30b973cea7d56f7e",
+          "packedPixelsSha256": "258fb0f25c5633b15915a399c78cc2dfc23e85454916cded07b29ef156d3f1d2",
+          "margins": {
+            "left": 5,
+            "top": 10,
+            "right": 5,
+            "bottom": 18
+          }
+        },
+        {
+          "index": 1,
+          "bounds": [
+            297,
+            228,
+            495,
+            557
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            227,
+            496,
+            557
+          ],
+          "sha256": "9342d4b8546b903a74bdf9e801eb7b6f874e7c906609247f74fab8c2283b8dcd",
+          "packedPixelsSha256": "2f992ccb8d7c9b786653f8d0625677a84d6b842aba97166769e9dc39e0054be9",
+          "margins": {
+            "left": 5,
+            "top": 11,
+            "right": 5,
+            "bottom": 30
+          }
+        },
+        {
+          "index": 2,
+          "bounds": [
+            297,
+            228,
+            494,
+            544
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            227,
+            495,
+            544
+          ],
+          "sha256": "9597d84d3137c6079e600d72295fa89dcee68935ce1affd8fef677971139fca7",
+          "packedPixelsSha256": "75693d1da0a4716b43800b7fdc15d5f1d4a0c282f135e522180a50cf252723b4",
+          "margins": {
+            "left": 5,
+            "top": 11,
+            "right": 6,
+            "bottom": 43
+          }
+        },
+        {
+          "index": 3,
+          "bounds": [
+            297,
+            229,
+            491,
+            531
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            228,
+            492,
+            532
+          ],
+          "sha256": "0f04059a5c3e4768d0e4505cf9c630d21d18345ecd03686ae27eb5573b8e2e7e",
+          "packedPixelsSha256": "2fec77e443dfd436888bf714377d9556ca38ac48f8b454f3feed72d08941759a",
+          "margins": {
+            "left": 5,
+            "top": 12,
+            "right": 9,
+            "bottom": 56
+          }
+        },
+        {
+          "index": 4,
+          "bounds": [
+            297,
+            228,
+            494,
+            531
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            227,
+            495,
+            532
+          ],
+          "sha256": "670b932d9f5776ac0c35dd74d399a92800ae2b154a9020f3961e37b933bc9d46",
+          "packedPixelsSha256": "97948c70280c8fbc67a05be43482e3fadd0ad8b0d053f02662a8a7fa333d099d",
+          "margins": {
+            "left": 5,
+            "top": 11,
+            "right": 6,
+            "bottom": 56
+          }
+        },
+        {
+          "index": 5,
+          "bounds": [
+            297,
+            227,
+            495,
+            539
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            226,
+            496,
+            539
+          ],
+          "sha256": "ba7512cd8150976fa165fc41393e9c27edd2a81b2a4ef4bfb646898a36498a15",
+          "packedPixelsSha256": "2d04d8f73efcccb2167b53b5e004cade5c0e9416eff817786e27b9002a2ed1ed",
+          "margins": {
+            "left": 5,
+            "top": 10,
+            "right": 5,
+            "bottom": 48
+          }
+        },
+        {
+          "index": 6,
+          "bounds": [
+            297,
+            225,
+            495,
+            546
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            224,
+            496,
+            546
+          ],
+          "sha256": "e56de25b452d9c2652edbe03656d74f84249281256340ddb51491a4b6811a62a",
+          "packedPixelsSha256": "d9486235ff699af4a623f8ad74b441e1706a0ecd04ef19da284168aa9e4fda90",
+          "margins": {
+            "left": 5,
+            "top": 8,
+            "right": 5,
+            "bottom": 41
+          }
+        },
+        {
+          "index": 7,
+          "bounds": [
+            297,
+            224,
+            495,
+            553
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            223,
+            496,
+            553
+          ],
+          "sha256": "1549d2a6714c9b70bf2dcaa2f137837bb9b3550a160c2cad1227276837bc9c04",
+          "packedPixelsSha256": "f7de1305fdda611dc24ad8efecee97c69398b31ba513f760d2cf79dcb86d3c62",
+          "margins": {
+            "left": 5,
+            "top": 7,
+            "right": 5,
+            "bottom": 34
+          }
+        },
+        {
+          "index": 8,
+          "bounds": [
+            297,
+            222,
+            495,
+            559
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            222,
+            496,
+            560
+          ],
+          "sha256": "0537d5a71aa3eaaae0b0ac31e4eaa7a8b1994cbe9e3c92ae5f6903e62b1067d1",
+          "packedPixelsSha256": "143f7cb7f03fec448984330e4ec282914a8318fe1e8b3374f74970c80808c4dd",
+          "margins": {
+            "left": 5,
+            "top": 5,
+            "right": 5,
+            "bottom": 28
+          }
+        },
+        {
+          "index": 9,
+          "bounds": [
+            297,
+            222,
+            495,
+            565
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            221,
+            496,
+            566
+          ],
+          "sha256": "cccb5076059fdc3b6705446f13a21665607990c1c26c9287e44b05145bffe03e",
+          "packedPixelsSha256": "81687f6523b6f974f5aa301aafc67bf74e868a43cda02363ffe4d1504de90a71",
+          "margins": {
+            "left": 5,
+            "top": 5,
+            "right": 5,
+            "bottom": 22
+          }
+        },
+        {
+          "index": 10,
+          "bounds": [
+            297,
+            222,
+            495,
+            566
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            222,
+            496,
+            567
+          ],
+          "sha256": "597f49349ddf09a073a00763a488e215dc5a32344250a13db714e9e21d4264a0",
+          "packedPixelsSha256": "966a28ddf3b8e877bb15048e175b1c3ffe73f2544994b84a73f61a0d9cc67568",
+          "margins": {
+            "left": 5,
+            "top": 5,
+            "right": 5,
+            "bottom": 21
+          }
+        },
+        {
+          "index": 11,
+          "bounds": [
+            297,
+            223,
+            495,
+            562
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            222,
+            496,
+            562
+          ],
+          "sha256": "f16ce5d86d1e552c1d0c9cdec10ed1faeab03bee5c4b10eadb2ef998d36a1ec6",
+          "packedPixelsSha256": "44f402342d813f034fae2127bf16926f42d4043637cca8fc09c9c55d92b93155",
+          "margins": {
+            "left": 5,
+            "top": 6,
+            "right": 5,
+            "bottom": 25
+          }
+        },
+        {
+          "index": 12,
+          "bounds": [
+            297,
+            224,
+            495,
+            552
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            224,
+            496,
+            553
+          ],
+          "sha256": "ed093d8165a1b50a37735efaf0920f57bf01613e82a88ad06d632094c4a3f256",
+          "packedPixelsSha256": "e722b5f77b89564c4aa74590d5dcb00711b559d6104d9a7f7e62ec01b092e715",
+          "margins": {
+            "left": 5,
+            "top": 7,
+            "right": 5,
+            "bottom": 35
+          }
+        },
+        {
+          "index": 13,
+          "bounds": [
+            297,
+            225,
+            495,
+            540
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            224,
+            496,
+            541
+          ],
+          "sha256": "e6e8206a50e13cbc7cba37e4a2486b50ec6db7e5748bdf81e64e6d905cc0f4c4",
+          "packedPixelsSha256": "3621908322d92b494a4d777e32ac8b2ae60a08bce3f2cc82f444dd7b977d7e10",
+          "margins": {
+            "left": 5,
+            "top": 8,
+            "right": 5,
+            "bottom": 47
+          }
+        },
+        {
+          "index": 14,
+          "bounds": [
+            297,
+            226,
+            494,
+            534
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            226,
+            495,
+            535
+          ],
+          "sha256": "05c4902ed3f622f02597902253e8860d79a17974e04ab63c92b41a5bbc6e6db2",
+          "packedPixelsSha256": "3ef8e4198905f0720d29f9e3fa1ffa070b6a5815b3024489e27db452c7742502",
+          "margins": {
+            "left": 5,
+            "top": 9,
+            "right": 6,
+            "bottom": 53
+          }
+        },
+        {
+          "index": 15,
+          "bounds": [
+            297,
+            227,
+            491,
+            541
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            226,
+            492,
+            542
+          ],
+          "sha256": "6491eed1a4d6974ea37d978cb5dfb7ae4477784c4a32e0e59cbb9e7276ad4efd",
+          "packedPixelsSha256": "e11f29151af2c59cbfd47b647f6ca030efec4025b677c78eea2fda49b323722c",
+          "margins": {
+            "left": 5,
+            "top": 10,
+            "right": 9,
+            "bottom": 46
+          }
+        },
+        {
+          "index": 16,
+          "bounds": [
+            297,
+            226,
+            494,
+            549
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            226,
+            495,
+            549
+          ],
+          "sha256": "b0b6ef1367c9318b2e342701881b7532955bd78244a2af816a3c28083227e5f9",
+          "packedPixelsSha256": "06613727be0670d21555e93a4f9f7a4b5b2d865bd1ef776de94a6e72001f3ab9",
+          "margins": {
+            "left": 5,
+            "top": 9,
+            "right": 6,
+            "bottom": 38
+          }
+        },
+        {
+          "index": 17,
+          "bounds": [
+            297,
+            226,
+            495,
+            556
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            225,
+            496,
+            556
+          ],
+          "sha256": "5a4a07d53043c547c202e6da86cf5817adf7f3c09cd1206a38ea2adbb7145e5f",
+          "packedPixelsSha256": "cad0e0462d3bb053be40115ecb9b20960bc1ae3052eb2603f836c1176a453981",
+          "margins": {
+            "left": 5,
+            "top": 9,
+            "right": 5,
+            "bottom": 31
+          }
+        },
+        {
+          "index": 18,
+          "bounds": [
+            297,
+            225,
+            495,
+            563
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            224,
+            496,
+            563
+          ],
+          "sha256": "e3b40e02e68f50c9cb6d175a8be60f477c2dd98026331cc74dd723e6d395cc7c",
+          "packedPixelsSha256": "25ea530a75ac2623d1e4cef493e4ffcccf267b01bd29ae6ebe3aae9995a4c4fe",
+          "margins": {
+            "left": 5,
+            "top": 8,
+            "right": 5,
+            "bottom": 24
+          }
+        },
+        {
+          "index": 19,
+          "bounds": [
+            297,
+            224,
+            495,
+            569
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            224,
+            496,
+            570
+          ],
+          "sha256": "1581fee7595318d29ff7449725c58c3414a2d2da9d33db8cd66e4c117c39ebac",
+          "packedPixelsSha256": "ef42cb2af63b7f3ad91dec4d6b0821e6d649c5b032a83934358dc8fb480115c2",
+          "margins": {
+            "left": 5,
+            "top": 7,
+            "right": 5,
+            "bottom": 18
+          }
+        },
+        {
+          "index": 20,
+          "bounds": [
+            297,
+            223,
+            495,
+            576
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            223,
+            496,
+            576
+          ],
+          "sha256": "4c32b383c4d04b3e60e0f89c49ad905d3bdcdf4e3432fed1ef66b48daad80d72",
+          "packedPixelsSha256": "5a8f35152e90b42099c984a91e61a61ccbcdc02e1509d938b92a854e81bfa7a5",
+          "margins": {
+            "left": 5,
+            "top": 6,
+            "right": 5,
+            "bottom": 11
+          }
+        },
+        {
+          "index": 21,
+          "bounds": [
+            297,
+            224,
+            495,
+            582
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            223,
+            496,
+            582
+          ],
+          "sha256": "6709a8d2ba723f6c255ddcd0bb411056f92035743d9fd93395b2e79689057be4",
+          "packedPixelsSha256": "77eb7fb7243f3e56250a7446aad1b022d1f3cbbb1fa41ce34ecee8f6230e4b0c",
+          "margins": {
+            "left": 5,
+            "top": 7,
+            "right": 5,
+            "bottom": 5
+          }
+        },
+        {
+          "index": 22,
+          "bounds": [
+            297,
+            224,
+            495,
+            583
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            223,
+            496,
+            583
+          ],
+          "sha256": "4acdfe9ff78d94686e034f8a8378b2289ef8a1f7ec9c3cbf4b0c4ac86c4aec35",
+          "packedPixelsSha256": "a9fa6d5e4a65376d41e670c639377b2b0a360c350c33c265beaabb5fa2a045d4",
+          "margins": {
+            "left": 5,
+            "top": 7,
+            "right": 5,
+            "bottom": 4
+          }
+        },
+        {
+          "index": 23,
+          "bounds": [
+            297,
+            225,
+            495,
+            578
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            225,
+            496,
+            578
+          ],
+          "sha256": "e03595ea55c877018c9f33a444a14bb1e90e22e4df0474416d54868e9639ecfc",
+          "packedPixelsSha256": "20849c2d0c86ac57af169377cae3280cb5d95360924d3ce9fd7f7f83da8b01c0",
+          "margins": {
+            "left": 5,
+            "top": 8,
+            "right": 5,
+            "bottom": 9
+          }
+        }
+      ]
+    },
+    "strafe_right": {
+      "clip": "strafe_right",
+      "status": "valid",
+      "sourceFingerprint": "447835f3e464421a8b9b24e1c8e0a454728b3d6bc659e492437b278353b9778e",
+      "path": "atlases/strafe_right.png",
+      "count": 24,
+      "frameSize": 768,
+      "packedFrame": {
+        "x": 292,
+        "y": 217,
+        "width": 208,
+        "height": 371
+      },
+      "unionAlphaBounds": [
+        296,
+        221,
+        496,
+        584
+      ],
+      "outsideReferenceBounds": false,
+      "columns": 4,
+      "rows": 6,
+      "atlasSize": [
+        832,
+        2226
+      ],
+      "bytes": 1457281,
+      "sha256": "ed37e19e31ad96d1ea6b3974a4d1c5c0a40b5c931c0c546c09b3c9a64ab0c5b5",
+      "frames": [
+        {
+          "index": 0,
+          "bounds": [
+            297,
+            227,
+            495,
+            563
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            226,
+            496,
+            564
+          ],
+          "sha256": "677146d990cdd423e20f5ca959ac76f3bc450209fa68310a11c8fc5676860c97",
+          "packedPixelsSha256": "10d7645cfe45d52296d6c5ff7549ab3a975b8743dda9e8c6dcd4efe36da9066e",
+          "margins": {
+            "left": 5,
+            "top": 10,
+            "right": 5,
+            "bottom": 25
+          }
+        },
+        {
+          "index": 1,
+          "bounds": [
+            297,
+            228,
+            495,
+            557
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            227,
+            496,
+            557
+          ],
+          "sha256": "52b098337e8d64176019769bd180a0acbdfc2034116a4e1f7f3bfa40e0d5ef3c",
+          "packedPixelsSha256": "ee9b0acb166a0f0a0c27ca52a8e40fbe97ffd70f17f056e391542e7c9d66aabb",
+          "margins": {
+            "left": 5,
+            "top": 11,
+            "right": 5,
+            "bottom": 31
+          }
+        },
+        {
+          "index": 2,
+          "bounds": [
+            297,
+            228,
+            494,
+            550
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            227,
+            495,
+            551
+          ],
+          "sha256": "663d04309bdc3c7c482173834c72d85bb50a3f40033b44cfa7ca935d7c859dd0",
+          "packedPixelsSha256": "b6e097683d37ebe7c6786a0f0621f51df5a2e3cee3fcee62ad0893e541942ddc",
+          "margins": {
+            "left": 5,
+            "top": 11,
+            "right": 6,
+            "bottom": 38
+          }
+        },
+        {
+          "index": 3,
+          "bounds": [
+            297,
+            229,
+            491,
+            543
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            228,
+            492,
+            544
+          ],
+          "sha256": "0a9398648190a963717d6f037c8a1850da8503bd0239c0e13850ee978444365d",
+          "packedPixelsSha256": "a42d5da009080f9259d1920b7dd352e8f3ebf4ba18966d62b20a54652a5207f5",
+          "margins": {
+            "left": 5,
+            "top": 12,
+            "right": 9,
+            "bottom": 45
+          }
+        },
+        {
+          "index": 4,
+          "bounds": [
+            297,
+            228,
+            494,
+            536
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            227,
+            495,
+            537
+          ],
+          "sha256": "1e64b140ae628f3cc3f315b36768e5dcc45883c09e39f433f2895afe47cfd4e8",
+          "packedPixelsSha256": "3354f100ec69c9145e114de5c5409bec1753bc7d5ba047dd9e7e3e93f20bf242",
+          "margins": {
+            "left": 5,
+            "top": 11,
+            "right": 6,
+            "bottom": 52
+          }
+        },
+        {
+          "index": 5,
+          "bounds": [
+            297,
+            227,
+            495,
+            529
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            226,
+            496,
+            529
+          ],
+          "sha256": "de197fc595242487e755ea2fd40f5ad36d170454e10c5cbd38e87b3723f4dca9",
+          "packedPixelsSha256": "2b57f9eb9b01a76d2f0cedbb5e50f74da883e102f88baba68b001404c969c8a1",
+          "margins": {
+            "left": 5,
+            "top": 10,
+            "right": 5,
+            "bottom": 59
+          }
+        },
+        {
+          "index": 6,
+          "bounds": [
+            297,
+            225,
+            495,
+            536
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            224,
+            496,
+            536
+          ],
+          "sha256": "26b32f750f44b097c9e04a8aa57850d529f430ace4e62aa7aeee11a654779dac",
+          "packedPixelsSha256": "a8ccf482bd5dad85b9ba92524252938fca2e19776c7365d8999b1ba01a69e7d5",
+          "margins": {
+            "left": 5,
+            "top": 8,
+            "right": 5,
+            "bottom": 52
+          }
+        },
+        {
+          "index": 7,
+          "bounds": [
+            297,
+            224,
+            495,
+            548
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            223,
+            496,
+            549
+          ],
+          "sha256": "1535029957b14073e4ee8aef2dcf5e03e3f48e45cc32fb160d351ffbe817f231",
+          "packedPixelsSha256": "c598d72d3cdc98d2ef041fef39953a7aac66ac48904c7e2609a79ba7a1d83f1d",
+          "margins": {
+            "left": 5,
+            "top": 7,
+            "right": 5,
+            "bottom": 40
+          }
+        },
+        {
+          "index": 8,
+          "bounds": [
+            297,
+            222,
+            495,
+            561
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            222,
+            496,
+            562
+          ],
+          "sha256": "8f4f6852b4e83bf01c7ebe88b8ef3caf488f380d0c7771aeb7f178df537dbc02",
+          "packedPixelsSha256": "19077f233beec8ffaf6a69c5ec26e0fa2627b78c5c2e607f64d1de15c0ff0ea1",
+          "margins": {
+            "left": 5,
+            "top": 5,
+            "right": 5,
+            "bottom": 27
+          }
+        },
+        {
+          "index": 9,
+          "bounds": [
+            297,
+            222,
+            495,
+            572
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            221,
+            496,
+            573
+          ],
+          "sha256": "f03258fc1d7002263b6b1ffe6976df60a6920ff8223eddc74b7417b48622425d",
+          "packedPixelsSha256": "aba7f5393e6ac671d20cc516e6e0f91aa1dc4d349c93fda5aa017a29b892abc6",
+          "margins": {
+            "left": 5,
+            "top": 5,
+            "right": 5,
+            "bottom": 16
+          }
+        },
+        {
+          "index": 10,
+          "bounds": [
+            297,
+            222,
+            495,
+            580
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            222,
+            496,
+            581
+          ],
+          "sha256": "c7010cabedb60f7ece7af2779c96f3ec997af2eba1230220ba18fa66525c9b67",
+          "packedPixelsSha256": "141f15d0622435c4cacd20c2a7d511c994725a7c6dcb8aaf1002c1eb786c3b80",
+          "margins": {
+            "left": 5,
+            "top": 5,
+            "right": 5,
+            "bottom": 8
+          }
+        },
+        {
+          "index": 11,
+          "bounds": [
+            297,
+            223,
+            495,
+            583
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            222,
+            496,
+            584
+          ],
+          "sha256": "2904a47ca0dda56e70cea03ed5d6245741755bb01b3843527f35529de7e688cf",
+          "packedPixelsSha256": "eca829c16032905f8e18214038a60b512d16f8ba39fabfe8da99845ccd3567c4",
+          "margins": {
+            "left": 5,
+            "top": 6,
+            "right": 5,
+            "bottom": 5
+          }
+        },
+        {
+          "index": 12,
+          "bounds": [
+            297,
+            224,
+            495,
+            580
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            224,
+            496,
+            581
+          ],
+          "sha256": "54a6089707257458be4defd6b3f6de7a86b88d375ac709c70cd866466300fb80",
+          "packedPixelsSha256": "bf2c9e8882795de60eee5a27c13885f68670c51358774e11f6794a26e9aab018",
+          "margins": {
+            "left": 5,
+            "top": 7,
+            "right": 5,
+            "bottom": 8
+          }
+        },
+        {
+          "index": 13,
+          "bounds": [
+            297,
+            225,
+            495,
+            574
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            224,
+            496,
+            574
+          ],
+          "sha256": "e1bead8a017f28e3f33793ebd916258b799307909cb19c784b1c6366e7fdfc7e",
+          "packedPixelsSha256": "c2fc4c67b33bc5659adcc848143a7eabba2a0436b9fa1428854e1ec32042c10d",
+          "margins": {
+            "left": 5,
+            "top": 8,
+            "right": 5,
+            "bottom": 14
+          }
+        },
+        {
+          "index": 14,
+          "bounds": [
+            297,
+            226,
+            494,
+            567
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            226,
+            495,
+            567
+          ],
+          "sha256": "081219eaa68424e92cfc1121a31da9b9a89b1481fb27a4677ac66c6f124bb03f",
+          "packedPixelsSha256": "3445f996c9f7825f2ea5f1a19912e329beb4db62506aa1ea726ede17d9fb31de",
+          "margins": {
+            "left": 5,
+            "top": 9,
+            "right": 6,
+            "bottom": 21
+          }
+        },
+        {
+          "index": 15,
+          "bounds": [
+            297,
+            227,
+            491,
+            560
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            226,
+            492,
+            561
+          ],
+          "sha256": "3f915dcdc7a60f07a6e803d9e6e520699b3bc12faceb8298a28e9b29d006b429",
+          "packedPixelsSha256": "056c7ed4fb8b19573b7e8494fa1f60849babb1278a74e82d0d667d982585efd6",
+          "margins": {
+            "left": 5,
+            "top": 10,
+            "right": 9,
+            "bottom": 28
+          }
+        },
+        {
+          "index": 16,
+          "bounds": [
+            297,
+            226,
+            494,
+            553
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            226,
+            495,
+            554
+          ],
+          "sha256": "24e8225f9d6559723e3e11b027f44495bcd9c17f4cbd525a7e088fdf60a90b72",
+          "packedPixelsSha256": "6d67f05acfee8bbffaf5fec48083659c4c33b7ca54c64d792409b86d1ef356c9",
+          "margins": {
+            "left": 5,
+            "top": 9,
+            "right": 6,
+            "bottom": 35
+          }
+        },
+        {
+          "index": 17,
+          "bounds": [
+            297,
+            226,
+            495,
+            546
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            225,
+            496,
+            547
+          ],
+          "sha256": "2915d624618368458b096513b0d4346b97cbc0a7b839352f0c94012c6e8a4144",
+          "packedPixelsSha256": "e5bb01da3893646e3d3136ebefbceccd4f05392d3b951e05f23395ac135b9ca4",
+          "margins": {
+            "left": 5,
+            "top": 9,
+            "right": 5,
+            "bottom": 42
+          }
+        },
+        {
+          "index": 18,
+          "bounds": [
+            297,
+            225,
+            495,
+            539
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            224,
+            496,
+            539
+          ],
+          "sha256": "015cb5f5398aa41a206d235f24a28d9ae88a95350f9a469175eb171f47863ce9",
+          "packedPixelsSha256": "0aec6f9edeb0f90c53e95962aa99219b9139a51aa1b7a5f0d1e2189bb145d152",
+          "margins": {
+            "left": 5,
+            "top": 8,
+            "right": 5,
+            "bottom": 49
+          }
+        },
+        {
+          "index": 19,
+          "bounds": [
+            297,
+            224,
+            495,
+            532
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            224,
+            496,
+            533
+          ],
+          "sha256": "35fbaa2083b6cb25be67787aed252bb6d1cb4e84e35c7cb1c9e4247c29030c41",
+          "packedPixelsSha256": "21abe39062ddddaa56f2e4b62c0cc2db590eb94843c6e2cc348e5462c04e83a7",
+          "margins": {
+            "left": 5,
+            "top": 7,
+            "right": 5,
+            "bottom": 56
+          }
+        },
+        {
+          "index": 20,
+          "bounds": [
+            297,
+            223,
+            495,
+            545
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            223,
+            496,
+            545
+          ],
+          "sha256": "fe3d1bc254e93497ba2f83cd18d2813c54d2d04d9ed0712c2221cb3ffaebb0f8",
+          "packedPixelsSha256": "7a4673cc772a2cab3c88af61dea25b0cd152557f86677f02273ff00ee9710de7",
+          "margins": {
+            "left": 5,
+            "top": 6,
+            "right": 5,
+            "bottom": 43
+          }
+        },
+        {
+          "index": 21,
+          "bounds": [
+            297,
+            224,
+            495,
+            556
+          ],
+          "nonzeroAlphaBounds": [
+            296,
+            223,
+            496,
+            557
+          ],
+          "sha256": "a0fdc91db79a6ffc3f5834bb56b278cc8320b0cb678160d0243fa0e044e82ab0",
+          "packedPixelsSha256": "4a8c019b3099a08dc50f42558bc06526374a0e70c30f58f98fa7e386b2bc2d6d",
+          "margins": {
+            "left": 5,
+            "top": 7,
+            "right": 5,
+            "bottom": 32
+          }
+        },
+        {
+          "index": 22,
+          "bounds": [
+            297,
+            224,
+            495,
+            564
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            223,
+            496,
+            564
+          ],
+          "sha256": "de5abd63bdc7bd4e59ab803d86b3468c1cfbd162dd2c8a6f7c6c7c4b372efbc4",
+          "packedPixelsSha256": "4117bbc7b5045f74d3365484cee1d61a5f04563280678706018eba4c2ac55f9a",
+          "margins": {
+            "left": 5,
+            "top": 7,
+            "right": 5,
+            "bottom": 24
+          }
+        },
+        {
+          "index": 23,
+          "bounds": [
+            297,
+            225,
+            495,
+            567
+          ],
+          "nonzeroAlphaBounds": [
+            297,
+            225,
+            496,
+            567
+          ],
+          "sha256": "1c190bc9bd6963179870df3de8bd17198ea81d13381f91ecc03a9f0a93bb94f8",
+          "packedPixelsSha256": "6d45d072ebf931934769e2303dda831510ba6a26fe9887c9e24cbd95658309ab",
+          "margins": {
+            "left": 5,
+            "top": 8,
+            "right": 5,
+            "bottom": 21
+          }
+        }
+      ]
+    }
+  },
+  "scope": "Sample directory only. Public character manifest and atlases not replaced."
+}

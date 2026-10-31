@@ -1,0 +1,105 @@
+跳至内容
+历史聊天记录
+ChatGPT
+新聊天
+搜索聊天
+库
+应用
+Codex
+更多
+GPT
+Video AI by invideo
+探索 GPT
+项目
+新项目
+High-entropy oxides（别删）
+S的作业
+Windows
+latex
+personal（别删）
+更多
+最近
+别删别删
+IMAGE2_UNAVAILABLE
+IMAGE2_UNAVAILABLE
+苯扎氯铵解读
+扩展图片内容
+四个代码文件解析
+帮忙请求指导
+模型介绍
+扩展图片作为屏幕
+iPhone充电问题分析
+Streamlit 安装问题
+代码与论文解析
+咖啡品牌推荐
+产品设计宣传效果
+ROS Master 未启动
+投影代码问题分析
+EXR roughness可视化方法
+KITTI数据集导入解析
+船舶航速优化方法
+去除App蓝边
+电影风格流星天空
+图二流星效果
+芝士瀑布制作法
+人脸降噪清晰效果
+New chat
+New chat
+降噪光效调整
+图片处理请求
+去除背景人物
+hol dus
+Plus
+分享
+# image2 Only Prompt - Silver Wolf Integrated Hacker Hand Cannon Right Shoot Seed v1
+
+请严格调用 **image2** 来生成图片。
+
+重要规则：
+- 必须使用 image2。
+- 不要只写方案，不要总结需求，不要问我是否继续。
+- 如果当前模型或当前对话不能调用 image2，请只回复：IMAGE2_UNAVAILABLE
+- 如果可以调用 image2，请直接生成图片。
+
+上传图片说明：
+1. 01_character_right_run_style_and_scale.png：当前游戏里银狼右方向角色比例和纸片人风格。
+2. 02_character_style_lock.png：银狼整体画风锁定，半 Q 版纸片人、干净边缘、跑动用游戏 sprite。
+3. 03_hacker_handcannon_identity.png：骇客手炮身份参考，白色弧形后壳、紫色机械轨、青蓝能量刃。
+4. 04_original_gameplay_back_side_weapon.png：原游戏里武器贴在银狼身侧/背侧的关系。
+5. 05_original_gameplay_energy_blade_close.png：原游戏里青蓝能量刃和紫色框架细节。
+6. 06_scale_test_use_left_column_only.png：只看左列的 112px/128px behind body 比例关系；不要照抄这张拼贴，不要生成说明文字。
+
+生成目标：
+用 image2 生成一张新的原创游戏 sprite：**银狼与骇客手炮一体化的右方向射击种子帧**。
+
+核心要求：
+- 角色和专属武器必须画成同一张完整角色帧，不要像后期把独立武器贴上去。
+- 角色面向画面右侧，身体是 2.5D 俯视角 / 三分之二侧上视角，适合类似英雄联盟的摄像机。
+- 银狼保持当前游戏里的半 Q 版纸片人比例、头身、服装、发型、护目镜、黑白紫配色。
+- 骇客手炮和角色融为一体：贴在右手/身侧/背侧，武器主要在身体侧后或手边，只露出清楚的青蓝能量刃和紫白结构。
+- 武器比例必须克制：不要比角色主体大太多。大约接近 06_scale_test_use_left_column_only.png 左列的 112px 到 128px behind-body 效果。
+- 不要让武器盖住整个角色，不要像滑板，不要像飞船，不要让角色变成骑在武器上。
+- 画成右方向射击/瞄准姿势：右手或身体朝右侧发力，武器指向画面右侧，有轻微开火前倾感。
+
+武器设计必须保留：
+- 长形紫白黑骇客手炮。
+- 后上方白色弧形/椭圆护甲壳。
+- 紫色机械导轨和深蓝黑内侧结构。
+- 前方青蓝透明能量刃。
+- 少量青蓝像素/故障方块可以在枪口附近，但不要太多。
+
+输出要求：
+- 只生成一张完整角色 sprite。
+- 单帧，不要九宫格，不要多帧动画条。
+- 背景必须是纯 #00ff00 绿幕，方便抠图；不要渐变、阴影背景、地面或场景。
+- 可以保留角色脚下很淡的接触阴影，但最好不要，否则后续抠图更难。
+- 不要 UI、不要说明文字、不要水印、不要边框。
+- 画面中只能有银狼和她的一体化骇客手炮。
+
+请现在直接调用 image2 生成图片。
+
+
+展开
+
+Instant
+ChatGPT 也可能会犯错。请核查重要信息。

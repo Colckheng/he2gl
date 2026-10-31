@@ -1,0 +1,242 @@
+[
+  {
+    "path": "D:/github/he2gl/public/assets/sprites/silverwolf/run/silverwolf_run_down_right_00_v2.png",
+    "sha256": "b52c370eff5c04481f8166a21d0a87516e046a3aeb37661db39ab0899396bd62",
+    "size": [
+      768,
+      768
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "transparent_fraction": 0.7833540174696181,
+    "alpha_bboxes": {
+      "1": [
+        176,
+        190,
+        632,
+        720
+      ],
+      "16": [
+        176,
+        190,
+        632,
+        720
+      ],
+      "128": [
+        176,
+        190,
+        632,
+        720
+      ],
+      "255": [
+        176,
+        190,
+        632,
+        720
+      ]
+    }
+  },
+  {
+    "path": "D:/github/he2gl/public/assets/sprites/silverwolf/run/silverwolf_run_down_right_01_v2.png",
+    "sha256": "a909f8573b12effba19292de87e95b308212c0ecaa06d8e368d5a0deda0801ca",
+    "size": [
+      768,
+      768
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "transparent_fraction": 0.7938673231336806,
+    "alpha_bboxes": {
+      "1": [
+        156,
+        210,
+        598,
+        720
+      ],
+      "16": [
+        156,
+        210,
+        598,
+        720
+      ],
+      "128": [
+        156,
+        210,
+        598,
+        720
+      ],
+      "255": [
+        156,
+        210,
+        598,
+        720
+      ]
+    }
+  },
+  {
+    "path": "D:/github/he2gl/public/assets/sprites/silverwolf/run/silverwolf_run_down_right_02_v2.png",
+    "sha256": "3e6982551654646b35faad594ed8716ef468398519c06f20a04943afec10da0a",
+    "size": [
+      768,
+      768
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "transparent_fraction": 0.7973717583550347,
+    "alpha_bboxes": {
+      "1": [
+        198,
+        210,
+        625,
+        720
+      ],
+      "16": [
+        198,
+        210,
+        625,
+        720
+      ],
+      "128": [
+        198,
+        210,
+        625,
+        720
+      ],
+      "255": [
+        200,
+        210,
+        625,
+        720
+      ]
+    }
+  },
+  {
+    "path": "D:/github/he2gl/public/assets/sprites/silverwolf/run/silverwolf_run_down_right_03_v2.png",
+    "sha256": "97dd70a81d25b0dd997aff260981a25182b2575297a50d1dd2996bf3d147aa85",
+    "size": [
+      768,
+      768
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "transparent_fraction": 0.7997114393446181,
+    "alpha_bboxes": {
+      "1": [
+        174,
+        173,
+        588,
+        720
+      ],
+      "16": [
+        174,
+        173,
+        588,
+        720
+      ],
+      "128": [
+        174,
+        173,
+        588,
+        720
+      ],
+      "255": [
+        174,
+        173,
+        588,
+        720
+      ]
+    }
+  },
+  {
+    "path": "D:/github/he2gl/public/assets/sprites/silverwolf/run/silverwolf_run_down_right_04_v2.png",
+    "sha256": "7962aee9438c23a8d9c22e49201257e9f76e814de1e4a7ac13077a37429a1e11",
+    "size": [
+      768,
+      768
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "transparent_fraction": 0.8087141248914931,
+    "alpha_bboxes": {
+      "1": [
+        221,
+        186,
+        622,
+        720
+      ],
+      "16": [
+        221,
+        186,
+        622,
+        720
+      ],
+      "128": [
+        221,
+        186,
+        622,
+        720
+      ],
+      "255": [
+        221,
+        186,
+        622,
+        720
+      ]
+    }
+  },
+  {
+    "path": "D:/github/he2gl/public/assets/sprites/silverwolf/run/silverwolf_run_down_right_05_v2.png",
+    "sha256": "a82faaa254d41c0fe8e83b6f377d81615688b402ec6db4410e7ef0fa1b46206b",
+    "size": [
+      768,
+      768
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "transparent_fraction": 0.8074239095052084,
+    "alpha_bboxes": {
+      "1": [
+        189,
+        196,
+        598,
+        720
+      ],
+      "16": [
+        189,
+        196,
+        598,
+        720
+      ],
+      "128": [
+        189,
+        196,
+        598,
+        720
+      ],
+      "255": [
+        189,
+        196,
+        598,
+        720
+      ]
+    }
+  }
+]

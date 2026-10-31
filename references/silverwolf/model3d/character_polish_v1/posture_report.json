@@ -1,0 +1,451 @@
+{
+  "scope": "Static phase-zero posture study, not animation or full mesh collision approval",
+  "configuration": {
+    "idle_armed_primary": {
+      "center": [
+        0,
+        0,
+        -0.026
+      ],
+      "torso": [
+        5,
+        0,
+        -7
+      ],
+      "chest": [
+        0,
+        0,
+        3
+      ],
+      "head": [
+        -2,
+        0,
+        4
+      ],
+      "right": [
+        -0.17,
+        -0.105,
+        0.79
+      ],
+      "aim": [
+        0,
+        -1,
+        -0.22
+      ]
+    },
+    "aim_hold_primary": {
+      "center": [
+        0,
+        0,
+        -0.034
+      ],
+      "torso": [
+        7,
+        0,
+        -8
+      ],
+      "chest": [
+        0,
+        0,
+        4
+      ],
+      "head": [
+        -3,
+        0,
+        4
+      ],
+      "right": [
+        -0.17,
+        -0.1,
+        0.88
+      ],
+      "aim": [
+        0,
+        -1,
+        0
+      ]
+    }
+  },
+  "views": [
+    "down",
+    "right",
+    "down_right",
+    "up"
+  ],
+  "blender": "5.2.2 LTS",
+  "sources": {
+    "tools\\probe_character_polish.py": "5d10c5665fefa24daab03e39b65f58bd883145c39f4674a12d26e83083ec777a",
+    "tools\\silverwolf_3d_library.py": "ad883645b84a9d7e3524feb9963f32648040dde8ac15b4424f5e818e8f9c5927",
+    "tools\\silverwolf_3d_gestures.py": "aa36183c9468fe9e0645aa0e625608f224324d19caeb828c4465ef0586ce8d25",
+    "tools\\silverwolf_3d_props.py": "171b19b9b9cd28e05f803d386a33bf52b490e3315f0b362ec13e894da878bdac",
+    "tools\\build_3d_manifest.py": "b29019d0fd99b4defa06932cbb285b5fa135a6ce93af8e2fd42444a50372e48b",
+    "references\\silverwolf\\model3d\\proportion_comparison_v1\\silverwolf_chibi.blend": "fd4e35aee958ea3e32efe78512402e8d866e366347b35550c46812796ed9e80d"
+  },
+  "renders": [
+    {
+      "version": "baseline",
+      "action": "idle_armed_primary",
+      "direction": "down",
+      "path": "references\\silverwolf\\model3d\\character_polish_v1\\probes\\baseline\\idle_armed_primary\\down.png",
+      "sha256": "95d9fe46ba92ffd9c71368ae6308d6d84ce32b2dd2f05394482875187b93d46b",
+      "sockets": {
+        "grip": {
+          "x": 351.0857,
+          "y": 406.6363
+        },
+        "muzzle": {
+          "x": 351.0857,
+          "y": 446.0304
+        },
+        "support": {
+          "x": 351.0857,
+          "y": 429.5335
+        }
+      },
+      "supportWristDistance": 0.04135967178842155
+    },
+    {
+      "version": "baseline",
+      "action": "idle_armed_primary",
+      "direction": "right",
+      "path": "references\\silverwolf\\model3d\\character_polish_v1\\probes\\baseline\\idle_armed_primary\\right.png",
+      "sha256": "1f8aef91a7c52e18ef435fc0d8a0c0d8300bcf764843e475d37b430dfa0a74d0",
+      "sockets": {
+        "grip": {
+          "x": 414.72,
+          "y": 407.7335
+        },
+        "muzzle": {
+          "x": 483.2789,
+          "y": 412.8481
+        },
+        "support": {
+          "x": 451.1222,
+          "y": 412.4295
+        }
+      },
+      "supportWristDistance": 0.04135975487714373
+    },
+    {
+      "version": "baseline",
+      "action": "idle_armed_primary",
+      "direction": "down_right",
+      "path": "references\\silverwolf\\model3d\\character_polish_v1\\probes\\baseline\\idle_armed_primary\\down_right.png",
+      "sha256": "16ea0a53755acd4313d607f1d2d0f6d01dd4dff9b6d6f2523a20309380dab354",
+      "sockets": {
+        "grip": {
+          "x": 382.4484,
+          "y": 413.7744
+        },
+        "muzzle": {
+          "x": 430.9269,
+          "y": 443.1283
+        },
+        "support": {
+          "x": 408.1886,
+          "y": 431.3406
+        }
+      },
+      "supportWristDistance": 0.041359761562056827
+    },
+    {
+      "version": "baseline",
+      "action": "idle_armed_primary",
+      "direction": "up",
+      "path": "references\\silverwolf\\model3d\\character_polish_v1\\probes\\baseline\\idle_armed_primary\\up.png",
+      "sha256": "6370b03afd988cd514ebb68f4855dcc0f5e10704c195311c517e86a6597a3133",
+      "sockets": {
+        "grip": {
+          "x": 416.9143,
+          "y": 375.9164
+        },
+        "muzzle": {
+          "x": 416.9143,
+          "y": 346.7515
+        },
+        "support": {
+          "x": 416.9143,
+          "y": 362.4113
+        }
+      },
+      "supportWristDistance": 0.041359730765268936
+    },
+    {
+      "version": "baseline",
+      "action": "aim_hold_primary",
+      "direction": "down",
+      "path": "references\\silverwolf\\model3d\\character_polish_v1\\probes\\baseline\\aim_hold_primary\\down.png",
+      "sha256": "73eae545d67a5bca01eee1edb91d5473046b01c81b25dfc9fb31e89ec3b71f4b",
+      "sockets": {
+        "grip": {
+          "x": 355.4743,
+          "y": 393.1189
+        },
+        "muzzle": {
+          "x": 355.4743,
+          "y": 414.6393
+        },
+        "support": {
+          "x": 355.4743,
+          "y": 406.7708
+        }
+      },
+      "supportWristDistance": 0.018006061888228946
+    },
+    {
+      "version": "baseline",
+      "action": "aim_hold_primary",
+      "direction": "right",
+      "path": "references\\silverwolf\\model3d\\character_polish_v1\\probes\\baseline\\aim_hold_primary\\right.png",
+      "sha256": "4fd5d47b2ee0515bb6c444e283d30730cc2bf967f93e375efc4a637790af445a",
+      "sockets": {
+        "grip": {
+          "x": 425.6914,
+          "y": 386.5361
+        },
+        "muzzle": {
+          "x": 493.056,
+          "y": 374.3741
+        },
+        "support": {
+          "x": 462.1165,
+          "y": 381.9754
+        }
+      },
+      "supportWristDistance": 0.018005997512516105
+    },
+    {
+      "version": "baseline",
+      "action": "aim_hold_primary",
+      "direction": "down_right",
+      "path": "references\\silverwolf\\model3d\\character_polish_v1\\probes\\baseline\\aim_hold_primary\\down_right.png",
+      "sha256": "7425f668b8ad0bcf9f3bc1c0b558092bf9552f8d4aee6805e0f0b1c2d26e67b8",
+      "sockets": {
+        "grip": {
+          "x": 393.3096,
+          "y": 397.0988
+        },
+        "muzzle": {
+          "x": 440.9435,
+          "y": 408.7538
+        },
+        "support": {
+          "x": 419.066,
+          "y": 405.4163
+        }
+      },
+      "supportWristDistance": 0.01800610573126608
+    },
+    {
+      "version": "baseline",
+      "action": "aim_hold_primary",
+      "direction": "up",
+      "path": "references\\silverwolf\\model3d\\character_polish_v1\\probes\\baseline\\aim_hold_primary\\up.png",
+      "sha256": "07ea71382c3fa8ab3c35a9a9d18428c2f4df4cc6bd90ac1becb9e5934f42d4ef",
+      "sockets": {
+        "grip": {
+          "x": 412.5257,
+          "y": 351.4276
+        },
+        "muzzle": {
+          "x": 412.5257,
+          "y": 305.5833
+        },
+        "support": {
+          "x": 412.5257,
+          "y": 328.6543
+        }
+      },
+      "supportWristDistance": 0.01800615424639185
+    },
+    {
+      "version": "candidate",
+      "action": "idle_armed_primary",
+      "direction": "down",
+      "path": "references\\silverwolf\\model3d\\character_polish_v1\\probes\\candidate\\idle_armed_primary\\down.png",
+      "sha256": "cb55fc7917d04929af369cee5b0f2f74533d8da6be916ebb04a3804b52a014e1",
+      "sockets": {
+        "grip": {
+          "x": 346.6972,
+          "y": 398.9957
+        },
+        "muzzle": {
+          "x": 346.6971,
+          "y": 434.057
+        },
+        "support": {
+          "x": 346.6971,
+          "y": 419.6723
+        }
+      },
+      "supportWristDistance": 0.0057061157817904565
+    },
+    {
+      "version": "candidate",
+      "action": "idle_armed_primary",
+      "direction": "right",
+      "path": "references\\silverwolf\\model3d\\character_polish_v1\\probes\\candidate\\idle_armed_primary\\right.png",
+      "sha256": "4a2081e61329d9de66068274c2b580acb8faf280091adc2b8580ae2914880bf5",
+      "sockets": {
+        "grip": {
+          "x": 407.04,
+          "y": 406.1272
+        },
+        "muzzle": {
+          "x": 475.8486,
+          "y": 406.7841
+        },
+        "support": {
+          "x": 443.7459,
+          "y": 408.4508
+        }
+      },
+      "supportWristDistance": 0.0057062420992617085
+    },
+    {
+      "version": "candidate",
+      "action": "idle_armed_primary",
+      "direction": "down_right",
+      "path": "references\\silverwolf\\model3d\\character_polish_v1\\probes\\candidate\\idle_armed_primary\\down_right.png",
+      "sha256": "17595bec111babfe6700ef012f7ac3453e571dba723cc4db92b552001646c442",
+      "sockets": {
+        "grip": {
+          "x": 373.9147,
+          "y": 408.8101
+        },
+        "muzzle": {
+          "x": 422.5697,
+          "y": 433.7946
+        },
+        "support": {
+          "x": 399.8697,
+          "y": 424.1112
+        }
+      },
+      "supportWristDistance": 0.005706072844848432
+    },
+    {
+      "version": "candidate",
+      "action": "idle_armed_primary",
+      "direction": "up",
+      "path": "references\\silverwolf\\model3d\\character_polish_v1\\probes\\candidate\\idle_armed_primary\\up.png",
+      "sha256": "f6f665ecab3bb8ffdea5ba1db47848d735f84f113a1f7234ae99a4e1650bab86",
+      "sockets": {
+        "grip": {
+          "x": 421.3028,
+          "y": 375.9557
+        },
+        "muzzle": {
+          "x": 421.3028,
+          "y": 342.2084
+        },
+        "support": {
+          "x": 421.3028,
+          "y": 359.9264
+        }
+      },
+      "supportWristDistance": 0.005706089338411052
+    },
+    {
+      "version": "candidate",
+      "action": "aim_hold_primary",
+      "direction": "down",
+      "path": "references\\silverwolf\\model3d\\character_polish_v1\\probes\\candidate\\aim_hold_primary\\down.png",
+      "sha256": "2bad5627b831a4bba21dd6cf98d5984499fc93c5de2bb4d1ef330dac3f546660",
+      "sockets": {
+        "grip": {
+          "x": 346.6971,
+          "y": 381.3444
+        },
+        "muzzle": {
+          "x": 346.6971,
+          "y": 402.8647
+        },
+        "support": {
+          "x": 346.6971,
+          "y": 394.9962
+        }
+      },
+      "supportWristDistance": 1.2489448945403256e-07
+    },
+    {
+      "version": "candidate",
+      "action": "aim_hold_primary",
+      "direction": "right",
+      "path": "references\\silverwolf\\model3d\\character_polish_v1\\probes\\candidate\\aim_hold_primary\\right.png",
+      "sha256": "355fe778ffa0ec3584e5fbcee6eafc5ad5302093730176a8c3a6e3850f25ab50",
+      "sockets": {
+        "grip": {
+          "x": 405.9429,
+          "y": 389.0244
+        },
+        "muzzle": {
+          "x": 473.3074,
+          "y": 376.8624
+        },
+        "support": {
+          "x": 442.368,
+          "y": 384.4636
+        }
+      },
+      "supportWristDistance": 2.1335215960854819e-07
+    },
+    {
+      "version": "candidate",
+      "action": "aim_hold_primary",
+      "direction": "down_right",
+      "path": "references\\silverwolf\\model3d\\character_polish_v1\\probes\\candidate\\aim_hold_primary\\down_right.png",
+      "sha256": "4d235cea2adb35e7f60aa9d916f62d009472648a60e93b75ce36d4fbca285a88",
+      "sockets": {
+        "grip": {
+          "x": 373.1388,
+          "y": 391.3195
+        },
+        "muzzle": {
+          "x": 420.7728,
+          "y": 402.9745
+        },
+        "support": {
+          "x": 398.8953,
+          "y": 399.637
+        }
+      },
+      "supportWristDistance": 3.332000937312528e-08
+    },
+    {
+      "version": "candidate",
+      "action": "aim_hold_primary",
+      "direction": "up",
+      "path": "references\\silverwolf\\model3d\\character_polish_v1\\probes\\candidate\\aim_hold_primary\\up.png",
+      "sha256": "e02ad6574cbdded6fc96d785c71e68b430e976692bbbb126e30220bc1943cebd",
+      "sockets": {
+        "grip": {
+          "x": 421.3028,
+          "y": 359.4015
+        },
+        "muzzle": {
+          "x": 421.3028,
+          "y": 313.5573
+        },
+        "support": {
+          "x": 421.3028,
+          "y": 336.6282
+        }
+      },
+      "supportWristDistance": 8.560065398421926e-08
+    }
+  ],
+  "seconds": 23.15026200000102,
+  "protectedFilesUnchanged": true,
+  "protectedHashes": {
+    "public\\assets\\data\\silverwolf_3d_actions.js": "0b4108e39fc54418aa34f6a9a2c67a1706b129a133a65375e09be2ae48c7ff93",
+    "public\\assets\\data\\silverwolf_3d_actions.json": "ca19e770ac214f67ab2b33007fc5f1e64d1b69d5955c64deb23da9d2f56355b2",
+    "public\\assets\\data\\silverwolf_action_manifest_v1.json": "b0505d4493dc35e5ad26c5cd9b6c445d71f921d40a525813a1d4be24356cf43c",
+    "public\\assets\\data\\silverwolf_relative_gaits.js": "d3ed0dfba00a7183f1080bfffa96f877a3ee9ca5d2f9a19498230add6255f90a",
+    "public\\assets\\data\\silverwolf_relative_gaits.json": "7f10b1c4ac4c20aed596f57dcd7c12fa2bf257881ebfe05f7e55bd96ece35469",
+    "public\\assets\\data\\silverwolf_runtime_v1.js": "456d746fe526997cc9fe807031478178af4b25779d4117b71ad0a2694cdb51b3",
+    "public\\assets\\data\\silverwolf_runtime_v1.json": "16bc9b9640464a1c066b4df0eca913072822be6a5be10649517fa263c32f9f42",
+    "public\\game.js": "49da9ac4021a8b7aef0b05b69d5d7844dd78ab587691db859935c9db59dc70a5",
+    "public\\character-3d.js": "5d0eddf4116ae3c8aa203fe939583f45d124a5ccc5aadd03301b9aa57e4b216d"
+  }
+}

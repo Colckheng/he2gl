@@ -1,0 +1,93 @@
+{
+  "maxDiscardedWeightFraction": 0.0,
+  "verticesOverFour": 0,
+  "source": "proportion_comparison_v1/silverwolf_chibi.blend",
+  "fps": 24,
+  "clips": [
+    {
+      "name": "idle",
+      "start": 0.0,
+      "duration": 1.0,
+      "localMove": null
+    },
+    {
+      "name": "run_0",
+      "start": 1.0416666666666667,
+      "duration": 1.0,
+      "localMove": [
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "run_1",
+      "start": 2.0833333333333335,
+      "duration": 1.0,
+      "localMove": [
+        0.7071067811865476,
+        -0.7071067811865476
+      ]
+    },
+    {
+      "name": "run_2",
+      "start": 3.125,
+      "duration": 1.0,
+      "localMove": [
+        1.0,
+        -6.123233995736766e-17
+      ]
+    },
+    {
+      "name": "run_3",
+      "start": 4.166666666666667,
+      "duration": 1.0,
+      "localMove": [
+        0.7071067811865476,
+        0.7071067811865475
+      ]
+    },
+    {
+      "name": "run_4",
+      "start": 5.208333333333333,
+      "duration": 1.0,
+      "localMove": [
+        1.2246467991473532e-16,
+        1.0
+      ]
+    },
+    {
+      "name": "run_5",
+      "start": 6.25,
+      "duration": 1.0,
+      "localMove": [
+        -0.7071067811865475,
+        0.7071067811865477
+      ]
+    },
+    {
+      "name": "run_6",
+      "start": 7.291666666666667,
+      "duration": 1.0,
+      "localMove": [
+        -1.0,
+        1.8369701987210297e-16
+      ]
+    },
+    {
+      "name": "run_7",
+      "start": 8.333333333333334,
+      "duration": 1.0,
+      "localMove": [
+        -0.7071067811865477,
+        -0.7071067811865474
+      ]
+    }
+  ],
+  "bakeError": 9.680666985667375e-07,
+  "bytes": 6993160,
+  "seconds": 43.12547699999959,
+  "notes": [
+    "Prototype keeps full skeleton; morph targets omitted, source preserved.",
+    "Explicit material conversion; browser toon material is not Blender ShaderToRGB parity."
+  ]
+}

@@ -1,0 +1,881 @@
+action,direction,stance,weapon,registered,source_run_frames,body_resources,file_live_observed,http_live_observed,file_preview_resolved,http_preview_resolved,logic_acceptance,visual_acceptance
+idle_unarmed,right,unarmed,none,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+idle_unarmed,up_right,unarmed,none,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+idle_unarmed,up,unarmed,none,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+idle_unarmed,up_left,unarmed,none,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+idle_unarmed,left,unarmed,none,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+idle_unarmed,down_left,unarmed,none,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+idle_unarmed,down,unarmed,none,true,0,restored standing base,false,false,true,true,not fully reviewed,pending
+idle_unarmed,down_right,unarmed,none,true,0,independent single neutral base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+run_unarmed,right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+run_unarmed,up_right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+run_unarmed,up,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+run_unarmed,up_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+run_unarmed,left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+run_unarmed,down_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+run_unarmed,down,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+run_unarmed,down_right,unarmed,none,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+idle_armed_primary,right,primary,compact_rifle,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+idle_armed_primary,up_right,primary,compact_rifle,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+idle_armed_primary,up,primary,compact_rifle,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+idle_armed_primary,up_left,primary,compact_rifle,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+idle_armed_primary,left,primary,compact_rifle,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+idle_armed_primary,down_left,primary,compact_rifle,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+idle_armed_primary,down,primary,compact_rifle,true,0,restored standing base,false,false,true,true,not fully reviewed,pending
+idle_armed_primary,down_right,primary,compact_rifle,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+run_armed_primary,right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,true,true,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+run_armed_primary,up_right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,true,true,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+run_armed_primary,up,primary,compact_rifle,true,4,shared run keyframes / procedural pose,true,true,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+run_armed_primary,up_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,true,true,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+run_armed_primary,left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,true,true,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+run_armed_primary,down_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,true,true,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+run_armed_primary,down,primary,compact_rifle,true,4,shared run keyframes / procedural pose,true,true,true,true,not fully reviewed,pending
+run_armed_primary,down_right,primary,compact_rifle,true,6,shared run keyframes / procedural pose,true,true,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+idle_armed_secondary,right,secondary,tactical_pistol,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+idle_armed_secondary,up_right,secondary,tactical_pistol,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+idle_armed_secondary,up,secondary,tactical_pistol,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+idle_armed_secondary,up_left,secondary,tactical_pistol,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+idle_armed_secondary,left,secondary,tactical_pistol,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+idle_armed_secondary,down_left,secondary,tactical_pistol,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+idle_armed_secondary,down,secondary,tactical_pistol,true,0,restored standing base,false,false,true,true,not fully reviewed,pending
+idle_armed_secondary,down_right,secondary,tactical_pistol,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+run_armed_secondary,right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+run_armed_secondary,up_right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+run_armed_secondary,up,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+run_armed_secondary,up_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+run_armed_secondary,left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+run_armed_secondary,down_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+run_armed_secondary,down,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+run_armed_secondary,down_right,secondary,tactical_pistol,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+idle_armed_melee,right,melee,combat_knife,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+idle_armed_melee,up_right,melee,combat_knife,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+idle_armed_melee,up,melee,combat_knife,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+idle_armed_melee,up_left,melee,combat_knife,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+idle_armed_melee,left,melee,combat_knife,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+idle_armed_melee,down_left,melee,combat_knife,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+idle_armed_melee,down,melee,combat_knife,true,0,restored standing base,false,false,true,true,not fully reviewed,pending
+idle_armed_melee,down_right,melee,combat_knife,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+run_armed_melee,right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+run_armed_melee,up_right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+run_armed_melee,up,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+run_armed_melee,up_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+run_armed_melee,left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+run_armed_melee,down_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+run_armed_melee,down,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+run_armed_melee,down_right,melee,combat_knife,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+shoot_stand_primary,right,primary,compact_rifle,true,0,restored standing base,true,true,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+shoot_stand_primary,up_right,primary,compact_rifle,true,0,restored standing base,true,true,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+shoot_stand_primary,up,primary,compact_rifle,true,0,restored standing base,true,true,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+shoot_stand_primary,up_left,primary,compact_rifle,true,0,restored standing base,true,true,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+shoot_stand_primary,left,primary,compact_rifle,true,0,restored standing base,true,true,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+shoot_stand_primary,down_left,primary,compact_rifle,true,0,restored standing base,true,true,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+shoot_stand_primary,down,primary,compact_rifle,true,0,restored standing base,true,true,true,true,not fully reviewed,pending
+shoot_stand_primary,down_right,primary,compact_rifle,true,0,restored standing base,true,true,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+shoot_run_primary,right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,true,true,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+shoot_run_primary,up_right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,true,true,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+shoot_run_primary,up,primary,compact_rifle,true,4,shared run keyframes / procedural pose,true,true,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+shoot_run_primary,up_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,true,true,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+shoot_run_primary,left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,true,true,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+shoot_run_primary,down_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,true,true,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+shoot_run_primary,down,primary,compact_rifle,true,4,shared run keyframes / procedural pose,true,true,true,true,not fully reviewed,pending
+shoot_run_primary,down_right,primary,compact_rifle,true,6,shared run keyframes / procedural pose,true,true,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+shoot_stand_secondary,right,secondary,tactical_pistol,true,0,restored standing base,true,true,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+shoot_stand_secondary,up_right,secondary,tactical_pistol,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+shoot_stand_secondary,up,secondary,tactical_pistol,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+shoot_stand_secondary,up_left,secondary,tactical_pistol,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+shoot_stand_secondary,left,secondary,tactical_pistol,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+shoot_stand_secondary,down_left,secondary,tactical_pistol,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+shoot_stand_secondary,down,secondary,tactical_pistol,true,0,restored standing base,false,false,true,true,not fully reviewed,pending
+shoot_stand_secondary,down_right,secondary,tactical_pistol,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+shoot_run_secondary,right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+shoot_run_secondary,up_right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+shoot_run_secondary,up,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+shoot_run_secondary,up_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+shoot_run_secondary,left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+shoot_run_secondary,down_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+shoot_run_secondary,down,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+shoot_run_secondary,down_right,secondary,tactical_pistol,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+charged_shot_primary,right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+charged_shot_primary,up_right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+charged_shot_primary,up,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+charged_shot_primary,up_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+charged_shot_primary,left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+charged_shot_primary,down_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+charged_shot_primary,down,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+charged_shot_primary,down_right,primary,compact_rifle,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+aim_hold_primary,right,primary,compact_rifle,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+aim_hold_primary,up_right,primary,compact_rifle,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+aim_hold_primary,up,primary,compact_rifle,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+aim_hold_primary,up_left,primary,compact_rifle,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+aim_hold_primary,left,primary,compact_rifle,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+aim_hold_primary,down_left,primary,compact_rifle,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+aim_hold_primary,down,primary,compact_rifle,true,0,restored standing base,false,false,true,true,not fully reviewed,pending
+aim_hold_primary,down_right,primary,compact_rifle,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+aim_hold_secondary,right,secondary,tactical_pistol,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+aim_hold_secondary,up_right,secondary,tactical_pistol,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+aim_hold_secondary,up,secondary,tactical_pistol,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+aim_hold_secondary,up_left,secondary,tactical_pistol,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+aim_hold_secondary,left,secondary,tactical_pistol,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+aim_hold_secondary,down_left,secondary,tactical_pistol,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+aim_hold_secondary,down,secondary,tactical_pistol,true,0,restored standing base,false,false,true,true,not fully reviewed,pending
+aim_hold_secondary,down_right,secondary,tactical_pistol,true,0,restored standing base,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+reload_primary,right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+reload_primary,up_right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+reload_primary,up,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+reload_primary,up_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+reload_primary,left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+reload_primary,down_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+reload_primary,down,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+reload_primary,down_right,primary,compact_rifle,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+reload_secondary,right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+reload_secondary,up_right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+reload_secondary,up,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+reload_secondary,up_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+reload_secondary,left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+reload_secondary,down_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+reload_secondary,down,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+reload_secondary,down_right,secondary,tactical_pistol,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+switch_to_primary,right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+switch_to_primary,up_right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+switch_to_primary,up,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+switch_to_primary,up_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+switch_to_primary,left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+switch_to_primary,down_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+switch_to_primary,down,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+switch_to_primary,down_right,primary,compact_rifle,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+switch_to_secondary,right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+switch_to_secondary,up_right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+switch_to_secondary,up,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+switch_to_secondary,up_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+switch_to_secondary,left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+switch_to_secondary,down_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+switch_to_secondary,down,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+switch_to_secondary,down_right,secondary,tactical_pistol,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+switch_to_melee,right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+switch_to_melee,up_right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+switch_to_melee,up,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+switch_to_melee,up_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+switch_to_melee,left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+switch_to_melee,down_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+switch_to_melee,down,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+switch_to_melee,down_right,melee,combat_knife,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+holster_weapon,right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+holster_weapon,up_right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+holster_weapon,up,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+holster_weapon,up_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+holster_weapon,left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+holster_weapon,down_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+holster_weapon,down,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+holster_weapon,down_right,unarmed,none,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_ready,right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_ready,up_right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_ready,up,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_ready,up_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_ready,left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_ready,down_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_ready,down,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+melee_ready,down_right,melee,combat_knife,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_slash_1,right,melee,combat_knife,true,4,shared run keyframes / procedural pose,true,true,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_slash_1,up_right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_slash_1,up,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_slash_1,up_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_slash_1,left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_slash_1,down_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_slash_1,down,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+melee_slash_1,down_right,melee,combat_knife,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_slash_2,right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_slash_2,up_right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_slash_2,up,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_slash_2,up_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_slash_2,left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_slash_2,down_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_slash_2,down,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+melee_slash_2,down_right,melee,combat_knife,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_dash_slash,right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_dash_slash,up_right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_dash_slash,up,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_dash_slash,up_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_dash_slash,left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_dash_slash,down_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_dash_slash,down,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+melee_dash_slash,down_right,melee,combat_knife,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_recover,right,melee,combat_knife,false,4,not registered,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_recover,up_right,melee,combat_knife,false,4,not registered,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_recover,up,melee,combat_knife,false,4,not registered,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_recover,up_left,melee,combat_knife,false,4,not registered,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_recover,left,melee,combat_knife,false,4,not registered,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_recover,down_left,melee,combat_knife,false,4,not registered,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_recover,down,melee,combat_knife,false,4,not registered,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+melee_recover,down_right,melee,combat_knife,false,6,not registered,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash,right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash,right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash,right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash,right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash,up_right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash,up_right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash,up_right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash,up_right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash,up,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash,up,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash,up,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash,up,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash,up_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash,up_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash,up_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash,up_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash,left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash,left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash,left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash,left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash,down_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash,down_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash,down_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash,down_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash,down,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash,down,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash,down,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash,down,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+dash,down_right,unarmed,none,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash,down_right,primary,compact_rifle,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash,down_right,secondary,tactical_pistol,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash,down_right,melee,combat_knife,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash_armed_primary,right,primary,compact_rifle,false,4,not registered,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash_armed_primary,up_right,primary,compact_rifle,false,4,not registered,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash_armed_primary,up,primary,compact_rifle,false,4,not registered,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash_armed_primary,up_left,primary,compact_rifle,false,4,not registered,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash_armed_primary,left,primary,compact_rifle,false,4,not registered,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash_armed_primary,down_left,primary,compact_rifle,false,4,not registered,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash_armed_primary,down,primary,compact_rifle,false,4,not registered,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash_armed_primary,down_right,primary,compact_rifle,false,6,not registered,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash_armed_secondary,right,secondary,tactical_pistol,false,4,not registered,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash_armed_secondary,up_right,secondary,tactical_pistol,false,4,not registered,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash_armed_secondary,up,secondary,tactical_pistol,false,4,not registered,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash_armed_secondary,up_left,secondary,tactical_pistol,false,4,not registered,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash_armed_secondary,left,secondary,tactical_pistol,false,4,not registered,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash_armed_secondary,down_left,secondary,tactical_pistol,false,4,not registered,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash_armed_secondary,down,secondary,tactical_pistol,false,4,not registered,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+dash_armed_secondary,down_right,secondary,tactical_pistol,false,6,not registered,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stop_skid,right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stop_skid,right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stop_skid,right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stop_skid,right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stop_skid,up_right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stop_skid,up_right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stop_skid,up_right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stop_skid,up_right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stop_skid,up,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stop_skid,up,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stop_skid,up,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stop_skid,up,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stop_skid,up_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stop_skid,up_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stop_skid,up_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stop_skid,up_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stop_skid,left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stop_skid,left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stop_skid,left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stop_skid,left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stop_skid,down_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stop_skid,down_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stop_skid,down_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stop_skid,down_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stop_skid,down,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+stop_skid,down,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stop_skid,down,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stop_skid,down,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stop_skid,down_right,unarmed,none,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stop_skid,down_right,primary,compact_rifle,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stop_skid,down_right,secondary,tactical_pistol,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stop_skid,down_right,melee,combat_knife,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+turn_in_place,right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+turn_in_place,right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+turn_in_place,right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+turn_in_place,right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+turn_in_place,up_right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+turn_in_place,up_right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+turn_in_place,up_right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+turn_in_place,up_right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+turn_in_place,up,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+turn_in_place,up,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+turn_in_place,up,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+turn_in_place,up,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+turn_in_place,up_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+turn_in_place,up_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+turn_in_place,up_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+turn_in_place,up_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+turn_in_place,left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+turn_in_place,left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+turn_in_place,left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+turn_in_place,left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+turn_in_place,down_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+turn_in_place,down_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+turn_in_place,down_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+turn_in_place,down_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+turn_in_place,down,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+turn_in_place,down,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+turn_in_place,down,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+turn_in_place,down,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+turn_in_place,down_right,unarmed,none,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+turn_in_place,down_right,primary,compact_rifle,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+turn_in_place,down_right,secondary,tactical_pistol,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+turn_in_place,down_right,melee,combat_knife,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_light,right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_light,right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_light,right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_light,right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_light,up_right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_light,up_right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_light,up_right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_light,up_right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_light,up,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_light,up,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_light,up,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_light,up,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_light,up_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_light,up_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_light,up_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_light,up_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_light,left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_light,left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_light,left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_light,left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_light,down_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_light,down_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_light,down_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_light,down_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_light,down,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_light,down,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_light,down,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_light,down,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+hit_light,down_right,unarmed,none,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_light,down_right,primary,compact_rifle,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_light,down_right,secondary,tactical_pistol,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_light,down_right,melee,combat_knife,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_heavy,right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_heavy,right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_heavy,right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_heavy,right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_heavy,up_right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_heavy,up_right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_heavy,up_right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_heavy,up_right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_heavy,up,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_heavy,up,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_heavy,up,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_heavy,up,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_heavy,up_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_heavy,up_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_heavy,up_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_heavy,up_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_heavy,left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_heavy,left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_heavy,left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_heavy,left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_heavy,down_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_heavy,down_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_heavy,down_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_heavy,down_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_heavy,down,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_heavy,down,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_heavy,down,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_heavy,down,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+hit_heavy,down_right,unarmed,none,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_heavy,down_right,primary,compact_rifle,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_heavy,down_right,secondary,tactical_pistol,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hit_heavy,down_right,melee,combat_knife,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+knockback,right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+knockback,right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+knockback,right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+knockback,right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+knockback,up_right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+knockback,up_right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+knockback,up_right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+knockback,up_right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+knockback,up,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+knockback,up,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+knockback,up,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+knockback,up,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+knockback,up_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+knockback,up_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+knockback,up_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+knockback,up_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+knockback,left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+knockback,left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+knockback,left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+knockback,left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+knockback,down_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+knockback,down_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+knockback,down_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+knockback,down_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+knockback,down,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+knockback,down,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+knockback,down,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+knockback,down,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+knockback,down_right,unarmed,none,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+knockback,down_right,primary,compact_rifle,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+knockback,down_right,secondary,tactical_pistol,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+knockback,down_right,melee,combat_knife,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stun_loop,right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stun_loop,right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stun_loop,right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stun_loop,right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stun_loop,up_right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stun_loop,up_right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stun_loop,up_right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stun_loop,up_right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stun_loop,up,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stun_loop,up,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stun_loop,up,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stun_loop,up,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stun_loop,up_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stun_loop,up_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stun_loop,up_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stun_loop,up_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stun_loop,left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stun_loop,left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stun_loop,left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stun_loop,left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stun_loop,down_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stun_loop,down_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stun_loop,down_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stun_loop,down_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stun_loop,down,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+stun_loop,down,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stun_loop,down,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stun_loop,down,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stun_loop,down_right,unarmed,none,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stun_loop,down_right,primary,compact_rifle,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stun_loop,down_right,secondary,tactical_pistol,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+stun_loop,down_right,melee,combat_knife,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+downed,right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+downed,right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+downed,right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+downed,right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+downed,up_right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+downed,up_right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+downed,up_right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+downed,up_right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+downed,up,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+downed,up,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+downed,up,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+downed,up,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+downed,up_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+downed,up_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+downed,up_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+downed,up_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+downed,left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+downed,left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+downed,left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+downed,left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+downed,down_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+downed,down_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+downed,down_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+downed,down_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+downed,down,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+downed,down,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+downed,down,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+downed,down,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+downed,down_right,unarmed,none,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+downed,down_right,primary,compact_rifle,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+downed,down_right,secondary,tactical_pistol,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+downed,down_right,melee,combat_knife,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+death,right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+death,up_right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+death,up,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+death,up_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+death,left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+death,down_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+death,down,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+death,down_right,unarmed,none,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+revive,right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+revive,up_right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+revive,up,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+revive,up_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+revive,left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+revive,down_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+revive,down,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+revive,down_right,unarmed,none,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_short,right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_short,right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_short,right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_short,right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_short,up_right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_short,up_right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_short,up_right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_short,up_right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_short,up,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_short,up,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_short,up,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_short,up,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_short,up_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_short,up_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_short,up_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_short,up_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_short,left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_short,left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_short,left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_short,left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_short,down_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_short,down_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_short,down_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_short,down_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_short,down,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_short,down,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_short,down,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_short,down,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+skill_cast_short,down_right,unarmed,none,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_short,down_right,primary,compact_rifle,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_short,down_right,secondary,tactical_pistol,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_short,down_right,melee,combat_knife,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_long,right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_long,right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_long,right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_long,right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_long,up_right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_long,up_right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_long,up_right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_long,up_right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_long,up,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_long,up,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_long,up,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_long,up,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_long,up_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_long,up_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_long,up_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_long,up_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_long,left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_long,left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_long,left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_long,left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_long,down_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_long,down_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_long,down_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_long,down_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_long,down,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+skill_cast_long,down,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_long,down,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_long,down,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_long,down_right,unarmed,none,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_long,down_right,primary,compact_rifle,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_long,down_right,secondary,tactical_pistol,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+skill_cast_long,down_right,melee,combat_knife,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_start,right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_start,right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_start,right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_start,right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_start,up_right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_start,up_right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_start,up_right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_start,up_right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_start,up,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_start,up,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_start,up,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_start,up,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_start,up_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_start,up_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_start,up_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_start,up_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_start,left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_start,left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_start,left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_start,left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_start,down_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_start,down_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_start,down_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_start,down_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_start,down,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+ultimate_start,down,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_start,down,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_start,down,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_start,down_right,unarmed,none,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_start,down_right,primary,compact_rifle,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_start,down_right,secondary,tactical_pistol,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_start,down_right,melee,combat_knife,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_loop,right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_loop,right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_loop,right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_loop,right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_loop,up_right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_loop,up_right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_loop,up_right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_loop,up_right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_loop,up,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_loop,up,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_loop,up,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_loop,up,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_loop,up_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_loop,up_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_loop,up_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_loop,up_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_loop,left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_loop,left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_loop,left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_loop,left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_loop,down_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_loop,down_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_loop,down_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_loop,down_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_loop,down,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+ultimate_loop,down,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_loop,down,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_loop,down,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_loop,down_right,unarmed,none,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_loop,down_right,primary,compact_rifle,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_loop,down_right,secondary,tactical_pistol,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_loop,down_right,melee,combat_knife,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_end,right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_end,right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_end,right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_end,right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_end,up_right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_end,up_right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_end,up_right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_end,up_right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_end,up,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_end,up,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_end,up,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_end,up,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_end,up_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_end,up_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_end,up_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_end,up_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_end,left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_end,left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_end,left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_end,left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_end,down_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_end,down_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_end,down_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_end,down_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_end,down,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+ultimate_end,down,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_end,down,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_end,down,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_end,down_right,unarmed,none,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_end,down_right,primary,compact_rifle,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_end,down_right,secondary,tactical_pistol,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+ultimate_end,down_right,melee,combat_knife,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hack_interact,right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hack_interact,right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hack_interact,right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hack_interact,right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hack_interact,up_right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hack_interact,up_right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hack_interact,up_right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hack_interact,up_right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hack_interact,up,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hack_interact,up,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hack_interact,up,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hack_interact,up,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hack_interact,up_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hack_interact,up_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hack_interact,up_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hack_interact,up_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hack_interact,left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hack_interact,left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hack_interact,left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hack_interact,left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hack_interact,down_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hack_interact,down_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hack_interact,down_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hack_interact,down_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hack_interact,down,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hack_interact,down,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hack_interact,down,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hack_interact,down,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+hack_interact,down_right,unarmed,none,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hack_interact,down_right,primary,compact_rifle,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hack_interact,down_right,secondary,tactical_pistol,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+hack_interact,down_right,melee,combat_knife,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+taunt,right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+taunt,right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+taunt,right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+taunt,right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+taunt,up_right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+taunt,up_right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+taunt,up_right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+taunt,up_right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+taunt,up,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+taunt,up,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+taunt,up,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+taunt,up,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+taunt,up_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+taunt,up_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+taunt,up_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+taunt,up_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+taunt,left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+taunt,left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+taunt,left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+taunt,left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+taunt,down_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+taunt,down_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+taunt,down_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+taunt,down_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+taunt,down,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+taunt,down,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+taunt,down,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+taunt,down,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+taunt,down_right,unarmed,none,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+taunt,down_right,primary,compact_rifle,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+taunt,down_right,secondary,tactical_pistol,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+taunt,down_right,melee,combat_knife,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+victory,right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+victory,right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+victory,right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+victory,right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+victory,up_right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+victory,up_right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+victory,up_right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+victory,up_right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+victory,up,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+victory,up,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+victory,up,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+victory,up,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+victory,up_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+victory,up_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+victory,up_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+victory,up_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+victory,left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+victory,left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+victory,left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+victory,left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+victory,down_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+victory,down_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+victory,down_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+victory,down_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+victory,down,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+victory,down,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+victory,down,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+victory,down,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+victory,down_right,unarmed,none,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+victory,down_right,primary,compact_rifle,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+victory,down_right,secondary,tactical_pistol,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+victory,down_right,melee,combat_knife,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+interact,right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+interact,right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+interact,right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+interact,right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+interact,up_right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+interact,up_right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+interact,up_right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+interact,up_right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+interact,up,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+interact,up,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+interact,up,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+interact,up,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+interact,up_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+interact,up_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+interact,up_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+interact,up_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+interact,left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+interact,left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+interact,left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+interact,left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+interact,down_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+interact,down_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+interact,down_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+interact,down_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+interact,down,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+interact,down,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+interact,down,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+interact,down,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+interact,down_right,unarmed,none,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+interact,down_right,primary,compact_rifle,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+interact,down_right,secondary,tactical_pistol,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+interact,down_right,melee,combat_knife,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+pickup,right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+pickup,right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+pickup,right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+pickup,right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+pickup,up_right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+pickup,up_right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+pickup,up_right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+pickup,up_right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+pickup,up,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+pickup,up,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+pickup,up,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+pickup,up,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+pickup,up_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+pickup,up_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+pickup,up_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+pickup,up_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+pickup,left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+pickup,left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+pickup,left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+pickup,left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+pickup,down_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+pickup,down_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+pickup,down_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+pickup,down_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+pickup,down,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+pickup,down,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+pickup,down,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+pickup,down,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+pickup,down_right,unarmed,none,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+pickup,down_right,primary,compact_rifle,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+pickup,down_right,secondary,tactical_pistol,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+pickup,down_right,melee,combat_knife,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+open_chest,right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+open_chest,right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+open_chest,right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+open_chest,right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+open_chest,up_right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+open_chest,up_right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+open_chest,up_right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+open_chest,up_right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+open_chest,up,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+open_chest,up,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+open_chest,up,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+open_chest,up,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+open_chest,up_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+open_chest,up_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+open_chest,up_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+open_chest,up_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+open_chest,left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+open_chest,left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+open_chest,left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+open_chest,left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+open_chest,down_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+open_chest,down_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+open_chest,down_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+open_chest,down_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+open_chest,down,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+open_chest,down,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+open_chest,down,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+open_chest,down,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+open_chest,down_right,unarmed,none,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+open_chest,down_right,primary,compact_rifle,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+open_chest,down_right,secondary,tactical_pistol,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+open_chest,down_right,melee,combat_knife,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+use_terminal,right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+use_terminal,right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+use_terminal,right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+use_terminal,right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+use_terminal,up_right,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+use_terminal,up_right,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+use_terminal,up_right,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+use_terminal,up_right,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+use_terminal,up,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+use_terminal,up,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+use_terminal,up,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+use_terminal,up,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+use_terminal,up_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+use_terminal,up_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+use_terminal,up_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+use_terminal,up_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+use_terminal,left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+use_terminal,left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+use_terminal,left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+use_terminal,left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+use_terminal,down_left,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+use_terminal,down_left,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+use_terminal,down_left,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+use_terminal,down_left,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+use_terminal,down,unarmed,none,true,4,shared run keyframes / procedural pose,false,false,true,true,not fully reviewed,pending
+use_terminal,down,primary,compact_rifle,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+use_terminal,down,secondary,tactical_pistol,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+use_terminal,down,melee,combat_knife,true,4,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+use_terminal,down_right,unarmed,none,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+use_terminal,down_right,primary,compact_rifle,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+use_terminal,down_right,secondary,tactical_pistol,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending
+use_terminal,down_right,melee,combat_knife,true,6,shared run keyframes / procedural pose,false,false,NOT_PROBED,NOT_PROBED,not fully reviewed,pending

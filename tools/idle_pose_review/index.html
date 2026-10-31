@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>银狼 · 待机候选逐帧审查</title><link rel="icon" href="data:,">
+  <style>
+    :root{color-scheme:dark;font-family:system-ui,sans-serif;background:#111827;color:#e5edf8}
+    body{max-width:1120px;margin:28px auto;padding:0 20px}h1{font-size:26px}h2{font-size:19px}h3{font-size:16px}
+    p,li{line-height:1.7;color:#b9c9df}a{color:#8ee6d4}.notice{border-left:3px solid #f2b778;padding-left:14px}
+    .controls{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:20px 0}
+    button,select{background:#27364e;color:#fff;border:1px solid #63758e;border-radius:5px;padding:8px}
+    button{cursor:pointer}:focus-visible{outline:2px solid #8ee6d4;outline-offset:3px}button:disabled{opacity:.5}
+    .panels{display:flex;gap:16px;overflow:auto;border:1px solid #34445b;border-radius:8px;padding:16px}
+    figure{margin:0;flex:none}canvas{display:block;border:1px solid #34445b}figcaption{padding:8px 0;color:#c9d7eb}
+    table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:10px;border-bottom:1px solid #34445b}
+    .table-wrap{overflow:auto}.reject{color:#ffc38d}#status{min-height:28px}code{overflow-wrap:anywhere}
+  </style>
+</head>
+<body>
+  <h1>右下徒手待机 · 呼吸候选审查</h1>
+  <p class="notice">这是只读审查包，不是新增游戏动画。候选均未接入运行时；具体格式检查见下表。交替闪看用于找漂移，不代表呼吸节奏、插值或动画验收。</p>
+  <div class="controls">
+    <label>候选 <select id="candidate" disabled></select></label>
+    <label>显示比例 <select id="scale" disabled><option value="0.32">0.32× / 当前游戏比例</option><option value="1">1× / 整画布放大审查</option></select></label>
+    <label>背景 <select id="background" disabled><option value="dark">深色</option><option value="light">浅色</option><option value="green">绿色 / 透明检查</option></select></label>
+    <button id="play" type="button" disabled>交替闪看</button><button id="step" type="button" disabled>切到候选</button>
+  </div>
+  <p id="status" role="status">正在读取本地 PNG…</p><p id="error" role="alert"></p>
+  <div class="panels">
+    <figure><h3>基准 / 不变</h3><canvas id="base" aria-label="当前中性站姿"></canvas><figcaption>完整 768×768 源画布</figcaption></figure>
+    <figure><h3>候选 / 不变</h3><canvas id="proposed" aria-label="选择的待机候选"></canvas><figcaption id="candidate-caption"></figcaption></figure>
+    <figure><h3>同位置交替 / 无叠帧</h3><canvas id="blink" aria-label="同一画布位置的基准与候选交替"></canvas><figcaption id="phase">基准</figcaption></figure>
+  </div>
+  <p>所有图按完整源画布映射到 768 逻辑坐标，再统一显示；没有裁边、追踪原点、轮廓对齐或修改图像文件。绿色十字为基准靴底人工参考点（约 ±3 源像素），不是候选接触测量。橙框仅标示计划修改的肩胸区域。</p>
+  <h2>格式门槛与来源</h2>
+  <div class="table-wrap"><table><thead><tr><th>素材</th><th>原始格式 / 尺寸</th><th>全透明像素</th><th>技术门槛</th><th>原图 / 提示词</th></tr></thead><tbody id="metadata"></tbody></table></div>
+  <p>格式检查通过也不代表画风、脚底稳定或动画合格。RGB 图不运行透明杂点清理程序，也不脚本抠背景。当前组仍需要真正局部编辑且透明合格的候选。</p>
+  <p><a href="report.json">来源与门槛 JSON</a> · <a href="bundle_hashes.json">本包 SHA-256 清单</a></p>
+  <script src="review-data.js"></script><script src="review.js"></script>
+</body>
+</html>

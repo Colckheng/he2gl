@@ -1,0 +1,29 @@
+[
+  {
+    "index": 0,
+    "src": "https://cdn.auth0.com/avatars/hd.png",
+    "alt": "个人资料图片",
+    "naturalWidth": 120,
+    "naturalHeight": 120,
+    "width": 24,
+    "height": 24
+  },
+  {
+    "index": 1,
+    "src": "https://chatgpt.com/backend-api/estuary/content?id=file-28vZ8N7w9U1vN3DJbMYn1P&gizmo_id=g-h8l4uLHFQ&ts=494434&p=gpp&cid=1&sig=d8f63822e8bd5de3485178f994c90990c333d1bb648446c8f1324cb215b57b15&v=0",
+    "alt": "",
+    "naturalWidth": 512,
+    "naturalHeight": 512,
+    "width": 20,
+    "height": 20
+  },
+  {
+    "index": 2,
+    "src": "https://cdn.auth0.com/avatars/hd.png",
+    "alt": "个人资料图片",
+    "naturalWidth": 120,
+    "naturalHeight": 120,
+    "width": 24,
+    "height": 24
+  }
+]

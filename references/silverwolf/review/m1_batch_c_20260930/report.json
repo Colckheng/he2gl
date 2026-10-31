@@ -1,0 +1,59 @@
+{
+  "created": "2026-09-30T11:57:51.602Z",
+  "scope": "Final evidence index; reuses completed training run and corrected mission fixture run. Does not overwrite failed capture attempts.",
+  "sources": {
+    "training": "references/silverwolf/review/m1_batch_c_20260930_attempt1/report.json",
+    "mission": "references/silverwolf/review/m1_batch_c_20260930_formal_v2/report.json",
+    "regression": "references/silverwolf/review/m1_batch_c_mission_20260930_v2/report.json"
+  },
+  "sourceMismatches": [],
+  "pages": [
+    {
+      "entry": "training",
+      "pairs": 64,
+      "summary": {
+        "pairs": 64,
+        "checks": 323,
+        "failed": [],
+        "samples": 8625,
+        "cacheMax": 32,
+        "loadErrors": []
+      },
+      "cold": {
+        "samples": 103,
+        "loadingSamples": 2,
+        "initialDesired": "sw3d_idle_armed_primary_up_left",
+        "readySamples": 100,
+        "firstReadyAfterMs": 49.90000000037253,
+        "note": "A separate un-prewarmed pair, not a zero-wait claim; fallback is expected during image decode."
+      }
+    },
+    {
+      "entry": "index",
+      "pairs": 64,
+      "summary": {
+        "pairs": 64,
+        "checks": 324,
+        "failed": [],
+        "samples": 8214,
+        "cacheMax": 32,
+        "loadErrors": []
+      },
+      "cold": {
+        "samples": 55,
+        "loadingSamples": 5,
+        "initialDesired": "sw3d_idle_armed_primary_up_left",
+        "readySamples": 48,
+        "firstReadyAfterMs": 82.80000000074506,
+        "note": "A separate un-prewarmed pair, not a zero-wait claim; fallback is expected during image decode."
+      }
+    }
+  ],
+  "summary": {
+    "pairs": 128,
+    "checks": 647,
+    "failed": [],
+    "regressionChecks": 16,
+    "regressionFailed": []
+  }
+}

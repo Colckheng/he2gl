@@ -1,0 +1,651 @@
+{
+  "kind": "incomplete-one-side-run-bridge-study",
+  "runtimeModified": false,
+  "visualAccepted": false,
+  "newCandidateScriptAlphaApplied": false,
+  "newPoseCount": 2,
+  "plannedNewPoseCount": 4,
+  "availableRunPoseCount": 6,
+  "completeCycle": false,
+  "missingPoses": [
+    {
+      "pose": "push_off_far",
+      "reason": "429 usage_limit_reached; see generation_failure.json",
+      "promptSaved": true
+    },
+    {
+      "pose": "flight_near_lead",
+      "reason": "not attempted after quota response",
+      "promptSaved": false
+    }
+  ],
+  "rows": [
+    {
+      "id": "passing_a",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/inputs/passing_a.png",
+      "eye": [
+        830,
+        425
+      ],
+      "waist": [
+        720,
+        683
+      ],
+      "nearSole": [
+        775,
+        1184
+      ],
+      "farSole": [
+        619,
+        1058
+      ],
+      "newlyGenerated": false,
+      "sourceMode": "RGBA",
+      "sourceSha256": "8589f545a5cb7318a3863aa3edabead74d4c07bebe8dfa7c61f4daa0ac4e505e",
+      "originIn768Units": [
+        469.1291866028708,
+        566.555023923445
+      ],
+      "displayPoints": {
+        "eye": [
+          12.542775119617236,
+          -98.00574162679426
+        ],
+        "waist": [
+          -9.015119617224864,
+          -47.442679425837326
+        ],
+        "nearSole": [
+          1.763827751196186,
+          50.743732057416274
+        ],
+        "farSole": [
+          -28.809186602870813,
+          26.05014354066985
+        ]
+      },
+      "soleClearanceDisplayPx": {
+        "nearSole": -2.7437320574162682,
+        "farSole": 21.949856459330146
+      }
+    },
+    {
+      "id": "push_off_near",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/push_off_near/candidate.png",
+      "eye": [
+        834,
+        426
+      ],
+      "waist": [
+        724,
+        678
+      ],
+      "nearSole": [
+        416,
+        1177
+      ],
+      "nearHeel": [
+        331,
+        1060
+      ],
+      "farSole": [
+        811,
+        1051
+      ],
+      "newlyGenerated": true,
+      "sourceMode": "RGB",
+      "sourceSha256": "2530279630e218eb3339b76d9956195b78a731ceb09afb4864f409b8aec71b80",
+      "originIn768Units": [
+        469.1291866028708,
+        566.555023923445
+      ],
+      "displayPoints": {
+        "eye": [
+          13.326698564593316,
+          -97.80976076555024
+        ],
+        "waist": [
+          -8.2311961722488,
+          -48.42258373205743
+        ],
+        "nearSole": [
+          -68.5933014354067,
+          49.37186602870814
+        ],
+        "nearHeel": [
+          -85.25167464114831,
+          26.442105263157902
+        ],
+        "farSole": [
+          8.819138755980875,
+          24.678277511961713
+        ]
+      },
+      "soleClearanceDisplayPx": {
+        "nearSole": -1.3718660287081341,
+        "farSole": 23.321722488038276
+      }
+    },
+    {
+      "id": "flight_far_lead",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/flight_far_lead/candidate.png",
+      "eye": [
+        834,
+        422
+      ],
+      "waist": [
+        716,
+        668
+      ],
+      "nearSole": [
+        320,
+        970
+      ],
+      "farSole": [
+        1005,
+        1110
+      ],
+      "newlyGenerated": true,
+      "sourceMode": "RGB",
+      "sourceSha256": "9dc89fee9b84e07b5ee52e6f4ae4d476502432b0e8fc8a616e337c8ce0588e8f",
+      "originIn768Units": [
+        469.1291866028708,
+        566.555023923445
+      ],
+      "displayPoints": {
+        "eye": [
+          13.326698564593316,
+          -98.59368421052632
+        ],
+        "waist": [
+          -9.799043062200944,
+          -50.382392344497624
+        ],
+        "nearSole": [
+          -87.40746411483254,
+          8.80382775119615
+        ],
+        "farSole": [
+          46.839425837320576,
+          36.24114832535884
+        ]
+      },
+      "soleClearanceDisplayPx": {
+        "nearSole": 39.196172248803826,
+        "farSole": 11.758851674641148
+      }
+    },
+    {
+      "id": "contact_b",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/inputs/contact_b.png",
+      "eye": [
+        837,
+        439
+      ],
+      "waist": [
+        725,
+        700
+      ],
+      "nearSole": [
+        347,
+        1024
+      ],
+      "farSole": [
+        928,
+        1175
+      ],
+      "newlyGenerated": false,
+      "sourceMode": "RGBA",
+      "sourceSha256": "cbff57e85cc2abe57096b49bdf6654cf8c84240358da56ea40e58ae4eb30ba40",
+      "originIn768Units": [
+        469.1291866028708,
+        566.555023923445
+      ],
+      "displayPoints": {
+        "eye": [
+          13.914641148325373,
+          -95.262009569378
+        ],
+        "waist": [
+          -8.035215311004777,
+          -44.111004784688994
+        ],
+        "nearSole": [
+          -82.11598086124403,
+          19.386794258373193
+        ],
+        "farSole": [
+          31.74889952153111,
+          48.979904306220085
+        ]
+      },
+      "soleClearanceDisplayPx": {
+        "nearSole": 28.613205741626793,
+        "farSole": -0.9799043062200957
+      }
+    }
+  ],
+  "trace": [
+    {
+      "timeMs": 0,
+      "pose": "passing_a",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/inputs/passing_a.png"
+    },
+    {
+      "timeMs": 40,
+      "pose": "passing_a",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/inputs/passing_a.png"
+    },
+    {
+      "timeMs": 80,
+      "pose": "passing_a",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/inputs/passing_a.png"
+    },
+    {
+      "timeMs": 120,
+      "pose": "passing_a",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/inputs/passing_a.png"
+    },
+    {
+      "timeMs": 160,
+      "pose": "passing_a",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/inputs/passing_a.png"
+    },
+    {
+      "timeMs": 200,
+      "pose": "passing_a",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/inputs/passing_a.png"
+    },
+    {
+      "timeMs": 240,
+      "pose": "passing_a",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/inputs/passing_a.png"
+    },
+    {
+      "timeMs": 280,
+      "pose": "passing_a",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/inputs/passing_a.png"
+    },
+    {
+      "timeMs": 320,
+      "pose": "passing_a",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/inputs/passing_a.png"
+    },
+    {
+      "timeMs": 360,
+      "pose": "passing_a",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/inputs/passing_a.png"
+    },
+    {
+      "timeMs": 400,
+      "pose": "push_off_near",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/push_off_near/candidate.png"
+    },
+    {
+      "timeMs": 440,
+      "pose": "push_off_near",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/push_off_near/candidate.png"
+    },
+    {
+      "timeMs": 480,
+      "pose": "push_off_near",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/push_off_near/candidate.png"
+    },
+    {
+      "timeMs": 520,
+      "pose": "push_off_near",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/push_off_near/candidate.png"
+    },
+    {
+      "timeMs": 560,
+      "pose": "push_off_near",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/push_off_near/candidate.png"
+    },
+    {
+      "timeMs": 600,
+      "pose": "push_off_near",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/push_off_near/candidate.png"
+    },
+    {
+      "timeMs": 640,
+      "pose": "push_off_near",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/push_off_near/candidate.png"
+    },
+    {
+      "timeMs": 680,
+      "pose": "push_off_near",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/push_off_near/candidate.png"
+    },
+    {
+      "timeMs": 720,
+      "pose": "push_off_near",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/push_off_near/candidate.png"
+    },
+    {
+      "timeMs": 760,
+      "pose": "push_off_near",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/push_off_near/candidate.png"
+    },
+    {
+      "timeMs": 800,
+      "pose": "flight_far_lead",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/flight_far_lead/candidate.png"
+    },
+    {
+      "timeMs": 840,
+      "pose": "flight_far_lead",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/flight_far_lead/candidate.png"
+    },
+    {
+      "timeMs": 880,
+      "pose": "flight_far_lead",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/flight_far_lead/candidate.png"
+    },
+    {
+      "timeMs": 920,
+      "pose": "flight_far_lead",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/flight_far_lead/candidate.png"
+    },
+    {
+      "timeMs": 960,
+      "pose": "flight_far_lead",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/flight_far_lead/candidate.png"
+    },
+    {
+      "timeMs": 1000,
+      "pose": "flight_far_lead",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/flight_far_lead/candidate.png"
+    },
+    {
+      "timeMs": 1040,
+      "pose": "flight_far_lead",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/flight_far_lead/candidate.png"
+    },
+    {
+      "timeMs": 1080,
+      "pose": "flight_far_lead",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/flight_far_lead/candidate.png"
+    },
+    {
+      "timeMs": 1120,
+      "pose": "flight_far_lead",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/flight_far_lead/candidate.png"
+    },
+    {
+      "timeMs": 1160,
+      "pose": "flight_far_lead",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/flight_far_lead/candidate.png"
+    },
+    {
+      "timeMs": 1200,
+      "pose": "contact_b",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/inputs/contact_b.png"
+    },
+    {
+      "timeMs": 1240,
+      "pose": "contact_b",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/inputs/contact_b.png"
+    },
+    {
+      "timeMs": 1280,
+      "pose": "contact_b",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/inputs/contact_b.png"
+    },
+    {
+      "timeMs": 1320,
+      "pose": "contact_b",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/inputs/contact_b.png"
+    },
+    {
+      "timeMs": 1360,
+      "pose": "contact_b",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/inputs/contact_b.png"
+    },
+    {
+      "timeMs": 1400,
+      "pose": "contact_b",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/inputs/contact_b.png"
+    },
+    {
+      "timeMs": 1440,
+      "pose": "contact_b",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/inputs/contact_b.png"
+    },
+    {
+      "timeMs": 1480,
+      "pose": "contact_b",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/inputs/contact_b.png"
+    },
+    {
+      "timeMs": 1520,
+      "pose": "contact_b",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/inputs/contact_b.png"
+    },
+    {
+      "timeMs": 1560,
+      "pose": "contact_b",
+      "source": "references/silverwolf/review/right_run_inbetweens_20260914_v1/inputs/contact_b.png"
+    },
+    {
+      "timeMs": 1600,
+      "pose": null,
+      "source": null
+    },
+    {
+      "timeMs": 1640,
+      "pose": null,
+      "source": null
+    },
+    {
+      "timeMs": 1680,
+      "pose": null,
+      "source": null
+    },
+    {
+      "timeMs": 1720,
+      "pose": null,
+      "source": null
+    },
+    {
+      "timeMs": 1760,
+      "pose": null,
+      "source": null
+    },
+    {
+      "timeMs": 1800,
+      "pose": null,
+      "source": null
+    },
+    {
+      "timeMs": 1840,
+      "pose": null,
+      "source": null
+    },
+    {
+      "timeMs": 1880,
+      "pose": null,
+      "source": null
+    },
+    {
+      "timeMs": 1920,
+      "pose": null,
+      "source": null
+    },
+    {
+      "timeMs": 1960,
+      "pose": null,
+      "source": null
+    }
+  ],
+  "sourceHashes": {
+    "references/silverwolf/review/right_run_inbetweens_20260914_v1/inputs/passing_a.png": "8589f545a5cb7318a3863aa3edabead74d4c07bebe8dfa7c61f4daa0ac4e505e",
+    "references/silverwolf/review/right_run_inbetweens_20260914_v1/push_off_near/candidate.png": "2530279630e218eb3339b76d9956195b78a731ceb09afb4864f409b8aec71b80",
+    "references/silverwolf/review/right_run_inbetweens_20260914_v1/flight_far_lead/candidate.png": "9dc89fee9b84e07b5ee52e6f4ae4d476502432b0e8fc8a616e337c8ce0588e8f",
+    "references/silverwolf/review/right_run_inbetweens_20260914_v1/inputs/contact_b.png": "cbff57e85cc2abe57096b49bdf6654cf8c84240358da56ea40e58ae4eb30ba40",
+    "references/silverwolf/review/right_run_inbetweens_20260914_v1/inputs/contact_a.png": "8b62b26d3e71fc92e02155919f245167e6b4bf46d893a592c0757a18a657d59f",
+    "references/silverwolf/review/right_run_inbetweens_20260914_v1/inputs/passing_b.png": "12da015de785105d42b3c5fc36757e4249c32db6bb2e156c4403ac9cee6062c6"
+  },
+  "sourceCopies": {
+    "references/silverwolf/review/right_run_inbetweens_20260914_v1/inputs/passing_a.png": "sources/00_inputs_passing_a.png",
+    "references/silverwolf/review/right_run_inbetweens_20260914_v1/push_off_near/candidate.png": "sources/01_push_off_near_candidate.png",
+    "references/silverwolf/review/right_run_inbetweens_20260914_v1/flight_far_lead/candidate.png": "sources/02_flight_far_lead_candidate.png",
+    "references/silverwolf/review/right_run_inbetweens_20260914_v1/inputs/contact_b.png": "sources/03_inputs_contact_b.png",
+    "references/silverwolf/review/right_run_inbetweens_20260914_v1/inputs/contact_a.png": "sources/04_inputs_contact_a.png",
+    "references/silverwolf/review/right_run_inbetweens_20260914_v1/inputs/passing_b.png": "sources/05_inputs_passing_b.png"
+  },
+  "documentationInputs": {
+    "tools/right_run_bridge_landmarks_20260914_v1.json": "ab4ef5970aad684c5e6edf92bebef4c618e4bc6f061e17ae3a1db79eb292eb6f",
+    "references/silverwolf/review/right_run_inbetweens_20260914_v1/generation_provenance.json": "bb96440dce2e56210dee6905212d8513d56787e5a13991e4de64813008582138",
+    "references/silverwolf/review/right_run_inbetweens_20260914_v1/generation_failure.json": "b70559d0e362ef2f7383d86807ae7c091dd55ed01368f88a504352e452569b07",
+    "tools/right_stance_review_registration_20260913.json": "57f56b061dab8858dc0f2ede8907bbd647f1731929422ac6ee085ef6673eb912",
+    "public/assets/data/silverwolf_runtime_v1.json": "3e2e4a2edb5f7c2bdf26a04664f3fa4673ac04874372a3d0dd0364b034b50b7c"
+  },
+  "toolSha256": "5dc55ba5ccd985396aebf0f064120ead1db198e846ce5b26c6a181291ace4e39",
+  "originIn768Units": [
+    469.1291866028708,
+    566.555023923445
+  ],
+  "displayScale": 0.32,
+  "uncertaintyDisplayPx": 1.9598086124401914,
+  "testRuns": [
+    {
+      "command": [
+        "C:\\Users\\hengxing\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tools",
+        "-p",
+        "test_*.py"
+      ],
+      "exitCode": 0,
+      "log": "python_tests.txt",
+      "sha256": "2f7fb7f36b8e61bc818471a85cf4c36db892e4048ef3b2c161ade8af952d8c81"
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "tools/test_runtime_rules.cjs",
+        "tools/test_replay_rules.cjs",
+        "tools/test_action_timeline.cjs",
+        "tools/test_body_animation.cjs",
+        "tools/test_lab_motion.cjs",
+        "tools/test_input_sequence_rules.cjs"
+      ],
+      "exitCode": 0,
+      "log": "node_tests.tap",
+      "sha256": "8ea73a7203ff6ec4393daa72acd3b0a04e0c08872d2348c7140ba983b4fcf792"
+    },
+    {
+      "command": [
+        "node",
+        "tools/build_runtime_config.cjs",
+        "--check"
+      ],
+      "exitCode": 0,
+      "log": "config_check.txt",
+      "sha256": "c03af2f3d403f491432dfe51f77c760eba1e811d57cfb2673642cea18ee6a35c"
+    }
+  ],
+  "checks": [
+    {
+      "id": "push_off_near_original_copy_metadata_hash",
+      "pass": true
+    },
+    {
+      "id": "push_off_near_raw_rgb_explicit",
+      "pass": true
+    },
+    {
+      "id": "push_off_near_prompt_and_inputs_saved",
+      "pass": true
+    },
+    {
+      "id": "flight_far_lead_original_copy_metadata_hash",
+      "pass": true
+    },
+    {
+      "id": "flight_far_lead_raw_rgb_explicit",
+      "pass": true
+    },
+    {
+      "id": "flight_far_lead_prompt_and_inputs_saved",
+      "pass": true
+    },
+    {
+      "id": "contact_a_input_matches_batch13",
+      "pass": true
+    },
+    {
+      "id": "passing_a_input_matches_batch13",
+      "pass": true
+    },
+    {
+      "id": "contact_b_input_matches_batch13",
+      "pass": true
+    },
+    {
+      "id": "passing_b_input_matches_batch13",
+      "pass": true
+    },
+    {
+      "id": "neutral_identity_copy",
+      "pass": true
+    },
+    {
+      "id": "quota_failure_retained",
+      "pass": true
+    },
+    {
+      "id": "only_two_actual_new_poses",
+      "pass": true
+    },
+    {
+      "id": "missing_poses_not_substituted",
+      "pass": true
+    },
+    {
+      "id": "gif_is_2000ms_with_explicit_end_card",
+      "pass": true
+    },
+    {
+      "id": "one_fixed_origin_for_all_marked_poses",
+      "pass": true
+    },
+    {
+      "id": "source_and_copies_unchanged",
+      "pass": true
+    },
+    {
+      "id": "batch13_frozen_files_unchanged",
+      "pass": true
+    },
+    {
+      "id": "python_tests.txt_passed",
+      "pass": true
+    },
+    {
+      "id": "node_tests.tap_passed",
+      "pass": true
+    },
+    {
+      "id": "config_check.txt_passed",
+      "pass": true
+    },
+    {
+      "id": "public_161_files_unchanged",
+      "pass": true
+    },
+    {
+      "id": "public_142_pngs_unchanged",
+      "pass": true
+    }
+  ],
+  "summary": {
+    "checks": 23,
+    "failed": []
+  },
+  "limitations": "New candidates remain unmodified RGB. GIF is a four-pose inspection with 400ms per still and 400ms end card, not game timing or a full run cycle. Sole/eye/waist markers are manual approximations; no physics, anatomy, clothing, contact or visual acceptance follows from them. No per-frame resizing, registration fitting, extra background masks, CLI fallback or usage reset."
+}

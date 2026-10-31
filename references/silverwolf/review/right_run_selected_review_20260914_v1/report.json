@@ -1,0 +1,481 @@
+{
+  "kind": "four-selected-raw-run-corrections",
+  "runtimeModified": false,
+  "visualAccepted": false,
+  "scriptMaskApplied": false,
+  "selectionSha256": "0d8a11c9b9c3541d9c32402fc2fa6762cb628f1814aa1c5bd4969dc58b709297",
+  "configSha256": "3e2e4a2edb5f7c2bdf26a04664f3fa4673ac04874372a3d0dd0364b034b50b7c",
+  "registrationSha256": "57f56b061dab8858dc0f2ede8907bbd647f1731929422ac6ee085ef6673eb912",
+  "toolSha256": "c5896cc5e8454dd1a897426cac741ececb50bd27d6988e40017b988e36b8453d",
+  "sourceHashes": {
+    "references/silverwolf/review/right_run_rebuild_20260913_v1/contact_a/candidate.png": "5f8fab77ee220413993c925863687c1b9356c6fc6eede1f5a4282dc83944881f",
+    "references/silverwolf/review/right_run_corrections_20260914_v1/contact_a/candidate.png": "d0868b22675902820ef16594af4e84341e0f6fc5d475b1f2242b41630a4ff4fe",
+    "references/silverwolf/review/right_run_rebuild_20260913_v1/passing_a/candidate.png": "08a5928aa46758cba3df9f9694c83bd149944377373d40ad65cbd7dc9dd0dbfa",
+    "references/silverwolf/review/right_run_corrections_20260914_v1/passing_a/candidate.png": "0e38a201dffc8cb718dde970377ea8d2843dab7a6e6945faf58e2eaeec09aaf8",
+    "references/silverwolf/review/right_run_rebuild_20260913_v1/contact_b/candidate.png": "a712ab8f1deff2a420fd7431263fb64c2025f170835b6daec8887cd98185da6f",
+    "references/silverwolf/review/right_run_rebuild_20260913_v1/passing_b/candidate.png": "f39cd4c8da828998290e385c8ab767bcfbc606715a5e333281fbaf76e3e50d02",
+    "references/silverwolf/review/right_run_corrections_20260914_v1/passing_b/candidate.png": "fdcdc34f59e835111f782e18f50bd5dc412d41d660e87283a62f14d0f6280844",
+    "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png": "9348e518fcb9c6be1746986a77415edc2e9567b3ccc1f706d6985bd96aba3476"
+  },
+  "trace": [
+    {
+      "timeMs": 0,
+      "phase": "neutral",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png",
+      "selected": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png"
+    },
+    {
+      "timeMs": 40,
+      "phase": "neutral",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png",
+      "selected": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png"
+    },
+    {
+      "timeMs": 80,
+      "phase": "neutral",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png",
+      "selected": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png"
+    },
+    {
+      "timeMs": 120,
+      "phase": "neutral",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png",
+      "selected": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png"
+    },
+    {
+      "timeMs": 160,
+      "phase": "neutral",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png",
+      "selected": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png"
+    },
+    {
+      "timeMs": 200,
+      "phase": "neutral",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png",
+      "selected": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png"
+    },
+    {
+      "timeMs": 240,
+      "phase": "neutral",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png",
+      "selected": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png"
+    },
+    {
+      "timeMs": 280,
+      "phase": "neutral",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png",
+      "selected": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png"
+    },
+    {
+      "timeMs": 320,
+      "phase": "neutral",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png",
+      "selected": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png"
+    },
+    {
+      "timeMs": 360,
+      "phase": "neutral",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png",
+      "selected": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png"
+    },
+    {
+      "timeMs": 400,
+      "phase": "contact_a",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/contact_a/candidate.png",
+      "selected": "references/silverwolf/review/right_run_corrections_20260914_v1/contact_a/candidate.png"
+    },
+    {
+      "timeMs": 440,
+      "phase": "contact_a",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/contact_a/candidate.png",
+      "selected": "references/silverwolf/review/right_run_corrections_20260914_v1/contact_a/candidate.png"
+    },
+    {
+      "timeMs": 480,
+      "phase": "contact_a",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/contact_a/candidate.png",
+      "selected": "references/silverwolf/review/right_run_corrections_20260914_v1/contact_a/candidate.png"
+    },
+    {
+      "timeMs": 520,
+      "phase": "passing_a",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/passing_a/candidate.png",
+      "selected": "references/silverwolf/review/right_run_corrections_20260914_v1/passing_a/candidate.png"
+    },
+    {
+      "timeMs": 560,
+      "phase": "passing_a",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/passing_a/candidate.png",
+      "selected": "references/silverwolf/review/right_run_corrections_20260914_v1/passing_a/candidate.png"
+    },
+    {
+      "timeMs": 600,
+      "phase": "passing_a",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/passing_a/candidate.png",
+      "selected": "references/silverwolf/review/right_run_corrections_20260914_v1/passing_a/candidate.png"
+    },
+    {
+      "timeMs": 640,
+      "phase": "contact_b",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/contact_b/candidate.png",
+      "selected": "references/silverwolf/review/right_run_rebuild_20260913_v1/contact_b/candidate.png"
+    },
+    {
+      "timeMs": 680,
+      "phase": "contact_b",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/contact_b/candidate.png",
+      "selected": "references/silverwolf/review/right_run_rebuild_20260913_v1/contact_b/candidate.png"
+    },
+    {
+      "timeMs": 720,
+      "phase": "contact_b",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/contact_b/candidate.png",
+      "selected": "references/silverwolf/review/right_run_rebuild_20260913_v1/contact_b/candidate.png"
+    },
+    {
+      "timeMs": 760,
+      "phase": "passing_b",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/passing_b/candidate.png",
+      "selected": "references/silverwolf/review/right_run_corrections_20260914_v1/passing_b/candidate.png"
+    },
+    {
+      "timeMs": 800,
+      "phase": "passing_b",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/passing_b/candidate.png",
+      "selected": "references/silverwolf/review/right_run_corrections_20260914_v1/passing_b/candidate.png"
+    },
+    {
+      "timeMs": 840,
+      "phase": "passing_b",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/passing_b/candidate.png",
+      "selected": "references/silverwolf/review/right_run_corrections_20260914_v1/passing_b/candidate.png"
+    },
+    {
+      "timeMs": 880,
+      "phase": "contact_a",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/contact_a/candidate.png",
+      "selected": "references/silverwolf/review/right_run_corrections_20260914_v1/contact_a/candidate.png"
+    },
+    {
+      "timeMs": 920,
+      "phase": "contact_a",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/contact_a/candidate.png",
+      "selected": "references/silverwolf/review/right_run_corrections_20260914_v1/contact_a/candidate.png"
+    },
+    {
+      "timeMs": 960,
+      "phase": "contact_a",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/contact_a/candidate.png",
+      "selected": "references/silverwolf/review/right_run_corrections_20260914_v1/contact_a/candidate.png"
+    },
+    {
+      "timeMs": 1000,
+      "phase": "passing_a",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/passing_a/candidate.png",
+      "selected": "references/silverwolf/review/right_run_corrections_20260914_v1/passing_a/candidate.png"
+    },
+    {
+      "timeMs": 1040,
+      "phase": "passing_a",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/passing_a/candidate.png",
+      "selected": "references/silverwolf/review/right_run_corrections_20260914_v1/passing_a/candidate.png"
+    },
+    {
+      "timeMs": 1080,
+      "phase": "passing_a",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/passing_a/candidate.png",
+      "selected": "references/silverwolf/review/right_run_corrections_20260914_v1/passing_a/candidate.png"
+    },
+    {
+      "timeMs": 1120,
+      "phase": "contact_b",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/contact_b/candidate.png",
+      "selected": "references/silverwolf/review/right_run_rebuild_20260913_v1/contact_b/candidate.png"
+    },
+    {
+      "timeMs": 1160,
+      "phase": "contact_b",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/contact_b/candidate.png",
+      "selected": "references/silverwolf/review/right_run_rebuild_20260913_v1/contact_b/candidate.png"
+    },
+    {
+      "timeMs": 1200,
+      "phase": "contact_b",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/contact_b/candidate.png",
+      "selected": "references/silverwolf/review/right_run_rebuild_20260913_v1/contact_b/candidate.png"
+    },
+    {
+      "timeMs": 1240,
+      "phase": "passing_b",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/passing_b/candidate.png",
+      "selected": "references/silverwolf/review/right_run_corrections_20260914_v1/passing_b/candidate.png"
+    },
+    {
+      "timeMs": 1280,
+      "phase": "passing_b",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/passing_b/candidate.png",
+      "selected": "references/silverwolf/review/right_run_corrections_20260914_v1/passing_b/candidate.png"
+    },
+    {
+      "timeMs": 1320,
+      "phase": "passing_b",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/passing_b/candidate.png",
+      "selected": "references/silverwolf/review/right_run_corrections_20260914_v1/passing_b/candidate.png"
+    },
+    {
+      "timeMs": 1360,
+      "phase": "neutral",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png",
+      "selected": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png"
+    },
+    {
+      "timeMs": 1400,
+      "phase": "neutral",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png",
+      "selected": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png"
+    },
+    {
+      "timeMs": 1440,
+      "phase": "neutral",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png",
+      "selected": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png"
+    },
+    {
+      "timeMs": 1480,
+      "phase": "neutral",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png",
+      "selected": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png"
+    },
+    {
+      "timeMs": 1520,
+      "phase": "neutral",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png",
+      "selected": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png"
+    },
+    {
+      "timeMs": 1560,
+      "phase": "neutral",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png",
+      "selected": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png"
+    },
+    {
+      "timeMs": 1600,
+      "phase": "neutral",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png",
+      "selected": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png"
+    },
+    {
+      "timeMs": 1640,
+      "phase": "neutral",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png",
+      "selected": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png"
+    },
+    {
+      "timeMs": 1680,
+      "phase": "neutral",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png",
+      "selected": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png"
+    },
+    {
+      "timeMs": 1720,
+      "phase": "neutral",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png",
+      "selected": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png"
+    },
+    {
+      "timeMs": 1760,
+      "phase": "neutral",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png",
+      "selected": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png"
+    },
+    {
+      "timeMs": 1800,
+      "phase": "neutral",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png",
+      "selected": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png"
+    },
+    {
+      "timeMs": 1840,
+      "phase": "neutral",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png",
+      "selected": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png"
+    },
+    {
+      "timeMs": 1880,
+      "phase": "neutral",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png",
+      "selected": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png"
+    },
+    {
+      "timeMs": 1920,
+      "phase": "neutral",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png",
+      "selected": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png"
+    },
+    {
+      "timeMs": 1960,
+      "phase": "neutral",
+      "before": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png",
+      "selected": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png"
+    }
+  ],
+  "testRuns": [
+    {
+      "command": [
+        "C:\\Users\\hengxing\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tools",
+        "-p",
+        "test_*.py"
+      ],
+      "exitCode": 0,
+      "log": "python_tests.txt",
+      "sha256": "29a237475ee361208cdaaa5e2af83d755c539ce7590320f8ac029924931c2998"
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "tools/test_runtime_rules.cjs",
+        "tools/test_replay_rules.cjs",
+        "tools/test_action_timeline.cjs",
+        "tools/test_body_animation.cjs",
+        "tools/test_lab_motion.cjs",
+        "tools/test_input_sequence_rules.cjs"
+      ],
+      "exitCode": 0,
+      "log": "node_tests.tap",
+      "sha256": "1b9969ec1a749da8129de5955b1e29445c9a4ee2a55f2cfebb51c6f414300b1f"
+    }
+  ],
+  "checks": [
+    {
+      "id": "sources/01_contact_a_candidate.png_byte_copy",
+      "pass": true
+    },
+    {
+      "id": "sources/01_contact_a_candidate.png_metadata",
+      "pass": true
+    },
+    {
+      "id": "sources/01_contact_a_candidate.png_raw_rgb_pending",
+      "pass": true
+    },
+    {
+      "id": "sources/02_contact_a_candidate.png_byte_copy",
+      "pass": true
+    },
+    {
+      "id": "sources/02_contact_a_candidate.png_metadata",
+      "pass": true
+    },
+    {
+      "id": "sources/02_contact_a_candidate.png_raw_rgb_pending",
+      "pass": true
+    },
+    {
+      "id": "sources/03_passing_a_candidate.png_byte_copy",
+      "pass": true
+    },
+    {
+      "id": "sources/03_passing_a_candidate.png_metadata",
+      "pass": true
+    },
+    {
+      "id": "sources/03_passing_a_candidate.png_raw_rgb_pending",
+      "pass": true
+    },
+    {
+      "id": "sources/04_passing_a_candidate.png_byte_copy",
+      "pass": true
+    },
+    {
+      "id": "sources/04_passing_a_candidate.png_metadata",
+      "pass": true
+    },
+    {
+      "id": "sources/04_passing_a_candidate.png_raw_rgb_pending",
+      "pass": true
+    },
+    {
+      "id": "sources/05_contact_b_candidate.png_byte_copy",
+      "pass": true
+    },
+    {
+      "id": "sources/05_contact_b_candidate.png_metadata",
+      "pass": true
+    },
+    {
+      "id": "sources/05_contact_b_candidate.png_raw_rgb_pending",
+      "pass": true
+    },
+    {
+      "id": "sources/06_passing_b_candidate.png_byte_copy",
+      "pass": true
+    },
+    {
+      "id": "sources/06_passing_b_candidate.png_metadata",
+      "pass": true
+    },
+    {
+      "id": "sources/06_passing_b_candidate.png_raw_rgb_pending",
+      "pass": true
+    },
+    {
+      "id": "sources/07_passing_b_candidate.png_byte_copy",
+      "pass": true
+    },
+    {
+      "id": "sources/07_passing_b_candidate.png_metadata",
+      "pass": true
+    },
+    {
+      "id": "sources/07_passing_b_candidate.png_raw_rgb_pending",
+      "pass": true
+    },
+    {
+      "id": "sources/08_right_run_rebuild_20260913_v1_input_identity.png_byte_copy",
+      "pass": true
+    },
+    {
+      "id": "gif_duration_2000ms",
+      "pass": true
+    },
+    {
+      "id": "four_unique_selected_sources",
+      "pass": true
+    },
+    {
+      "id": "all_selected_sources_differ_from_neutral",
+      "pass": true
+    },
+    {
+      "id": "sources_still_unchanged_after_review",
+      "pass": true
+    },
+    {
+      "id": "161_public_files_unchanged_from_v14",
+      "pass": true
+    },
+    {
+      "id": "142_public_pngs_unchanged",
+      "pass": true
+    },
+    {
+      "id": "python_tests_passed",
+      "pass": true
+    },
+    {
+      "id": "node_tests_passed",
+      "pass": true
+    }
+  ],
+  "summary": {
+    "checks": 30,
+    "failed": []
+  },
+  "note": "Raw RGB checkerboards remain visible, alpha authorization pending. Same whole-canvas scale and neutral origin; only offline pose comparison. Four selected new keyframes, not four visually accepted animations. No live/browser or contact-physics acceptance."
+}

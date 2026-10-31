@@ -1,0 +1,1109 @@
+{
+  "stage": "after_hd",
+  "expectedFrame": 768,
+  "scope": "Real Chromium; native Canvas (file) and WebGL (HTTP); same paused pose plus real mouse/keyboard input.",
+  "views": [
+    {
+      "protocol": "file",
+      "entry": "training",
+      "dpr": 1,
+      "checks": [
+        {
+          "name": "native_canvas_density",
+          "pass": true,
+          "evidence": {
+            "width": 1440,
+            "height": 900,
+            "cssWidth": 1440,
+            "cssHeight": 900,
+            "cssFilter": "none"
+          }
+        },
+        {
+          "name": "native_character_source",
+          "pass": true,
+          "evidence": {
+            "x": 1300,
+            "y": 900,
+            "scaleX": 0.5463414634146342,
+            "scaleY": 0.5463414634146342,
+            "originX": 0.5,
+            "originY": 0.7,
+            "texture": "sw3d_idle_unarmed_down_right",
+            "frame": "0",
+            "packedWidth": 148,
+            "packedHeight": 359,
+            "sourceWidth": 768,
+            "sourceHeight": 768,
+            "worldCanvasWidth": 419.59024390243906,
+            "bodyWidth": 64.42857142857143,
+            "bodyHeight": 76.14285714285714
+          }
+        },
+        {
+          "name": "fixed_world_registration",
+          "pass": true,
+          "evidence": {
+            "x": 1300,
+            "y": 900,
+            "scaleX": 0.5463414634146342,
+            "scaleY": 0.5463414634146342,
+            "originX": 0.5,
+            "originY": 0.7,
+            "texture": "sw3d_idle_unarmed_down_right",
+            "frame": "0",
+            "packedWidth": 148,
+            "packedHeight": 359,
+            "sourceWidth": 768,
+            "sourceHeight": 768,
+            "worldCanvasWidth": 419.59024390243906,
+            "bodyWidth": 64.42857142857143,
+            "bodyHeight": 76.14285714285714
+          }
+        },
+        {
+          "name": "viewport_and_real_mouse_1440",
+          "pass": true,
+          "evidence": {
+            "width": 1440,
+            "height": 900,
+            "worldWidth": 1440,
+            "worldHeight": 900,
+            "aimError": 0,
+            "effectiveAimError": 0,
+            "stance": "primary",
+            "hasPointerAim": true
+          }
+        },
+        {
+          "name": "viewport_and_real_mouse_1024",
+          "pass": true,
+          "evidence": {
+            "width": 1024,
+            "height": 768,
+            "worldWidth": 1024,
+            "worldHeight": 768,
+            "aimError": 0,
+            "effectiveAimError": 0,
+            "stance": "primary",
+            "hasPointerAim": true
+          }
+        },
+        {
+          "name": "no_runtime_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "initial": {
+        "dpr": 1,
+        "canvas": {
+          "width": 1440,
+          "height": 900,
+          "cssWidth": 1440,
+          "cssHeight": 900,
+          "cssFilter": "none"
+        },
+        "renderer": {
+          "type": 1,
+          "width": 1440,
+          "height": 900
+        },
+        "camera": {
+          "zoom": 1,
+          "width": 1440,
+          "height": 900,
+          "worldWidth": 1440,
+          "worldHeight": 900
+        },
+        "player": {
+          "x": 1300,
+          "y": 900,
+          "scaleX": 0.5463414634146342,
+          "scaleY": 0.5463414634146342,
+          "originX": 0.5,
+          "originY": 0.7,
+          "texture": "sw3d_idle_unarmed_down_right",
+          "frame": "0",
+          "packedWidth": 148,
+          "packedHeight": 359,
+          "sourceWidth": 768,
+          "sourceHeight": 768,
+          "worldCanvasWidth": 419.59024390243906,
+          "bodyWidth": 64.42857142857143,
+          "bodyHeight": 76.14285714285714
+        }
+      },
+      "errors": []
+    },
+    {
+      "protocol": "file",
+      "entry": "training",
+      "dpr": 1.25,
+      "checks": [
+        {
+          "name": "native_canvas_density",
+          "pass": true,
+          "evidence": {
+            "width": 1800,
+            "height": 1125,
+            "cssWidth": 1440,
+            "cssHeight": 900,
+            "cssFilter": "none"
+          }
+        },
+        {
+          "name": "native_character_source",
+          "pass": true,
+          "evidence": {
+            "x": 1300,
+            "y": 900,
+            "scaleX": 0.5463414634146342,
+            "scaleY": 0.5463414634146342,
+            "originX": 0.5,
+            "originY": 0.7,
+            "texture": "sw3d_idle_unarmed_down_right",
+            "frame": "0",
+            "packedWidth": 148,
+            "packedHeight": 359,
+            "sourceWidth": 768,
+            "sourceHeight": 768,
+            "worldCanvasWidth": 419.59024390243906,
+            "bodyWidth": 64.42857142857143,
+            "bodyHeight": 76.14285714285714
+          }
+        },
+        {
+          "name": "fixed_world_registration",
+          "pass": true,
+          "evidence": {
+            "x": 1300,
+            "y": 900,
+            "scaleX": 0.5463414634146342,
+            "scaleY": 0.5463414634146342,
+            "originX": 0.5,
+            "originY": 0.7,
+            "texture": "sw3d_idle_unarmed_down_right",
+            "frame": "0",
+            "packedWidth": 148,
+            "packedHeight": 359,
+            "sourceWidth": 768,
+            "sourceHeight": 768,
+            "worldCanvasWidth": 419.59024390243906,
+            "bodyWidth": 64.42857142857143,
+            "bodyHeight": 76.14285714285714
+          }
+        },
+        {
+          "name": "viewport_and_real_mouse_1440",
+          "pass": false,
+          "evidence": {
+            "width": 1800,
+            "height": 1125,
+            "worldWidth": 1440,
+            "worldHeight": 900,
+            "aimError": 0.8999999999999773,
+            "effectiveAimError": 0.007174034514719566,
+            "stance": "primary",
+            "hasPointerAim": true
+          }
+        }
+      ],
+      "initial": {
+        "dpr": 1.25,
+        "canvas": {
+          "width": 1800,
+          "height": 1125,
+          "cssWidth": 1440,
+          "cssHeight": 900,
+          "cssFilter": "none"
+        },
+        "renderer": {
+          "type": 1,
+          "width": 1800,
+          "height": 1125
+        },
+        "camera": {
+          "zoom": 1.25,
+          "width": 1800,
+          "height": 1125,
+          "worldWidth": 1440,
+          "worldHeight": 900
+        },
+        "player": {
+          "x": 1300,
+          "y": 900,
+          "scaleX": 0.5463414634146342,
+          "scaleY": 0.5463414634146342,
+          "originX": 0.5,
+          "originY": 0.7,
+          "texture": "sw3d_idle_unarmed_down_right",
+          "frame": "0",
+          "packedWidth": 148,
+          "packedHeight": 359,
+          "sourceWidth": 768,
+          "sourceHeight": 768,
+          "worldCanvasWidth": 419.59024390243906,
+          "bodyWidth": 64.42857142857143,
+          "bodyHeight": 76.14285714285714
+        }
+      },
+      "failure": "Error: viewport_and_real_mouse_1440: {\"width\":1800,\"height\":1125,\"worldWidth\":1440,\"worldHeight\":900,\"aimError\":0.8999999999999773,\"effectiveAimError\":0.007174034514719566,\"stance\":\"primary\",\"hasPointerAim\":true}\n    at check (D:\\github\\he2gl\\tools\\check_3d_display.cjs:18:115)\n    at main (D:\\github\\he2gl\\tools\\check_3d_display.cjs:52:11)",
+      "errors": []
+    },
+    {
+      "protocol": "file",
+      "entry": "training",
+      "dpr": 2,
+      "checks": [
+        {
+          "name": "native_canvas_density",
+          "pass": true,
+          "evidence": {
+            "width": 2880,
+            "height": 1800,
+            "cssWidth": 1440,
+            "cssHeight": 900,
+            "cssFilter": "none"
+          }
+        },
+        {
+          "name": "native_character_source",
+          "pass": true,
+          "evidence": {
+            "x": 1300,
+            "y": 900,
+            "scaleX": 0.5463414634146342,
+            "scaleY": 0.5463414634146342,
+            "originX": 0.5,
+            "originY": 0.7,
+            "texture": "sw3d_idle_unarmed_down_right",
+            "frame": "0",
+            "packedWidth": 148,
+            "packedHeight": 359,
+            "sourceWidth": 768,
+            "sourceHeight": 768,
+            "worldCanvasWidth": 419.59024390243906,
+            "bodyWidth": 64.42857142857143,
+            "bodyHeight": 76.14285714285714
+          }
+        },
+        {
+          "name": "fixed_world_registration",
+          "pass": true,
+          "evidence": {
+            "x": 1300,
+            "y": 900,
+            "scaleX": 0.5463414634146342,
+            "scaleY": 0.5463414634146342,
+            "originX": 0.5,
+            "originY": 0.7,
+            "texture": "sw3d_idle_unarmed_down_right",
+            "frame": "0",
+            "packedWidth": 148,
+            "packedHeight": 359,
+            "sourceWidth": 768,
+            "sourceHeight": 768,
+            "worldCanvasWidth": 419.59024390243906,
+            "bodyWidth": 64.42857142857143,
+            "bodyHeight": 76.14285714285714
+          }
+        },
+        {
+          "name": "viewport_and_real_mouse_1440",
+          "pass": true,
+          "evidence": {
+            "width": 2880,
+            "height": 1800,
+            "worldWidth": 1440,
+            "worldHeight": 900,
+            "aimError": 0,
+            "effectiveAimError": 0,
+            "stance": "primary",
+            "hasPointerAim": true
+          }
+        },
+        {
+          "name": "viewport_and_real_mouse_1024",
+          "pass": true,
+          "evidence": {
+            "width": 2048,
+            "height": 1536,
+            "worldWidth": 1024,
+            "worldHeight": 768,
+            "aimError": 0,
+            "effectiveAimError": 0,
+            "stance": "primary",
+            "hasPointerAim": true
+          }
+        },
+        {
+          "name": "real_keyboard_fixed_world_speed",
+          "pass": true,
+          "evidence": {
+            "distance": 94.5,
+            "seconds": 0.3,
+            "speed": 315,
+            "velocity": 315,
+            "bodyWidth": 35.2,
+            "bodyHeight": 41.6,
+            "scaleX": 0.5463414634146342,
+            "scaleY": 0.5463414634146342,
+            "originX": 0.5,
+            "originY": 0.7
+          }
+        },
+        {
+          "name": "density_change_without_css_resize",
+          "pass": true,
+          "evidence": {
+            "width": 1024,
+            "zoom": 1,
+            "worldWidth": 1024,
+            "dpr": 1
+          }
+        },
+        {
+          "name": "no_runtime_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "initial": {
+        "dpr": 2,
+        "canvas": {
+          "width": 2880,
+          "height": 1800,
+          "cssWidth": 1440,
+          "cssHeight": 900,
+          "cssFilter": "none"
+        },
+        "renderer": {
+          "type": 1,
+          "width": 2880,
+          "height": 1800
+        },
+        "camera": {
+          "zoom": 2,
+          "width": 2880,
+          "height": 1800,
+          "worldWidth": 1440,
+          "worldHeight": 900
+        },
+        "player": {
+          "x": 1300,
+          "y": 900,
+          "scaleX": 0.5463414634146342,
+          "scaleY": 0.5463414634146342,
+          "originX": 0.5,
+          "originY": 0.7,
+          "texture": "sw3d_idle_unarmed_down_right",
+          "frame": "0",
+          "packedWidth": 148,
+          "packedHeight": 359,
+          "sourceWidth": 768,
+          "sourceHeight": 768,
+          "worldCanvasWidth": 419.59024390243906,
+          "bodyWidth": 64.42857142857143,
+          "bodyHeight": 76.14285714285714
+        }
+      },
+      "errors": []
+    },
+    {
+      "protocol": "file",
+      "entry": "index",
+      "dpr": 2,
+      "checks": [
+        {
+          "name": "native_canvas_density",
+          "pass": true,
+          "evidence": {
+            "width": 2880,
+            "height": 1800,
+            "cssWidth": 1440,
+            "cssHeight": 900,
+            "cssFilter": "none"
+          }
+        },
+        {
+          "name": "native_character_source",
+          "pass": true,
+          "evidence": {
+            "x": 530,
+            "y": 1290,
+            "scaleX": 0.5463414634146342,
+            "scaleY": 0.5463414634146342,
+            "originX": 0.5,
+            "originY": 0.7,
+            "texture": "sw3d_idle_armed_primary_down",
+            "frame": "5",
+            "packedWidth": 130,
+            "packedHeight": 366,
+            "sourceWidth": 768,
+            "sourceHeight": 768,
+            "worldCanvasWidth": 419.59024390243906,
+            "bodyWidth": 35.2,
+            "bodyHeight": 41.6
+          }
+        },
+        {
+          "name": "fixed_world_registration",
+          "pass": true,
+          "evidence": {
+            "x": 530,
+            "y": 1290,
+            "scaleX": 0.5463414634146342,
+            "scaleY": 0.5463414634146342,
+            "originX": 0.5,
+            "originY": 0.7,
+            "texture": "sw3d_idle_armed_primary_down",
+            "frame": "5",
+            "packedWidth": 130,
+            "packedHeight": 366,
+            "sourceWidth": 768,
+            "sourceHeight": 768,
+            "worldCanvasWidth": 419.59024390243906,
+            "bodyWidth": 35.2,
+            "bodyHeight": 41.6
+          }
+        },
+        {
+          "name": "viewport_and_real_mouse_1440",
+          "pass": true,
+          "evidence": {
+            "width": 2880,
+            "height": 1800,
+            "worldWidth": 1440,
+            "worldHeight": 900,
+            "aimError": 0,
+            "effectiveAimError": 0,
+            "stance": "primary",
+            "hasPointerAim": true
+          }
+        },
+        {
+          "name": "viewport_and_real_mouse_1024",
+          "pass": false,
+          "evidence": {
+            "width": 2048,
+            "height": 1536,
+            "worldWidth": 1024,
+            "worldHeight": 768,
+            "aimError": 0.06559559399943282,
+            "effectiveAimError": 0.00033509147145170963,
+            "stance": "primary",
+            "hasPointerAim": true
+          }
+        }
+      ],
+      "initial": {
+        "dpr": 2,
+        "canvas": {
+          "width": 2880,
+          "height": 1800,
+          "cssWidth": 1440,
+          "cssHeight": 900,
+          "cssFilter": "none"
+        },
+        "renderer": {
+          "type": 1,
+          "width": 2880,
+          "height": 1800
+        },
+        "camera": {
+          "zoom": 2,
+          "width": 2880,
+          "height": 1800,
+          "worldWidth": 1440,
+          "worldHeight": 900
+        },
+        "player": {
+          "x": 530,
+          "y": 1290,
+          "scaleX": 0.5463414634146342,
+          "scaleY": 0.5463414634146342,
+          "originX": 0.5,
+          "originY": 0.7,
+          "texture": "sw3d_idle_armed_primary_down",
+          "frame": "5",
+          "packedWidth": 130,
+          "packedHeight": 366,
+          "sourceWidth": 768,
+          "sourceHeight": 768,
+          "worldCanvasWidth": 419.59024390243906,
+          "bodyWidth": 35.2,
+          "bodyHeight": 41.6
+        }
+      },
+      "failure": "Error: viewport_and_real_mouse_1024: {\"width\":2048,\"height\":1536,\"worldWidth\":1024,\"worldHeight\":768,\"aimError\":0.06559559399943282,\"effectiveAimError\":0.00033509147145170963,\"stance\":\"primary\",\"hasPointerAim\":true}\n    at check (D:\\github\\he2gl\\tools\\check_3d_display.cjs:18:115)\n    at main (D:\\github\\he2gl\\tools\\check_3d_display.cjs:52:11)",
+      "errors": []
+    },
+    {
+      "protocol": "http",
+      "entry": "training",
+      "dpr": 1,
+      "checks": [
+        {
+          "name": "native_canvas_density",
+          "pass": true,
+          "evidence": {
+            "width": 1440,
+            "height": 900,
+            "cssWidth": 1440,
+            "cssHeight": 900,
+            "cssFilter": "none"
+          }
+        },
+        {
+          "name": "native_character_source",
+          "pass": true,
+          "evidence": {
+            "x": 1300,
+            "y": 900,
+            "scaleX": 0.5463414634146342,
+            "scaleY": 0.5463414634146342,
+            "originX": 0.5,
+            "originY": 0.7,
+            "texture": "sw3d_idle_unarmed_down_right",
+            "frame": "0",
+            "packedWidth": 148,
+            "packedHeight": 359,
+            "sourceWidth": 768,
+            "sourceHeight": 768,
+            "worldCanvasWidth": 419.59024390243906,
+            "bodyWidth": 64.42857142857143,
+            "bodyHeight": 76.14285714285714
+          }
+        },
+        {
+          "name": "fixed_world_registration",
+          "pass": true,
+          "evidence": {
+            "x": 1300,
+            "y": 900,
+            "scaleX": 0.5463414634146342,
+            "scaleY": 0.5463414634146342,
+            "originX": 0.5,
+            "originY": 0.7,
+            "texture": "sw3d_idle_unarmed_down_right",
+            "frame": "0",
+            "packedWidth": 148,
+            "packedHeight": 359,
+            "sourceWidth": 768,
+            "sourceHeight": 768,
+            "worldCanvasWidth": 419.59024390243906,
+            "bodyWidth": 64.42857142857143,
+            "bodyHeight": 76.14285714285714
+          }
+        },
+        {
+          "name": "viewport_and_real_mouse_1440",
+          "pass": true,
+          "evidence": {
+            "width": 1440,
+            "height": 900,
+            "worldWidth": 1440,
+            "worldHeight": 900,
+            "aimError": 0,
+            "effectiveAimError": 0,
+            "stance": "primary",
+            "hasPointerAim": true
+          }
+        },
+        {
+          "name": "viewport_and_real_mouse_1024",
+          "pass": true,
+          "evidence": {
+            "width": 1024,
+            "height": 768,
+            "worldWidth": 1024,
+            "worldHeight": 768,
+            "aimError": 0,
+            "effectiveAimError": 0,
+            "stance": "primary",
+            "hasPointerAim": true
+          }
+        },
+        {
+          "name": "no_runtime_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "initial": {
+        "dpr": 1,
+        "canvas": {
+          "width": 1440,
+          "height": 900,
+          "cssWidth": 1440,
+          "cssHeight": 900,
+          "cssFilter": "none"
+        },
+        "renderer": {
+          "type": 2,
+          "width": 1440,
+          "height": 900
+        },
+        "camera": {
+          "zoom": 1,
+          "width": 1440,
+          "height": 900,
+          "worldWidth": 1440,
+          "worldHeight": 900
+        },
+        "player": {
+          "x": 1300,
+          "y": 900,
+          "scaleX": 0.5463414634146342,
+          "scaleY": 0.5463414634146342,
+          "originX": 0.5,
+          "originY": 0.7,
+          "texture": "sw3d_idle_unarmed_down_right",
+          "frame": "0",
+          "packedWidth": 148,
+          "packedHeight": 359,
+          "sourceWidth": 768,
+          "sourceHeight": 768,
+          "worldCanvasWidth": 419.59024390243906,
+          "bodyWidth": 64.42857142857143,
+          "bodyHeight": 76.14285714285714
+        }
+      },
+      "errors": []
+    },
+    {
+      "protocol": "http",
+      "entry": "training",
+      "dpr": 1.25,
+      "checks": [
+        {
+          "name": "native_canvas_density",
+          "pass": true,
+          "evidence": {
+            "width": 1800,
+            "height": 1125,
+            "cssWidth": 1440,
+            "cssHeight": 900,
+            "cssFilter": "none"
+          }
+        },
+        {
+          "name": "native_character_source",
+          "pass": true,
+          "evidence": {
+            "x": 1300,
+            "y": 900,
+            "scaleX": 0.5463414634146342,
+            "scaleY": 0.5463414634146342,
+            "originX": 0.5,
+            "originY": 0.7,
+            "texture": "sw3d_idle_unarmed_down_right",
+            "frame": "0",
+            "packedWidth": 148,
+            "packedHeight": 359,
+            "sourceWidth": 768,
+            "sourceHeight": 768,
+            "worldCanvasWidth": 419.59024390243906,
+            "bodyWidth": 64.42857142857143,
+            "bodyHeight": 76.14285714285714
+          }
+        },
+        {
+          "name": "fixed_world_registration",
+          "pass": true,
+          "evidence": {
+            "x": 1300,
+            "y": 900,
+            "scaleX": 0.5463414634146342,
+            "scaleY": 0.5463414634146342,
+            "originX": 0.5,
+            "originY": 0.7,
+            "texture": "sw3d_idle_unarmed_down_right",
+            "frame": "0",
+            "packedWidth": 148,
+            "packedHeight": 359,
+            "sourceWidth": 768,
+            "sourceHeight": 768,
+            "worldCanvasWidth": 419.59024390243906,
+            "bodyWidth": 64.42857142857143,
+            "bodyHeight": 76.14285714285714
+          }
+        },
+        {
+          "name": "viewport_and_real_mouse_1440",
+          "pass": false,
+          "evidence": {
+            "width": 1800,
+            "height": 1125,
+            "worldWidth": 1440,
+            "worldHeight": 900,
+            "aimError": 0.8999999999999773,
+            "effectiveAimError": 0.007174034514719566,
+            "stance": "primary",
+            "hasPointerAim": true
+          }
+        }
+      ],
+      "initial": {
+        "dpr": 1.25,
+        "canvas": {
+          "width": 1800,
+          "height": 1125,
+          "cssWidth": 1440,
+          "cssHeight": 900,
+          "cssFilter": "none"
+        },
+        "renderer": {
+          "type": 2,
+          "width": 1800,
+          "height": 1125
+        },
+        "camera": {
+          "zoom": 1.25,
+          "width": 1800,
+          "height": 1125,
+          "worldWidth": 1440,
+          "worldHeight": 900
+        },
+        "player": {
+          "x": 1300,
+          "y": 900,
+          "scaleX": 0.5463414634146342,
+          "scaleY": 0.5463414634146342,
+          "originX": 0.5,
+          "originY": 0.7,
+          "texture": "sw3d_idle_unarmed_down_right",
+          "frame": "0",
+          "packedWidth": 148,
+          "packedHeight": 359,
+          "sourceWidth": 768,
+          "sourceHeight": 768,
+          "worldCanvasWidth": 419.59024390243906,
+          "bodyWidth": 64.42857142857143,
+          "bodyHeight": 76.14285714285714
+        }
+      },
+      "failure": "Error: viewport_and_real_mouse_1440: {\"width\":1800,\"height\":1125,\"worldWidth\":1440,\"worldHeight\":900,\"aimError\":0.8999999999999773,\"effectiveAimError\":0.007174034514719566,\"stance\":\"primary\",\"hasPointerAim\":true}\n    at check (D:\\github\\he2gl\\tools\\check_3d_display.cjs:18:115)\n    at main (D:\\github\\he2gl\\tools\\check_3d_display.cjs:52:11)",
+      "errors": []
+    },
+    {
+      "protocol": "http",
+      "entry": "training",
+      "dpr": 2,
+      "checks": [
+        {
+          "name": "native_canvas_density",
+          "pass": true,
+          "evidence": {
+            "width": 2880,
+            "height": 1800,
+            "cssWidth": 1440,
+            "cssHeight": 900,
+            "cssFilter": "none"
+          }
+        },
+        {
+          "name": "native_character_source",
+          "pass": true,
+          "evidence": {
+            "x": 1300,
+            "y": 900,
+            "scaleX": 0.5463414634146342,
+            "scaleY": 0.5463414634146342,
+            "originX": 0.5,
+            "originY": 0.7,
+            "texture": "sw3d_idle_unarmed_down_right",
+            "frame": "0",
+            "packedWidth": 148,
+            "packedHeight": 359,
+            "sourceWidth": 768,
+            "sourceHeight": 768,
+            "worldCanvasWidth": 419.59024390243906,
+            "bodyWidth": 64.42857142857143,
+            "bodyHeight": 76.14285714285714
+          }
+        },
+        {
+          "name": "fixed_world_registration",
+          "pass": true,
+          "evidence": {
+            "x": 1300,
+            "y": 900,
+            "scaleX": 0.5463414634146342,
+            "scaleY": 0.5463414634146342,
+            "originX": 0.5,
+            "originY": 0.7,
+            "texture": "sw3d_idle_unarmed_down_right",
+            "frame": "0",
+            "packedWidth": 148,
+            "packedHeight": 359,
+            "sourceWidth": 768,
+            "sourceHeight": 768,
+            "worldCanvasWidth": 419.59024390243906,
+            "bodyWidth": 64.42857142857143,
+            "bodyHeight": 76.14285714285714
+          }
+        },
+        {
+          "name": "viewport_and_real_mouse_1440",
+          "pass": true,
+          "evidence": {
+            "width": 2880,
+            "height": 1800,
+            "worldWidth": 1440,
+            "worldHeight": 900,
+            "aimError": 0,
+            "effectiveAimError": 0,
+            "stance": "primary",
+            "hasPointerAim": true
+          }
+        },
+        {
+          "name": "viewport_and_real_mouse_1024",
+          "pass": true,
+          "evidence": {
+            "width": 2048,
+            "height": 1536,
+            "worldWidth": 1024,
+            "worldHeight": 768,
+            "aimError": 0,
+            "effectiveAimError": 0,
+            "stance": "primary",
+            "hasPointerAim": true
+          }
+        },
+        {
+          "name": "real_keyboard_fixed_world_speed",
+          "pass": true,
+          "evidence": {
+            "distance": 94.5,
+            "seconds": 0.3,
+            "speed": 315,
+            "velocity": 315,
+            "bodyWidth": 35.2,
+            "bodyHeight": 41.6,
+            "scaleX": 0.5463414634146342,
+            "scaleY": 0.5463414634146342,
+            "originX": 0.5,
+            "originY": 0.7
+          }
+        },
+        {
+          "name": "density_change_without_css_resize",
+          "pass": true,
+          "evidence": {
+            "width": 1024,
+            "zoom": 1,
+            "worldWidth": 1024,
+            "dpr": 1
+          }
+        },
+        {
+          "name": "no_runtime_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "initial": {
+        "dpr": 2,
+        "canvas": {
+          "width": 2880,
+          "height": 1800,
+          "cssWidth": 1440,
+          "cssHeight": 900,
+          "cssFilter": "none"
+        },
+        "renderer": {
+          "type": 2,
+          "width": 2880,
+          "height": 1800
+        },
+        "camera": {
+          "zoom": 2,
+          "width": 2880,
+          "height": 1800,
+          "worldWidth": 1440,
+          "worldHeight": 900
+        },
+        "player": {
+          "x": 1300,
+          "y": 900,
+          "scaleX": 0.5463414634146342,
+          "scaleY": 0.5463414634146342,
+          "originX": 0.5,
+          "originY": 0.7,
+          "texture": "sw3d_idle_unarmed_down_right",
+          "frame": "0",
+          "packedWidth": 148,
+          "packedHeight": 359,
+          "sourceWidth": 768,
+          "sourceHeight": 768,
+          "worldCanvasWidth": 419.59024390243906,
+          "bodyWidth": 64.42857142857143,
+          "bodyHeight": 76.14285714285714
+        }
+      },
+      "errors": []
+    },
+    {
+      "protocol": "http",
+      "entry": "index",
+      "dpr": 2,
+      "checks": [
+        {
+          "name": "native_canvas_density",
+          "pass": true,
+          "evidence": {
+            "width": 2880,
+            "height": 1800,
+            "cssWidth": 1440,
+            "cssHeight": 900,
+            "cssFilter": "none"
+          }
+        },
+        {
+          "name": "native_character_source",
+          "pass": true,
+          "evidence": {
+            "x": 530,
+            "y": 1290,
+            "scaleX": 0.5463414634146342,
+            "scaleY": 0.5463414634146342,
+            "originX": 0.5,
+            "originY": 0.7,
+            "texture": "sw3d_idle_armed_primary_down",
+            "frame": "0",
+            "packedWidth": 130,
+            "packedHeight": 366,
+            "sourceWidth": 768,
+            "sourceHeight": 768,
+            "worldCanvasWidth": 419.59024390243906,
+            "bodyWidth": 35.2,
+            "bodyHeight": 41.6
+          }
+        },
+        {
+          "name": "fixed_world_registration",
+          "pass": true,
+          "evidence": {
+            "x": 530,
+            "y": 1290,
+            "scaleX": 0.5463414634146342,
+            "scaleY": 0.5463414634146342,
+            "originX": 0.5,
+            "originY": 0.7,
+            "texture": "sw3d_idle_armed_primary_down",
+            "frame": "0",
+            "packedWidth": 130,
+            "packedHeight": 366,
+            "sourceWidth": 768,
+            "sourceHeight": 768,
+            "worldCanvasWidth": 419.59024390243906,
+            "bodyWidth": 35.2,
+            "bodyHeight": 41.6
+          }
+        },
+        {
+          "name": "viewport_and_real_mouse_1440",
+          "pass": true,
+          "evidence": {
+            "width": 2880,
+            "height": 1800,
+            "worldWidth": 1440,
+            "worldHeight": 900,
+            "aimError": 0,
+            "effectiveAimError": 0,
+            "stance": "primary",
+            "hasPointerAim": true
+          }
+        },
+        {
+          "name": "viewport_and_real_mouse_1024",
+          "pass": false,
+          "evidence": {
+            "width": 2048,
+            "height": 1536,
+            "worldWidth": 1024,
+            "worldHeight": 768,
+            "aimError": 0.42711505099901803,
+            "effectiveAimError": 0.0006942177237493924,
+            "stance": "primary",
+            "hasPointerAim": true
+          }
+        }
+      ],
+      "initial": {
+        "dpr": 2,
+        "canvas": {
+          "width": 2880,
+          "height": 1800,
+          "cssWidth": 1440,
+          "cssHeight": 900,
+          "cssFilter": "none"
+        },
+        "renderer": {
+          "type": 2,
+          "width": 2880,
+          "height": 1800
+        },
+        "camera": {
+          "zoom": 2,
+          "width": 2880,
+          "height": 1800,
+          "worldWidth": 1440,
+          "worldHeight": 900
+        },
+        "player": {
+          "x": 530,
+          "y": 1290,
+          "scaleX": 0.5463414634146342,
+          "scaleY": 0.5463414634146342,
+          "originX": 0.5,
+          "originY": 0.7,
+          "texture": "sw3d_idle_armed_primary_down",
+          "frame": "0",
+          "packedWidth": 130,
+          "packedHeight": 366,
+          "sourceWidth": 768,
+          "sourceHeight": 768,
+          "worldCanvasWidth": 419.59024390243906,
+          "bodyWidth": 35.2,
+          "bodyHeight": 41.6
+        }
+      },
+      "failure": "Error: viewport_and_real_mouse_1024: {\"width\":2048,\"height\":1536,\"worldWidth\":1024,\"worldHeight\":768,\"aimError\":0.42711505099901803,\"effectiveAimError\":0.0006942177237493924,\"stance\":\"primary\",\"hasPointerAim\":true}\n    at check (D:\\github\\he2gl\\tools\\check_3d_display.cjs:18:115)\n    at main (D:\\github\\he2gl\\tools\\check_3d_display.cjs:52:11)",
+      "errors": []
+    }
+  ],
+  "summary": {
+    "checks": 46,
+    "failed": [
+      {
+        "entry": "training",
+        "protocol": "file",
+        "dpr": 1.25,
+        "error": "Error: viewport_and_real_mouse_1440: {\"width\":1800,\"height\":1125,\"worldWidth\":1440,\"worldHeight\":900,\"aimError\":0.8999999999999773,\"effectiveAimError\":0.007174034514719566,\"stance\":\"primary\",\"hasPointerAim\":true}\n    at check (D:\\github\\he2gl\\tools\\check_3d_display.cjs:18:115)\n    at main (D:\\github\\he2gl\\tools\\check_3d_display.cjs:52:11)"
+      },
+      {
+        "entry": "index",
+        "protocol": "file",
+        "dpr": 2,
+        "error": "Error: viewport_and_real_mouse_1024: {\"width\":2048,\"height\":1536,\"worldWidth\":1024,\"worldHeight\":768,\"aimError\":0.06559559399943282,\"effectiveAimError\":0.00033509147145170963,\"stance\":\"primary\",\"hasPointerAim\":true}\n    at check (D:\\github\\he2gl\\tools\\check_3d_display.cjs:18:115)\n    at main (D:\\github\\he2gl\\tools\\check_3d_display.cjs:52:11)"
+      },
+      {
+        "entry": "training",
+        "protocol": "http",
+        "dpr": 1.25,
+        "error": "Error: viewport_and_real_mouse_1440: {\"width\":1800,\"height\":1125,\"worldWidth\":1440,\"worldHeight\":900,\"aimError\":0.8999999999999773,\"effectiveAimError\":0.007174034514719566,\"stance\":\"primary\",\"hasPointerAim\":true}\n    at check (D:\\github\\he2gl\\tools\\check_3d_display.cjs:18:115)\n    at main (D:\\github\\he2gl\\tools\\check_3d_display.cjs:52:11)"
+      },
+      {
+        "entry": "index",
+        "protocol": "http",
+        "dpr": 2,
+        "error": "Error: viewport_and_real_mouse_1024: {\"width\":2048,\"height\":1536,\"worldWidth\":1024,\"worldHeight\":768,\"aimError\":0.42711505099901803,\"effectiveAimError\":0.0006942177237493924,\"stance\":\"primary\",\"hasPointerAim\":true}\n    at check (D:\\github\\he2gl\\tools\\check_3d_display.cjs:18:115)\n    at main (D:\\github\\he2gl\\tools\\check_3d_display.cjs:52:11)"
+      }
+    ],
+    "runtimeErrors": []
+  }
+}

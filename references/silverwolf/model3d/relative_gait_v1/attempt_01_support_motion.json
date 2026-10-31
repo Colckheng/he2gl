@@ -1,0 +1,49 @@
+{
+  "scope": "Continuous evaluated support ankle motion, nominal 315 screen-world px/s. Not full shoe contact, browser discrete frame, collision, or all 64 movement/aim combinations.",
+  "metrics": {
+    "forward": {
+      "samples": 86,
+      "meanSupportSlipPxPerSecond": 0.6326613235358465,
+      "maxSupportSlipPxPerSecond": 1.8965274322682035,
+      "loopAnkleErrorMetres": 0.0,
+      "maxBoneLengthVariationMetres": 1.04469838307919e-06,
+      "minAnkleSeparationMetres": 0.2417871912371353,
+      "supportAnkleHeightRangeMetres": 9.573251008987427e-05,
+      "maxGripErrorMetres": 0.0,
+      "maxSupportHandErrorMetres": 2.0914776396182476e-07
+    },
+    "backward": {
+      "samples": 100,
+      "meanSupportSlipPxPerSecond": 1.0741427803897767,
+      "maxSupportSlipPxPerSecond": 3.015944864178901,
+      "loopAnkleErrorMetres": 0.0,
+      "maxBoneLengthVariationMetres": 8.440675899334948e-07,
+      "minAnkleSeparationMetres": 0.19461487156269947,
+      "supportAnkleHeightRangeMetres": 9.927153587341309e-05,
+      "maxGripErrorMetres": 0.0,
+      "maxSupportHandErrorMetres": 0.03621175072088156
+    },
+    "strafe_left": {
+      "samples": 90,
+      "meanSupportSlipPxPerSecond": 7.558953956009885,
+      "maxSupportSlipPxPerSecond": 336.4446488042043,
+      "loopAnkleErrorMetres": 0.0,
+      "maxBoneLengthVariationMetres": 1.1306804411082005e-06,
+      "minAnkleSeparationMetres": 0.22354990450968054,
+      "supportAnkleHeightRangeMetres": 0.006833061575889587,
+      "maxGripErrorMetres": 0.0,
+      "maxSupportHandErrorMetres": 0.00482686268399429
+    },
+    "strafe_right": {
+      "samples": 90,
+      "meanSupportSlipPxPerSecond": 5.334842979063547,
+      "maxSupportSlipPxPerSecond": 157.04311289146247,
+      "loopAnkleErrorMetres": 0.0,
+      "maxBoneLengthVariationMetres": 1.1382669868886808e-06,
+      "minAnkleSeparationMetres": 0.22354999512149243,
+      "supportAnkleHeightRangeMetres": 0.006832987070083618,
+      "maxGripErrorMetres": 0.0,
+      "maxSupportHandErrorMetres": 0.02278106703860635
+    }
+  }
+}

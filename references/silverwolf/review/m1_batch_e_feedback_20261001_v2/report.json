@@ -1,0 +1,3360 @@
+{
+  "created": "2026-10-01T11:54:25.229Z",
+  "scope": "M1-06 targeted feedback in file and HTTP, real input plus explicit collision fixtures; normal simulation clock.",
+  "sourceHashes": {
+    "public/game.js": "4a9b48fce781571516d8ae508aabc77ade49e5367b7eede563ddb2cc64a95ada",
+    "public/relay-scene.js": "b14dae4649d621833464e5d0f44c05168ab3d242c8a87886ff5692bde2b2795c",
+    "public/combat-feedback.js": "1f886681c280f1afe7e2196959a06bb9f6b7cc444f22f57eecad7585e00e9cc4",
+    "public/combat-feedback.css": "9fb25f91d44fefbd758e5eb12dae16e3cb8cf68de23b28a15f398d347dbaec18",
+    "public/relay-ui.js": "8c2634c9e6a29107256a597607b58c05223adc0a9d8220c5bc354af90ea878eb",
+    "public/index.html": "eb2921b91756b3a874278f8029b9af37b08c8a1b0252c890737551ae6aea1c41",
+    "public/training.html": "7e91e917fdf9a19b50fa005eab88c557250a12c3c827bbf448ea3c3199083bde",
+    "tools/test_feedback_runtime_browser.cjs": "8df3791ea2935c0e3db478e032a91786aac622b99e6177c56dc207e67e0e49e9"
+  },
+  "pages": [
+    {
+      "entry": "index",
+      "protocol": "file",
+      "url": "file:///D:/github/he2gl/public/index.html",
+      "checks": [
+        {
+          "id": "feedback_controls_ready",
+          "pass": true,
+          "evidence": {
+            "count": 1,
+            "protected": true,
+            "inputs": 4,
+            "collapsed": true,
+            "stats": {
+              "attempts": 0,
+              "played": 0,
+              "suppressed": 0,
+              "active": 0,
+              "contextState": "uninitialized"
+            }
+          }
+        },
+        {
+          "id": "real_mouse_empty_floor_emits_shot_only_and_audio_runs",
+          "pass": true,
+          "evidence": {
+            "events": [
+              {
+                "kind": "shot",
+                "x": 1372,
+                "y": 1344,
+                "vector": {
+                  "x": 0.9778024140774096,
+                  "y": 0.2095290887308735
+                },
+                "time": 324.91666666666674,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": false,
+                "label": "miss",
+                "observedTime": 324.91666666666674
+              }
+            ],
+            "before": {
+              "attempts": 0,
+              "played": 0,
+              "suppressed": 0,
+              "active": 0,
+              "contextState": "running"
+            },
+            "after": {
+              "attempts": 1,
+              "played": 1,
+              "suppressed": 0,
+              "active": 0,
+              "contextState": "running"
+            }
+          }
+        },
+        {
+          "id": "real_mouse_enemy_hit_feedback",
+          "pass": true,
+          "evidence": {
+            "events": [
+              {
+                "kind": "shot",
+                "x": 1355.385912195122,
+                "y": 1290.8229775609757,
+                "vector": {
+                  "x": 0.8905796856974291,
+                  "y": 0.4548272456912278
+                },
+                "time": 834.6133333333338,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": false,
+                "label": "hit",
+                "observedTime": 834.6133333333338
+              },
+              {
+                "kind": "hit",
+                "x": 1501.5014500576826,
+                "y": 1365.4455281378798,
+                "vector": {
+                  "x": 0.8905796856974291,
+                  "y": 0.4548272456912278
+                },
+                "time": 1036.593333333334,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": false,
+                "label": "hit",
+                "observedTime": 1036.593333333334
+              }
+            ],
+            "trainingKill": [],
+            "state": {
+              "time": 1236.9533333333338,
+              "hp": 100,
+              "mission": {
+                "phase": "approach",
+                "paused": false,
+                "elapsed": 1236.9533333333338,
+                "upload": 0,
+                "wave": 0,
+                "remaining": 0,
+                "between": 0,
+                "kills": 0,
+                "hp": 100,
+                "invulnerable": 0
+              },
+              "action": "idle_armed_primary",
+              "lock": null,
+              "player": {
+                "x": 1300,
+                "y": 1380,
+                "vx": 0,
+                "vy": 0
+              },
+              "held": false,
+              "bullets": 0,
+              "stats": {
+                "attempts": 3,
+                "played": 3,
+                "suppressed": 0,
+                "active": 0,
+                "contextState": "running"
+              },
+              "settings": {
+                "volume": 0.45,
+                "muted": false,
+                "shake": true,
+                "intensity": 0.55
+              },
+              "shake": false,
+              "targets": [
+                {
+                  "id": 1,
+                  "x": 1537.1246374855793,
+                  "y": 1411.6386179655299,
+                  "hp": 4
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "enemy_kill_is_emitted_and_counted_once",
+          "pass": true,
+          "evidence": {
+            "events": [
+              {
+                "kind": "shot",
+                "x": 1355.385912195122,
+                "y": 1290.8229775609757,
+                "vector": {
+                  "x": 0.8905796856974291,
+                  "y": 0.4548272456912278
+                },
+                "time": 1352.6333333333341,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": false,
+                "label": "kill",
+                "observedTime": 1352.6333333333341
+              },
+              {
+                "kind": "kill",
+                "x": 1501.5014500576822,
+                "y": 1365.445528137881,
+                "vector": {
+                  "x": 0.8905796856974291,
+                  "y": 0.4548272456912278
+                },
+                "time": 1555.6233333333344,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": false,
+                "label": "kill",
+                "observedTime": 1555.6233333333344
+              }
+            ],
+            "mission": {
+              "phase": "upload",
+              "paused": false,
+              "elapsed": 1747.633333333334,
+              "upload": 502.0300000000001,
+              "wave": 1,
+              "remaining": 3,
+              "between": 0,
+              "kills": 1,
+              "hp": 100,
+              "invulnerable": 0
+            }
+          }
+        },
+        {
+          "id": "cover_contact_has_cover_feedback_without_enemy_hit",
+          "pass": true,
+          "evidence": [
+            {
+              "kind": "shot",
+              "x": 855.3859121951219,
+              "y": 1050.8229775609757,
+              "vector": {
+                "x": 0.9091021541834173,
+                "y": 0.41657325077238255
+              },
+              "time": 1953.9733333333352,
+              "intensity": 0.55,
+              "sound": true,
+              "shake": false,
+              "label": "cover",
+              "observedTime": 1953.9733333333352
+            },
+            {
+              "kind": "cover",
+              "x": 915,
+              "y": 1078.1396374483509,
+              "vector": {
+                "x": 0.9091021541834173,
+                "y": 0.41657325077238255
+              },
+              "time": 2033.963333333335,
+              "intensity": 0.55,
+              "sound": true,
+              "shake": false,
+              "label": "cover",
+              "observedTime": 2033.963333333335
+            }
+          ]
+        },
+        {
+          "id": "hit_push_respects_expanded_obstacle",
+          "pass": true,
+          "evidence": {
+            "x": 883,
+            "y": 1140,
+            "events": [
+              {
+                "kind": "shot",
+                "x": 705.3859121951219,
+                "y": 1050.8229775609757,
+                "vector": {
+                  "x": 0.9454864736769306,
+                  "y": 0.3256613702820197
+                },
+                "time": 2591.653333333333,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": false,
+                "label": "push_cover_boundary",
+                "observedTime": 2591.653333333333
+              },
+              {
+                "kind": "hit",
+                "x": 852.7444328423383,
+                "y": 1101.5788361509753,
+                "vector": {
+                  "x": 0.9454864736769306,
+                  "y": 0.3256613702820197
+                },
+                "time": 2787.0333333333333,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": false,
+                "label": "push_cover_boundary",
+                "observedTime": 2787.0333333333333
+              }
+            ],
+            "safe": true
+          }
+        },
+        {
+          "id": "one_hostile_impact_deducts_12_and_starts_hit_light",
+          "pass": true,
+          "evidence": {
+            "state": {
+              "time": 3209.7133333333327,
+              "hp": 88,
+              "mission": {
+                "phase": "approach",
+                "paused": false,
+                "elapsed": 3209.7133333333327,
+                "upload": 506.7000000000001,
+                "wave": 1,
+                "remaining": 3,
+                "between": 0,
+                "kills": 1,
+                "hp": 88,
+                "invulnerable": 731.3099999999998
+              },
+              "action": "hit_light",
+              "lock": "hit_light",
+              "player": {
+                "x": 1300,
+                "y": 1380,
+                "vx": 0,
+                "vy": 0
+              },
+              "held": false,
+              "bullets": 0,
+              "stats": {
+                "attempts": 10,
+                "played": 10,
+                "suppressed": 0,
+                "active": 1,
+                "contextState": "running"
+              },
+              "settings": {
+                "volume": 0.45,
+                "muted": false,
+                "shake": true,
+                "intensity": 0.55
+              },
+              "shake": true,
+              "targets": []
+            },
+            "events": [
+              {
+                "kind": "hurt",
+                "x": 1300,
+                "y": 1310,
+                "vector": {
+                  "x": 360,
+                  "y": 0
+                },
+                "time": 3195.343333333333,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": true,
+                "label": "hurt",
+                "observedTime": 3195.343333333333
+              }
+            ]
+          }
+        },
+        {
+          "id": "overlapping_hostile_impacts_only_emit_one_hurt",
+          "pass": true,
+          "evidence": [
+            {
+              "kind": "hurt",
+              "x": 1300,
+              "y": 1310,
+              "vector": {
+                "x": 360,
+                "y": 0
+              },
+              "time": 3195.343333333333,
+              "intensity": 0.55,
+              "sound": true,
+              "shake": true,
+              "label": "hurt",
+              "observedTime": 3195.343333333333
+            }
+          ]
+        },
+        {
+          "id": "player_can_move_during_hit_light",
+          "pass": true,
+          "evidence": {
+            "hurtNow": {
+              "time": 3209.7133333333327,
+              "hp": 88,
+              "mission": {
+                "phase": "approach",
+                "paused": false,
+                "elapsed": 3209.7133333333327,
+                "upload": 506.7000000000001,
+                "wave": 1,
+                "remaining": 3,
+                "between": 0,
+                "kills": 1,
+                "hp": 88,
+                "invulnerable": 731.3099999999998
+              },
+              "action": "hit_light",
+              "lock": "hit_light",
+              "player": {
+                "x": 1300,
+                "y": 1380,
+                "vx": 0,
+                "vy": 0
+              },
+              "held": false,
+              "bullets": 0,
+              "stats": {
+                "attempts": 10,
+                "played": 10,
+                "suppressed": 0,
+                "active": 1,
+                "contextState": "running"
+              },
+              "settings": {
+                "volume": 0.45,
+                "muted": false,
+                "shake": true,
+                "intensity": 0.55
+              },
+              "shake": true,
+              "targets": []
+            },
+            "movedDuringHit": {
+              "time": 3310.8733333333334,
+              "hp": 88,
+              "mission": {
+                "phase": "approach",
+                "paused": false,
+                "elapsed": 3310.8733333333334,
+                "upload": 506.7000000000001,
+                "wave": 1,
+                "remaining": 3,
+                "between": 0,
+                "kills": 1,
+                "hp": 88,
+                "invulnerable": 630.1499999999994
+              },
+              "action": "hit_light",
+              "lock": "hit_light",
+              "player": {
+                "x": 1331.5,
+                "y": 1380,
+                "vx": 0,
+                "vy": 0
+              },
+              "held": false,
+              "bullets": 0,
+              "stats": {
+                "attempts": 10,
+                "played": 10,
+                "suppressed": 0,
+                "active": 0,
+                "contextState": "running"
+              },
+              "settings": {
+                "volume": 0.45,
+                "muted": false,
+                "shake": true,
+                "intensity": 0.55
+              },
+              "shake": true,
+              "targets": []
+            }
+          }
+        },
+        {
+          "id": "hit_light_finishes_and_movement_recovers",
+          "pass": true,
+          "evidence": {
+            "before": {
+              "time": 3605.553333333335,
+              "hp": 88,
+              "mission": {
+                "phase": "approach",
+                "paused": false,
+                "elapsed": 3605.553333333335,
+                "upload": 506.7000000000001,
+                "wave": 1,
+                "remaining": 3,
+                "between": 0,
+                "kills": 1,
+                "hp": 88,
+                "invulnerable": 335.46999999999946
+              },
+              "action": "idle_armed_primary",
+              "lock": null,
+              "player": {
+                "x": 1331.5,
+                "y": 1380,
+                "vx": 0,
+                "vy": 0
+              },
+              "held": false,
+              "bullets": 0,
+              "stats": {
+                "attempts": 10,
+                "played": 10,
+                "suppressed": 0,
+                "active": 0,
+                "contextState": "running"
+              },
+              "settings": {
+                "volume": 0.45,
+                "muted": false,
+                "shake": true,
+                "intensity": 0.55
+              },
+              "shake": false,
+              "targets": []
+            },
+            "after": {
+              "time": 3855.863333333336,
+              "hp": 88,
+              "mission": {
+                "phase": "approach",
+                "paused": false,
+                "elapsed": 3855.863333333336,
+                "upload": 506.7000000000001,
+                "wave": 1,
+                "remaining": 3,
+                "between": 0,
+                "kills": 1,
+                "hp": 88,
+                "invulnerable": 85.15999999999944
+              },
+              "action": "idle_armed_primary",
+              "lock": null,
+              "player": {
+                "x": 1410.25,
+                "y": 1380,
+                "vx": 0,
+                "vy": 0
+              },
+              "held": false,
+              "bullets": 0,
+              "stats": {
+                "attempts": 10,
+                "played": 10,
+                "suppressed": 0,
+                "active": 0,
+                "contextState": "running"
+              },
+              "settings": {
+                "volume": 0.45,
+                "muted": false,
+                "shake": true,
+                "intensity": 0.55
+              },
+              "shake": false,
+              "targets": []
+            }
+          }
+        },
+        {
+          "id": "muted_volume_zero_and_intensity_zero_suppress_audio",
+          "pass": true,
+          "evidence": [
+            {
+              "name": "muted",
+              "pass": true,
+              "before": {
+                "attempts": 10,
+                "played": 10,
+                "suppressed": 0,
+                "active": 0,
+                "contextState": "running"
+              },
+              "after": {
+                "attempts": 11,
+                "played": 10,
+                "suppressed": 1,
+                "active": 0,
+                "contextState": "running"
+              },
+              "events": [
+                {
+                  "kind": "shot",
+                  "x": 1372,
+                  "y": 1344,
+                  "vector": {
+                    "x": 0.9778024140774096,
+                    "y": 0.2095290887308735
+                  },
+                  "time": 4082.893333333337,
+                  "intensity": 0.55,
+                  "sound": false,
+                  "shake": false,
+                  "label": "muted",
+                  "observedTime": 4082.893333333337
+                }
+              ]
+            },
+            {
+              "name": "volume_zero",
+              "pass": true,
+              "before": {
+                "attempts": 11,
+                "played": 10,
+                "suppressed": 1,
+                "active": 0,
+                "contextState": "running"
+              },
+              "after": {
+                "attempts": 12,
+                "played": 10,
+                "suppressed": 2,
+                "active": 0,
+                "contextState": "running"
+              },
+              "events": [
+                {
+                  "kind": "shot",
+                  "x": 1355.385912195122,
+                  "y": 1290.8229775609757,
+                  "vector": {
+                    "x": 0.9004504413113771,
+                    "y": 0.4349586218735595
+                  },
+                  "time": 4590.923333333337,
+                  "intensity": 0.55,
+                  "sound": false,
+                  "shake": false,
+                  "label": "volume_zero",
+                  "observedTime": 4590.923333333337
+                }
+              ]
+            },
+            {
+              "name": "intensity_zero",
+              "pass": true,
+              "before": {
+                "attempts": 12,
+                "played": 10,
+                "suppressed": 2,
+                "active": 0,
+                "contextState": "running"
+              },
+              "after": {
+                "attempts": 13,
+                "played": 10,
+                "suppressed": 3,
+                "active": 0,
+                "contextState": "running"
+              },
+              "events": [
+                {
+                  "kind": "shot",
+                  "x": 1355.385912195122,
+                  "y": 1290.8229775609757,
+                  "vector": {
+                    "x": 0.9004504413113771,
+                    "y": 0.4349586218735595
+                  },
+                  "time": 5077.6133333333355,
+                  "intensity": 0,
+                  "sound": false,
+                  "shake": false,
+                  "label": "intensity_zero",
+                  "observedTime": 5077.6133333333355
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "shake_off_and_zero_intensity_disable_camera_shake",
+          "pass": true,
+          "evidence": {
+            "noShake": true,
+            "noIntensity": true
+          }
+        },
+        {
+          "id": "pause_silences_voices_and_releases_fire",
+          "pass": true,
+          "evidence": {
+            "paused": {
+              "time": 7769.9933333333365,
+              "hp": 64,
+              "mission": {
+                "phase": "approach",
+                "paused": true,
+                "elapsed": 7769.9933333333365,
+                "upload": 506.7000000000001,
+                "wave": 1,
+                "remaining": 3,
+                "between": 0,
+                "kills": 1,
+                "hp": 64,
+                "invulnerable": 470.3399999999999
+              },
+              "action": "shoot_stand_primary",
+              "lock": null,
+              "player": {
+                "x": 1300,
+                "y": 1380,
+                "vx": 0,
+                "vy": 0
+              },
+              "held": false,
+              "bullets": 1,
+              "stats": {
+                "attempts": 16,
+                "played": 12,
+                "suppressed": 4,
+                "active": 0,
+                "contextState": "running"
+              },
+              "settings": {
+                "volume": 0.45,
+                "muted": false,
+                "shake": true,
+                "intensity": 0.55
+              },
+              "shake": false,
+              "targets": []
+            },
+            "pausedLater": {
+              "time": 7769.9933333333365,
+              "hp": 64,
+              "mission": {
+                "phase": "approach",
+                "paused": true,
+                "elapsed": 7769.9933333333365,
+                "upload": 506.7000000000001,
+                "wave": 1,
+                "remaining": 3,
+                "between": 0,
+                "kills": 1,
+                "hp": 64,
+                "invulnerable": 470.3399999999999
+              },
+              "action": "shoot_stand_primary",
+              "lock": null,
+              "player": {
+                "x": 1300,
+                "y": 1380,
+                "vx": 0,
+                "vy": 0
+              },
+              "held": false,
+              "bullets": 1,
+              "stats": {
+                "attempts": 16,
+                "played": 12,
+                "suppressed": 4,
+                "active": 0,
+                "contextState": "running"
+              },
+              "settings": {
+                "volume": 0.45,
+                "muted": false,
+                "shake": true,
+                "intensity": 0.55
+              },
+              "shake": false,
+              "targets": []
+            }
+          }
+        },
+        {
+          "id": "resume_does_not_resume_held_fire",
+          "pass": true
+        },
+        {
+          "id": "blur_silences_voices_pauses_and_releases_fire",
+          "pass": true,
+          "evidence": {
+            "time": 8144.313333333336,
+            "hp": 64,
+            "mission": {
+              "phase": "approach",
+              "paused": true,
+              "elapsed": 8144.313333333336,
+              "upload": 506.7000000000001,
+              "wave": 1,
+              "remaining": 3,
+              "between": 0,
+              "kills": 1,
+              "hp": 64,
+              "invulnerable": 96.02000000000022
+            },
+            "action": "shoot_stand_primary",
+            "lock": null,
+            "player": {
+              "x": 1300,
+              "y": 1380,
+              "vx": 0,
+              "vy": 0
+            },
+            "held": false,
+            "bullets": 2,
+            "stats": {
+              "attempts": 17,
+              "played": 13,
+              "suppressed": 4,
+              "active": 0,
+              "contextState": "running"
+            },
+            "settings": {
+              "volume": 0.45,
+              "muted": false,
+              "shake": true,
+              "intensity": 0.55
+            },
+            "shake": false,
+            "targets": []
+          }
+        },
+        {
+          "id": "focus_resume_does_not_auto_fire",
+          "pass": true
+        },
+        {
+          "id": "restart_retains_one_settings_panel_and_silence",
+          "pass": true,
+          "evidence": {
+            "settings": {
+              "volume": 0.45,
+              "muted": false,
+              "shake": true,
+              "intensity": 0.55
+            },
+            "panels": 1,
+            "controls": 4,
+            "stats": {
+              "attempts": 18,
+              "played": 14,
+              "suppressed": 4,
+              "active": 0,
+              "contextState": "running"
+            }
+          }
+        },
+        {
+          "id": "restart_does_not_duplicate_feedback_binding",
+          "pass": true,
+          "evidence": {
+            "events": [
+              {
+                "kind": "shot",
+                "x": 1372,
+                "y": 1344,
+                "vector": {
+                  "x": 0.9778024140774096,
+                  "y": 0.2095290887308735
+                },
+                "time": 184.7900000000003,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": false,
+                "label": "restarted_shot",
+                "observedTime": 184.7900000000003
+              }
+            ],
+            "before": {
+              "attempts": 18,
+              "played": 14,
+              "suppressed": 4,
+              "active": 0,
+              "contextState": "running"
+            },
+            "after": {
+              "attempts": 19,
+              "played": 15,
+              "suppressed": 4,
+              "active": 0,
+              "contextState": "running"
+            }
+          }
+        },
+        {
+          "id": "no_runtime_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "fixtures": [
+        {
+          "type": "quiet_target_positions",
+          "points": [],
+          "hp": 5,
+          "notes": "Enemy routes and attack deadlines are fixture data; updateTargets and collision stay live."
+        },
+        {
+          "type": "asset_warming",
+          "actions": [
+            "idle",
+            "shoot_stand",
+            "shoot_run",
+            "run",
+            "hit_light"
+          ],
+          "directions": [
+            "right",
+            "up_right",
+            "down_right"
+          ]
+        },
+        {
+          "type": "player_position",
+          "x": 1300,
+          "y": 1380
+        },
+        {
+          "type": "quiet_target_positions",
+          "points": [
+            {
+              "x": 1530,
+              "y": 1380
+            }
+          ],
+          "hp": 5,
+          "notes": "Enemy routes and attack deadlines are fixture data; updateTargets and collision stay live."
+        },
+        {
+          "type": "quiet_target_positions",
+          "points": [
+            {
+              "x": 1530,
+              "y": 1380
+            }
+          ],
+          "hp": 1,
+          "notes": "Enemy routes and attack deadlines are fixture data; updateTargets and collision stay live."
+        },
+        {
+          "type": "mission_kill_counter",
+          "phase": "upload",
+          "wave": 1,
+          "remaining": 4
+        },
+        {
+          "type": "quiet_target_positions",
+          "points": [],
+          "hp": 5,
+          "notes": "Enemy routes and attack deadlines are fixture data; updateTargets and collision stay live."
+        },
+        {
+          "type": "player_position",
+          "x": 800,
+          "y": 1140
+        },
+        {
+          "type": "player_position",
+          "x": 650,
+          "y": 1140
+        },
+        {
+          "type": "quiet_target_positions",
+          "points": [
+            {
+              "x": 883,
+              "y": 1112
+            }
+          ],
+          "hp": 5,
+          "notes": "Enemy routes and attack deadlines are fixture data; updateTargets and collision stay live."
+        },
+        {
+          "type": "quiet_target_positions",
+          "points": [],
+          "hp": 5,
+          "notes": "Enemy routes and attack deadlines are fixture data; updateTargets and collision stay live."
+        },
+        {
+          "type": "player_position",
+          "x": 1300,
+          "y": 1380
+        },
+        {
+          "type": "two_overlapping_hostile_projectiles",
+          "label": "hurt",
+          "hp": null,
+          "damage": 12,
+          "notes": "Live enemyShots collision; simultaneous second hit exercises invulnerability."
+        },
+        {
+          "type": "player_position",
+          "x": 1300,
+          "y": 1380
+        },
+        {
+          "type": "two_overlapping_hostile_projectiles",
+          "label": "shake_off",
+          "hp": null,
+          "damage": 12,
+          "notes": "Live enemyShots collision; simultaneous second hit exercises invulnerability."
+        },
+        {
+          "type": "two_overlapping_hostile_projectiles",
+          "label": "intensity_off",
+          "hp": null,
+          "damage": 12,
+          "notes": "Live enemyShots collision; simultaneous second hit exercises invulnerability."
+        },
+        {
+          "type": "window_blur_lifecycle_event",
+          "notes": "Dispatches browser blur event; actual input remains CDP keyboard/mouse."
+        },
+        {
+          "type": "two_overlapping_hostile_projectiles",
+          "label": "lethal",
+          "hp": 12,
+          "damage": 12,
+          "notes": "Live enemyShots collision; simultaneous second hit exercises invulnerability."
+        },
+        {
+          "type": "player_position",
+          "x": 1300,
+          "y": 1380
+        }
+      ],
+      "audioEvidence": "Web Audio context and voice accounting only; no subjective listening claim.",
+      "events": [
+        {
+          "kind": "shot",
+          "x": 1372,
+          "y": 1344,
+          "vector": {
+            "x": 0.9778024140774096,
+            "y": 0.2095290887308735
+          },
+          "time": 324.91666666666674,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "miss",
+          "observedTime": 324.91666666666674
+        },
+        {
+          "kind": "shot",
+          "x": 1355.385912195122,
+          "y": 1290.8229775609757,
+          "vector": {
+            "x": 0.8905796856974291,
+            "y": 0.4548272456912278
+          },
+          "time": 834.6133333333338,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "hit",
+          "observedTime": 834.6133333333338
+        },
+        {
+          "kind": "hit",
+          "x": 1501.5014500576826,
+          "y": 1365.4455281378798,
+          "vector": {
+            "x": 0.8905796856974291,
+            "y": 0.4548272456912278
+          },
+          "time": 1036.593333333334,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "hit",
+          "observedTime": 1036.593333333334
+        },
+        {
+          "kind": "shot",
+          "x": 1355.385912195122,
+          "y": 1290.8229775609757,
+          "vector": {
+            "x": 0.8905796856974291,
+            "y": 0.4548272456912278
+          },
+          "time": 1352.6333333333341,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "kill",
+          "observedTime": 1352.6333333333341
+        },
+        {
+          "kind": "kill",
+          "x": 1501.5014500576822,
+          "y": 1365.445528137881,
+          "vector": {
+            "x": 0.8905796856974291,
+            "y": 0.4548272456912278
+          },
+          "time": 1555.6233333333344,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "kill",
+          "observedTime": 1555.6233333333344
+        },
+        {
+          "kind": "shot",
+          "x": 855.3859121951219,
+          "y": 1050.8229775609757,
+          "vector": {
+            "x": 0.9091021541834173,
+            "y": 0.41657325077238255
+          },
+          "time": 1953.9733333333352,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "cover",
+          "observedTime": 1953.9733333333352
+        },
+        {
+          "kind": "cover",
+          "x": 915,
+          "y": 1078.1396374483509,
+          "vector": {
+            "x": 0.9091021541834173,
+            "y": 0.41657325077238255
+          },
+          "time": 2033.963333333335,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "cover",
+          "observedTime": 2033.963333333335
+        },
+        {
+          "kind": "shot",
+          "x": 705.3859121951219,
+          "y": 1050.8229775609757,
+          "vector": {
+            "x": 0.9454864736769306,
+            "y": 0.3256613702820197
+          },
+          "time": 2591.653333333333,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "push_cover_boundary",
+          "observedTime": 2591.653333333333
+        },
+        {
+          "kind": "hit",
+          "x": 852.7444328423383,
+          "y": 1101.5788361509753,
+          "vector": {
+            "x": 0.9454864736769306,
+            "y": 0.3256613702820197
+          },
+          "time": 2787.0333333333333,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "push_cover_boundary",
+          "observedTime": 2787.0333333333333
+        },
+        {
+          "kind": "hurt",
+          "x": 1300,
+          "y": 1310,
+          "vector": {
+            "x": 360,
+            "y": 0
+          },
+          "time": 3195.343333333333,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": true,
+          "label": "hurt",
+          "observedTime": 3195.343333333333
+        },
+        {
+          "kind": "shot",
+          "x": 1372,
+          "y": 1344,
+          "vector": {
+            "x": 0.9778024140774096,
+            "y": 0.2095290887308735
+          },
+          "time": 4082.893333333337,
+          "intensity": 0.55,
+          "sound": false,
+          "shake": false,
+          "label": "muted",
+          "observedTime": 4082.893333333337
+        },
+        {
+          "kind": "shot",
+          "x": 1355.385912195122,
+          "y": 1290.8229775609757,
+          "vector": {
+            "x": 0.9004504413113771,
+            "y": 0.4349586218735595
+          },
+          "time": 4590.923333333337,
+          "intensity": 0.55,
+          "sound": false,
+          "shake": false,
+          "label": "volume_zero",
+          "observedTime": 4590.923333333337
+        },
+        {
+          "kind": "shot",
+          "x": 1355.385912195122,
+          "y": 1290.8229775609757,
+          "vector": {
+            "x": 0.9004504413113771,
+            "y": 0.4349586218735595
+          },
+          "time": 5077.6133333333355,
+          "intensity": 0,
+          "sound": false,
+          "shake": false,
+          "label": "intensity_zero",
+          "observedTime": 5077.6133333333355
+        },
+        {
+          "kind": "hurt",
+          "x": 1300,
+          "y": 1310,
+          "vector": {
+            "x": 360,
+            "y": 0
+          },
+          "time": 6367.293333333335,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "shake_off",
+          "observedTime": 6367.293333333335
+        },
+        {
+          "kind": "hurt",
+          "x": 1300,
+          "y": 1310,
+          "vector": {
+            "x": 360,
+            "y": 0
+          },
+          "time": 7494.003333333336,
+          "intensity": 0,
+          "sound": false,
+          "shake": false,
+          "label": "intensity_off",
+          "observedTime": 7494.003333333336
+        },
+        {
+          "kind": "shot",
+          "x": 1355.385912195122,
+          "y": 1290.8229775609757,
+          "vector": {
+            "x": 0.9004504413113771,
+            "y": 0.4349586218735595
+          },
+          "time": 7766.323333333336,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "pause",
+          "observedTime": 7766.323333333336
+        },
+        {
+          "kind": "shot",
+          "x": 1355.385912195122,
+          "y": 1290.8229775609757,
+          "vector": {
+            "x": 0.9004504413113771,
+            "y": 0.4349586218735595
+          },
+          "time": 8139.9933333333365,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "blur",
+          "observedTime": 8139.9933333333365
+        },
+        {
+          "kind": "hurt",
+          "x": 1300,
+          "y": 1310,
+          "vector": {
+            "x": 360,
+            "y": 0
+          },
+          "time": 8575.706666666674,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": true,
+          "label": "lethal",
+          "observedTime": 8575.706666666674
+        },
+        {
+          "kind": "shot",
+          "x": 1372,
+          "y": 1344,
+          "vector": {
+            "x": 0.9778024140774096,
+            "y": 0.2095290887308735
+          },
+          "time": 184.7900000000003,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "restarted_shot",
+          "observedTime": 184.7900000000003
+        }
+      ],
+      "final": {
+        "time": 595.443333333334,
+        "hp": 100,
+        "mission": {
+          "phase": "approach",
+          "paused": true,
+          "elapsed": 595.443333333334,
+          "upload": 0,
+          "wave": 0,
+          "remaining": 0,
+          "between": 0,
+          "kills": 0,
+          "hp": 100,
+          "invulnerable": 0
+        },
+        "action": "idle_armed_primary",
+        "lock": null,
+        "player": {
+          "x": 1300,
+          "y": 1380,
+          "vx": 0,
+          "vy": 0
+        },
+        "held": false,
+        "bullets": 1,
+        "stats": {
+          "attempts": 19,
+          "played": 15,
+          "suppressed": 4,
+          "active": 0,
+          "contextState": "running"
+        },
+        "settings": {
+          "volume": 0.45,
+          "muted": false,
+          "shake": true,
+          "intensity": 0.55
+        },
+        "shake": false,
+        "targets": []
+      },
+      "errors": []
+    },
+    {
+      "entry": "training",
+      "protocol": "file",
+      "url": "file:///D:/github/he2gl/public/training.html",
+      "checks": [
+        {
+          "id": "feedback_controls_ready",
+          "pass": true,
+          "evidence": {
+            "count": 1,
+            "protected": true,
+            "inputs": 4,
+            "collapsed": true,
+            "stats": {
+              "attempts": 0,
+              "played": 0,
+              "suppressed": 0,
+              "active": 0,
+              "contextState": "uninitialized"
+            }
+          }
+        },
+        {
+          "id": "real_mouse_empty_floor_emits_shot_only_and_audio_runs",
+          "pass": true,
+          "evidence": {
+            "events": [
+              {
+                "kind": "shot",
+                "x": 1372,
+                "y": 1344,
+                "vector": {
+                  "x": 0.9778024140774096,
+                  "y": 0.2095290887308735
+                },
+                "time": 342.6766666666663,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": false,
+                "label": "miss",
+                "observedTime": 342.6766666666663
+              }
+            ],
+            "before": {
+              "attempts": 0,
+              "played": 0,
+              "suppressed": 0,
+              "active": 0,
+              "contextState": "running"
+            },
+            "after": {
+              "attempts": 1,
+              "played": 1,
+              "suppressed": 0,
+              "active": 0,
+              "contextState": "running"
+            }
+          }
+        },
+        {
+          "id": "training_hit_and_kill_feedback",
+          "pass": true,
+          "evidence": {
+            "events": [
+              {
+                "kind": "shot",
+                "x": 1355.385912195122,
+                "y": 1290.8229775609757,
+                "vector": {
+                  "x": 0.8905796856974291,
+                  "y": 0.4548272456912278
+                },
+                "time": 840.1300000000026,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": false,
+                "label": "hit",
+                "observedTime": 840.1300000000026
+              },
+              {
+                "kind": "hit",
+                "x": 1501.4751598609798,
+                "y": 1365.4321014923494,
+                "vector": {
+                  "x": 0.8905796856974291,
+                  "y": 0.4548272456912278
+                },
+                "time": 1043.5100000000036,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": false,
+                "label": "hit",
+                "observedTime": 1043.5100000000036
+              }
+            ],
+            "trainingKill": [
+              {
+                "kind": "shot",
+                "x": 1355.385912195122,
+                "y": 1290.8229775609757,
+                "vector": {
+                  "x": 0.8905796856974291,
+                  "y": 0.4548272456912278
+                },
+                "time": 1366.8299999999963,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": false,
+                "label": "training_kill",
+                "observedTime": 1366.8299999999963
+              },
+              {
+                "kind": "kill",
+                "x": 1500.9709269265306,
+                "y": 1365.1745850898933,
+                "vector": {
+                  "x": 0.8905796856974291,
+                  "y": 0.4548272456912278
+                },
+                "time": 1566.8499999999933,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": false,
+                "label": "training_kill",
+                "observedTime": 1566.8499999999933
+              }
+            ],
+            "state": {
+              "time": 1286.859999999998,
+              "hp": 100,
+              "action": "idle_armed_primary",
+              "lock": null,
+              "player": {
+                "x": 1300,
+                "y": 1380,
+                "vx": 0,
+                "vy": 0
+              },
+              "held": false,
+              "bullets": 0,
+              "stats": {
+                "attempts": 3,
+                "played": 3,
+                "suppressed": 0,
+                "active": 0,
+                "contextState": "running"
+              },
+              "settings": {
+                "volume": 0.45,
+                "muted": false,
+                "shake": true,
+                "intensity": 0.55
+              },
+              "shake": false,
+              "targets": [
+                {
+                  "id": 9000,
+                  "x": 1530,
+                  "y": 1379.3490399107086,
+                  "hp": 1
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "settings_ui_updates_persists_and_blocks_game_input",
+          "pass": true,
+          "evidence": {
+            "settings": {
+              "volume": 0.31,
+              "muted": false,
+              "shake": true,
+              "intensity": 0.55
+            },
+            "stored": {
+              "volume": 0.31,
+              "muted": false,
+              "shake": true,
+              "intensity": 0.55
+            },
+            "shots": 3
+          }
+        },
+        {
+          "id": "no_runtime_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "fixtures": [
+        {
+          "type": "quiet_target_positions",
+          "points": [],
+          "hp": 5,
+          "notes": "Enemy routes and attack deadlines are fixture data; updateTargets and collision stay live."
+        },
+        {
+          "type": "asset_warming",
+          "actions": [
+            "idle",
+            "shoot_stand",
+            "shoot_run",
+            "run",
+            "hit_light"
+          ],
+          "directions": [
+            "right",
+            "up_right",
+            "down_right"
+          ]
+        },
+        {
+          "type": "player_position",
+          "x": 1300,
+          "y": 1380
+        },
+        {
+          "type": "quiet_target_positions",
+          "points": [
+            {
+              "x": 1530,
+              "y": 1380
+            }
+          ],
+          "hp": 2,
+          "notes": "Enemy routes and attack deadlines are fixture data; updateTargets and collision stay live."
+        }
+      ],
+      "audioEvidence": "Web Audio context and voice accounting only; no subjective listening claim.",
+      "events": [
+        {
+          "kind": "shot",
+          "x": 1372,
+          "y": 1344,
+          "vector": {
+            "x": 0.9778024140774096,
+            "y": 0.2095290887308735
+          },
+          "time": 342.6766666666663,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "miss",
+          "observedTime": 342.6766666666663
+        },
+        {
+          "kind": "shot",
+          "x": 1355.385912195122,
+          "y": 1290.8229775609757,
+          "vector": {
+            "x": 0.8905796856974291,
+            "y": 0.4548272456912278
+          },
+          "time": 840.1300000000026,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "hit",
+          "observedTime": 840.1300000000026
+        },
+        {
+          "kind": "hit",
+          "x": 1501.4751598609798,
+          "y": 1365.4321014923494,
+          "vector": {
+            "x": 0.8905796856974291,
+            "y": 0.4548272456912278
+          },
+          "time": 1043.5100000000036,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "hit",
+          "observedTime": 1043.5100000000036
+        },
+        {
+          "kind": "shot",
+          "x": 1355.385912195122,
+          "y": 1290.8229775609757,
+          "vector": {
+            "x": 0.8905796856974291,
+            "y": 0.4548272456912278
+          },
+          "time": 1366.8299999999963,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "training_kill",
+          "observedTime": 1366.8299999999963
+        },
+        {
+          "kind": "kill",
+          "x": 1500.9709269265306,
+          "y": 1365.1745850898933,
+          "vector": {
+            "x": 0.8905796856974291,
+            "y": 0.4548272456912278
+          },
+          "time": 1566.8499999999933,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "training_kill",
+          "observedTime": 1566.8499999999933
+        }
+      ],
+      "final": {
+        "time": 2056.8199999999842,
+        "hp": 100,
+        "action": "idle_armed_primary",
+        "lock": null,
+        "player": {
+          "x": 1300,
+          "y": 1380,
+          "vx": 0,
+          "vy": 0
+        },
+        "held": false,
+        "bullets": 0,
+        "stats": {
+          "attempts": 5,
+          "played": 5,
+          "suppressed": 0,
+          "active": 0,
+          "contextState": "running"
+        },
+        "settings": {
+          "volume": 0.31,
+          "muted": false,
+          "shake": true,
+          "intensity": 0.55
+        },
+        "shake": false,
+        "targets": [
+          {
+            "id": 9000,
+            "x": 1934,
+            "y": 510.23281371302306,
+            "hp": 3
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "entry": "index",
+      "protocol": "http",
+      "url": "http://127.0.0.1:59228/index.html",
+      "checks": [
+        {
+          "id": "feedback_controls_ready",
+          "pass": true,
+          "evidence": {
+            "count": 1,
+            "protected": true,
+            "inputs": 4,
+            "collapsed": true,
+            "stats": {
+              "attempts": 0,
+              "played": 0,
+              "suppressed": 0,
+              "active": 0,
+              "contextState": "uninitialized"
+            }
+          }
+        },
+        {
+          "id": "real_mouse_empty_floor_emits_shot_only_and_audio_runs",
+          "pass": true,
+          "evidence": {
+            "events": [
+              {
+                "kind": "shot",
+                "x": 1372,
+                "y": 1344,
+                "vector": {
+                  "x": 0.9778024140774096,
+                  "y": 0.2095290887308735
+                },
+                "time": 456.0866666666662,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": false,
+                "label": "miss",
+                "observedTime": 456.0866666666662
+              }
+            ],
+            "before": {
+              "attempts": 0,
+              "played": 0,
+              "suppressed": 0,
+              "active": 0,
+              "contextState": "running"
+            },
+            "after": {
+              "attempts": 1,
+              "played": 1,
+              "suppressed": 0,
+              "active": 0,
+              "contextState": "running"
+            }
+          }
+        },
+        {
+          "id": "real_mouse_enemy_hit_feedback",
+          "pass": true,
+          "evidence": {
+            "events": [
+              {
+                "kind": "shot",
+                "x": 1355.385912195122,
+                "y": 1290.8229775609757,
+                "vector": {
+                  "x": 0.8905796856974291,
+                  "y": 0.4548272456912278
+                },
+                "time": 1002.9233333333348,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": false,
+                "label": "hit",
+                "observedTime": 1002.9233333333348
+              },
+              {
+                "kind": "hit",
+                "x": 1501.5014500576822,
+                "y": 1365.4455281378807,
+                "vector": {
+                  "x": 0.8905796856974291,
+                  "y": 0.4548272456912278
+                },
+                "time": 1214.2666666666678,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": false,
+                "label": "hit",
+                "observedTime": 1214.2666666666678
+              }
+            ],
+            "trainingKill": [],
+            "state": {
+              "time": 1456.6366666666677,
+              "hp": 100,
+              "mission": {
+                "phase": "approach",
+                "paused": false,
+                "elapsed": 1456.6366666666677,
+                "upload": 0,
+                "wave": 0,
+                "remaining": 0,
+                "between": 0,
+                "kills": 0,
+                "hp": 100,
+                "invulnerable": 0
+              },
+              "action": "idle_armed_primary",
+              "lock": null,
+              "player": {
+                "x": 1300,
+                "y": 1380,
+                "vx": 0,
+                "vy": 0
+              },
+              "held": false,
+              "bullets": 0,
+              "stats": {
+                "attempts": 3,
+                "played": 3,
+                "suppressed": 0,
+                "active": 0,
+                "contextState": "running"
+              },
+              "settings": {
+                "volume": 0.45,
+                "muted": false,
+                "shake": true,
+                "intensity": 0.55
+              },
+              "shake": false,
+              "targets": [
+                {
+                  "id": 1,
+                  "x": 1537.1246374855793,
+                  "y": 1411.6386179655299,
+                  "hp": 4
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "enemy_kill_is_emitted_and_counted_once",
+          "pass": true,
+          "evidence": {
+            "events": [
+              {
+                "kind": "shot",
+                "x": 1355.385912195122,
+                "y": 1290.8229775609757,
+                "vector": {
+                  "x": 0.8905796856974291,
+                  "y": 0.4548272456912278
+                },
+                "time": 1799.9866666666676,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": false,
+                "label": "kill",
+                "observedTime": 1799.9866666666676
+              },
+              {
+                "kind": "kill",
+                "x": 1501.5014500576822,
+                "y": 1365.445528137881,
+                "vector": {
+                  "x": 0.8905796856974291,
+                  "y": 0.4548272456912278
+                },
+                "time": 2000.3466666666677,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": false,
+                "label": "kill",
+                "observedTime": 2000.3466666666677
+              }
+            ],
+            "mission": {
+              "phase": "upload",
+              "paused": false,
+              "elapsed": 2272.666666666668,
+              "upload": 771.0299999999996,
+              "wave": 1,
+              "remaining": 3,
+              "between": 0,
+              "kills": 1,
+              "hp": 100,
+              "invulnerable": 0
+            }
+          }
+        },
+        {
+          "id": "cover_contact_has_cover_feedback_without_enemy_hit",
+          "pass": true,
+          "evidence": [
+            {
+              "kind": "shot",
+              "x": 855.3859121951219,
+              "y": 1050.8229775609757,
+              "vector": {
+                "x": 0.9091021541834173,
+                "y": 0.41657325077238255
+              },
+              "time": 2698.326666666667,
+              "intensity": 0.55,
+              "sound": true,
+              "shake": false,
+              "label": "cover",
+              "observedTime": 2698.326666666667
+            },
+            {
+              "kind": "cover",
+              "x": 915,
+              "y": 1078.1396374483506,
+              "vector": {
+                "x": 0.9091021541834173,
+                "y": 0.41657325077238255
+              },
+              "time": 2785.9966666666674,
+              "intensity": 0.55,
+              "sound": true,
+              "shake": false,
+              "label": "cover",
+              "observedTime": 2785.9966666666674
+            }
+          ]
+        },
+        {
+          "id": "hit_push_respects_expanded_obstacle",
+          "pass": true,
+          "evidence": {
+            "x": 883,
+            "y": 1140,
+            "events": [
+              {
+                "kind": "shot",
+                "x": 705.3859121951219,
+                "y": 1050.8229775609757,
+                "vector": {
+                  "x": 0.9454864736769306,
+                  "y": 0.3256613702820197
+                },
+                "time": 3550.0266666666676,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": false,
+                "label": "push_cover_boundary",
+                "observedTime": 3550.0266666666676
+              },
+              {
+                "kind": "hit",
+                "x": 852.744432842338,
+                "y": 1101.5788361509758,
+                "vector": {
+                  "x": 0.9454864736769306,
+                  "y": 0.3256613702820197
+                },
+                "time": 3747.376666666667,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": false,
+                "label": "push_cover_boundary",
+                "observedTime": 3747.376666666667
+              }
+            ],
+            "safe": true
+          }
+        },
+        {
+          "id": "one_hostile_impact_deducts_12_and_starts_hit_light",
+          "pass": true,
+          "evidence": {
+            "state": {
+              "time": 4370.056666666668,
+              "hp": 88,
+              "mission": {
+                "phase": "approach",
+                "paused": false,
+                "elapsed": 4370.056666666668,
+                "upload": 793.0299999999996,
+                "wave": 1,
+                "remaining": 3,
+                "between": 0,
+                "kills": 1,
+                "hp": 88,
+                "invulnerable": 706.6700000000001
+              },
+              "action": "hit_light",
+              "lock": "hit_light",
+              "player": {
+                "x": 1300,
+                "y": 1380,
+                "vx": 0,
+                "vy": 0
+              },
+              "held": false,
+              "bullets": 0,
+              "stats": {
+                "attempts": 10,
+                "played": 10,
+                "suppressed": 0,
+                "active": 1,
+                "contextState": "running"
+              },
+              "settings": {
+                "volume": 0.45,
+                "muted": false,
+                "shake": true,
+                "intensity": 0.55
+              },
+              "shake": true,
+              "targets": []
+            },
+            "events": [
+              {
+                "kind": "hurt",
+                "x": 1300,
+                "y": 1310,
+                "vector": {
+                  "x": 360,
+                  "y": 0
+                },
+                "time": 4348.396666666668,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": true,
+                "label": "hurt",
+                "observedTime": 4348.396666666668
+              }
+            ]
+          }
+        },
+        {
+          "id": "overlapping_hostile_impacts_only_emit_one_hurt",
+          "pass": true,
+          "evidence": [
+            {
+              "kind": "hurt",
+              "x": 1300,
+              "y": 1310,
+              "vector": {
+                "x": 360,
+                "y": 0
+              },
+              "time": 4348.396666666668,
+              "intensity": 0.55,
+              "sound": true,
+              "shake": true,
+              "label": "hurt",
+              "observedTime": 4348.396666666668
+            }
+          ]
+        },
+        {
+          "id": "player_can_move_during_hit_light",
+          "pass": true,
+          "evidence": {
+            "hurtNow": {
+              "time": 4370.056666666668,
+              "hp": 88,
+              "mission": {
+                "phase": "approach",
+                "paused": false,
+                "elapsed": 4370.056666666668,
+                "upload": 793.0299999999996,
+                "wave": 1,
+                "remaining": 3,
+                "between": 0,
+                "kills": 1,
+                "hp": 88,
+                "invulnerable": 706.6700000000001
+              },
+              "action": "hit_light",
+              "lock": "hit_light",
+              "player": {
+                "x": 1300,
+                "y": 1380,
+                "vx": 0,
+                "vy": 0
+              },
+              "held": false,
+              "bullets": 0,
+              "stats": {
+                "attempts": 10,
+                "played": 10,
+                "suppressed": 0,
+                "active": 1,
+                "contextState": "running"
+              },
+              "settings": {
+                "volume": 0.45,
+                "muted": false,
+                "shake": true,
+                "intensity": 0.55
+              },
+              "shake": true,
+              "targets": []
+            },
+            "movedDuringHit": {
+              "time": 4550.746666666669,
+              "hp": 88,
+              "mission": {
+                "phase": "approach",
+                "paused": false,
+                "elapsed": 4550.746666666669,
+                "upload": 793.0299999999996,
+                "wave": 1,
+                "remaining": 3,
+                "between": 0,
+                "kills": 1,
+                "hp": 88,
+                "invulnerable": 525.9800000000004
+              },
+              "action": "hit_light",
+              "lock": "hit_light",
+              "player": {
+                "x": 1347.25,
+                "y": 1380,
+                "vx": 0,
+                "vy": 0
+              },
+              "held": false,
+              "bullets": 0,
+              "stats": {
+                "attempts": 10,
+                "played": 10,
+                "suppressed": 0,
+                "active": 0,
+                "contextState": "running"
+              },
+              "settings": {
+                "volume": 0.45,
+                "muted": false,
+                "shake": true,
+                "intensity": 0.55
+              },
+              "shake": false,
+              "targets": []
+            }
+          }
+        },
+        {
+          "id": "hit_light_finishes_and_movement_recovers",
+          "pass": true,
+          "evidence": {
+            "before": {
+              "time": 4980.856666666672,
+              "hp": 88,
+              "mission": {
+                "phase": "approach",
+                "paused": false,
+                "elapsed": 4980.856666666672,
+                "upload": 793.0299999999996,
+                "wave": 1,
+                "remaining": 3,
+                "between": 0,
+                "kills": 1,
+                "hp": 88,
+                "invulnerable": 95.86999999999841
+              },
+              "action": "idle_armed_primary",
+              "lock": null,
+              "player": {
+                "x": 1347.25,
+                "y": 1380,
+                "vx": 0,
+                "vy": 0
+              },
+              "held": false,
+              "bullets": 0,
+              "stats": {
+                "attempts": 10,
+                "played": 10,
+                "suppressed": 0,
+                "active": 0,
+                "contextState": "running"
+              },
+              "settings": {
+                "volume": 0.45,
+                "muted": false,
+                "shake": true,
+                "intensity": 0.55
+              },
+              "shake": false,
+              "targets": []
+            },
+            "after": {
+              "time": 5301.5866666666725,
+              "hp": 88,
+              "mission": {
+                "phase": "approach",
+                "paused": false,
+                "elapsed": 5301.5866666666725,
+                "upload": 793.0299999999996,
+                "wave": 1,
+                "remaining": 3,
+                "between": 0,
+                "kills": 1,
+                "hp": 88,
+                "invulnerable": 0
+              },
+              "action": "idle_armed_primary",
+              "lock": null,
+              "player": {
+                "x": 1436.5,
+                "y": 1380,
+                "vx": 0,
+                "vy": 0
+              },
+              "held": false,
+              "bullets": 0,
+              "stats": {
+                "attempts": 10,
+                "played": 10,
+                "suppressed": 0,
+                "active": 0,
+                "contextState": "running"
+              },
+              "settings": {
+                "volume": 0.45,
+                "muted": false,
+                "shake": true,
+                "intensity": 0.55
+              },
+              "shake": false,
+              "targets": []
+            }
+          }
+        },
+        {
+          "id": "muted_volume_zero_and_intensity_zero_suppress_audio",
+          "pass": true,
+          "evidence": [
+            {
+              "name": "muted",
+              "pass": true,
+              "before": {
+                "attempts": 10,
+                "played": 10,
+                "suppressed": 0,
+                "active": 0,
+                "contextState": "running"
+              },
+              "after": {
+                "attempts": 11,
+                "played": 10,
+                "suppressed": 1,
+                "active": 0,
+                "contextState": "running"
+              },
+              "events": [
+                {
+                  "kind": "shot",
+                  "x": 1372,
+                  "y": 1344,
+                  "vector": {
+                    "x": 0.9778024140774096,
+                    "y": 0.2095290887308735
+                  },
+                  "time": 5875.586666666673,
+                  "intensity": 0.55,
+                  "sound": false,
+                  "shake": false,
+                  "label": "muted",
+                  "observedTime": 5875.586666666673
+                }
+              ]
+            },
+            {
+              "name": "volume_zero",
+              "pass": true,
+              "before": {
+                "attempts": 11,
+                "played": 10,
+                "suppressed": 1,
+                "active": 0,
+                "contextState": "running"
+              },
+              "after": {
+                "attempts": 12,
+                "played": 10,
+                "suppressed": 2,
+                "active": 0,
+                "contextState": "running"
+              },
+              "events": [
+                {
+                  "kind": "shot",
+                  "x": 1355.385912195122,
+                  "y": 1290.8229775609757,
+                  "vector": {
+                    "x": 0.9004504413113771,
+                    "y": 0.4349586218735595
+                  },
+                  "time": 6700.246666666673,
+                  "intensity": 0.55,
+                  "sound": false,
+                  "shake": false,
+                  "label": "volume_zero",
+                  "observedTime": 6700.246666666673
+                }
+              ]
+            },
+            {
+              "name": "intensity_zero",
+              "pass": true,
+              "before": {
+                "attempts": 12,
+                "played": 10,
+                "suppressed": 2,
+                "active": 0,
+                "contextState": "running"
+              },
+              "after": {
+                "attempts": 13,
+                "played": 10,
+                "suppressed": 3,
+                "active": 0,
+                "contextState": "running"
+              },
+              "events": [
+                {
+                  "kind": "shot",
+                  "x": 1355.385912195122,
+                  "y": 1290.8229775609757,
+                  "vector": {
+                    "x": 0.9004504413113771,
+                    "y": 0.4349586218735595
+                  },
+                  "time": 7525.956666666674,
+                  "intensity": 0,
+                  "sound": false,
+                  "shake": false,
+                  "label": "intensity_zero",
+                  "observedTime": 7525.956666666674
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "shake_off_and_zero_intensity_disable_camera_shake",
+          "pass": true,
+          "evidence": {
+            "noShake": true,
+            "noIntensity": true
+          }
+        },
+        {
+          "id": "pause_silences_voices_and_releases_fire",
+          "pass": true,
+          "evidence": {
+            "paused": {
+              "time": 10644.836666666672,
+              "hp": 64,
+              "mission": {
+                "phase": "approach",
+                "paused": true,
+                "elapsed": 10644.836666666672,
+                "upload": 793.0299999999996,
+                "wave": 1,
+                "remaining": 3,
+                "between": 0,
+                "kills": 1,
+                "hp": 64,
+                "invulnerable": 287.33000000000004
+              },
+              "action": "shoot_stand_primary",
+              "lock": null,
+              "player": {
+                "x": 1300,
+                "y": 1380,
+                "vx": 0,
+                "vy": 0
+              },
+              "held": false,
+              "bullets": 1,
+              "stats": {
+                "attempts": 16,
+                "played": 12,
+                "suppressed": 4,
+                "active": 0,
+                "contextState": "running"
+              },
+              "settings": {
+                "volume": 0.45,
+                "muted": false,
+                "shake": true,
+                "intensity": 0.55
+              },
+              "shake": false,
+              "targets": []
+            },
+            "pausedLater": {
+              "time": 10644.836666666672,
+              "hp": 64,
+              "mission": {
+                "phase": "approach",
+                "paused": true,
+                "elapsed": 10644.836666666672,
+                "upload": 793.0299999999996,
+                "wave": 1,
+                "remaining": 3,
+                "between": 0,
+                "kills": 1,
+                "hp": 64,
+                "invulnerable": 287.33000000000004
+              },
+              "action": "shoot_stand_primary",
+              "lock": null,
+              "player": {
+                "x": 1300,
+                "y": 1380,
+                "vx": 0,
+                "vy": 0
+              },
+              "held": false,
+              "bullets": 1,
+              "stats": {
+                "attempts": 16,
+                "played": 12,
+                "suppressed": 4,
+                "active": 0,
+                "contextState": "running"
+              },
+              "settings": {
+                "volume": 0.45,
+                "muted": false,
+                "shake": true,
+                "intensity": 0.55
+              },
+              "shake": false,
+              "targets": []
+            }
+          }
+        },
+        {
+          "id": "resume_does_not_resume_held_fire",
+          "pass": true
+        },
+        {
+          "id": "blur_silences_voices_pauses_and_releases_fire",
+          "pass": true,
+          "evidence": {
+            "time": 11216.196666666672,
+            "hp": 64,
+            "mission": {
+              "phase": "approach",
+              "paused": true,
+              "elapsed": 11216.196666666672,
+              "upload": 793.0299999999996,
+              "wave": 1,
+              "remaining": 3,
+              "between": 0,
+              "kills": 1,
+              "hp": 64,
+              "invulnerable": 0
+            },
+            "action": "shoot_stand_primary",
+            "lock": null,
+            "player": {
+              "x": 1300,
+              "y": 1380,
+              "vx": 0,
+              "vy": 0
+            },
+            "held": false,
+            "bullets": 2,
+            "stats": {
+              "attempts": 17,
+              "played": 13,
+              "suppressed": 4,
+              "active": 0,
+              "contextState": "running"
+            },
+            "settings": {
+              "volume": 0.45,
+              "muted": false,
+              "shake": true,
+              "intensity": 0.55
+            },
+            "shake": false,
+            "targets": []
+          }
+        },
+        {
+          "id": "focus_resume_does_not_auto_fire",
+          "pass": true
+        },
+        {
+          "id": "restart_retains_one_settings_panel_and_silence",
+          "pass": true,
+          "evidence": {
+            "settings": {
+              "volume": 0.45,
+              "muted": false,
+              "shake": true,
+              "intensity": 0.55
+            },
+            "panels": 1,
+            "controls": 4,
+            "stats": {
+              "attempts": 18,
+              "played": 14,
+              "suppressed": 4,
+              "active": 0,
+              "contextState": "running"
+            }
+          }
+        },
+        {
+          "id": "restart_does_not_duplicate_feedback_binding",
+          "pass": true,
+          "evidence": {
+            "events": [
+              {
+                "kind": "shot",
+                "x": 1372,
+                "y": 1344,
+                "vector": {
+                  "x": 0.9778024140774096,
+                  "y": 0.2095290887308735
+                },
+                "time": 241.17333333333355,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": false,
+                "label": "restarted_shot",
+                "observedTime": 241.17333333333355
+              }
+            ],
+            "before": {
+              "attempts": 18,
+              "played": 14,
+              "suppressed": 4,
+              "active": 0,
+              "contextState": "running"
+            },
+            "after": {
+              "attempts": 19,
+              "played": 15,
+              "suppressed": 4,
+              "active": 0,
+              "contextState": "running"
+            }
+          }
+        },
+        {
+          "id": "no_runtime_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "fixtures": [
+        {
+          "type": "quiet_target_positions",
+          "points": [],
+          "hp": 5,
+          "notes": "Enemy routes and attack deadlines are fixture data; updateTargets and collision stay live."
+        },
+        {
+          "type": "asset_warming",
+          "actions": [
+            "idle",
+            "shoot_stand",
+            "shoot_run",
+            "run",
+            "hit_light"
+          ],
+          "directions": [
+            "right",
+            "up_right",
+            "down_right"
+          ]
+        },
+        {
+          "type": "player_position",
+          "x": 1300,
+          "y": 1380
+        },
+        {
+          "type": "quiet_target_positions",
+          "points": [
+            {
+              "x": 1530,
+              "y": 1380
+            }
+          ],
+          "hp": 5,
+          "notes": "Enemy routes and attack deadlines are fixture data; updateTargets and collision stay live."
+        },
+        {
+          "type": "quiet_target_positions",
+          "points": [
+            {
+              "x": 1530,
+              "y": 1380
+            }
+          ],
+          "hp": 1,
+          "notes": "Enemy routes and attack deadlines are fixture data; updateTargets and collision stay live."
+        },
+        {
+          "type": "mission_kill_counter",
+          "phase": "upload",
+          "wave": 1,
+          "remaining": 4
+        },
+        {
+          "type": "quiet_target_positions",
+          "points": [],
+          "hp": 5,
+          "notes": "Enemy routes and attack deadlines are fixture data; updateTargets and collision stay live."
+        },
+        {
+          "type": "player_position",
+          "x": 800,
+          "y": 1140
+        },
+        {
+          "type": "player_position",
+          "x": 650,
+          "y": 1140
+        },
+        {
+          "type": "quiet_target_positions",
+          "points": [
+            {
+              "x": 883,
+              "y": 1112
+            }
+          ],
+          "hp": 5,
+          "notes": "Enemy routes and attack deadlines are fixture data; updateTargets and collision stay live."
+        },
+        {
+          "type": "quiet_target_positions",
+          "points": [],
+          "hp": 5,
+          "notes": "Enemy routes and attack deadlines are fixture data; updateTargets and collision stay live."
+        },
+        {
+          "type": "player_position",
+          "x": 1300,
+          "y": 1380
+        },
+        {
+          "type": "two_overlapping_hostile_projectiles",
+          "label": "hurt",
+          "hp": null,
+          "damage": 12,
+          "notes": "Live enemyShots collision; simultaneous second hit exercises invulnerability."
+        },
+        {
+          "type": "player_position",
+          "x": 1300,
+          "y": 1380
+        },
+        {
+          "type": "two_overlapping_hostile_projectiles",
+          "label": "shake_off",
+          "hp": null,
+          "damage": 12,
+          "notes": "Live enemyShots collision; simultaneous second hit exercises invulnerability."
+        },
+        {
+          "type": "two_overlapping_hostile_projectiles",
+          "label": "intensity_off",
+          "hp": null,
+          "damage": 12,
+          "notes": "Live enemyShots collision; simultaneous second hit exercises invulnerability."
+        },
+        {
+          "type": "window_blur_lifecycle_event",
+          "notes": "Dispatches browser blur event; actual input remains CDP keyboard/mouse."
+        },
+        {
+          "type": "two_overlapping_hostile_projectiles",
+          "label": "lethal",
+          "hp": 12,
+          "damage": 12,
+          "notes": "Live enemyShots collision; simultaneous second hit exercises invulnerability."
+        },
+        {
+          "type": "player_position",
+          "x": 1300,
+          "y": 1380
+        }
+      ],
+      "audioEvidence": "Web Audio context and voice accounting only; no subjective listening claim.",
+      "events": [
+        {
+          "kind": "shot",
+          "x": 1372,
+          "y": 1344,
+          "vector": {
+            "x": 0.9778024140774096,
+            "y": 0.2095290887308735
+          },
+          "time": 456.0866666666662,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "miss",
+          "observedTime": 456.0866666666662
+        },
+        {
+          "kind": "shot",
+          "x": 1355.385912195122,
+          "y": 1290.8229775609757,
+          "vector": {
+            "x": 0.8905796856974291,
+            "y": 0.4548272456912278
+          },
+          "time": 1002.9233333333348,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "hit",
+          "observedTime": 1002.9233333333348
+        },
+        {
+          "kind": "hit",
+          "x": 1501.5014500576822,
+          "y": 1365.4455281378807,
+          "vector": {
+            "x": 0.8905796856974291,
+            "y": 0.4548272456912278
+          },
+          "time": 1214.2666666666678,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "hit",
+          "observedTime": 1214.2666666666678
+        },
+        {
+          "kind": "shot",
+          "x": 1355.385912195122,
+          "y": 1290.8229775609757,
+          "vector": {
+            "x": 0.8905796856974291,
+            "y": 0.4548272456912278
+          },
+          "time": 1799.9866666666676,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "kill",
+          "observedTime": 1799.9866666666676
+        },
+        {
+          "kind": "kill",
+          "x": 1501.5014500576822,
+          "y": 1365.445528137881,
+          "vector": {
+            "x": 0.8905796856974291,
+            "y": 0.4548272456912278
+          },
+          "time": 2000.3466666666677,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "kill",
+          "observedTime": 2000.3466666666677
+        },
+        {
+          "kind": "shot",
+          "x": 855.3859121951219,
+          "y": 1050.8229775609757,
+          "vector": {
+            "x": 0.9091021541834173,
+            "y": 0.41657325077238255
+          },
+          "time": 2698.326666666667,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "cover",
+          "observedTime": 2698.326666666667
+        },
+        {
+          "kind": "cover",
+          "x": 915,
+          "y": 1078.1396374483506,
+          "vector": {
+            "x": 0.9091021541834173,
+            "y": 0.41657325077238255
+          },
+          "time": 2785.9966666666674,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "cover",
+          "observedTime": 2785.9966666666674
+        },
+        {
+          "kind": "shot",
+          "x": 705.3859121951219,
+          "y": 1050.8229775609757,
+          "vector": {
+            "x": 0.9454864736769306,
+            "y": 0.3256613702820197
+          },
+          "time": 3550.0266666666676,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "push_cover_boundary",
+          "observedTime": 3550.0266666666676
+        },
+        {
+          "kind": "hit",
+          "x": 852.744432842338,
+          "y": 1101.5788361509758,
+          "vector": {
+            "x": 0.9454864736769306,
+            "y": 0.3256613702820197
+          },
+          "time": 3747.376666666667,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "push_cover_boundary",
+          "observedTime": 3747.376666666667
+        },
+        {
+          "kind": "hurt",
+          "x": 1300,
+          "y": 1310,
+          "vector": {
+            "x": 360,
+            "y": 0
+          },
+          "time": 4348.396666666668,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": true,
+          "label": "hurt",
+          "observedTime": 4348.396666666668
+        },
+        {
+          "kind": "shot",
+          "x": 1372,
+          "y": 1344,
+          "vector": {
+            "x": 0.9778024140774096,
+            "y": 0.2095290887308735
+          },
+          "time": 5875.586666666673,
+          "intensity": 0.55,
+          "sound": false,
+          "shake": false,
+          "label": "muted",
+          "observedTime": 5875.586666666673
+        },
+        {
+          "kind": "shot",
+          "x": 1355.385912195122,
+          "y": 1290.8229775609757,
+          "vector": {
+            "x": 0.9004504413113771,
+            "y": 0.4349586218735595
+          },
+          "time": 6700.246666666673,
+          "intensity": 0.55,
+          "sound": false,
+          "shake": false,
+          "label": "volume_zero",
+          "observedTime": 6700.246666666673
+        },
+        {
+          "kind": "shot",
+          "x": 1355.385912195122,
+          "y": 1290.8229775609757,
+          "vector": {
+            "x": 0.9004504413113771,
+            "y": 0.4349586218735595
+          },
+          "time": 7525.956666666674,
+          "intensity": 0,
+          "sound": false,
+          "shake": false,
+          "label": "intensity_zero",
+          "observedTime": 7525.956666666674
+        },
+        {
+          "kind": "hurt",
+          "x": 1300,
+          "y": 1310,
+          "vector": {
+            "x": 360,
+            "y": 0
+          },
+          "time": 8964.996666666675,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "shake_off",
+          "observedTime": 8964.996666666675
+        },
+        {
+          "kind": "hurt",
+          "x": 1300,
+          "y": 1310,
+          "vector": {
+            "x": 360,
+            "y": 0
+          },
+          "time": 10206.836666666672,
+          "intensity": 0,
+          "sound": false,
+          "shake": false,
+          "label": "intensity_off",
+          "observedTime": 10206.836666666672
+        },
+        {
+          "kind": "shot",
+          "x": 1355.385912195122,
+          "y": 1290.8229775609757,
+          "vector": {
+            "x": 0.9004504413113771,
+            "y": 0.4349586218735595
+          },
+          "time": 10619.176666666672,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "pause",
+          "observedTime": 10619.176666666672
+        },
+        {
+          "kind": "shot",
+          "x": 1355.385912195122,
+          "y": 1290.8229775609757,
+          "vector": {
+            "x": 0.9004504413113771,
+            "y": 0.4349586218735595
+          },
+          "time": 11191.526666666672,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "blur",
+          "observedTime": 11191.526666666672
+        },
+        {
+          "kind": "hurt",
+          "x": 1300,
+          "y": 1310,
+          "vector": {
+            "x": 360,
+            "y": 0
+          },
+          "time": 11673.880000000034,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": true,
+          "label": "lethal",
+          "observedTime": 11673.880000000034
+        },
+        {
+          "kind": "shot",
+          "x": 1372,
+          "y": 1344,
+          "vector": {
+            "x": 0.9778024140774096,
+            "y": 0.2095290887308735
+          },
+          "time": 241.17333333333355,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "restarted_shot",
+          "observedTime": 241.17333333333355
+        }
+      ],
+      "final": {
+        "time": 691.1733333333337,
+        "hp": 100,
+        "mission": {
+          "phase": "approach",
+          "paused": true,
+          "elapsed": 691.1733333333337,
+          "upload": 0,
+          "wave": 0,
+          "remaining": 0,
+          "between": 0,
+          "kills": 0,
+          "hp": 100,
+          "invulnerable": 0
+        },
+        "action": "idle_armed_primary",
+        "lock": null,
+        "player": {
+          "x": 1300,
+          "y": 1380,
+          "vx": 0,
+          "vy": 0
+        },
+        "held": false,
+        "bullets": 1,
+        "stats": {
+          "attempts": 19,
+          "played": 15,
+          "suppressed": 4,
+          "active": 0,
+          "contextState": "running"
+        },
+        "settings": {
+          "volume": 0.45,
+          "muted": false,
+          "shake": true,
+          "intensity": 0.55
+        },
+        "shake": false,
+        "targets": []
+      },
+      "errors": []
+    },
+    {
+      "entry": "training",
+      "protocol": "http",
+      "url": "http://127.0.0.1:59228/training.html",
+      "checks": [
+        {
+          "id": "feedback_controls_ready",
+          "pass": true,
+          "evidence": {
+            "count": 1,
+            "protected": true,
+            "inputs": 4,
+            "collapsed": true,
+            "stats": {
+              "attempts": 0,
+              "played": 0,
+              "suppressed": 0,
+              "active": 0,
+              "contextState": "uninitialized"
+            }
+          }
+        },
+        {
+          "id": "real_mouse_empty_floor_emits_shot_only_and_audio_runs",
+          "pass": true,
+          "evidence": {
+            "events": [
+              {
+                "kind": "shot",
+                "x": 1372,
+                "y": 1344,
+                "vector": {
+                  "x": 0.9778024140774096,
+                  "y": 0.2095290887308735
+                },
+                "time": 592.7699999999998,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": false,
+                "label": "miss",
+                "observedTime": 592.7699999999998
+              }
+            ],
+            "before": {
+              "attempts": 0,
+              "played": 0,
+              "suppressed": 0,
+              "active": 0,
+              "contextState": "running"
+            },
+            "after": {
+              "attempts": 1,
+              "played": 1,
+              "suppressed": 0,
+              "active": 0,
+              "contextState": "running"
+            }
+          }
+        },
+        {
+          "id": "training_hit_and_kill_feedback",
+          "pass": true,
+          "evidence": {
+            "events": [
+              {
+                "kind": "shot",
+                "x": 1355.385912195122,
+                "y": 1290.8229775609757,
+                "vector": {
+                  "x": 0.8905796856974291,
+                  "y": 0.4548272456912278
+                },
+                "time": 1159.70333333333,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": false,
+                "label": "hit",
+                "observedTime": 1159.70333333333
+              },
+              {
+                "kind": "hit",
+                "x": 1501.221776855535,
+                "y": 1365.302696458392,
+                "vector": {
+                  "x": 0.8905796856974291,
+                  "y": 0.4548272456912278
+                },
+                "time": 1359.7233333333254,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": false,
+                "label": "hit",
+                "observedTime": 1359.7233333333254
+              }
+            ],
+            "trainingKill": [
+              {
+                "kind": "shot",
+                "x": 1355.385912195122,
+                "y": 1290.8229775609757,
+                "vector": {
+                  "x": 0.8905796856974291,
+                  "y": 0.4548272456912278
+                },
+                "time": 1623.0733333333194,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": false,
+                "label": "training_kill",
+                "observedTime": 1623.0733333333194
+              },
+              {
+                "kind": "kill",
+                "x": 1500.9635650634375,
+                "y": 1365.1708253186266,
+                "vector": {
+                  "x": 0.8905796856974291,
+                  "y": 0.4548272456912278
+                },
+                "time": 1823.0733333333148,
+                "intensity": 0.55,
+                "sound": true,
+                "shake": false,
+                "label": "training_kill",
+                "observedTime": 1823.0733333333148
+              }
+            ],
+            "state": {
+              "time": 1543.0633333333212,
+              "hp": 100,
+              "action": "idle_armed_primary",
+              "lock": null,
+              "player": {
+                "x": 1300,
+                "y": 1380,
+                "vx": 0,
+                "vy": 0
+              },
+              "held": false,
+              "bullets": 0,
+              "stats": {
+                "attempts": 3,
+                "played": 3,
+                "suppressed": 0,
+                "active": 0,
+                "contextState": "running"
+              },
+              "settings": {
+                "volume": 0.45,
+                "muted": false,
+                "shake": true,
+                "intensity": 0.55
+              },
+              "shake": false,
+              "targets": [
+                {
+                  "id": 9000,
+                  "x": 1530,
+                  "y": 1378.8258351323552,
+                  "hp": 1
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "settings_ui_updates_persists_and_blocks_game_input",
+          "pass": true,
+          "evidence": {
+            "settings": {
+              "volume": 0.31,
+              "muted": false,
+              "shake": true,
+              "intensity": 0.55
+            },
+            "stored": {
+              "volume": 0.31,
+              "muted": false,
+              "shake": true,
+              "intensity": 0.55
+            },
+            "shots": 3
+          }
+        },
+        {
+          "id": "no_runtime_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "fixtures": [
+        {
+          "type": "quiet_target_positions",
+          "points": [],
+          "hp": 5,
+          "notes": "Enemy routes and attack deadlines are fixture data; updateTargets and collision stay live."
+        },
+        {
+          "type": "asset_warming",
+          "actions": [
+            "idle",
+            "shoot_stand",
+            "shoot_run",
+            "run",
+            "hit_light"
+          ],
+          "directions": [
+            "right",
+            "up_right",
+            "down_right"
+          ]
+        },
+        {
+          "type": "player_position",
+          "x": 1300,
+          "y": 1380
+        },
+        {
+          "type": "quiet_target_positions",
+          "points": [
+            {
+              "x": 1530,
+              "y": 1380
+            }
+          ],
+          "hp": 2,
+          "notes": "Enemy routes and attack deadlines are fixture data; updateTargets and collision stay live."
+        }
+      ],
+      "audioEvidence": "Web Audio context and voice accounting only; no subjective listening claim.",
+      "events": [
+        {
+          "kind": "shot",
+          "x": 1372,
+          "y": 1344,
+          "vector": {
+            "x": 0.9778024140774096,
+            "y": 0.2095290887308735
+          },
+          "time": 592.7699999999998,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "miss",
+          "observedTime": 592.7699999999998
+        },
+        {
+          "kind": "shot",
+          "x": 1355.385912195122,
+          "y": 1290.8229775609757,
+          "vector": {
+            "x": 0.8905796856974291,
+            "y": 0.4548272456912278
+          },
+          "time": 1159.70333333333,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "hit",
+          "observedTime": 1159.70333333333
+        },
+        {
+          "kind": "hit",
+          "x": 1501.221776855535,
+          "y": 1365.302696458392,
+          "vector": {
+            "x": 0.8905796856974291,
+            "y": 0.4548272456912278
+          },
+          "time": 1359.7233333333254,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "hit",
+          "observedTime": 1359.7233333333254
+        },
+        {
+          "kind": "shot",
+          "x": 1355.385912195122,
+          "y": 1290.8229775609757,
+          "vector": {
+            "x": 0.8905796856974291,
+            "y": 0.4548272456912278
+          },
+          "time": 1623.0733333333194,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "training_kill",
+          "observedTime": 1623.0733333333194
+        },
+        {
+          "kind": "kill",
+          "x": 1500.9635650634375,
+          "y": 1365.1708253186266,
+          "vector": {
+            "x": 0.8905796856974291,
+            "y": 0.4548272456912278
+          },
+          "time": 1823.0733333333148,
+          "intensity": 0.55,
+          "sound": true,
+          "shake": false,
+          "label": "training_kill",
+          "observedTime": 1823.0733333333148
+        }
+      ],
+      "final": {
+        "time": 2289.783333333314,
+        "hp": 100,
+        "action": "idle_armed_primary",
+        "lock": null,
+        "player": {
+          "x": 1300,
+          "y": 1380,
+          "vx": 0,
+          "vy": 0
+        },
+        "held": false,
+        "bullets": 0,
+        "stats": {
+          "attempts": 5,
+          "played": 5,
+          "suppressed": 0,
+          "active": 0,
+          "contextState": "running"
+        },
+        "settings": {
+          "volume": 0.31,
+          "muted": false,
+          "shake": true,
+          "intensity": 0.55
+        },
+        "shake": false,
+        "targets": [
+          {
+            "id": 9000,
+            "x": 546,
+            "y": 1094.0482967450587,
+            "hp": 3
+          }
+        ]
+      },
+      "errors": []
+    }
+  ],
+  "summary": {
+    "checks": 48,
+    "failed": []
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "cameraDOF": false,
+  "filterSize": 1.5,
+  "textures": [
+    {
+      "name": "Viewer Node",
+      "size": [
+        256,
+        256
+      ],
+      "packed": false
+    },
+    {
+      "name": "外套.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "packed": true
+    },
+    {
+      "name": "头发.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "packed": true
+    },
+    {
+      "name": "脸.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "packed": true
+    },
+    {
+      "name": "衣服.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "packed": true
+    },
+    {
+      "name": "表情.png",
+      "size": [
+        1181,
+        1181
+      ],
+      "packed": true
+    }
+  ],
+  "samples": 16
+}

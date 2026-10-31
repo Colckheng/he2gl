@@ -1,0 +1,2167 @@
+{
+  "created": "2026-09-27T13:01:47.132Z",
+  "scope": "M1-01/02; file protocol; real CDP input; no controller, timeline, animation, collision or physics patch.",
+  "fixture": "Between cases only: body.reset(1300,1200), camera.centerOn, footBefore and locomotionPosition synchronized. Initial stance is default primary. No teleport inside cases. Shared browser helper uses deterministic Math.random seed 7427.",
+  "capture": "Native CDP every third rendered frame, original timestamps in VFR mp4; not a device performance benchmark.",
+  "shotObservation": "New surviving bullets observed in postupdate without wrapping fire(). Bullets destroyed in their creation update are not in the sample. Pointer sampled at observation, not independently at exact fire event.",
+  "sources": [
+    {
+      "file": "public/game.js",
+      "bytes": 81603,
+      "sha256": "bab1bc769a8299999bf93150cd8026c0fcab83e92f96d6d518e5432373975d4b"
+    },
+    {
+      "file": "public/character-3d.js",
+      "bytes": 7374,
+      "sha256": "ee64ea2003e330f182ace19b449b807747da466d9a39e790f0cc96d3c63b4ef6"
+    },
+    {
+      "file": "public/relay-scene.js",
+      "bytes": 21592,
+      "sha256": "9227c08d3ddc0abfcd3d5ddfa31d5cd852b0e3619d99347b539876aa835ffc48"
+    },
+    {
+      "file": "public/relay-ui.js",
+      "bytes": 5332,
+      "sha256": "6cb204d826ac2c6ca28a3260fefda7fde589ca003b20466840feb59beaa3c8e7"
+    },
+    {
+      "file": "public/assets/data/silverwolf_3d_actions.json",
+      "bytes": 648357,
+      "sha256": "ca19e770ac214f67ab2b33007fc5f1e64d1b69d5955c64deb23da9d2f56355b2"
+    }
+  ],
+  "pages": [
+    {
+      "entry": "training",
+      "cases": [
+        {
+          "id": "01_cold_forward_fire",
+          "label": "首次向右移动射击，无额外射击预载",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 58,
+            "durationSeconds": 1.8148698806762695,
+            "meanCaptureFps": 31.4072102947459
+          },
+          "summary": {
+            "rows": 536,
+            "actions": [
+              "idle_armed_primary",
+              "run_armed_primary",
+              "shoot_run_primary",
+              "shoot_stand_primary"
+            ],
+            "directions": [
+              "down",
+              "right"
+            ],
+            "directionChanges": 1,
+            "textures": [
+              "sw3d_idle_armed_primary_down",
+              "sw3d_run_armed_primary_right",
+              "sw3d_shoot_run_primary_right",
+              "sw3d_idle_unarmed_right",
+              "sw3d_idle_armed_primary_right"
+            ],
+            "loadingFrames": 4,
+            "movingFrames": 331,
+            "displacement": {
+              "x": 483,
+              "y": 0
+            },
+            "observedShots": 13,
+            "rayMissPx": {
+              "min": 84.69368975609746,
+              "max": 89.17707707317072
+            },
+            "trailToBulletMaxDegrees": 0,
+            "scaleConstant": true,
+            "originConstant": true,
+            "stages": [
+              {
+                "stage": "start",
+                "rows": 2,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "moving_fire",
+                "rows": 331,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "shoot_run_primary",
+                "distance": 477.75,
+                "shots": 13,
+                "paused": false
+              },
+              {
+                "stage": "settle",
+                "rows": 203,
+                "firstAction": "shoot_run_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 5.25,
+                "shots": 0,
+                "paused": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "01b_warm_forward_fire",
+          "label": "同输入紧接着重复，用于区分首次加载与动作问题",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 58,
+            "durationSeconds": 1.7347350120544434,
+            "meanCaptureFps": 32.858044372145926
+          },
+          "summary": {
+            "rows": 512,
+            "actions": [
+              "idle_armed_primary",
+              "run_armed_primary",
+              "shoot_run_primary",
+              "shoot_stand_primary"
+            ],
+            "directions": [
+              "right"
+            ],
+            "directionChanges": 0,
+            "textures": [
+              "sw3d_idle_armed_primary_right",
+              "sw3d_run_armed_primary_right",
+              "sw3d_shoot_run_primary_right",
+              "sw3d_shoot_stand_primary_right"
+            ],
+            "loadingFrames": 0,
+            "movingFrames": 311,
+            "displacement": {
+              "x": 467.25,
+              "y": 0
+            },
+            "observedShots": 13,
+            "rayMissPx": {
+              "min": 89.17707707317072,
+              "max": 89.17707707317072
+            },
+            "trailToBulletMaxDegrees": 0,
+            "scaleConstant": true,
+            "originConstant": true,
+            "stages": [
+              {
+                "stage": "start",
+                "rows": 2,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "moving_fire",
+                "rows": 311,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "shoot_run_primary",
+                "distance": 462,
+                "shots": 13,
+                "paused": false
+              },
+              {
+                "stage": "settle",
+                "rows": 199,
+                "firstAction": "shoot_run_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 5.25,
+                "shots": 0,
+                "paused": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "02_forward",
+          "label": "瞄准右，向右前进",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 61,
+            "durationSeconds": 1.7069900035858154,
+            "meanCaptureFps": 35.14959072634289
+          },
+          "summary": {
+            "rows": 515,
+            "actions": [
+              "idle_armed_primary",
+              "run_armed_primary"
+            ],
+            "directions": [
+              "right"
+            ],
+            "directionChanges": 0,
+            "textures": [
+              "sw3d_idle_armed_primary_right",
+              "sw3d_run_armed_primary_right",
+              "sw3d_stop_primary_right"
+            ],
+            "loadingFrames": 0,
+            "movingFrames": 302,
+            "displacement": {
+              "x": 451.5,
+              "y": 0
+            },
+            "observedShots": 0,
+            "rayMissPx": null,
+            "trailToBulletMaxDegrees": null,
+            "scaleConstant": true,
+            "originConstant": true,
+            "stages": [
+              {
+                "stage": "start",
+                "rows": 2,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "moving",
+                "rows": 302,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "run_armed_primary",
+                "distance": 451.5,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "settle",
+                "rows": 211,
+                "firstAction": "run_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "03_backward_fire",
+          "label": "瞄准右，向左倒退射击",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 57,
+            "durationSeconds": 1.671463966369629,
+            "meanCaptureFps": 33.503564017374764
+          },
+          "summary": {
+            "rows": 573,
+            "actions": [
+              "idle_armed_primary",
+              "run_armed_primary",
+              "shoot_run_primary",
+              "shoot_stand_primary"
+            ],
+            "directions": [
+              "right"
+            ],
+            "directionChanges": 0,
+            "textures": [
+              "sw3d_idle_armed_primary_right",
+              "sw3d_run_armed_primary_right",
+              "sw3d_shoot_run_primary_right",
+              "sw3d_shoot_stand_primary_right"
+            ],
+            "loadingFrames": 0,
+            "movingFrames": 350,
+            "displacement": {
+              "x": -456.75,
+              "y": 0
+            },
+            "observedShots": 12,
+            "rayMissPx": {
+              "min": 89.17707707317072,
+              "max": 89.17707707317072
+            },
+            "trailToBulletMaxDegrees": 0,
+            "scaleConstant": true,
+            "originConstant": true,
+            "stages": [
+              {
+                "stage": "start",
+                "rows": 2,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "moving_fire",
+                "rows": 350,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "shoot_run_primary",
+                "distance": 451.5,
+                "shots": 12,
+                "paused": false
+              },
+              {
+                "stage": "settle",
+                "rows": 221,
+                "firstAction": "shoot_run_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 5.25,
+                "shots": 0,
+                "paused": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "04_left_strafe_fire",
+          "label": "瞄准右，向上左侧移射击",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 49,
+            "durationSeconds": 1.444728136062622,
+            "meanCaptureFps": 33.22424392648461
+          },
+          "summary": {
+            "rows": 500,
+            "actions": [
+              "idle_armed_primary",
+              "run_armed_primary",
+              "shoot_run_primary",
+              "shoot_stand_primary"
+            ],
+            "directions": [
+              "right"
+            ],
+            "directionChanges": 0,
+            "textures": [
+              "sw3d_idle_armed_primary_right",
+              "sw3d_run_armed_primary_right",
+              "sw3d_shoot_run_primary_right",
+              "sw3d_shoot_stand_primary_right"
+            ],
+            "loadingFrames": 0,
+            "movingFrames": 283,
+            "displacement": {
+              "x": 0,
+              "y": -372.75
+            },
+            "observedShots": 10,
+            "rayMissPx": {
+              "min": 88.74026728368305,
+              "max": 90.39874922213338
+            },
+            "trailToBulletMaxDegrees": 1.2169806596968276e-13,
+            "scaleConstant": true,
+            "originConstant": true,
+            "stages": [
+              {
+                "stage": "start",
+                "rows": 2,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "moving_fire",
+                "rows": 283,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "shoot_run_primary",
+                "distance": 367.5,
+                "shots": 10,
+                "paused": false
+              },
+              {
+                "stage": "settle",
+                "rows": 215,
+                "firstAction": "shoot_run_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 5.25,
+                "shots": 0,
+                "paused": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "05_right_strafe_fire",
+          "label": "瞄准右，向下右侧移射击",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 48,
+            "durationSeconds": 1.3895230293273926,
+            "meanCaptureFps": 33.82455634632457
+          },
+          "summary": {
+            "rows": 447,
+            "actions": [
+              "idle_armed_primary",
+              "run_armed_primary",
+              "shoot_run_primary",
+              "shoot_stand_primary"
+            ],
+            "directions": [
+              "right"
+            ],
+            "directionChanges": 0,
+            "textures": [
+              "sw3d_idle_armed_primary_right",
+              "sw3d_run_armed_primary_right",
+              "sw3d_shoot_run_primary_right",
+              "sw3d_shoot_stand_primary_right"
+            ],
+            "loadingFrames": 0,
+            "movingFrames": 256,
+            "displacement": {
+              "x": 0,
+              "y": 357
+            },
+            "observedShots": 10,
+            "rayMissPx": {
+              "min": 80.66513909117747,
+              "max": 89.30099452985246
+            },
+            "trailToBulletMaxDegrees": 1.5325251636209703e-13,
+            "scaleConstant": true,
+            "originConstant": true,
+            "stages": [
+              {
+                "stage": "start",
+                "rows": 2,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "moving_fire",
+                "rows": 256,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "shoot_run_primary",
+                "distance": 351.75,
+                "shots": 10,
+                "paused": false
+              },
+              {
+                "stage": "settle",
+                "rows": 189,
+                "firstAction": "shoot_run_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 5.25,
+                "shots": 0,
+                "paused": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "06_circular_aim",
+          "label": "向右移动，鼠标连续绕身瞄准射击",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 68,
+            "durationSeconds": 2.058558940887451,
+            "meanCaptureFps": 32.547039907011886
+          },
+          "summary": {
+            "rows": 613,
+            "actions": [
+              "idle_armed_primary",
+              "run_armed_primary",
+              "shoot_run_primary",
+              "shoot_stand_primary"
+            ],
+            "directions": [
+              "down_right",
+              "right",
+              "down",
+              "down_left",
+              "left",
+              "up_left",
+              "up",
+              "up_right"
+            ],
+            "directionChanges": 9,
+            "textures": [
+              "sw3d_idle_armed_primary_down_right",
+              "sw3d_run_armed_primary_down_right",
+              "sw3d_shoot_run_primary_right",
+              "sw3d_shoot_run_primary_down_right",
+              "sw3d_run_armed_primary_down",
+              "sw3d_shoot_run_primary_down",
+              "sw3d_run_armed_primary_down_left",
+              "sw3d_shoot_run_primary_down_left",
+              "sw3d_run_armed_primary_left",
+              "sw3d_shoot_run_primary_left",
+              "sw3d_run_armed_primary_up_left",
+              "sw3d_shoot_run_primary_up_left",
+              "sw3d_run_armed_primary_up",
+              "sw3d_shoot_run_primary_up",
+              "sw3d_run_armed_primary_up_right",
+              "sw3d_shoot_run_primary_up_right",
+              "sw3d_run_armed_primary_right",
+              "sw3d_idle_unarmed_right",
+              "sw3d_shoot_stand_primary_right",
+              "sw3d_idle_armed_primary_right"
+            ],
+            "loadingFrames": 16,
+            "movingFrames": 390,
+            "displacement": {
+              "x": 561.75,
+              "y": 0
+            },
+            "observedShots": 15,
+            "rayMissPx": {
+              "min": 9.8755541102759,
+              "max": 110.99349938156814
+            },
+            "trailToBulletMaxDegrees": 2.0087713777664348e-13,
+            "scaleConstant": true,
+            "originConstant": true,
+            "stages": [
+              {
+                "stage": "start",
+                "rows": 2,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "circle",
+                "rows": 390,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "shoot_run_primary",
+                "distance": 556.5,
+                "shots": 15,
+                "paused": false
+              },
+              {
+                "stage": "settle",
+                "rows": 221,
+                "firstAction": "shoot_run_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 5.25,
+                "shots": 0,
+                "paused": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "07_direction_boundary",
+          "label": "静止，22.5度方向边界两侧约0.7度往返",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 59,
+            "durationSeconds": 1.773772954940796,
+            "meanCaptureFps": 32.698660692983616
+          },
+          "summary": {
+            "rows": 526,
+            "actions": [
+              "idle_armed_primary"
+            ],
+            "directions": [
+              "right",
+              "down_right"
+            ],
+            "directionChanges": 20,
+            "textures": [
+              "sw3d_idle_armed_primary_right",
+              "sw3d_idle_armed_primary_down_right"
+            ],
+            "loadingFrames": 0,
+            "movingFrames": 0,
+            "displacement": {
+              "x": 0,
+              "y": 0
+            },
+            "observedShots": 0,
+            "rayMissPx": null,
+            "trailToBulletMaxDegrees": null,
+            "scaleConstant": true,
+            "originConstant": true,
+            "stages": [
+              {
+                "stage": "start",
+                "rows": 4,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "jitter",
+                "rows": 350,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "settle",
+                "rows": 172,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "08_near_pointer",
+          "label": "静止，鼠标在角色注册点左右2px往返并射击",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 56,
+            "durationSeconds": 1.6534700393676758,
+            "meanCaptureFps": 33.263378646421216
+          },
+          "summary": {
+            "rows": 509,
+            "actions": [
+              "idle_armed_primary",
+              "shoot_stand_primary"
+            ],
+            "directions": [
+              "right",
+              "left"
+            ],
+            "directionChanges": 20,
+            "textures": [
+              "sw3d_idle_armed_primary_right",
+              "sw3d_shoot_stand_primary_right",
+              "sw3d_idle_unarmed_left",
+              "sw3d_shoot_stand_primary_left"
+            ],
+            "loadingFrames": 2,
+            "movingFrames": 0,
+            "displacement": {
+              "x": 0,
+              "y": 0
+            },
+            "observedShots": 12,
+            "rayMissPx": {
+              "min": 103.9355422942293,
+              "max": 119.54373362504931
+            },
+            "trailToBulletMaxDegrees": 0,
+            "scaleConstant": true,
+            "originConstant": true,
+            "stages": [
+              {
+                "stage": "start",
+                "rows": 2,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "near",
+                "rows": 310,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "shoot_stand_primary",
+                "distance": 0,
+                "shots": 12,
+                "paused": false
+              },
+              {
+                "stage": "settle",
+                "rows": 197,
+                "firstAction": "shoot_stand_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "09_release_move_fire_held",
+          "label": "跑射→松移动键仍按住射击",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 63,
+            "durationSeconds": 1.8269128799438477,
+            "meanCaptureFps": 33.93703152495463
+          },
+          "summary": {
+            "rows": 602,
+            "actions": [
+              "idle_armed_primary",
+              "run_armed_primary",
+              "shoot_run_primary",
+              "shoot_stand_primary"
+            ],
+            "directions": [
+              "right"
+            ],
+            "directionChanges": 0,
+            "textures": [
+              "sw3d_idle_armed_primary_right",
+              "sw3d_run_armed_primary_right",
+              "sw3d_shoot_run_primary_right",
+              "sw3d_shoot_stand_primary_right"
+            ],
+            "loadingFrames": 0,
+            "movingFrames": 186,
+            "displacement": {
+              "x": 246.75,
+              "y": 0
+            },
+            "observedShots": 14,
+            "rayMissPx": {
+              "min": 89.17707707317072,
+              "max": 89.17707707317072
+            },
+            "trailToBulletMaxDegrees": 0,
+            "scaleConstant": true,
+            "originConstant": true,
+            "stages": [
+              {
+                "stage": "start",
+                "rows": 2,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "moving_fire",
+                "rows": 186,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "shoot_run_primary",
+                "distance": 246.75,
+                "shots": 7,
+                "paused": false
+              },
+              {
+                "stage": "release_move",
+                "rows": 210,
+                "firstAction": "shoot_run_primary",
+                "lastAction": "shoot_stand_primary",
+                "distance": 0,
+                "shots": 7,
+                "paused": false
+              },
+              {
+                "stage": "settle",
+                "rows": 204,
+                "firstAction": "shoot_stand_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "10_release_fire_move_held",
+          "label": "跑射→松射击仍按住移动",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 63,
+            "durationSeconds": 1.8034751415252686,
+            "meanCaptureFps": 34.37807296171779
+          },
+          "summary": {
+            "rows": 617,
+            "actions": [
+              "idle_armed_primary",
+              "run_armed_primary",
+              "shoot_run_primary"
+            ],
+            "directions": [
+              "right"
+            ],
+            "directionChanges": 0,
+            "textures": [
+              "sw3d_idle_armed_primary_right",
+              "sw3d_run_armed_primary_right",
+              "sw3d_shoot_run_primary_right",
+              "sw3d_stop_primary_right"
+            ],
+            "loadingFrames": 0,
+            "movingFrames": 380,
+            "displacement": {
+              "x": 488.25,
+              "y": 0
+            },
+            "observedShots": 7,
+            "rayMissPx": {
+              "min": 89.17707707317072,
+              "max": 89.17707707317072
+            },
+            "trailToBulletMaxDegrees": 0,
+            "scaleConstant": true,
+            "originConstant": true,
+            "stages": [
+              {
+                "stage": "start",
+                "rows": 2,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "moving_fire",
+                "rows": 190,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "shoot_run_primary",
+                "distance": 241.5,
+                "shots": 7,
+                "paused": false
+              },
+              {
+                "stage": "release_fire",
+                "rows": 190,
+                "firstAction": "shoot_run_primary",
+                "lastAction": "run_armed_primary",
+                "distance": 241.5,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "settle",
+                "rows": 235,
+                "firstAction": "run_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 5.25,
+                "shots": 0,
+                "paused": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "12_blur_return",
+          "label": "同时移动射击，真实切换浏览器目标，外部松键后回到游戏",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 45,
+            "durationSeconds": 1.8339459896087646,
+            "meanCaptureFps": 23.99198245166779
+          },
+          "summary": {
+            "rows": 462,
+            "actions": [
+              "idle_armed_primary",
+              "run_armed_primary",
+              "shoot_run_primary"
+            ],
+            "directions": [
+              "right"
+            ],
+            "directionChanges": 0,
+            "textures": [
+              "sw3d_idle_armed_primary_right",
+              "sw3d_run_armed_primary_right",
+              "sw3d_shoot_run_primary_right"
+            ],
+            "loadingFrames": 0,
+            "movingFrames": 459,
+            "displacement": {
+              "x": 582.75,
+              "y": 0
+            },
+            "observedShots": 9,
+            "rayMissPx": {
+              "min": 89.17707707317072,
+              "max": 89.17707707317072
+            },
+            "trailToBulletMaxDegrees": 0,
+            "scaleConstant": true,
+            "originConstant": true,
+            "stages": [
+              {
+                "stage": "start",
+                "rows": 2,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "moving_fire",
+                "rows": 120,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "shoot_run_primary",
+                "distance": 157.5,
+                "shots": 5,
+                "paused": false
+              },
+              {
+                "stage": "blurred",
+                "rows": 5,
+                "firstAction": "shoot_run_primary",
+                "lastAction": "shoot_run_primary",
+                "distance": 5.25,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "returned",
+                "rows": 132,
+                "firstAction": "shoot_run_primary",
+                "lastAction": "shoot_run_primary",
+                "distance": 168,
+                "shots": 4,
+                "paused": false
+              },
+              {
+                "stage": "settle",
+                "rows": 203,
+                "firstAction": "shoot_run_primary",
+                "lastAction": "run_armed_primary",
+                "distance": 252,
+                "shots": 0,
+                "paused": false
+              }
+            ]
+          }
+        }
+      ],
+      "errors": [],
+      "events": [
+        {
+          "type": "visibility",
+          "hidden": true,
+          "wall": 31164.89999999851,
+          "time": 30199.866666666603
+        },
+        {
+          "type": "visibility",
+          "hidden": false,
+          "wall": 31681.89999999851,
+          "time": 30199.866666666603
+        }
+      ]
+    },
+    {
+      "entry": "index",
+      "cases": [
+        {
+          "id": "01_cold_forward_fire",
+          "label": "首次向右移动射击，无额外射击预载",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 62,
+            "durationSeconds": 2.006295919418335,
+            "meanCaptureFps": 30.40428852473822
+          },
+          "summary": {
+            "rows": 808,
+            "actions": [
+              "idle_armed_primary",
+              "run_armed_primary",
+              "shoot_run_primary",
+              "shoot_stand_primary"
+            ],
+            "directions": [
+              "down",
+              "right"
+            ],
+            "directionChanges": 1,
+            "textures": [
+              "sw3d_idle_armed_primary_down",
+              "sw3d_run_armed_primary_right",
+              "sw3d_shoot_run_primary_right",
+              "sw3d_idle_unarmed_right",
+              "sw3d_idle_armed_primary_right"
+            ],
+            "loadingFrames": 4,
+            "movingFrames": 515,
+            "displacement": {
+              "x": 551.25,
+              "y": 0
+            },
+            "observedShots": 7,
+            "rayMissPx": {
+              "min": 0,
+              "max": 1.4210854715202004e-14
+            },
+            "trailToBulletMaxDegrees": 26.67042032972678,
+            "scaleConstant": true,
+            "originConstant": true,
+            "stages": [
+              {
+                "stage": "start",
+                "rows": 1,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "moving_fire",
+                "rows": 514,
+                "firstAction": "run_armed_primary",
+                "lastAction": "shoot_run_primary",
+                "distance": 551.25,
+                "shots": 7,
+                "paused": false
+              },
+              {
+                "stage": "settle",
+                "rows": 293,
+                "firstAction": "shoot_run_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "01b_warm_forward_fire",
+          "label": "同输入紧接着重复，用于区分首次加载与动作问题",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 62,
+            "durationSeconds": 2.0094847679138184,
+            "meanCaptureFps": 30.35604000289498
+          },
+          "summary": {
+            "rows": 817,
+            "actions": [
+              "idle_armed_primary",
+              "run_armed_primary",
+              "shoot_run_primary",
+              "shoot_stand_primary"
+            ],
+            "directions": [
+              "right"
+            ],
+            "directionChanges": 0,
+            "textures": [
+              "sw3d_idle_armed_primary_right",
+              "sw3d_run_armed_primary_right",
+              "sw3d_shoot_run_primary_right",
+              "sw3d_shoot_stand_primary_right"
+            ],
+            "loadingFrames": 0,
+            "movingFrames": 512,
+            "displacement": {
+              "x": 540.75,
+              "y": 0
+            },
+            "observedShots": 7,
+            "rayMissPx": {
+              "min": 0,
+              "max": 1.4210854715202004e-14
+            },
+            "trailToBulletMaxDegrees": 26.78102706769086,
+            "scaleConstant": true,
+            "originConstant": true,
+            "stages": [
+              {
+                "stage": "start",
+                "rows": 1,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "moving_fire",
+                "rows": 510,
+                "firstAction": "run_armed_primary",
+                "lastAction": "shoot_run_primary",
+                "distance": 540.75,
+                "shots": 7,
+                "paused": false
+              },
+              {
+                "stage": "settle",
+                "rows": 306,
+                "firstAction": "shoot_run_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "02_forward",
+          "label": "瞄准右，向右前进",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 59,
+            "durationSeconds": 1.9461629390716553,
+            "meanCaptureFps": 29.80223229801444
+          },
+          "summary": {
+            "rows": 784,
+            "actions": [
+              "idle_armed_primary",
+              "run_armed_primary"
+            ],
+            "directions": [
+              "right"
+            ],
+            "directionChanges": 0,
+            "textures": [
+              "sw3d_idle_armed_primary_right",
+              "sw3d_run_armed_primary_right",
+              "sw3d_stop_primary_right"
+            ],
+            "loadingFrames": 0,
+            "movingFrames": 499,
+            "displacement": {
+              "x": 530.25,
+              "y": 0
+            },
+            "observedShots": 0,
+            "rayMissPx": null,
+            "trailToBulletMaxDegrees": null,
+            "scaleConstant": true,
+            "originConstant": true,
+            "stages": [
+              {
+                "stage": "start",
+                "rows": 1,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "moving",
+                "rows": 498,
+                "firstAction": "run_armed_primary",
+                "lastAction": "run_armed_primary",
+                "distance": 525,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "settle",
+                "rows": 285,
+                "firstAction": "run_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 5.25,
+                "shots": 0,
+                "paused": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "03_backward_fire",
+          "label": "瞄准右，向左倒退射击",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 58,
+            "durationSeconds": 1.9099199771881104,
+            "meanCaptureFps": 29.84418231172101
+          },
+          "summary": {
+            "rows": 764,
+            "actions": [
+              "idle_armed_primary",
+              "run_armed_primary",
+              "shoot_run_primary",
+              "shoot_stand_primary"
+            ],
+            "directions": [
+              "right"
+            ],
+            "directionChanges": 0,
+            "textures": [
+              "sw3d_idle_armed_primary_right",
+              "sw3d_run_armed_primary_right",
+              "sw3d_shoot_run_primary_right",
+              "sw3d_shoot_stand_primary_right"
+            ],
+            "loadingFrames": 0,
+            "movingFrames": 427,
+            "displacement": {
+              "x": -138.9931863727454,
+              "y": 0
+            },
+            "observedShots": 14,
+            "rayMissPx": {
+              "min": 0,
+              "max": 1.4210854715202004e-14
+            },
+            "trailToBulletMaxDegrees": 26.72785929226042,
+            "scaleConstant": true,
+            "originConstant": true,
+            "stages": [
+              {
+                "stage": "start",
+                "rows": 1,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "moving_fire",
+                "rows": 502,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "shoot_run_primary",
+                "distance": 138.9931863727454,
+                "shots": 14,
+                "paused": false
+              },
+              {
+                "stage": "settle",
+                "rows": 261,
+                "firstAction": "shoot_run_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "04_left_strafe_fire",
+          "label": "瞄准右，向上左侧移射击",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 51,
+            "durationSeconds": 1.656080961227417,
+            "meanCaptureFps": 30.191760650966074
+          },
+          "summary": {
+            "rows": 709,
+            "actions": [
+              "idle_armed_primary",
+              "run_armed_primary",
+              "shoot_run_primary",
+              "shoot_stand_primary"
+            ],
+            "directions": [
+              "right"
+            ],
+            "directionChanges": 0,
+            "textures": [
+              "sw3d_idle_armed_primary_right",
+              "sw3d_run_armed_primary_right",
+              "sw3d_shoot_run_primary_right",
+              "sw3d_shoot_stand_primary_right"
+            ],
+            "loadingFrames": 0,
+            "movingFrames": 402,
+            "displacement": {
+              "x": 0,
+              "y": -378.9995991983968
+            },
+            "observedShots": 9,
+            "rayMissPx": {
+              "min": 0,
+              "max": 1.4210854715202004e-14
+            },
+            "trailToBulletMaxDegrees": 26.294265237216337,
+            "scaleConstant": true,
+            "originConstant": true,
+            "stages": [
+              {
+                "stage": "start",
+                "rows": 1,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "moving_fire",
+                "rows": 413,
+                "firstAction": "run_armed_primary",
+                "lastAction": "shoot_run_primary",
+                "distance": 378.9995991983968,
+                "shots": 9,
+                "paused": false
+              },
+              {
+                "stage": "settle",
+                "rows": 295,
+                "firstAction": "shoot_run_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "05_right_strafe_fire",
+          "label": "瞄准右，向下右侧移射击",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 47,
+            "durationSeconds": 1.5428690910339355,
+            "meanCaptureFps": 29.814583925052023
+          },
+          "summary": {
+            "rows": 648,
+            "actions": [
+              "idle_armed_primary",
+              "run_armed_primary",
+              "shoot_run_primary",
+              "shoot_stand_primary"
+            ],
+            "directions": [
+              "right"
+            ],
+            "directionChanges": 0,
+            "textures": [
+              "sw3d_idle_armed_primary_right",
+              "sw3d_run_armed_primary_right",
+              "sw3d_shoot_run_primary_right",
+              "sw3d_shoot_stand_primary_right"
+            ],
+            "loadingFrames": 0,
+            "movingFrames": 388,
+            "displacement": {
+              "x": 0,
+              "y": 379.20000000000005
+            },
+            "observedShots": 11,
+            "rayMissPx": {
+              "min": 0,
+              "max": 1.4210854715202004e-14
+            },
+            "trailToBulletMaxDegrees": 26.302260256112284,
+            "scaleConstant": true,
+            "originConstant": true,
+            "stages": [
+              {
+                "stage": "start",
+                "rows": 2,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "moving_fire",
+                "rows": 387,
+                "firstAction": "run_armed_primary",
+                "lastAction": "shoot_run_primary",
+                "distance": 379.20000000000005,
+                "shots": 11,
+                "paused": false
+              },
+              {
+                "stage": "settle",
+                "rows": 259,
+                "firstAction": "shoot_run_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "06_circular_aim",
+          "label": "向右移动，鼠标连续绕身瞄准射击",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 73,
+            "durationSeconds": 2.328425884246826,
+            "meanCaptureFps": 30.922178149247717
+          },
+          "summary": {
+            "rows": 914,
+            "actions": [
+              "idle_armed_primary",
+              "run_armed_primary",
+              "shoot_run_primary",
+              "shoot_stand_primary"
+            ],
+            "directions": [
+              "down_right",
+              "right",
+              "down",
+              "down_left",
+              "left",
+              "up_left",
+              "up",
+              "up_right"
+            ],
+            "directionChanges": 9,
+            "textures": [
+              "sw3d_idle_armed_primary_down_right",
+              "sw3d_run_armed_primary_down_right",
+              "sw3d_shoot_run_primary_right",
+              "sw3d_shoot_run_primary_down_right",
+              "sw3d_run_armed_primary_down",
+              "sw3d_shoot_run_primary_down",
+              "sw3d_run_armed_primary_down_left",
+              "sw3d_shoot_run_primary_down_left",
+              "sw3d_run_armed_primary_left",
+              "sw3d_shoot_run_primary_left",
+              "sw3d_run_armed_primary_up_left",
+              "sw3d_shoot_run_primary_up_left",
+              "sw3d_run_armed_primary_up",
+              "sw3d_shoot_run_primary_up",
+              "sw3d_run_armed_primary_up_right",
+              "sw3d_shoot_run_primary_up_right",
+              "sw3d_run_armed_primary_right",
+              "sw3d_idle_unarmed_right",
+              "sw3d_idle_armed_primary_right"
+            ],
+            "loadingFrames": 35,
+            "movingFrames": 567,
+            "displacement": {
+              "x": 651,
+              "y": 0
+            },
+            "observedShots": 10,
+            "rayMissPx": {
+              "min": 0,
+              "max": 2.842170943040401e-14
+            },
+            "trailToBulletMaxDegrees": 39.105370918684535,
+            "scaleConstant": true,
+            "originConstant": true,
+            "stages": [
+              {
+                "stage": "start",
+                "rows": 1,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "circle",
+                "rows": 566,
+                "firstAction": "run_armed_primary",
+                "lastAction": "shoot_run_primary",
+                "distance": 651,
+                "shots": 10,
+                "paused": false
+              },
+              {
+                "stage": "settle",
+                "rows": 347,
+                "firstAction": "shoot_run_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "07_direction_boundary",
+          "label": "静止，22.5度方向边界两侧约0.7度往返",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 62,
+            "durationSeconds": 1.9906580448150635,
+            "meanCaptureFps": 30.64313338942502
+          },
+          "summary": {
+            "rows": 757,
+            "actions": [
+              "idle_armed_primary"
+            ],
+            "directions": [
+              "right",
+              "down_right"
+            ],
+            "directionChanges": 22,
+            "textures": [
+              "sw3d_idle_armed_primary_right",
+              "sw3d_idle_armed_primary_down_right"
+            ],
+            "loadingFrames": 0,
+            "movingFrames": 0,
+            "displacement": {
+              "x": 0,
+              "y": 0
+            },
+            "observedShots": 0,
+            "rayMissPx": null,
+            "trailToBulletMaxDegrees": null,
+            "scaleConstant": true,
+            "originConstant": true,
+            "stages": [
+              {
+                "stage": "start",
+                "rows": 1,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "jitter",
+                "rows": 505,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "settle",
+                "rows": 251,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "08_near_pointer",
+          "label": "静止，鼠标在角色注册点左右2px往返并射击",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 57,
+            "durationSeconds": 1.831855058670044,
+            "meanCaptureFps": 30.57010418753157
+          },
+          "summary": {
+            "rows": 705,
+            "actions": [
+              "idle_armed_primary",
+              "shoot_stand_primary"
+            ],
+            "directions": [
+              "right",
+              "left"
+            ],
+            "directionChanges": 22,
+            "textures": [
+              "sw3d_idle_armed_primary_right",
+              "sw3d_shoot_stand_primary_right",
+              "sw3d_idle_unarmed_left",
+              "sw3d_shoot_stand_primary_left"
+            ],
+            "loadingFrames": 3,
+            "movingFrames": 0,
+            "displacement": {
+              "x": 0,
+              "y": 0
+            },
+            "observedShots": 14,
+            "rayMissPx": {
+              "min": 0,
+              "max": 7.105427357601002e-15
+            },
+            "trailToBulletMaxDegrees": 122.85041052167402,
+            "scaleConstant": true,
+            "originConstant": true,
+            "stages": [
+              {
+                "stage": "start",
+                "rows": 1,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "near",
+                "rows": 477,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "shoot_stand_primary",
+                "distance": 0,
+                "shots": 14,
+                "paused": false
+              },
+              {
+                "stage": "settle",
+                "rows": 227,
+                "firstAction": "shoot_stand_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "09_release_move_fire_held",
+          "label": "跑射→松移动键仍按住射击",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 63,
+            "durationSeconds": 2.043606996536255,
+            "meanCaptureFps": 30.338514256941224
+          },
+          "summary": {
+            "rows": 815,
+            "actions": [
+              "idle_armed_primary",
+              "run_armed_primary",
+              "shoot_run_primary",
+              "shoot_stand_primary"
+            ],
+            "directions": [
+              "right"
+            ],
+            "directionChanges": 0,
+            "textures": [
+              "sw3d_idle_armed_primary_right",
+              "sw3d_run_armed_primary_right",
+              "sw3d_shoot_run_primary_right",
+              "sw3d_shoot_stand_primary_right"
+            ],
+            "loadingFrames": 0,
+            "movingFrames": 237,
+            "displacement": {
+              "x": 246.75,
+              "y": 0
+            },
+            "observedShots": 7,
+            "rayMissPx": {
+              "min": 0,
+              "max": 1.4210854715202004e-14
+            },
+            "trailToBulletMaxDegrees": 26.965493042542626,
+            "scaleConstant": true,
+            "originConstant": true,
+            "stages": [
+              {
+                "stage": "start",
+                "rows": 1,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "moving_fire",
+                "rows": 237,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "shoot_run_primary",
+                "distance": 246.75,
+                "shots": 7,
+                "paused": false
+              },
+              {
+                "stage": "release_move",
+                "rows": 293,
+                "firstAction": "shoot_run_primary",
+                "lastAction": "shoot_stand_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "settle",
+                "rows": 284,
+                "firstAction": "shoot_stand_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "10_release_fire_move_held",
+          "label": "跑射→松射击仍按住移动",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 64,
+            "durationSeconds": 2.05908203125,
+            "meanCaptureFps": 30.596158406450083
+          },
+          "summary": {
+            "rows": 854,
+            "actions": [
+              "idle_armed_primary",
+              "run_armed_primary",
+              "shoot_run_primary"
+            ],
+            "directions": [
+              "right"
+            ],
+            "directionChanges": 0,
+            "textures": [
+              "sw3d_idle_armed_primary_right",
+              "sw3d_run_armed_primary_right",
+              "sw3d_shoot_run_primary_right",
+              "sw3d_stop_primary_right"
+            ],
+            "loadingFrames": 0,
+            "movingFrames": 523,
+            "displacement": {
+              "x": 556.5,
+              "y": 0
+            },
+            "observedShots": 7,
+            "rayMissPx": {
+              "min": 0,
+              "max": 1.4210854715202004e-14
+            },
+            "trailToBulletMaxDegrees": 27.012796805017956,
+            "scaleConstant": true,
+            "originConstant": true,
+            "stages": [
+              {
+                "stage": "start",
+                "rows": 1,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "moving_fire",
+                "rows": 226,
+                "firstAction": "run_armed_primary",
+                "lastAction": "shoot_run_primary",
+                "distance": 241.5,
+                "shots": 7,
+                "paused": false
+              },
+              {
+                "stage": "release_fire",
+                "rows": 295,
+                "firstAction": "run_armed_primary",
+                "lastAction": "run_armed_primary",
+                "distance": 315,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "settle",
+                "rows": 332,
+                "firstAction": "run_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "11_pause_resume",
+          "label": "同时移动射击，Esc暂停，暂停中松键，Esc恢复",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 72,
+            "durationSeconds": 2.284749984741211,
+            "meanCaptureFps": 31.07561023051808
+          },
+          "summary": {
+            "rows": 850,
+            "actions": [
+              "idle_armed_primary",
+              "run_armed_primary",
+              "shoot_run_primary"
+            ],
+            "directions": [
+              "right"
+            ],
+            "directionChanges": 0,
+            "textures": [
+              "sw3d_idle_armed_primary_right",
+              "sw3d_run_armed_primary_right",
+              "sw3d_shoot_run_primary_right",
+              "sw3d_stop_primary_right"
+            ],
+            "loadingFrames": 0,
+            "movingFrames": 147,
+            "displacement": {
+              "x": 157.5,
+              "y": 0
+            },
+            "observedShots": 5,
+            "rayMissPx": {
+              "min": 0,
+              "max": 1.4210854715202004e-14
+            },
+            "trailToBulletMaxDegrees": 26.918020550138962,
+            "scaleConstant": true,
+            "originConstant": true,
+            "stages": [
+              {
+                "stage": "start",
+                "rows": 1,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "moving_fire",
+                "rows": 146,
+                "firstAction": "run_armed_primary",
+                "lastAction": "shoot_run_primary",
+                "distance": 152.25,
+                "shots": 4,
+                "paused": false
+              },
+              {
+                "stage": "paused",
+                "rows": 155,
+                "firstAction": "shoot_run_primary",
+                "lastAction": "shoot_run_primary",
+                "distance": 5.25,
+                "shots": 1,
+                "paused": true
+              },
+              {
+                "stage": "resumed",
+                "rows": 295,
+                "firstAction": "shoot_run_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": true
+              },
+              {
+                "stage": "settle",
+                "rows": 253,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "12_blur_return",
+          "label": "同时移动射击，真实切换浏览器目标，外部松键后回到游戏",
+          "beforeCache": {
+            "loaded": 32,
+            "pending": 0,
+            "limit": 32,
+            "failed": []
+          },
+          "video": {
+            "ok": true,
+            "error": null,
+            "frames": 63,
+            "durationSeconds": 2.5352139472961426,
+            "meanCaptureFps": 24.455529706328836
+          },
+          "summary": {
+            "rows": 776,
+            "actions": [
+              "idle_armed_primary",
+              "run_armed_primary",
+              "shoot_run_primary"
+            ],
+            "directions": [
+              "right"
+            ],
+            "directionChanges": 0,
+            "textures": [
+              "sw3d_idle_armed_primary_right",
+              "sw3d_run_armed_primary_right",
+              "sw3d_shoot_run_primary_right",
+              "sw3d_stop_primary_right"
+            ],
+            "loadingFrames": 0,
+            "movingFrames": 159,
+            "displacement": {
+              "x": 168,
+              "y": 0
+            },
+            "observedShots": 5,
+            "rayMissPx": {
+              "min": 0,
+              "max": 0
+            },
+            "trailToBulletMaxDegrees": 27.002207550581,
+            "scaleConstant": true,
+            "originConstant": true,
+            "stages": [
+              {
+                "stage": "start",
+                "rows": 1,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "moving_fire",
+                "rows": 152,
+                "firstAction": "run_armed_primary",
+                "lastAction": "shoot_run_primary",
+                "distance": 162.75,
+                "shots": 5,
+                "paused": false
+              },
+              {
+                "stage": "blurred",
+                "rows": 7,
+                "firstAction": "shoot_run_primary",
+                "lastAction": "shoot_run_primary",
+                "distance": 5.25,
+                "shots": 0,
+                "paused": false
+              },
+              {
+                "stage": "returned",
+                "rows": 134,
+                "firstAction": "shoot_run_primary",
+                "lastAction": "shoot_run_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": true
+              },
+              {
+                "stage": "resumed",
+                "rows": 224,
+                "firstAction": "shoot_run_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": true
+              },
+              {
+                "stage": "settle",
+                "rows": 258,
+                "firstAction": "idle_armed_primary",
+                "lastAction": "idle_armed_primary",
+                "distance": 0,
+                "shots": 0,
+                "paused": false
+              }
+            ]
+          }
+        }
+      ],
+      "errors": [],
+      "events": [
+        {
+          "type": "visibility",
+          "hidden": true,
+          "wall": 36353.199999999255,
+          "time": 35208.4900000014
+        },
+        {
+          "type": "visibility",
+          "hidden": false,
+          "wall": 36847,
+          "time": 35208.4900000014
+        }
+      ]
+    }
+  ],
+  "browser": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+  "toolSuccess": true
+}

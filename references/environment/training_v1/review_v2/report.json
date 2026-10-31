@@ -1,0 +1,2903 @@
+{
+  "scope": "Environment sample, real input with explicit position/target and asset warm-up fixtures",
+  "protocols": [
+    {
+      "protocol": "file",
+      "url": "file:///D:/github/he2gl/public/training.html",
+      "checks": [
+        {
+          "id": "all_five_blender_modules_loaded",
+          "pass": true
+        },
+        {
+          "id": "player_uses_fixed_scale_and_foot_registration",
+          "pass": true,
+          "evidence": {
+            "x": 1300,
+            "y": 1094,
+            "depth": 209.4,
+            "footError": 0,
+            "centerError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "time": 544.9400000000002,
+            "hits": 0,
+            "action": "idle_armed_primary",
+            "texture": "sw3d_idle_armed_primary_down",
+            "targets": [
+              {
+                "x": 996,
+                "y": 942,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1412,
+                "y": 950,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1796,
+                "y": 1294,
+                "hp": 3,
+                "respawnAt": 0
+              }
+            ],
+            "props": [
+              {
+                "id": "north-0",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-1",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-2",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-3",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "west-0",
+                "depth": 195,
+                "scale": 0.5
+              },
+              {
+                "id": "west-1",
+                "depth": 211,
+                "scale": 0.5
+              },
+              {
+                "id": "west-2",
+                "depth": 227,
+                "scale": 0.5
+              },
+              {
+                "id": "west-3",
+                "depth": 243,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-a",
+                "depth": 222.6,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-b",
+                "depth": 235.4,
+                "scale": 0.5
+              },
+              {
+                "id": "console-a",
+                "depth": 210.6,
+                "scale": 0.5
+              }
+            ]
+          }
+        },
+        {
+          "id": "all_environment_sprites_share_half_scale",
+          "pass": true
+        },
+        {
+          "id": "real_walking_stops_at_cover",
+          "pass": true,
+          "evidence": {
+            "x": 996,
+            "y": 1246.8,
+            "depth": 224.68,
+            "footError": 0,
+            "centerError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "time": 1509.9766666666596,
+            "hits": 0,
+            "action": "idle_armed_primary",
+            "texture": "swrel_stop_up_up",
+            "targets": [
+              {
+                "x": 996,
+                "y": 942,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1412,
+                "y": 950,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1796,
+                "y": 1294,
+                "hp": 3,
+                "respawnAt": 0
+              }
+            ],
+            "props": [
+              {
+                "id": "north-0",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-1",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-2",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-3",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "west-0",
+                "depth": 195,
+                "scale": 0.5
+              },
+              {
+                "id": "west-1",
+                "depth": 211,
+                "scale": 0.5
+              },
+              {
+                "id": "west-2",
+                "depth": 227,
+                "scale": 0.5
+              },
+              {
+                "id": "west-3",
+                "depth": 243,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-a",
+                "depth": 222.6,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-b",
+                "depth": 235.4,
+                "scale": 0.5
+              },
+              {
+                "id": "console-a",
+                "depth": 210.6,
+                "scale": 0.5
+              }
+            ]
+          }
+        },
+        {
+          "id": "real_dash_cannot_cross_cover",
+          "pass": true,
+          "evidence": {
+            "x": 996,
+            "y": 1246.8,
+            "depth": 224.68,
+            "footError": 0,
+            "centerError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "time": 1964.4066666666515,
+            "hits": 0,
+            "action": "idle_armed_primary",
+            "texture": "swrel_stop_up_up",
+            "targets": [
+              {
+                "x": 996,
+                "y": 942,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1412,
+                "y": 950,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1796,
+                "y": 1294,
+                "hp": 3,
+                "respawnAt": 0
+              }
+            ],
+            "props": [
+              {
+                "id": "north-0",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-1",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-2",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-3",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "west-0",
+                "depth": 195,
+                "scale": 0.5
+              },
+              {
+                "id": "west-1",
+                "depth": 211,
+                "scale": 0.5
+              },
+              {
+                "id": "west-2",
+                "depth": 227,
+                "scale": 0.5
+              },
+              {
+                "id": "west-3",
+                "depth": 243,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-a",
+                "depth": 222.6,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-b",
+                "depth": 235.4,
+                "scale": 0.5
+              },
+              {
+                "id": "console-a",
+                "depth": 210.6,
+                "scale": 0.5
+              }
+            ]
+          }
+        },
+        {
+          "id": "can_walk_around_cover",
+          "pass": true,
+          "evidence": {
+            "x": 1158.75,
+            "y": 1099.8,
+            "depth": 209.98,
+            "footError": 0,
+            "centerError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "time": 3093.3866666666545,
+            "hits": 0,
+            "action": "idle_armed_primary",
+            "texture": "swrel_stop_up_up",
+            "targets": [
+              {
+                "x": 996,
+                "y": 942,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1412,
+                "y": 950,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1796,
+                "y": 1294,
+                "hp": 3,
+                "respawnAt": 0
+              }
+            ],
+            "props": [
+              {
+                "id": "north-0",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-1",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-2",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-3",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "west-0",
+                "depth": 195,
+                "scale": 0.5
+              },
+              {
+                "id": "west-1",
+                "depth": 211,
+                "scale": 0.5
+              },
+              {
+                "id": "west-2",
+                "depth": 227,
+                "scale": 0.5
+              },
+              {
+                "id": "west-3",
+                "depth": 243,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-a",
+                "depth": 222.6,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-b",
+                "depth": 235.4,
+                "scale": 0.5
+              },
+              {
+                "id": "console-a",
+                "depth": 210.6,
+                "scale": 0.5
+              }
+            ]
+          }
+        },
+        {
+          "id": "player_behind_cover_sorts_below_prop",
+          "pass": true,
+          "evidence": {
+            "x": 996,
+            "y": 1110,
+            "depth": 211,
+            "footError": 0,
+            "centerError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "time": 3416.7666666666555,
+            "hits": 0,
+            "action": "idle_armed_primary",
+            "texture": "sw3d_idle_armed_primary_up",
+            "targets": [
+              {
+                "x": 996,
+                "y": 942,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1412,
+                "y": 950,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1796,
+                "y": 1294,
+                "hp": 3,
+                "respawnAt": 0
+              }
+            ],
+            "props": [
+              {
+                "id": "north-0",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-1",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-2",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-3",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "west-0",
+                "depth": 195,
+                "scale": 0.5
+              },
+              {
+                "id": "west-1",
+                "depth": 211,
+                "scale": 0.5
+              },
+              {
+                "id": "west-2",
+                "depth": 227,
+                "scale": 0.5
+              },
+              {
+                "id": "west-3",
+                "depth": 243,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-a",
+                "depth": 222.6,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-b",
+                "depth": 235.4,
+                "scale": 0.5
+              },
+              {
+                "id": "console-a",
+                "depth": 210.6,
+                "scale": 0.5
+              }
+            ]
+          }
+        },
+        {
+          "id": "player_in_front_sorts_above_prop",
+          "pass": true,
+          "evidence": {
+            "x": 996,
+            "y": 1281,
+            "depth": 228.1,
+            "footError": 0,
+            "centerError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "time": 3693.4066666666577,
+            "hits": 0,
+            "action": "idle_armed_primary",
+            "texture": "sw3d_idle_armed_primary_up",
+            "targets": [
+              {
+                "x": 996,
+                "y": 942,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1412,
+                "y": 950,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1796,
+                "y": 1294,
+                "hp": 3,
+                "respawnAt": 0
+              }
+            ],
+            "props": [
+              {
+                "id": "north-0",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-1",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-2",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-3",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "west-0",
+                "depth": 195,
+                "scale": 0.5
+              },
+              {
+                "id": "west-1",
+                "depth": 211,
+                "scale": 0.5
+              },
+              {
+                "id": "west-2",
+                "depth": 227,
+                "scale": 0.5
+              },
+              {
+                "id": "west-3",
+                "depth": 243,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-a",
+                "depth": 222.6,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-b",
+                "depth": 235.4,
+                "scale": 0.5
+              },
+              {
+                "id": "console-a",
+                "depth": 210.6,
+                "scale": 0.5
+              }
+            ]
+          }
+        },
+        {
+          "id": "cover_stops_bullets_before_target",
+          "pass": true,
+          "evidence": {
+            "state": {
+              "x": 759,
+              "y": 1174,
+              "depth": 217.4,
+              "footError": 0,
+              "centerError": 0,
+              "scale": [
+                0.5463414634146342,
+                0.5463414634146342
+              ],
+              "time": 4876.776666666662,
+              "hits": 0,
+              "action": "idle_armed_primary",
+              "texture": "sw3d_idle_armed_primary_right",
+              "targets": [
+                {
+                  "x": 1158,
+                  "y": 1151,
+                  "hp": 10,
+                  "respawnAt": 0
+                },
+                {
+                  "x": 1900,
+                  "y": 1400,
+                  "hp": 10,
+                  "respawnAt": 0
+                },
+                {
+                  "x": 1900,
+                  "y": 1400,
+                  "hp": 10,
+                  "respawnAt": 0
+                }
+              ],
+              "props": [
+                {
+                  "id": "north-0",
+                  "depth": 179,
+                  "scale": 0.5
+                },
+                {
+                  "id": "north-1",
+                  "depth": 179,
+                  "scale": 0.5
+                },
+                {
+                  "id": "north-2",
+                  "depth": 179,
+                  "scale": 0.5
+                },
+                {
+                  "id": "north-3",
+                  "depth": 179,
+                  "scale": 0.5
+                },
+                {
+                  "id": "west-0",
+                  "depth": 195,
+                  "scale": 0.5
+                },
+                {
+                  "id": "west-1",
+                  "depth": 211,
+                  "scale": 0.5
+                },
+                {
+                  "id": "west-2",
+                  "depth": 227,
+                  "scale": 0.5
+                },
+                {
+                  "id": "west-3",
+                  "depth": 243,
+                  "scale": 0.5
+                },
+                {
+                  "id": "cover-a",
+                  "depth": 222.6,
+                  "scale": 0.5
+                },
+                {
+                  "id": "cover-b",
+                  "depth": 235.4,
+                  "scale": 0.5
+                },
+                {
+                  "id": "console-a",
+                  "depth": 210.6,
+                  "scale": 0.5
+                }
+              ]
+            },
+            "trace": {
+              "shots": [
+                {
+                  "blocked": false,
+                  "trail": true,
+                  "flash": true
+                },
+                {
+                  "blocked": false,
+                  "trail": true,
+                  "flash": true
+                },
+                {
+                  "blocked": false,
+                  "trail": true,
+                  "flash": true
+                },
+                {
+                  "blocked": false,
+                  "trail": true,
+                  "flash": true
+                },
+                {
+                  "blocked": false,
+                  "trail": true,
+                  "flash": true
+                },
+                {
+                  "blocked": false,
+                  "trail": true,
+                  "flash": true
+                }
+              ],
+              "cover": 6
+            }
+          }
+        },
+        {
+          "id": "exposed_target_can_be_hit",
+          "pass": true,
+          "evidence": {
+            "x": 759,
+            "y": 1174,
+            "depth": 217.4,
+            "footError": 0,
+            "centerError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "time": 5700.086666666663,
+            "hits": 5,
+            "action": "idle_armed_primary",
+            "texture": "sw3d_idle_armed_primary_up_right",
+            "targets": [
+              {
+                "x": 859,
+                "y": 1131,
+                "hp": 5,
+                "respawnAt": 0
+              },
+              {
+                "x": 1900,
+                "y": 1400,
+                "hp": 10,
+                "respawnAt": 0
+              },
+              {
+                "x": 1900,
+                "y": 1400,
+                "hp": 10,
+                "respawnAt": 0
+              }
+            ],
+            "props": [
+              {
+                "id": "north-0",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-1",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-2",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-3",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "west-0",
+                "depth": 195,
+                "scale": 0.5
+              },
+              {
+                "id": "west-1",
+                "depth": 211,
+                "scale": 0.5
+              },
+              {
+                "id": "west-2",
+                "depth": 227,
+                "scale": 0.5
+              },
+              {
+                "id": "west-3",
+                "depth": 243,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-a",
+                "depth": 222.6,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-b",
+                "depth": 235.4,
+                "scale": 0.5
+              },
+              {
+                "id": "console-a",
+                "depth": 210.6,
+                "scale": 0.5
+              }
+            ]
+          }
+        },
+        {
+          "id": "muzzle_cannot_spawn_through_cover",
+          "pass": true,
+          "evidence": {
+            "shots": [
+              {
+                "blocked": true,
+                "trail": false,
+                "flash": false
+              },
+              {
+                "blocked": true,
+                "trail": false,
+                "flash": false
+              },
+              {
+                "blocked": true,
+                "trail": false,
+                "flash": false
+              }
+            ],
+            "cover": 3
+          }
+        },
+        {
+          "id": "target_respawns_at_fixed_station",
+          "pass": true,
+          "evidence": {
+            "dead": {
+              "x": 1300,
+              "y": 1150,
+              "depth": 215,
+              "footError": 0,
+              "centerError": 0,
+              "scale": [
+                0.5463414634146342,
+                0.5463414634146342
+              ],
+              "time": 6546.786666666664,
+              "hits": 6,
+              "action": "idle_armed_primary",
+              "texture": "sw3d_idle_armed_primary_up_right",
+              "targets": [
+                {
+                  "x": 1450,
+                  "y": 1102,
+                  "hp": 0,
+                  "respawnAt": 7436.806666666665
+                },
+                {
+                  "x": 1900,
+                  "y": 1400,
+                  "hp": 10,
+                  "respawnAt": 0
+                },
+                {
+                  "x": 1900,
+                  "y": 1400,
+                  "hp": 10,
+                  "respawnAt": 0
+                }
+              ],
+              "props": [
+                {
+                  "id": "north-0",
+                  "depth": 179,
+                  "scale": 0.5
+                },
+                {
+                  "id": "north-1",
+                  "depth": 179,
+                  "scale": 0.5
+                },
+                {
+                  "id": "north-2",
+                  "depth": 179,
+                  "scale": 0.5
+                },
+                {
+                  "id": "north-3",
+                  "depth": 179,
+                  "scale": 0.5
+                },
+                {
+                  "id": "west-0",
+                  "depth": 195,
+                  "scale": 0.5
+                },
+                {
+                  "id": "west-1",
+                  "depth": 211,
+                  "scale": 0.5
+                },
+                {
+                  "id": "west-2",
+                  "depth": 227,
+                  "scale": 0.5
+                },
+                {
+                  "id": "west-3",
+                  "depth": 243,
+                  "scale": 0.5
+                },
+                {
+                  "id": "cover-a",
+                  "depth": 222.6,
+                  "scale": 0.5
+                },
+                {
+                  "id": "cover-b",
+                  "depth": 235.4,
+                  "scale": 0.5
+                },
+                {
+                  "id": "console-a",
+                  "depth": 210.6,
+                  "scale": 0.5
+                }
+              ]
+            },
+            "revived": {
+              "x": 1300,
+              "y": 1150,
+              "depth": 215,
+              "footError": 0,
+              "centerError": 0,
+              "scale": [
+                0.5463414634146342,
+                0.5463414634146342
+              ],
+              "time": 7440.176666666665,
+              "hits": 6,
+              "action": "idle_armed_primary",
+              "texture": "sw3d_idle_armed_primary_up_right",
+              "targets": [
+                {
+                  "x": 1450,
+                  "y": 1102,
+                  "hp": 3,
+                  "respawnAt": 0
+                },
+                {
+                  "x": 1900,
+                  "y": 1400,
+                  "hp": 10,
+                  "respawnAt": 0
+                },
+                {
+                  "x": 1900,
+                  "y": 1400,
+                  "hp": 10,
+                  "respawnAt": 0
+                }
+              ],
+              "props": [
+                {
+                  "id": "north-0",
+                  "depth": 179,
+                  "scale": 0.5
+                },
+                {
+                  "id": "north-1",
+                  "depth": 179,
+                  "scale": 0.5
+                },
+                {
+                  "id": "north-2",
+                  "depth": 179,
+                  "scale": 0.5
+                },
+                {
+                  "id": "north-3",
+                  "depth": 179,
+                  "scale": 0.5
+                },
+                {
+                  "id": "west-0",
+                  "depth": 195,
+                  "scale": 0.5
+                },
+                {
+                  "id": "west-1",
+                  "depth": 211,
+                  "scale": 0.5
+                },
+                {
+                  "id": "west-2",
+                  "depth": 227,
+                  "scale": 0.5
+                },
+                {
+                  "id": "west-3",
+                  "depth": 243,
+                  "scale": 0.5
+                },
+                {
+                  "id": "cover-a",
+                  "depth": 222.6,
+                  "scale": 0.5
+                },
+                {
+                  "id": "cover-b",
+                  "depth": 235.4,
+                  "scale": 0.5
+                },
+                {
+                  "id": "console-a",
+                  "depth": 210.6,
+                  "scale": 0.5
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "lab_uses_separate_scene_and_pauses_environment",
+          "pass": true
+        },
+        {
+          "id": "lab_returns_to_environment",
+          "pass": true
+        },
+        {
+          "id": "dpr2_preserves_character_and_environment_scale",
+          "pass": true,
+          "evidence": {
+            "x": 1300,
+            "y": 1094,
+            "depth": 209.4,
+            "footError": 0,
+            "centerError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "time": 7676.786666666664,
+            "hits": 6,
+            "action": "idle_armed_primary",
+            "texture": "sw3d_idle_armed_primary_up_right",
+            "targets": [
+              {
+                "x": 1450,
+                "y": 1102,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1900,
+                "y": 1400,
+                "hp": 10,
+                "respawnAt": 0
+              },
+              {
+                "x": 1900,
+                "y": 1400,
+                "hp": 10,
+                "respawnAt": 0
+              }
+            ],
+            "props": [
+              {
+                "id": "north-0",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-1",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-2",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-3",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "west-0",
+                "depth": 195,
+                "scale": 0.5
+              },
+              {
+                "id": "west-1",
+                "depth": 211,
+                "scale": 0.5
+              },
+              {
+                "id": "west-2",
+                "depth": 227,
+                "scale": 0.5
+              },
+              {
+                "id": "west-3",
+                "depth": 243,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-a",
+                "depth": 222.6,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-b",
+                "depth": 235.4,
+                "scale": 0.5
+              },
+              {
+                "id": "console-a",
+                "depth": 210.6,
+                "scale": 0.5
+              }
+            ]
+          }
+        },
+        {
+          "id": "no_browser_errors",
+          "pass": false,
+          "evidence": [
+            {
+              "kind": "exception",
+              "detail": {
+                "exceptionId": 1,
+                "text": "Uncaught TypeError: Cannot read properties of null (reading 'drawImage')",
+                "lineNumber": 0,
+                "columnNumber": 1043765,
+                "scriptId": "5",
+                "url": "file:///D:/github/he2gl/public/vendor/phaser.min.js",
+                "stackTrace": {
+                  "callFrames": [
+                    {
+                      "functionName": "updateUVs",
+                      "scriptId": "5",
+                      "url": "file:///D:/github/he2gl/public/vendor/phaser.min.js",
+                      "lineNumber": 0,
+                      "columnNumber": 1043765
+                    },
+                    {
+                      "functionName": "setCutPosition",
+                      "scriptId": "5",
+                      "url": "file:///D:/github/he2gl/public/vendor/phaser.min.js",
+                      "lineNumber": 0,
+                      "columnNumber": 1041573
+                    },
+                    {
+                      "functionName": "setSize",
+                      "scriptId": "5",
+                      "url": "file:///D:/github/he2gl/public/vendor/phaser.min.js",
+                      "lineNumber": 0,
+                      "columnNumber": 1041736
+                    },
+                    {
+                      "functionName": "updateText",
+                      "scriptId": "5",
+                      "url": "file:///D:/github/he2gl/public/vendor/phaser.min.js",
+                      "lineNumber": 0,
+                      "columnNumber": 372481
+                    },
+                    {
+                      "functionName": "update",
+                      "scriptId": "5",
+                      "url": "file:///D:/github/he2gl/public/vendor/phaser.min.js",
+                      "lineNumber": 0,
+                      "columnNumber": 377767
+                    },
+                    {
+                      "functionName": "setResolution",
+                      "scriptId": "5",
+                      "url": "file:///D:/github/he2gl/public/vendor/phaser.min.js",
+                      "lineNumber": 0,
+                      "columnNumber": 378976
+                    },
+                    {
+                      "functionName": "setResolution",
+                      "scriptId": "5",
+                      "url": "file:///D:/github/he2gl/public/vendor/phaser.min.js",
+                      "lineNumber": 0,
+                      "columnNumber": 370886
+                    },
+                    {
+                      "functionName": "resizeDisplay",
+                      "scriptId": "21",
+                      "url": "file:///D:/github/he2gl/public/game.js",
+                      "lineNumber": 2058,
+                      "columnNumber": 11
+                    },
+                    {
+                      "functionName": "",
+                      "scriptId": "21",
+                      "url": "file:///D:/github/he2gl/public/game.js",
+                      "lineNumber": 2067,
+                      "columnNumber": 69
+                    },
+                    {
+                      "functionName": "a.emit",
+                      "scriptId": "5",
+                      "url": "file:///D:/github/he2gl/public/vendor/phaser.min.js",
+                      "lineNumber": 0,
+                      "columnNumber": 2035
+                    },
+                    {
+                      "functionName": "step",
+                      "scriptId": "5",
+                      "url": "file:///D:/github/he2gl/public/vendor/phaser.min.js",
+                      "lineNumber": 0,
+                      "columnNumber": 75963
+                    },
+                    {
+                      "functionName": "step",
+                      "scriptId": "5",
+                      "url": "file:///D:/github/he2gl/public/vendor/phaser.min.js",
+                      "lineNumber": 0,
+                      "columnNumber": 80313
+                    },
+                    {
+                      "functionName": "e",
+                      "scriptId": "5",
+                      "url": "file:///D:/github/he2gl/public/vendor/phaser.min.js",
+                      "lineNumber": 0,
+                      "columnNumber": 141082
+                    }
+                  ]
+                },
+                "executionContextId": 2
+              }
+            }
+          ]
+        }
+      ],
+      "fixtures": [
+        {
+          "kind": "player-position",
+          "x": 996,
+          "y": 1331
+        },
+        {
+          "kind": "player-position",
+          "x": 996,
+          "y": 1110
+        },
+        {
+          "kind": "player-position",
+          "x": 996,
+          "y": 1281
+        },
+        {
+          "kind": "player-position",
+          "x": 759,
+          "y": 1174
+        },
+        {
+          "kind": "target-position",
+          "x": 1158,
+          "y": 1129,
+          "hp": 10
+        },
+        {
+          "kind": "target-position",
+          "x": 859,
+          "y": 1109,
+          "hp": 10
+        },
+        {
+          "kind": "player-position",
+          "x": 904,
+          "y": 1174
+        },
+        {
+          "kind": "target-position",
+          "x": 1158,
+          "y": 1129,
+          "hp": 10
+        },
+        {
+          "kind": "player-position",
+          "x": 1300,
+          "y": 1150
+        },
+        {
+          "kind": "target-position",
+          "x": 1450,
+          "y": 1080,
+          "hp": 10
+        },
+        {
+          "kind": "player-position",
+          "x": 1300,
+          "y": 1094
+        }
+      ],
+      "errors": [
+        {
+          "kind": "exception",
+          "detail": {
+            "exceptionId": 1,
+            "text": "Uncaught TypeError: Cannot read properties of null (reading 'drawImage')",
+            "lineNumber": 0,
+            "columnNumber": 1043765,
+            "scriptId": "5",
+            "url": "file:///D:/github/he2gl/public/vendor/phaser.min.js",
+            "stackTrace": {
+              "callFrames": [
+                {
+                  "functionName": "updateUVs",
+                  "scriptId": "5",
+                  "url": "file:///D:/github/he2gl/public/vendor/phaser.min.js",
+                  "lineNumber": 0,
+                  "columnNumber": 1043765
+                },
+                {
+                  "functionName": "setCutPosition",
+                  "scriptId": "5",
+                  "url": "file:///D:/github/he2gl/public/vendor/phaser.min.js",
+                  "lineNumber": 0,
+                  "columnNumber": 1041573
+                },
+                {
+                  "functionName": "setSize",
+                  "scriptId": "5",
+                  "url": "file:///D:/github/he2gl/public/vendor/phaser.min.js",
+                  "lineNumber": 0,
+                  "columnNumber": 1041736
+                },
+                {
+                  "functionName": "updateText",
+                  "scriptId": "5",
+                  "url": "file:///D:/github/he2gl/public/vendor/phaser.min.js",
+                  "lineNumber": 0,
+                  "columnNumber": 372481
+                },
+                {
+                  "functionName": "update",
+                  "scriptId": "5",
+                  "url": "file:///D:/github/he2gl/public/vendor/phaser.min.js",
+                  "lineNumber": 0,
+                  "columnNumber": 377767
+                },
+                {
+                  "functionName": "setResolution",
+                  "scriptId": "5",
+                  "url": "file:///D:/github/he2gl/public/vendor/phaser.min.js",
+                  "lineNumber": 0,
+                  "columnNumber": 378976
+                },
+                {
+                  "functionName": "setResolution",
+                  "scriptId": "5",
+                  "url": "file:///D:/github/he2gl/public/vendor/phaser.min.js",
+                  "lineNumber": 0,
+                  "columnNumber": 370886
+                },
+                {
+                  "functionName": "resizeDisplay",
+                  "scriptId": "21",
+                  "url": "file:///D:/github/he2gl/public/game.js",
+                  "lineNumber": 2058,
+                  "columnNumber": 11
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "21",
+                  "url": "file:///D:/github/he2gl/public/game.js",
+                  "lineNumber": 2067,
+                  "columnNumber": 69
+                },
+                {
+                  "functionName": "a.emit",
+                  "scriptId": "5",
+                  "url": "file:///D:/github/he2gl/public/vendor/phaser.min.js",
+                  "lineNumber": 0,
+                  "columnNumber": 2035
+                },
+                {
+                  "functionName": "step",
+                  "scriptId": "5",
+                  "url": "file:///D:/github/he2gl/public/vendor/phaser.min.js",
+                  "lineNumber": 0,
+                  "columnNumber": 75963
+                },
+                {
+                  "functionName": "step",
+                  "scriptId": "5",
+                  "url": "file:///D:/github/he2gl/public/vendor/phaser.min.js",
+                  "lineNumber": 0,
+                  "columnNumber": 80313
+                },
+                {
+                  "functionName": "e",
+                  "scriptId": "5",
+                  "url": "file:///D:/github/he2gl/public/vendor/phaser.min.js",
+                  "lineNumber": 0,
+                  "columnNumber": 141082
+                }
+              ]
+            },
+            "executionContextId": 2
+          }
+        }
+      ],
+      "failure": "Error: no_browser_errors\n    at check (D:\\github\\he2gl\\tools\\test_training_environment_browser.cjs:16:99)\n    at main (D:\\github\\he2gl\\tools\\test_training_environment_browser.cjs:99:9)"
+    },
+    {
+      "protocol": "http",
+      "url": "http://127.0.0.1:58971/training.html",
+      "checks": [
+        {
+          "id": "all_five_blender_modules_loaded",
+          "pass": true
+        },
+        {
+          "id": "player_uses_fixed_scale_and_foot_registration",
+          "pass": true,
+          "evidence": {
+            "x": 1300,
+            "y": 1094,
+            "depth": 209.4,
+            "footError": 0,
+            "centerError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "time": 586.4033333333338,
+            "hits": 0,
+            "action": "idle_armed_primary",
+            "texture": "sw3d_idle_armed_primary_down",
+            "targets": [
+              {
+                "x": 996,
+                "y": 942,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1412,
+                "y": 950,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1796,
+                "y": 1294,
+                "hp": 3,
+                "respawnAt": 0
+              }
+            ],
+            "props": [
+              {
+                "id": "north-0",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-1",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-2",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-3",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "west-0",
+                "depth": 195,
+                "scale": 0.5
+              },
+              {
+                "id": "west-1",
+                "depth": 211,
+                "scale": 0.5
+              },
+              {
+                "id": "west-2",
+                "depth": 227,
+                "scale": 0.5
+              },
+              {
+                "id": "west-3",
+                "depth": 243,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-a",
+                "depth": 222.6,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-b",
+                "depth": 235.4,
+                "scale": 0.5
+              },
+              {
+                "id": "console-a",
+                "depth": 210.6,
+                "scale": 0.5
+              }
+            ]
+          }
+        },
+        {
+          "id": "all_environment_sprites_share_half_scale",
+          "pass": true
+        },
+        {
+          "id": "real_walking_stops_at_cover",
+          "pass": true,
+          "evidence": {
+            "x": 996,
+            "y": 1246.8,
+            "depth": 224.68,
+            "footError": 0,
+            "centerError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "time": 1869.8933333340665,
+            "hits": 0,
+            "action": "idle_armed_primary",
+            "texture": "swrel_stop_up_up",
+            "targets": [
+              {
+                "x": 996,
+                "y": 942,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1412,
+                "y": 950,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1796,
+                "y": 1294,
+                "hp": 3,
+                "respawnAt": 0
+              }
+            ],
+            "props": [
+              {
+                "id": "north-0",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-1",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-2",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-3",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "west-0",
+                "depth": 195,
+                "scale": 0.5
+              },
+              {
+                "id": "west-1",
+                "depth": 211,
+                "scale": 0.5
+              },
+              {
+                "id": "west-2",
+                "depth": 227,
+                "scale": 0.5
+              },
+              {
+                "id": "west-3",
+                "depth": 243,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-a",
+                "depth": 222.6,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-b",
+                "depth": 235.4,
+                "scale": 0.5
+              },
+              {
+                "id": "console-a",
+                "depth": 210.6,
+                "scale": 0.5
+              }
+            ]
+          }
+        },
+        {
+          "id": "real_dash_cannot_cross_cover",
+          "pass": true,
+          "evidence": {
+            "x": 996,
+            "y": 1246.8,
+            "depth": 224.68,
+            "footError": 0,
+            "centerError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "time": 2315.5533333340663,
+            "hits": 0,
+            "action": "idle_armed_primary",
+            "texture": "swrel_stop_up_up",
+            "targets": [
+              {
+                "x": 996,
+                "y": 942,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1412,
+                "y": 950,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1796,
+                "y": 1294,
+                "hp": 3,
+                "respawnAt": 0
+              }
+            ],
+            "props": [
+              {
+                "id": "north-0",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-1",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-2",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-3",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "west-0",
+                "depth": 195,
+                "scale": 0.5
+              },
+              {
+                "id": "west-1",
+                "depth": 211,
+                "scale": 0.5
+              },
+              {
+                "id": "west-2",
+                "depth": 227,
+                "scale": 0.5
+              },
+              {
+                "id": "west-3",
+                "depth": 243,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-a",
+                "depth": 222.6,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-b",
+                "depth": 235.4,
+                "scale": 0.5
+              },
+              {
+                "id": "console-a",
+                "depth": 210.6,
+                "scale": 0.5
+              }
+            ]
+          }
+        },
+        {
+          "id": "can_walk_around_cover",
+          "pass": true,
+          "evidence": {
+            "x": 1148.25,
+            "y": 1099.8,
+            "depth": 209.98,
+            "footError": 0,
+            "centerError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "time": 3496.053333334065,
+            "hits": 0,
+            "action": "idle_armed_primary",
+            "texture": "swrel_stop_up_up",
+            "targets": [
+              {
+                "x": 996,
+                "y": 942,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1412,
+                "y": 950,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1796,
+                "y": 1294,
+                "hp": 3,
+                "respawnAt": 0
+              }
+            ],
+            "props": [
+              {
+                "id": "north-0",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-1",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-2",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-3",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "west-0",
+                "depth": 195,
+                "scale": 0.5
+              },
+              {
+                "id": "west-1",
+                "depth": 211,
+                "scale": 0.5
+              },
+              {
+                "id": "west-2",
+                "depth": 227,
+                "scale": 0.5
+              },
+              {
+                "id": "west-3",
+                "depth": 243,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-a",
+                "depth": 222.6,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-b",
+                "depth": 235.4,
+                "scale": 0.5
+              },
+              {
+                "id": "console-a",
+                "depth": 210.6,
+                "scale": 0.5
+              }
+            ]
+          }
+        },
+        {
+          "id": "player_behind_cover_sorts_below_prop",
+          "pass": true,
+          "evidence": {
+            "x": 996,
+            "y": 1110,
+            "depth": 211,
+            "footError": 0,
+            "centerError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "time": 3813.0833333340656,
+            "hits": 0,
+            "action": "idle_armed_primary",
+            "texture": "sw3d_idle_armed_primary_up",
+            "targets": [
+              {
+                "x": 996,
+                "y": 942,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1412,
+                "y": 950,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1796,
+                "y": 1294,
+                "hp": 3,
+                "respawnAt": 0
+              }
+            ],
+            "props": [
+              {
+                "id": "north-0",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-1",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-2",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-3",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "west-0",
+                "depth": 195,
+                "scale": 0.5
+              },
+              {
+                "id": "west-1",
+                "depth": 211,
+                "scale": 0.5
+              },
+              {
+                "id": "west-2",
+                "depth": 227,
+                "scale": 0.5
+              },
+              {
+                "id": "west-3",
+                "depth": 243,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-a",
+                "depth": 222.6,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-b",
+                "depth": 235.4,
+                "scale": 0.5
+              },
+              {
+                "id": "console-a",
+                "depth": 210.6,
+                "scale": 0.5
+              }
+            ]
+          }
+        },
+        {
+          "id": "player_in_front_sorts_above_prop",
+          "pass": true,
+          "evidence": {
+            "x": 996,
+            "y": 1281,
+            "depth": 228.1,
+            "footError": 0,
+            "centerError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "time": 4143.423333334067,
+            "hits": 0,
+            "action": "idle_armed_primary",
+            "texture": "sw3d_idle_armed_primary_up",
+            "targets": [
+              {
+                "x": 996,
+                "y": 942,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1412,
+                "y": 950,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1796,
+                "y": 1294,
+                "hp": 3,
+                "respawnAt": 0
+              }
+            ],
+            "props": [
+              {
+                "id": "north-0",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-1",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-2",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-3",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "west-0",
+                "depth": 195,
+                "scale": 0.5
+              },
+              {
+                "id": "west-1",
+                "depth": 211,
+                "scale": 0.5
+              },
+              {
+                "id": "west-2",
+                "depth": 227,
+                "scale": 0.5
+              },
+              {
+                "id": "west-3",
+                "depth": 243,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-a",
+                "depth": 222.6,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-b",
+                "depth": 235.4,
+                "scale": 0.5
+              },
+              {
+                "id": "console-a",
+                "depth": 210.6,
+                "scale": 0.5
+              }
+            ]
+          }
+        },
+        {
+          "id": "cover_stops_bullets_before_target",
+          "pass": true,
+          "evidence": {
+            "state": {
+              "x": 759,
+              "y": 1174,
+              "depth": 217.4,
+              "footError": 0,
+              "centerError": 0,
+              "scale": [
+                0.5463414634146342,
+                0.5463414634146342
+              ],
+              "time": 5337.763333334068,
+              "hits": 0,
+              "action": "idle_armed_primary",
+              "texture": "sw3d_idle_armed_primary_right",
+              "targets": [
+                {
+                  "x": 1158,
+                  "y": 1151,
+                  "hp": 10,
+                  "respawnAt": 0
+                },
+                {
+                  "x": 1900,
+                  "y": 1400,
+                  "hp": 10,
+                  "respawnAt": 0
+                },
+                {
+                  "x": 1900,
+                  "y": 1400,
+                  "hp": 10,
+                  "respawnAt": 0
+                }
+              ],
+              "props": [
+                {
+                  "id": "north-0",
+                  "depth": 179,
+                  "scale": 0.5
+                },
+                {
+                  "id": "north-1",
+                  "depth": 179,
+                  "scale": 0.5
+                },
+                {
+                  "id": "north-2",
+                  "depth": 179,
+                  "scale": 0.5
+                },
+                {
+                  "id": "north-3",
+                  "depth": 179,
+                  "scale": 0.5
+                },
+                {
+                  "id": "west-0",
+                  "depth": 195,
+                  "scale": 0.5
+                },
+                {
+                  "id": "west-1",
+                  "depth": 211,
+                  "scale": 0.5
+                },
+                {
+                  "id": "west-2",
+                  "depth": 227,
+                  "scale": 0.5
+                },
+                {
+                  "id": "west-3",
+                  "depth": 243,
+                  "scale": 0.5
+                },
+                {
+                  "id": "cover-a",
+                  "depth": 222.6,
+                  "scale": 0.5
+                },
+                {
+                  "id": "cover-b",
+                  "depth": 235.4,
+                  "scale": 0.5
+                },
+                {
+                  "id": "console-a",
+                  "depth": 210.6,
+                  "scale": 0.5
+                }
+              ]
+            },
+            "trace": {
+              "shots": [
+                {
+                  "blocked": false,
+                  "trail": true,
+                  "flash": true
+                },
+                {
+                  "blocked": false,
+                  "trail": true,
+                  "flash": true
+                },
+                {
+                  "blocked": false,
+                  "trail": true,
+                  "flash": true
+                },
+                {
+                  "blocked": false,
+                  "trail": true,
+                  "flash": true
+                },
+                {
+                  "blocked": false,
+                  "trail": true,
+                  "flash": true
+                },
+                {
+                  "blocked": false,
+                  "trail": true,
+                  "flash": true
+                }
+              ],
+              "cover": 6
+            }
+          }
+        },
+        {
+          "id": "exposed_target_can_be_hit",
+          "pass": true,
+          "evidence": {
+            "x": 759,
+            "y": 1174,
+            "depth": 217.4,
+            "footError": 0,
+            "centerError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "time": 6112.42333333407,
+            "hits": 4,
+            "action": "idle_armed_primary",
+            "texture": "sw3d_idle_armed_primary_up_right",
+            "targets": [
+              {
+                "x": 859,
+                "y": 1131,
+                "hp": 6,
+                "respawnAt": 0
+              },
+              {
+                "x": 1900,
+                "y": 1400,
+                "hp": 10,
+                "respawnAt": 0
+              },
+              {
+                "x": 1900,
+                "y": 1400,
+                "hp": 10,
+                "respawnAt": 0
+              }
+            ],
+            "props": [
+              {
+                "id": "north-0",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-1",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-2",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-3",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "west-0",
+                "depth": 195,
+                "scale": 0.5
+              },
+              {
+                "id": "west-1",
+                "depth": 211,
+                "scale": 0.5
+              },
+              {
+                "id": "west-2",
+                "depth": 227,
+                "scale": 0.5
+              },
+              {
+                "id": "west-3",
+                "depth": 243,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-a",
+                "depth": 222.6,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-b",
+                "depth": 235.4,
+                "scale": 0.5
+              },
+              {
+                "id": "console-a",
+                "depth": 210.6,
+                "scale": 0.5
+              }
+            ]
+          }
+        },
+        {
+          "id": "muzzle_cannot_spawn_through_cover",
+          "pass": true,
+          "evidence": {
+            "shots": [
+              {
+                "blocked": true,
+                "trail": false,
+                "flash": false
+              },
+              {
+                "blocked": true,
+                "trail": false,
+                "flash": false
+              },
+              {
+                "blocked": true,
+                "trail": false,
+                "flash": false
+              }
+            ],
+            "cover": 3
+          }
+        },
+        {
+          "id": "target_respawns_at_fixed_station",
+          "pass": true,
+          "evidence": {
+            "dead": {
+              "x": 1300,
+              "y": 1150,
+              "depth": 215,
+              "footError": 0,
+              "centerError": 0,
+              "scale": [
+                0.5463414634146342,
+                0.5463414634146342
+              ],
+              "time": 6972.443333334069,
+              "hits": 5,
+              "action": "shoot_stand_primary",
+              "texture": "sw3d_shoot_stand_primary_up_right",
+              "targets": [
+                {
+                  "x": 1450,
+                  "y": 1102,
+                  "hp": 0,
+                  "respawnAt": 7865.103333334069
+                },
+                {
+                  "x": 1900,
+                  "y": 1400,
+                  "hp": 10,
+                  "respawnAt": 0
+                },
+                {
+                  "x": 1900,
+                  "y": 1400,
+                  "hp": 10,
+                  "respawnAt": 0
+                }
+              ],
+              "props": [
+                {
+                  "id": "north-0",
+                  "depth": 179,
+                  "scale": 0.5
+                },
+                {
+                  "id": "north-1",
+                  "depth": 179,
+                  "scale": 0.5
+                },
+                {
+                  "id": "north-2",
+                  "depth": 179,
+                  "scale": 0.5
+                },
+                {
+                  "id": "north-3",
+                  "depth": 179,
+                  "scale": 0.5
+                },
+                {
+                  "id": "west-0",
+                  "depth": 195,
+                  "scale": 0.5
+                },
+                {
+                  "id": "west-1",
+                  "depth": 211,
+                  "scale": 0.5
+                },
+                {
+                  "id": "west-2",
+                  "depth": 227,
+                  "scale": 0.5
+                },
+                {
+                  "id": "west-3",
+                  "depth": 243,
+                  "scale": 0.5
+                },
+                {
+                  "id": "cover-a",
+                  "depth": 222.6,
+                  "scale": 0.5
+                },
+                {
+                  "id": "cover-b",
+                  "depth": 235.4,
+                  "scale": 0.5
+                },
+                {
+                  "id": "console-a",
+                  "depth": 210.6,
+                  "scale": 0.5
+                }
+              ]
+            },
+            "revived": {
+              "x": 1300,
+              "y": 1150,
+              "depth": 215,
+              "footError": 0,
+              "centerError": 0,
+              "scale": [
+                0.5463414634146342,
+                0.5463414634146342
+              ],
+              "time": 7897.163333334071,
+              "hits": 5,
+              "action": "idle_armed_primary",
+              "texture": "sw3d_idle_armed_primary_up_right",
+              "targets": [
+                {
+                  "x": 1450,
+                  "y": 1102,
+                  "hp": 3,
+                  "respawnAt": 0
+                },
+                {
+                  "x": 1900,
+                  "y": 1400,
+                  "hp": 10,
+                  "respawnAt": 0
+                },
+                {
+                  "x": 1900,
+                  "y": 1400,
+                  "hp": 10,
+                  "respawnAt": 0
+                }
+              ],
+              "props": [
+                {
+                  "id": "north-0",
+                  "depth": 179,
+                  "scale": 0.5
+                },
+                {
+                  "id": "north-1",
+                  "depth": 179,
+                  "scale": 0.5
+                },
+                {
+                  "id": "north-2",
+                  "depth": 179,
+                  "scale": 0.5
+                },
+                {
+                  "id": "north-3",
+                  "depth": 179,
+                  "scale": 0.5
+                },
+                {
+                  "id": "west-0",
+                  "depth": 195,
+                  "scale": 0.5
+                },
+                {
+                  "id": "west-1",
+                  "depth": 211,
+                  "scale": 0.5
+                },
+                {
+                  "id": "west-2",
+                  "depth": 227,
+                  "scale": 0.5
+                },
+                {
+                  "id": "west-3",
+                  "depth": 243,
+                  "scale": 0.5
+                },
+                {
+                  "id": "cover-a",
+                  "depth": 222.6,
+                  "scale": 0.5
+                },
+                {
+                  "id": "cover-b",
+                  "depth": 235.4,
+                  "scale": 0.5
+                },
+                {
+                  "id": "console-a",
+                  "depth": 210.6,
+                  "scale": 0.5
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "lab_uses_separate_scene_and_pauses_environment",
+          "pass": true
+        },
+        {
+          "id": "lab_returns_to_environment",
+          "pass": true
+        },
+        {
+          "id": "dpr2_preserves_character_and_environment_scale",
+          "pass": true,
+          "evidence": {
+            "x": 1300,
+            "y": 1094,
+            "depth": 209.4,
+            "footError": 0,
+            "centerError": 0,
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "time": 8035.013333334069,
+            "hits": 5,
+            "action": "idle_armed_primary",
+            "texture": "sw3d_idle_armed_primary_up_right",
+            "targets": [
+              {
+                "x": 1450,
+                "y": 1102,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1900,
+                "y": 1400,
+                "hp": 10,
+                "respawnAt": 0
+              },
+              {
+                "x": 1900,
+                "y": 1400,
+                "hp": 10,
+                "respawnAt": 0
+              }
+            ],
+            "props": [
+              {
+                "id": "north-0",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-1",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-2",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "north-3",
+                "depth": 179,
+                "scale": 0.5
+              },
+              {
+                "id": "west-0",
+                "depth": 195,
+                "scale": 0.5
+              },
+              {
+                "id": "west-1",
+                "depth": 211,
+                "scale": 0.5
+              },
+              {
+                "id": "west-2",
+                "depth": 227,
+                "scale": 0.5
+              },
+              {
+                "id": "west-3",
+                "depth": 243,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-a",
+                "depth": 222.6,
+                "scale": 0.5
+              },
+              {
+                "id": "cover-b",
+                "depth": 235.4,
+                "scale": 0.5
+              },
+              {
+                "id": "console-a",
+                "depth": 210.6,
+                "scale": 0.5
+              }
+            ]
+          }
+        },
+        {
+          "id": "no_browser_errors",
+          "pass": false,
+          "evidence": [
+            {
+              "kind": "exception",
+              "detail": {
+                "exceptionId": 1,
+                "text": "Uncaught",
+                "lineNumber": 0,
+                "columnNumber": 1043765,
+                "scriptId": "6",
+                "url": "http://127.0.0.1:58971/vendor/phaser.min.js",
+                "stackTrace": {
+                  "callFrames": [
+                    {
+                      "functionName": "updateUVs",
+                      "scriptId": "6",
+                      "url": "http://127.0.0.1:58971/vendor/phaser.min.js",
+                      "lineNumber": 0,
+                      "columnNumber": 1043765
+                    },
+                    {
+                      "functionName": "setCutPosition",
+                      "scriptId": "6",
+                      "url": "http://127.0.0.1:58971/vendor/phaser.min.js",
+                      "lineNumber": 0,
+                      "columnNumber": 1041573
+                    },
+                    {
+                      "functionName": "setSize",
+                      "scriptId": "6",
+                      "url": "http://127.0.0.1:58971/vendor/phaser.min.js",
+                      "lineNumber": 0,
+                      "columnNumber": 1041736
+                    },
+                    {
+                      "functionName": "updateText",
+                      "scriptId": "6",
+                      "url": "http://127.0.0.1:58971/vendor/phaser.min.js",
+                      "lineNumber": 0,
+                      "columnNumber": 372481
+                    },
+                    {
+                      "functionName": "update",
+                      "scriptId": "6",
+                      "url": "http://127.0.0.1:58971/vendor/phaser.min.js",
+                      "lineNumber": 0,
+                      "columnNumber": 377767
+                    },
+                    {
+                      "functionName": "setResolution",
+                      "scriptId": "6",
+                      "url": "http://127.0.0.1:58971/vendor/phaser.min.js",
+                      "lineNumber": 0,
+                      "columnNumber": 378976
+                    },
+                    {
+                      "functionName": "setResolution",
+                      "scriptId": "6",
+                      "url": "http://127.0.0.1:58971/vendor/phaser.min.js",
+                      "lineNumber": 0,
+                      "columnNumber": 370886
+                    },
+                    {
+                      "functionName": "resizeDisplay",
+                      "scriptId": "20",
+                      "url": "http://127.0.0.1:58971/game.js",
+                      "lineNumber": 2058,
+                      "columnNumber": 11
+                    },
+                    {
+                      "functionName": "",
+                      "scriptId": "20",
+                      "url": "http://127.0.0.1:58971/game.js",
+                      "lineNumber": 2067,
+                      "columnNumber": 69
+                    },
+                    {
+                      "functionName": "a.emit",
+                      "scriptId": "6",
+                      "url": "http://127.0.0.1:58971/vendor/phaser.min.js",
+                      "lineNumber": 0,
+                      "columnNumber": 2035
+                    },
+                    {
+                      "functionName": "step",
+                      "scriptId": "6",
+                      "url": "http://127.0.0.1:58971/vendor/phaser.min.js",
+                      "lineNumber": 0,
+                      "columnNumber": 75963
+                    },
+                    {
+                      "functionName": "step",
+                      "scriptId": "6",
+                      "url": "http://127.0.0.1:58971/vendor/phaser.min.js",
+                      "lineNumber": 0,
+                      "columnNumber": 80313
+                    },
+                    {
+                      "functionName": "e",
+                      "scriptId": "6",
+                      "url": "http://127.0.0.1:58971/vendor/phaser.min.js",
+                      "lineNumber": 0,
+                      "columnNumber": 141082
+                    }
+                  ]
+                },
+                "exception": {
+                  "type": "object",
+                  "subtype": "error",
+                  "className": "TypeError",
+                  "description": "TypeError: Cannot read properties of null (reading 'drawImage')\n    at initialize.updateUVs (http://127.0.0.1:58971/vendor/phaser.min.js:1:1043766)\n    at initialize.setCutPosition (http://127.0.0.1:58971/vendor/phaser.min.js:1:1041574)\n    at initialize.setSize (http://127.0.0.1:58971/vendor/phaser.min.js:1:1041737)\n    at initialize.updateText (http://127.0.0.1:58971/vendor/phaser.min.js:1:372482)\n    at initialize.update (http://127.0.0.1:58971/vendor/phaser.min.js:1:377768)\n    at initialize.setResolution (http://127.0.0.1:58971/vendor/phaser.min.js:1:378977)\n    at initialize.setResolution (http://127.0.0.1:58971/vendor/phaser.min.js:1:370887)\n    at resizeDisplay (http://127.0.0.1:58971/game.js:2059:12)\n    at a.<anonymous> (http://127.0.0.1:58971/game.js:2068:70)\n    at a.emit (http://127.0.0.1:58971/vendor/phaser.min.js:1:2036)",
+                  "objectId": "-7531851450959983956.2.1",
+                  "preview": {
+                    "type": "object",
+                    "subtype": "error",
+                    "description": "TypeError: Cannot read properties of null (reading 'drawImage')\n    at initialize.updateUVs (http://127.0.0.1:58971/vendor/phaser.min.js:1:1043766)\n    at initialize.setCutPosition (http://127.0.0.1:58971/vendor/phaser.min.js:1:1041574)\n    at initialize.setSize (http://127.0.0.1:58971/vendor/phaser.min.js:1:1041737)\n    at initialize.updateText (http://127.0.0.1:58971/vendor/phaser.min.js:1:372482)\n    at initialize.update (http://127.0.0.1:58971/vendor/phaser.min.js:1:377768)\n    at initialize.setResolution (http://127.0.0.1:58971/vendor/phaser.min.js:1:378977)\n    at initialize.setResolution (http://127.0.0.1:58971/vendor/phaser.min.js:1:370887)\n    at resizeDisplay (http://127.0.0.1:58971/game.js:2059:12)\n    at a.<anonymous> (http://127.0.0.1:58971/game.js:2068:70)\n    at a.emit (http://127.0.0.1:58971/vendor/phaser.min.js:1:2036)",
+                    "overflow": false,
+                    "properties": [
+                      {
+                        "name": "stack",
+                        "type": "string",
+                        "value": "TypeError: Cannot read properties of null (reading…tp://127.0.0.1:58971/vendor/phaser.min.js:1:2036)"
+                      },
+                      {
+                        "name": "message",
+                        "type": "string",
+                        "value": "Cannot read properties of null (reading 'drawImage')"
+                      }
+                    ]
+                  }
+                },
+                "executionContextId": 2
+              }
+            }
+          ]
+        }
+      ],
+      "fixtures": [
+        {
+          "kind": "player-position",
+          "x": 996,
+          "y": 1331
+        },
+        {
+          "kind": "player-position",
+          "x": 996,
+          "y": 1110
+        },
+        {
+          "kind": "player-position",
+          "x": 996,
+          "y": 1281
+        },
+        {
+          "kind": "player-position",
+          "x": 759,
+          "y": 1174
+        },
+        {
+          "kind": "target-position",
+          "x": 1158,
+          "y": 1129,
+          "hp": 10
+        },
+        {
+          "kind": "target-position",
+          "x": 859,
+          "y": 1109,
+          "hp": 10
+        },
+        {
+          "kind": "player-position",
+          "x": 904,
+          "y": 1174
+        },
+        {
+          "kind": "target-position",
+          "x": 1158,
+          "y": 1129,
+          "hp": 10
+        },
+        {
+          "kind": "player-position",
+          "x": 1300,
+          "y": 1150
+        },
+        {
+          "kind": "target-position",
+          "x": 1450,
+          "y": 1080,
+          "hp": 10
+        },
+        {
+          "kind": "player-position",
+          "x": 1300,
+          "y": 1094
+        }
+      ],
+      "errors": [
+        {
+          "kind": "exception",
+          "detail": {
+            "exceptionId": 1,
+            "text": "Uncaught",
+            "lineNumber": 0,
+            "columnNumber": 1043765,
+            "scriptId": "6",
+            "url": "http://127.0.0.1:58971/vendor/phaser.min.js",
+            "stackTrace": {
+              "callFrames": [
+                {
+                  "functionName": "updateUVs",
+                  "scriptId": "6",
+                  "url": "http://127.0.0.1:58971/vendor/phaser.min.js",
+                  "lineNumber": 0,
+                  "columnNumber": 1043765
+                },
+                {
+                  "functionName": "setCutPosition",
+                  "scriptId": "6",
+                  "url": "http://127.0.0.1:58971/vendor/phaser.min.js",
+                  "lineNumber": 0,
+                  "columnNumber": 1041573
+                },
+                {
+                  "functionName": "setSize",
+                  "scriptId": "6",
+                  "url": "http://127.0.0.1:58971/vendor/phaser.min.js",
+                  "lineNumber": 0,
+                  "columnNumber": 1041736
+                },
+                {
+                  "functionName": "updateText",
+                  "scriptId": "6",
+                  "url": "http://127.0.0.1:58971/vendor/phaser.min.js",
+                  "lineNumber": 0,
+                  "columnNumber": 372481
+                },
+                {
+                  "functionName": "update",
+                  "scriptId": "6",
+                  "url": "http://127.0.0.1:58971/vendor/phaser.min.js",
+                  "lineNumber": 0,
+                  "columnNumber": 377767
+                },
+                {
+                  "functionName": "setResolution",
+                  "scriptId": "6",
+                  "url": "http://127.0.0.1:58971/vendor/phaser.min.js",
+                  "lineNumber": 0,
+                  "columnNumber": 378976
+                },
+                {
+                  "functionName": "setResolution",
+                  "scriptId": "6",
+                  "url": "http://127.0.0.1:58971/vendor/phaser.min.js",
+                  "lineNumber": 0,
+                  "columnNumber": 370886
+                },
+                {
+                  "functionName": "resizeDisplay",
+                  "scriptId": "20",
+                  "url": "http://127.0.0.1:58971/game.js",
+                  "lineNumber": 2058,
+                  "columnNumber": 11
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "20",
+                  "url": "http://127.0.0.1:58971/game.js",
+                  "lineNumber": 2067,
+                  "columnNumber": 69
+                },
+                {
+                  "functionName": "a.emit",
+                  "scriptId": "6",
+                  "url": "http://127.0.0.1:58971/vendor/phaser.min.js",
+                  "lineNumber": 0,
+                  "columnNumber": 2035
+                },
+                {
+                  "functionName": "step",
+                  "scriptId": "6",
+                  "url": "http://127.0.0.1:58971/vendor/phaser.min.js",
+                  "lineNumber": 0,
+                  "columnNumber": 75963
+                },
+                {
+                  "functionName": "step",
+                  "scriptId": "6",
+                  "url": "http://127.0.0.1:58971/vendor/phaser.min.js",
+                  "lineNumber": 0,
+                  "columnNumber": 80313
+                },
+                {
+                  "functionName": "e",
+                  "scriptId": "6",
+                  "url": "http://127.0.0.1:58971/vendor/phaser.min.js",
+                  "lineNumber": 0,
+                  "columnNumber": 141082
+                }
+              ]
+            },
+            "exception": {
+              "type": "object",
+              "subtype": "error",
+              "className": "TypeError",
+              "description": "TypeError: Cannot read properties of null (reading 'drawImage')\n    at initialize.updateUVs (http://127.0.0.1:58971/vendor/phaser.min.js:1:1043766)\n    at initialize.setCutPosition (http://127.0.0.1:58971/vendor/phaser.min.js:1:1041574)\n    at initialize.setSize (http://127.0.0.1:58971/vendor/phaser.min.js:1:1041737)\n    at initialize.updateText (http://127.0.0.1:58971/vendor/phaser.min.js:1:372482)\n    at initialize.update (http://127.0.0.1:58971/vendor/phaser.min.js:1:377768)\n    at initialize.setResolution (http://127.0.0.1:58971/vendor/phaser.min.js:1:378977)\n    at initialize.setResolution (http://127.0.0.1:58971/vendor/phaser.min.js:1:370887)\n    at resizeDisplay (http://127.0.0.1:58971/game.js:2059:12)\n    at a.<anonymous> (http://127.0.0.1:58971/game.js:2068:70)\n    at a.emit (http://127.0.0.1:58971/vendor/phaser.min.js:1:2036)",
+              "objectId": "-7531851450959983956.2.1",
+              "preview": {
+                "type": "object",
+                "subtype": "error",
+                "description": "TypeError: Cannot read properties of null (reading 'drawImage')\n    at initialize.updateUVs (http://127.0.0.1:58971/vendor/phaser.min.js:1:1043766)\n    at initialize.setCutPosition (http://127.0.0.1:58971/vendor/phaser.min.js:1:1041574)\n    at initialize.setSize (http://127.0.0.1:58971/vendor/phaser.min.js:1:1041737)\n    at initialize.updateText (http://127.0.0.1:58971/vendor/phaser.min.js:1:372482)\n    at initialize.update (http://127.0.0.1:58971/vendor/phaser.min.js:1:377768)\n    at initialize.setResolution (http://127.0.0.1:58971/vendor/phaser.min.js:1:378977)\n    at initialize.setResolution (http://127.0.0.1:58971/vendor/phaser.min.js:1:370887)\n    at resizeDisplay (http://127.0.0.1:58971/game.js:2059:12)\n    at a.<anonymous> (http://127.0.0.1:58971/game.js:2068:70)\n    at a.emit (http://127.0.0.1:58971/vendor/phaser.min.js:1:2036)",
+                "overflow": false,
+                "properties": [
+                  {
+                    "name": "stack",
+                    "type": "string",
+                    "value": "TypeError: Cannot read properties of null (reading…tp://127.0.0.1:58971/vendor/phaser.min.js:1:2036)"
+                  },
+                  {
+                    "name": "message",
+                    "type": "string",
+                    "value": "Cannot read properties of null (reading 'drawImage')"
+                  }
+                ]
+              }
+            },
+            "executionContextId": 2
+          }
+        }
+      ],
+      "failure": "Error: no_browser_errors\n    at check (D:\\github\\he2gl\\tools\\test_training_environment_browser.cjs:16:99)\n    at main (D:\\github\\he2gl\\tools\\test_training_environment_browser.cjs:99:9)"
+    }
+  ],
+  "failed": [
+    "file:no_browser_errors",
+    "Error: no_browser_errors\n    at check (D:\\github\\he2gl\\tools\\test_training_environment_browser.cjs:16:99)\n    at main (D:\\github\\he2gl\\tools\\test_training_environment_browser.cjs:99:9)",
+    "http:no_browser_errors",
+    "Error: no_browser_errors\n    at check (D:\\github\\he2gl\\tools\\test_training_environment_browser.cjs:16:99)\n    at main (D:\\github\\he2gl\\tools\\test_training_environment_browser.cjs:99:9)"
+  ]
+}

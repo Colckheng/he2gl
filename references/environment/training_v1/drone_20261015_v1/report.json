@@ -1,0 +1,221 @@
+{
+  "protocols": [
+    {
+      "protocol": "file",
+      "checks": [
+        {
+          "id": "expanded_left_area_is_walkable",
+          "pass": true
+        },
+        {
+          "id": "expanded_right_area_is_walkable",
+          "pass": true
+        },
+        {
+          "id": "expanded_depth_preserves_character_scale",
+          "pass": true
+        },
+        {
+          "id": "two_drones_and_briefing_ready",
+          "pass": true
+        },
+        {
+          "id": "real_drones_show_attack_warning",
+          "pass": true
+        },
+        {
+          "id": "pause_freezes_drones_and_hostile_projectiles",
+          "pass": true
+        },
+        {
+          "id": "real_enemy_projectiles_damage_player",
+          "pass": true
+        },
+        {
+          "id": "lethal_damage_ends_round",
+          "pass": true
+        },
+        {
+          "id": "defeat_freezes_combat",
+          "pass": true
+        },
+        {
+          "id": "retry_restores_drones_hp_and_projectiles",
+          "pass": true
+        },
+        {
+          "id": "assistance_is_visible",
+          "pass": true
+        },
+        {
+          "id": "assistance_prevents_damage",
+          "pass": true
+        },
+        {
+          "id": "real_fire_defeats_all_drones",
+          "pass": true,
+          "evidence": {
+            "round": {
+              "mode": "drone",
+              "phase": "ended",
+              "duration": 0,
+              "countdown": 0,
+              "targetCount": 2,
+              "assisted": true,
+              "hp": 100,
+              "damageTaken": 0,
+              "invulnerable": 0,
+              "elapsed": 6880.920000000005,
+              "shots": 11,
+              "hits": 9,
+              "kills": 2,
+              "resumePhase": null,
+              "reason": "won"
+            },
+            "time": 6880.920000000005,
+            "x": 1300,
+            "y": 1094,
+            "scale": 0.5463414634146342,
+            "hp": 100,
+            "shots": [],
+            "targets": []
+          }
+        },
+        {
+          "id": "victory_freezes_combat",
+          "pass": true
+        },
+        {
+          "id": "assisted_retry_preserves_conditions",
+          "pass": true
+        },
+        {
+          "id": "count_selection_builds_three_drones",
+          "pass": true
+        },
+        {
+          "id": "switching_to_free_removes_enemies",
+          "pass": true
+        },
+        {
+          "id": "no_browser_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "protocol": "http",
+      "checks": [
+        {
+          "id": "expanded_left_area_is_walkable",
+          "pass": true
+        },
+        {
+          "id": "expanded_right_area_is_walkable",
+          "pass": true
+        },
+        {
+          "id": "expanded_depth_preserves_character_scale",
+          "pass": true
+        },
+        {
+          "id": "two_drones_and_briefing_ready",
+          "pass": true
+        },
+        {
+          "id": "real_drones_show_attack_warning",
+          "pass": true
+        },
+        {
+          "id": "pause_freezes_drones_and_hostile_projectiles",
+          "pass": true
+        },
+        {
+          "id": "real_enemy_projectiles_damage_player",
+          "pass": true
+        },
+        {
+          "id": "lethal_damage_ends_round",
+          "pass": true
+        },
+        {
+          "id": "defeat_freezes_combat",
+          "pass": true
+        },
+        {
+          "id": "retry_restores_drones_hp_and_projectiles",
+          "pass": true
+        },
+        {
+          "id": "assistance_is_visible",
+          "pass": true
+        },
+        {
+          "id": "assistance_prevents_damage",
+          "pass": true
+        },
+        {
+          "id": "real_fire_defeats_all_drones",
+          "pass": true,
+          "evidence": {
+            "round": {
+              "mode": "drone",
+              "phase": "ended",
+              "duration": 0,
+              "countdown": 0,
+              "targetCount": 2,
+              "assisted": true,
+              "hp": 100,
+              "damageTaken": 0,
+              "invulnerable": 0,
+              "elapsed": 6852.52000000001,
+              "shots": 11,
+              "hits": 9,
+              "kills": 2,
+              "resumePhase": null,
+              "reason": "won"
+            },
+            "time": 6852.52000000001,
+            "x": 1300,
+            "y": 1094,
+            "scale": 0.5463414634146342,
+            "hp": 100,
+            "shots": [
+              {
+                "x": 1326.5510497800747,
+                "y": 1068.003445458197,
+                "life": 2412.679999999988
+              }
+            ],
+            "targets": []
+          }
+        },
+        {
+          "id": "victory_freezes_combat",
+          "pass": true
+        },
+        {
+          "id": "assisted_retry_preserves_conditions",
+          "pass": true
+        },
+        {
+          "id": "count_selection_builds_three_drones",
+          "pass": true
+        },
+        {
+          "id": "switching_to_free_removes_enemies",
+          "pass": true
+        },
+        {
+          "id": "no_browser_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "failed": []
+}

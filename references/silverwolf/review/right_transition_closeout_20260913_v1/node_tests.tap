@@ -1,0 +1,268 @@
+TAP version 13
+# Subtest: charged fire is due exactly once, before completion, even after a large step
+ok 1 - charged fire is due exactly once, before completion, even after a large step
+  ---
+  duration_ms: 4.5812
+  type: 'test'
+  ...
+# Subtest: cancellation suppresses all future effects and cannot complete twice
+ok 2 - cancellation suppresses all future effects and cannot complete twice
+  ---
+  duration_ms: 0.3235
+  type: 'test'
+  ...
+# Subtest: death releases its finite action instance; revival is a once-only event
+ok 3 - death releases its finite action instance; revival is a once-only event
+  ---
+  duration_ms: 0.2191
+  type: 'test'
+  ...
+# Subtest: melee windows are half-open; a frozen or backwards clock cannot hit
+ok 4 - melee windows are half-open; a frozen or backwards clock cannot hit
+  ---
+  duration_ms: 0.3146
+  type: 'test'
+  ...
+# Subtest: a coarse frame crossing the whole melee window samples once in the window
+ok 5 - a coarse frame crossing the whole melee window samples once in the window
+  ---
+  duration_ms: 0.3097
+  type: 'test'
+  ...
+# Subtest: targets are deduplicated per action instance, not globally
+ok 6 - targets are deduplicated per action instance, not globally
+  ---
+  duration_ms: 0.1689
+  type: 'test'
+  ...
+# Subtest: looping previews retain their instance until explicitly cancelled
+ok 7 - looping previews retain their instance until explicitly cancelled
+  ---
+  duration_ms: 0.1636
+  type: 'test'
+  ...
+# Subtest: invalid event windows, duplicates and loop effects are rejected by generator
+ok 8 - invalid event windows, duplicates and loop effects are rejected by generator
+  ---
+  duration_ms: 8.2246
+  type: 'test'
+  ...
+# Subtest: all runtime body directions use crisp frames without ghost overlays
+ok 9 - all runtime body directions use crisp frames without ghost overlays
+  ---
+  duration_ms: 13.0845
+  type: 'test'
+  ...
+# Subtest: all samples retain original frame timing, including loop and negative phases
+ok 10 - all samples retain original frame timing, including loop and negative phases
+  ---
+  duration_ms: 22.1643
+  type: 'test'
+  ...
+# Subtest: legacy sampler matches independent previous formula for every direction
+ok 11 - legacy sampler matches independent previous formula for every direction
+  ---
+  duration_ms: 10.179
+  type: 'test'
+  ...
+# Subtest: profile configuration rejects unknown actions/directions and invalid strengths
+ok 12 - profile configuration rejects unknown actions/directions and invalid strengths
+  ---
+  duration_ms: 9.3301
+  type: 'test'
+  ...
+# Subtest: all directions have planted idle/shoot/aim bases; authored neutral keeps precedence
+ok 13 - all directions have planted idle/shoot/aim bases; authored neutral keeps precedence
+  ---
+  duration_ms: 0.751
+  type: 'test'
+  ...
+# Subtest: static registration compensates collider offset without changing world geometry
+ok 14 - static registration compensates collider offset without changing world geometry
+  ---
+  duration_ms: 0.6411
+  type: 'test'
+  ...
+# Subtest: static assets validate path, direction, origin and single-pose acceptance
+ok 15 - static assets validate path, direction, origin and single-pose acceptance
+  ---
+  duration_ms: 5.2649
+  type: 'test'
+  ...
+# Subtest: 28 manually registered frames preserve world collider geometry at all player scales
+ok 16 - 28 manually registered frames preserve world collider geometry at all player scales
+  ---
+  duration_ms: 1.4349
+  type: 'test'
+  ...
+# Subtest: registration never wraps invalid frames or guesses unknown textures and stale versions
+ok 17 - registration never wraps invalid frames or guesses unknown textures and stale versions
+  ---
+  duration_ms: 1.68
+  type: 'test'
+  ...
+# Subtest: registration metadata rejects incorrect sources, counts, coordinates and acceptance
+ok 18 - registration metadata rejects incorrect sources, counts, coordinates and acceptance
+  ---
+  duration_ms: 6.3473
+  type: 'test'
+  ...
+# Subtest: all saved sequences are valid and returned as independent copies
+ok 19 - all saved sequences are valid and returned as independent copies
+  ---
+  duration_ms: 5.455
+  type: 'test'
+  ...
+# Subtest: empty, duplicate and oversized scenario collections fail
+ok 20 - empty, duplicate and oversized scenario collections fail
+  ---
+  duration_ms: 0.6534
+  type: 'test'
+  ...
+# Subtest: invalid and excessive time cannot silently advance
+ok 21 - invalid and excessive time cannot silently advance
+  ---
+  duration_ms: 0.5674
+  type: 'test'
+  ...
+# Subtest: unknown, duplicate and conflicting key edges are rejected
+ok 22 - unknown, duplicate and conflicting key edges are rejected
+  ---
+  duration_ms: 0.3619
+  type: 'test'
+  ...
+# Subtest: typos in fixture fields or expectations are not ignored
+ok 23 - typos in fixture fields or expectations are not ignored
+  ---
+  duration_ms: 0.8274
+  type: 'test'
+  ...
+# Subtest: comparison supports numeric tolerance but not missing values
+ok 24 - comparison supports numeric tolerance but not missing values
+  ---
+  duration_ms: 0.3384
+  type: 'test'
+  ...
+# Subtest: event checks distinguish cancellation, completion and different actions
+ok 25 - event checks distinguish cancellation, completion and different actions
+  ---
+  duration_ms: 0.3807
+  type: 'test'
+  ...
+# Subtest: eight directions have the same configured run speed, including diagonals
+ok 26 - eight directions have the same configured run speed, including diagonals
+  ---
+  duration_ms: 3.3996
+  type: 'test'
+  ...
+# Subtest: only the six run/shoot-run and two dash actions translate
+ok 27 - only the six run/shoot-run and two dash actions translate
+  ---
+  duration_ms: 0.7158
+  type: 'test'
+  ...
+# Subtest: one-shot movement stops exactly at its duration for fine, coarse and late steps
+ok 28 - one-shot movement stops exactly at its duration for fine, coarse and late steps
+  ---
+  duration_ms: 0.8137
+  type: 'test'
+  ...
+# Subtest: stationary and backwards clocks never translate
+ok 29 - stationary and backwards clocks never translate
+  ---
+  duration_ms: 1.4216
+  type: 'test'
+  ...
+# Subtest: nominal collider bounds stop the whole ray without sliding or wrapping
+ok 30 - nominal collider bounds stop the whole ray without sliding or wrapping
+  ---
+  duration_ms: 0.4172
+  type: 'test'
+  ...
+# Subtest: boundary crossing is independent of time partitioning
+ok 31 - boundary crossing is independent of time partitioning
+  ---
+  duration_ms: 2.1913
+  type: 'test'
+  ...
+# Subtest: rules read configured values and never mutate input positions
+ok 32 - rules read configured values and never mutate input positions
+  ---
+  duration_ms: 0.3258
+  type: 'test'
+  ...
+# Subtest: malformed motion requests are rejected
+ok 33 - malformed motion requests are rejected
+  ---
+  duration_ms: 0.5652
+  type: 'test'
+  ...
+# Subtest: replay validates and returns independent normalized values
+ok 34 - replay validates and returns independent normalized values
+  ---
+  duration_ms: 2.4903
+  type: 'test'
+  ...
+# Subtest: replay rejects malformed versions, seeds, directions, actions and timing
+ok 35 - replay rejects malformed versions, seeds, directions, actions and timing
+  ---
+  duration_ms: 2.6112
+  type: 'test'
+  ...
+# Subtest: seed zero is valid; PRNG repeats exactly without using Math.random
+ok 36 - seed zero is valid; PRNG repeats exactly without using Math.random
+  ---
+  duration_ms: 0.6757
+  type: 'test'
+  ...
+# Subtest: optional motion mode is explicit and legacy scripts retain their shape
+ok 37 - optional motion mode is explicit and legacy scripts retain their shape
+  ---
+  duration_ms: 0.3033
+  type: 'test'
+  ...
+# Subtest: sample ignores wall clocks and rounds finite numeric evidence
+ok 38 - sample ignores wall clocks and rounds finite numeric evidence
+  ---
+  duration_ms: 1.4522
+  type: 'test'
+  ...
+# Subtest: death rejects gameplay transitions; revival stays protected until complete
+ok 39 - death rejects gameplay transitions; revival stays protected until complete
+  ---
+  duration_ms: 1.187
+  type: 'test'
+  ...
+# Subtest: priority interrupts lower actions without restarting the same lock
+ok 40 - priority interrupts lower actions without restarting the same lock
+  ---
+  duration_ms: 0.2555
+  type: 'test'
+  ...
+# Subtest: image socket transform includes origin, rotation, independent scales and displacement
+ok 41 - image socket transform includes origin, rotation, independent scales and displacement
+  ---
+  duration_ms: 0.9414
+  type: 'test'
+  ...
+# Subtest: loop phases wrap; one-shots clamp at completion
+ok 42 - loop phases wrap; one-shots clamp at completion
+  ---
+  duration_ms: 0.1783
+  type: 'test'
+  ...
+# Subtest: configuration rejects invalid timing and incomplete frame weights
+ok 43 - configuration rejects invalid timing and incomplete frame weights
+  ---
+  duration_ms: 3.3115
+  type: 'test'
+  ...
+1..43
+# tests 43
+# suites 0
+# pass 43
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 282.702

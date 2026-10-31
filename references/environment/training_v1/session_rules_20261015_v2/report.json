@@ -1,0 +1,762 @@
+{
+  "scope": "CDP real keys and buttons; labelled position/preload fixtures; blur uses a synthetic window event, not OS switching",
+  "protocols": [
+    {
+      "protocol": "file",
+      "checks": [
+        {
+          "id": "dash_uses_movement_and_shared_cooldown",
+          "pass": true
+        },
+        {
+          "id": "early_second_dash_rejected",
+          "pass": true
+        },
+        {
+          "id": "dash_available_after_cooldown",
+          "pass": true
+        },
+        {
+          "id": "pause_freezes_world_cooldown_and_rejects_inputs",
+          "pass": true,
+          "evidence": {
+            "paused": {
+              "round": {
+                "phase": "paused",
+                "elapsed": 1729.743333333333,
+                "shots": 0,
+                "hits": 0,
+                "kills": 0
+              },
+              "time": 1729.743333333333,
+              "hp": 100,
+              "dead": false,
+              "x": 1588.083333333332,
+              "y": 1094,
+              "dash": 3055.4333333333334,
+              "stance": "primary",
+              "bullets": [],
+              "targets": [
+                {
+                  "x": 996,
+                  "y": 942,
+                  "hp": 3,
+                  "respawnAt": 0
+                },
+                {
+                  "x": 1412,
+                  "y": 950,
+                  "hp": 3,
+                  "respawnAt": 0
+                },
+                {
+                  "x": 1796,
+                  "y": 1294,
+                  "hp": 3,
+                  "respawnAt": 0
+                }
+              ],
+              "events": [
+                {
+                  "sequence": 1,
+                  "instanceId": 1,
+                  "actionId": "dash",
+                  "type": "enter",
+                  "at": 222.94666666666683,
+                  "phaseMs": 0,
+                  "processedAt": 222.94666666666683
+                },
+                {
+                  "sequence": 2,
+                  "instanceId": 1,
+                  "actionId": "dash",
+                  "type": "complete",
+                  "phaseMs": 250,
+                  "at": 472.94666666666683,
+                  "processedAt": 477.1700000000004
+                },
+                {
+                  "sequence": 3,
+                  "instanceId": 2,
+                  "actionId": "dash",
+                  "type": "enter",
+                  "at": 1655.4333333333334,
+                  "phaseMs": 0,
+                  "processedAt": 1655.4333333333334
+                },
+                {
+                  "sequence": 4,
+                  "instanceId": 2,
+                  "actionId": "dash",
+                  "type": "cancel",
+                  "at": 1729.743333333333,
+                  "phaseMs": 74.30999999999972,
+                  "reason": "input_released",
+                  "nextActionId": null,
+                  "processedAt": 1729.743333333333
+                }
+              ]
+            },
+            "still": {
+              "round": {
+                "phase": "paused",
+                "elapsed": 1729.743333333333,
+                "shots": 0,
+                "hits": 0,
+                "kills": 0
+              },
+              "time": 1729.743333333333,
+              "hp": 100,
+              "dead": false,
+              "x": 1588.083333333332,
+              "y": 1094,
+              "dash": 3055.4333333333334,
+              "stance": "primary",
+              "bullets": [],
+              "targets": [
+                {
+                  "x": 996,
+                  "y": 942,
+                  "hp": 3,
+                  "respawnAt": 0
+                },
+                {
+                  "x": 1412,
+                  "y": 950,
+                  "hp": 3,
+                  "respawnAt": 0
+                },
+                {
+                  "x": 1796,
+                  "y": 1294,
+                  "hp": 3,
+                  "respawnAt": 0
+                }
+              ],
+              "events": [
+                {
+                  "sequence": 1,
+                  "instanceId": 1,
+                  "actionId": "dash",
+                  "type": "enter",
+                  "at": 222.94666666666683,
+                  "phaseMs": 0,
+                  "processedAt": 222.94666666666683
+                },
+                {
+                  "sequence": 2,
+                  "instanceId": 1,
+                  "actionId": "dash",
+                  "type": "complete",
+                  "phaseMs": 250,
+                  "at": 472.94666666666683,
+                  "processedAt": 477.1700000000004
+                },
+                {
+                  "sequence": 3,
+                  "instanceId": 2,
+                  "actionId": "dash",
+                  "type": "enter",
+                  "at": 1655.4333333333334,
+                  "phaseMs": 0,
+                  "processedAt": 1655.4333333333334
+                },
+                {
+                  "sequence": 4,
+                  "instanceId": 2,
+                  "actionId": "dash",
+                  "type": "cancel",
+                  "at": 1729.743333333333,
+                  "phaseMs": 74.30999999999972,
+                  "reason": "input_released",
+                  "nextActionId": null,
+                  "processedAt": 1729.743333333333
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "resume_does_not_replay_paused_keys",
+          "pass": true
+        },
+        {
+          "id": "reload_rejects_dash",
+          "pass": true
+        },
+        {
+          "id": "hit_cancels_reload_and_blocks_held_fire",
+          "pass": true
+        },
+        {
+          "id": "hit_rejects_weapon_switch",
+          "pass": true
+        },
+        {
+          "id": "rejected_switch_is_not_buffered",
+          "pass": true
+        },
+        {
+          "id": "melee_rejects_switch",
+          "pass": true
+        },
+        {
+          "id": "interrupted_melee_has_one_cancel",
+          "pass": true,
+          "evidence": [
+            {
+              "sequence": 1,
+              "instanceId": 1,
+              "actionId": "reload_primary",
+              "type": "enter",
+              "at": 89.26999999999992,
+              "phaseMs": 0,
+              "processedAt": 89.26999999999992
+            },
+            {
+              "sequence": 2,
+              "instanceId": 1,
+              "actionId": "reload_primary",
+              "type": "cancel",
+              "at": 304.8999999999999,
+              "phaseMs": 215.63,
+              "reason": "interrupted",
+              "nextActionId": "hit_light",
+              "processedAt": 304.8999999999999
+            },
+            {
+              "sequence": 3,
+              "instanceId": 2,
+              "actionId": "hit_light",
+              "type": "enter",
+              "at": 304.8999999999999,
+              "phaseMs": 0,
+              "processedAt": 304.8999999999999
+            },
+            {
+              "sequence": 4,
+              "instanceId": 2,
+              "actionId": "hit_light",
+              "type": "complete",
+              "phaseMs": 210,
+              "at": 514.8999999999999,
+              "processedAt": 517.5899999999999
+            },
+            {
+              "sequence": 5,
+              "instanceId": 3,
+              "actionId": "melee_slash_1",
+              "type": "enter",
+              "at": 661.61,
+              "phaseMs": 0,
+              "processedAt": 661.61
+            },
+            {
+              "sequence": 6,
+              "instanceId": 3,
+              "actionId": "melee_slash_1",
+              "type": "melee_open",
+              "phaseMs": 90,
+              "at": 751.61,
+              "processedAt": 757.2799999999999
+            },
+            {
+              "sequence": 7,
+              "instanceId": 3,
+              "actionId": "melee_slash_1",
+              "type": "cancel",
+              "at": 794.28,
+              "phaseMs": 132.66999999999996,
+              "reason": "interrupted",
+              "nextActionId": "hit_light",
+              "processedAt": 794.28
+            },
+            {
+              "sequence": 8,
+              "instanceId": 4,
+              "actionId": "hit_light",
+              "type": "enter",
+              "at": 794.28,
+              "phaseMs": 0,
+              "processedAt": 794.28
+            }
+          ]
+        },
+        {
+          "id": "projectile_hit_and_kill_count_once",
+          "pass": true,
+          "evidence": {
+            "phase": "running",
+            "elapsed": 311.2799999999999,
+            "shots": 2,
+            "hits": 1,
+            "kills": 1
+          }
+        },
+        {
+          "id": "projectile_lifetime_matches_mission",
+          "pass": true
+        },
+        {
+          "id": "pause_freezes_flying_bullets_and_target_respawn",
+          "pass": true
+        },
+        {
+          "id": "end_freezes_score_and_rejects_fire",
+          "pass": true
+        },
+        {
+          "id": "retry_resets_player_cooldowns_projectiles_targets_and_score",
+          "pass": true,
+          "evidence": {
+            "round": {
+              "phase": "running",
+              "elapsed": 67.00000000000009,
+              "shots": 0,
+              "hits": 0,
+              "kills": 0
+            },
+            "time": 67.00000000000009,
+            "hp": 100,
+            "dead": false,
+            "x": 1300,
+            "y": 1094,
+            "dash": 0,
+            "stance": "primary",
+            "bullets": [],
+            "targets": [
+              {
+                "x": 996,
+                "y": 942,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1412,
+                "y": 950,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1796,
+                "y": 1294,
+                "hp": 3,
+                "respawnAt": 0
+              }
+            ],
+            "events": []
+          }
+        },
+        {
+          "id": "blur_pauses_and_requires_explicit_resume",
+          "pass": true
+        },
+        {
+          "id": "focus_does_not_auto_resume",
+          "pass": true
+        },
+        {
+          "id": "lab_ends_scored_round",
+          "pass": true
+        },
+        {
+          "id": "lab_does_not_change_live_score",
+          "pass": true
+        },
+        {
+          "id": "repeated_restarts_do_not_duplicate_ui_listeners",
+          "pass": true
+        },
+        {
+          "id": "movement_works_after_restarts",
+          "pass": true
+        },
+        {
+          "id": "no_browser_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "protocol": "http",
+      "checks": [
+        {
+          "id": "dash_uses_movement_and_shared_cooldown",
+          "pass": true
+        },
+        {
+          "id": "early_second_dash_rejected",
+          "pass": true
+        },
+        {
+          "id": "dash_available_after_cooldown",
+          "pass": true
+        },
+        {
+          "id": "pause_freezes_world_cooldown_and_rejects_inputs",
+          "pass": true,
+          "evidence": {
+            "paused": {
+              "round": {
+                "phase": "paused",
+                "elapsed": 1784.5699999999874,
+                "shots": 0,
+                "hits": 0,
+                "kills": 0
+              },
+              "time": 1784.5699999999874,
+              "hp": 100,
+              "dead": false,
+              "x": 1597.1666666666652,
+              "y": 1094,
+              "dash": 3104.5599999999895,
+              "stance": "primary",
+              "bullets": [],
+              "targets": [
+                {
+                  "x": 996,
+                  "y": 942,
+                  "hp": 3,
+                  "respawnAt": 0
+                },
+                {
+                  "x": 1412,
+                  "y": 950,
+                  "hp": 3,
+                  "respawnAt": 0
+                },
+                {
+                  "x": 1796,
+                  "y": 1294,
+                  "hp": 3,
+                  "respawnAt": 0
+                }
+              ],
+              "events": [
+                {
+                  "sequence": 1,
+                  "instanceId": 1,
+                  "actionId": "dash",
+                  "type": "enter",
+                  "at": 277.24333333333317,
+                  "phaseMs": 0,
+                  "processedAt": 277.24333333333317
+                },
+                {
+                  "sequence": 2,
+                  "instanceId": 1,
+                  "actionId": "dash",
+                  "type": "complete",
+                  "phaseMs": 250,
+                  "at": 527.2433333333331,
+                  "processedAt": 527.8300000000003
+                },
+                {
+                  "sequence": 3,
+                  "instanceId": 2,
+                  "actionId": "dash",
+                  "type": "enter",
+                  "at": 1704.5599999999893,
+                  "phaseMs": 0,
+                  "processedAt": 1704.5599999999893
+                },
+                {
+                  "sequence": 4,
+                  "instanceId": 2,
+                  "actionId": "dash",
+                  "type": "cancel",
+                  "at": 1784.5699999999874,
+                  "phaseMs": 80.00999999999817,
+                  "reason": "input_released",
+                  "nextActionId": null,
+                  "processedAt": 1784.5699999999874
+                }
+              ]
+            },
+            "still": {
+              "round": {
+                "phase": "paused",
+                "elapsed": 1784.5699999999874,
+                "shots": 0,
+                "hits": 0,
+                "kills": 0
+              },
+              "time": 1784.5699999999874,
+              "hp": 100,
+              "dead": false,
+              "x": 1597.1666666666652,
+              "y": 1094,
+              "dash": 3104.5599999999895,
+              "stance": "primary",
+              "bullets": [],
+              "targets": [
+                {
+                  "x": 996,
+                  "y": 942,
+                  "hp": 3,
+                  "respawnAt": 0
+                },
+                {
+                  "x": 1412,
+                  "y": 950,
+                  "hp": 3,
+                  "respawnAt": 0
+                },
+                {
+                  "x": 1796,
+                  "y": 1294,
+                  "hp": 3,
+                  "respawnAt": 0
+                }
+              ],
+              "events": [
+                {
+                  "sequence": 1,
+                  "instanceId": 1,
+                  "actionId": "dash",
+                  "type": "enter",
+                  "at": 277.24333333333317,
+                  "phaseMs": 0,
+                  "processedAt": 277.24333333333317
+                },
+                {
+                  "sequence": 2,
+                  "instanceId": 1,
+                  "actionId": "dash",
+                  "type": "complete",
+                  "phaseMs": 250,
+                  "at": 527.2433333333331,
+                  "processedAt": 527.8300000000003
+                },
+                {
+                  "sequence": 3,
+                  "instanceId": 2,
+                  "actionId": "dash",
+                  "type": "enter",
+                  "at": 1704.5599999999893,
+                  "phaseMs": 0,
+                  "processedAt": 1704.5599999999893
+                },
+                {
+                  "sequence": 4,
+                  "instanceId": 2,
+                  "actionId": "dash",
+                  "type": "cancel",
+                  "at": 1784.5699999999874,
+                  "phaseMs": 80.00999999999817,
+                  "reason": "input_released",
+                  "nextActionId": null,
+                  "processedAt": 1784.5699999999874
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "resume_does_not_replay_paused_keys",
+          "pass": true
+        },
+        {
+          "id": "reload_rejects_dash",
+          "pass": true
+        },
+        {
+          "id": "hit_cancels_reload_and_blocks_held_fire",
+          "pass": true
+        },
+        {
+          "id": "hit_rejects_weapon_switch",
+          "pass": true
+        },
+        {
+          "id": "rejected_switch_is_not_buffered",
+          "pass": true
+        },
+        {
+          "id": "melee_rejects_switch",
+          "pass": true
+        },
+        {
+          "id": "interrupted_melee_has_one_cancel",
+          "pass": true,
+          "evidence": [
+            {
+              "sequence": 1,
+              "instanceId": 1,
+              "actionId": "reload_primary",
+              "type": "enter",
+              "at": 61.94000000000028,
+              "phaseMs": 0,
+              "processedAt": 61.94000000000028
+            },
+            {
+              "sequence": 2,
+              "instanceId": 1,
+              "actionId": "reload_primary",
+              "type": "cancel",
+              "at": 252.25000000000063,
+              "phaseMs": 190.31000000000034,
+              "reason": "interrupted",
+              "nextActionId": "hit_light",
+              "processedAt": 252.25000000000063
+            },
+            {
+              "sequence": 3,
+              "instanceId": 2,
+              "actionId": "hit_light",
+              "type": "enter",
+              "at": 252.25000000000063,
+              "phaseMs": 0,
+              "processedAt": 252.25000000000063
+            },
+            {
+              "sequence": 4,
+              "instanceId": 2,
+              "actionId": "hit_light",
+              "type": "complete",
+              "phaseMs": 210,
+              "at": 462.2500000000006,
+              "processedAt": 465.8900000000001
+            },
+            {
+              "sequence": 5,
+              "instanceId": 3,
+              "actionId": "melee_slash_1",
+              "type": "enter",
+              "at": 622.8899999999999,
+              "phaseMs": 0,
+              "processedAt": 622.8899999999999
+            },
+            {
+              "sequence": 6,
+              "instanceId": 3,
+              "actionId": "melee_slash_1",
+              "type": "melee_open",
+              "phaseMs": 90,
+              "at": 712.8899999999999,
+              "processedAt": 719.92
+            },
+            {
+              "sequence": 7,
+              "instanceId": 3,
+              "actionId": "melee_slash_1",
+              "type": "cancel",
+              "at": 735.23,
+              "phaseMs": 112.34000000000015,
+              "reason": "interrupted",
+              "nextActionId": "hit_light",
+              "processedAt": 735.23
+            },
+            {
+              "sequence": 8,
+              "instanceId": 4,
+              "actionId": "hit_light",
+              "type": "enter",
+              "at": 735.23,
+              "phaseMs": 0,
+              "processedAt": 735.23
+            }
+          ]
+        },
+        {
+          "id": "projectile_hit_and_kill_count_once",
+          "pass": true,
+          "evidence": {
+            "phase": "running",
+            "elapsed": 394.7000000000005,
+            "shots": 1,
+            "hits": 1,
+            "kills": 1
+          }
+        },
+        {
+          "id": "projectile_lifetime_matches_mission",
+          "pass": true
+        },
+        {
+          "id": "pause_freezes_flying_bullets_and_target_respawn",
+          "pass": true
+        },
+        {
+          "id": "end_freezes_score_and_rejects_fire",
+          "pass": true
+        },
+        {
+          "id": "retry_resets_player_cooldowns_projectiles_targets_and_score",
+          "pass": true,
+          "evidence": {
+            "round": {
+              "phase": "running",
+              "elapsed": 39.28999999999997,
+              "shots": 0,
+              "hits": 0,
+              "kills": 0
+            },
+            "time": 39.28999999999997,
+            "hp": 100,
+            "dead": false,
+            "x": 1300,
+            "y": 1094,
+            "dash": 0,
+            "stance": "primary",
+            "bullets": [],
+            "targets": [
+              {
+                "x": 996,
+                "y": 942,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1412,
+                "y": 950,
+                "hp": 3,
+                "respawnAt": 0
+              },
+              {
+                "x": 1796,
+                "y": 1294,
+                "hp": 3,
+                "respawnAt": 0
+              }
+            ],
+            "events": []
+          }
+        },
+        {
+          "id": "blur_pauses_and_requires_explicit_resume",
+          "pass": true
+        },
+        {
+          "id": "focus_does_not_auto_resume",
+          "pass": true
+        },
+        {
+          "id": "lab_ends_scored_round",
+          "pass": true
+        },
+        {
+          "id": "lab_does_not_change_live_score",
+          "pass": true
+        },
+        {
+          "id": "repeated_restarts_do_not_duplicate_ui_listeners",
+          "pass": true
+        },
+        {
+          "id": "movement_works_after_restarts",
+          "pass": true
+        },
+        {
+          "id": "no_browser_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "failed": []
+}

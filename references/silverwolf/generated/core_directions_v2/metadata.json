@@ -1,0 +1,118 @@
+{
+  "source": "D:\\github\\he2gl\\references\\silverwolf\\generated\\silverwolf-4core-body-no-weapon-v2.png",
+  "sheet_size": [
+    2172,
+    724
+  ],
+  "background_sample_rgb": [
+    240,
+    236,
+    232
+  ],
+  "canvas_size": [
+    768,
+    768
+  ],
+  "directions": [
+    {
+      "direction": "down",
+      "description": "front view / facing down toward camera",
+      "file": "D:\\github\\he2gl\\references\\silverwolf\\generated\\core_directions_v2\\silverwolf_body_core_down_v1.png",
+      "source_cell": [
+        0,
+        0,
+        543,
+        724
+      ],
+      "trim_box_in_cell": [
+        167,
+        72,
+        500,
+        653
+      ],
+      "paste_xy": [
+        217,
+        143
+      ],
+      "character_size": [
+        333,
+        581
+      ]
+    },
+    {
+      "direction": "right",
+      "description": "exact right side profile",
+      "file": "D:\\github\\he2gl\\references\\silverwolf\\generated\\core_directions_v2\\silverwolf_body_core_right_v1.png",
+      "source_cell": [
+        543,
+        0,
+        1086,
+        724
+      ],
+      "trim_box_in_cell": [
+        147,
+        65,
+        434,
+        667
+      ],
+      "paste_xy": [
+        240,
+        122
+      ],
+      "character_size": [
+        287,
+        602
+      ]
+    },
+    {
+      "direction": "up",
+      "description": "back view / facing up away from camera",
+      "file": "D:\\github\\he2gl\\references\\silverwolf\\generated\\core_directions_v2\\silverwolf_body_core_up_v1.png",
+      "source_cell": [
+        1086,
+        0,
+        1629,
+        724
+      ],
+      "trim_box_in_cell": [
+        101,
+        73,
+        439,
+        663
+      ],
+      "paste_xy": [
+        215,
+        134
+      ],
+      "character_size": [
+        338,
+        590
+      ]
+    },
+    {
+      "direction": "left",
+      "description": "exact left side profile",
+      "file": "D:\\github\\he2gl\\references\\silverwolf\\generated\\core_directions_v2\\silverwolf_body_core_left_v1.png",
+      "source_cell": [
+        1629,
+        0,
+        2172,
+        724
+      ],
+      "trim_box_in_cell": [
+        78,
+        70,
+        368,
+        670
+      ],
+      "paste_xy": [
+        239,
+        124
+      ],
+      "character_size": [
+        290,
+        600
+      ]
+    }
+  ]
+}

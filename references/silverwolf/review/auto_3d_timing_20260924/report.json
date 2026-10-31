@@ -1,0 +1,2209 @@
+{
+  "protocols": [
+    {
+      "protocol": "file",
+      "checks": [
+        {
+          "id": "initial_load_is_bounded_and_uses_3d_only",
+          "pass": true,
+          "evidence": {
+            "loaded": 9,
+            "pending": 0,
+            "limit": 16,
+            "failed": []
+          }
+        },
+        {
+          "id": "auto_preview_plays_entire_authored_idle_cycle",
+          "pass": true,
+          "evidence": {
+            "duration": 2400,
+            "due": 2760,
+            "stillIdle": true
+          }
+        },
+        {
+          "id": "all_selected_actions_and_directions_use_authored_frames",
+          "pass": true,
+          "evidence": {
+            "clips": 8,
+            "samples": 32
+          }
+        },
+        {
+          "id": "shared_scale_origin_no_distortion_or_old_overlay",
+          "pass": true
+        },
+        {
+          "id": "collider_dimensions_stay_35_2_by_41_6_world_pixels",
+          "pass": true
+        },
+        {
+          "id": "weapon_socket_follows_exported_render_frame",
+          "pass": true
+        },
+        {
+          "id": "cache_remains_bounded",
+          "pass": true,
+          "evidence": {
+            "loaded": 9,
+            "pending": 0,
+            "limit": 16,
+            "failed": []
+          }
+        },
+        {
+          "id": "no_browser_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "rows": [
+        {
+          "action": "idle_unarmed",
+          "direction": "right",
+          "texture": "sw3d_idle_unarmed_right",
+          "scale": 1.0926829268292684,
+          "origin": {
+            "x": 0.5,
+            "y": 0.7
+          },
+          "samples": [
+            {
+              "elapsed": 0,
+              "texture": "sw3d_idle_unarmed_right",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 1200,
+              "texture": "sw3d_idle_unarmed_right",
+              "frame": 12,
+              "expected": 12,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 2400,
+              "texture": "sw3d_idle_unarmed_right",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 4800,
+              "texture": "sw3d_idle_unarmed_right",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            }
+          ],
+          "cache": {
+            "loaded": 9,
+            "pending": 0,
+            "limit": 16,
+            "failed": []
+          }
+        },
+        {
+          "action": "idle_unarmed",
+          "direction": "up_right",
+          "texture": "sw3d_idle_unarmed_up_right",
+          "scale": 1.0926829268292684,
+          "origin": {
+            "x": 0.5,
+            "y": 0.7
+          },
+          "samples": [
+            {
+              "elapsed": 0,
+              "texture": "sw3d_idle_unarmed_up_right",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 1200,
+              "texture": "sw3d_idle_unarmed_up_right",
+              "frame": 12,
+              "expected": 12,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 2400,
+              "texture": "sw3d_idle_unarmed_up_right",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 4800,
+              "texture": "sw3d_idle_unarmed_up_right",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            }
+          ],
+          "cache": {
+            "loaded": 9,
+            "pending": 0,
+            "limit": 16,
+            "failed": []
+          }
+        },
+        {
+          "action": "idle_unarmed",
+          "direction": "up",
+          "texture": "sw3d_idle_unarmed_up",
+          "scale": 1.0926829268292684,
+          "origin": {
+            "x": 0.5,
+            "y": 0.7
+          },
+          "samples": [
+            {
+              "elapsed": 0,
+              "texture": "sw3d_idle_unarmed_up",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 1200,
+              "texture": "sw3d_idle_unarmed_up",
+              "frame": 12,
+              "expected": 12,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 2400,
+              "texture": "sw3d_idle_unarmed_up",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 4800,
+              "texture": "sw3d_idle_unarmed_up",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            }
+          ],
+          "cache": {
+            "loaded": 9,
+            "pending": 0,
+            "limit": 16,
+            "failed": []
+          }
+        },
+        {
+          "action": "idle_unarmed",
+          "direction": "up_left",
+          "texture": "sw3d_idle_unarmed_up_left",
+          "scale": 1.0926829268292684,
+          "origin": {
+            "x": 0.5,
+            "y": 0.7
+          },
+          "samples": [
+            {
+              "elapsed": 0,
+              "texture": "sw3d_idle_unarmed_up_left",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 1200,
+              "texture": "sw3d_idle_unarmed_up_left",
+              "frame": 12,
+              "expected": 12,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 2400,
+              "texture": "sw3d_idle_unarmed_up_left",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 4800,
+              "texture": "sw3d_idle_unarmed_up_left",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            }
+          ],
+          "cache": {
+            "loaded": 9,
+            "pending": 0,
+            "limit": 16,
+            "failed": []
+          }
+        },
+        {
+          "action": "idle_unarmed",
+          "direction": "left",
+          "texture": "sw3d_idle_unarmed_left",
+          "scale": 1.0926829268292684,
+          "origin": {
+            "x": 0.5,
+            "y": 0.7
+          },
+          "samples": [
+            {
+              "elapsed": 0,
+              "texture": "sw3d_idle_unarmed_left",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 1200,
+              "texture": "sw3d_idle_unarmed_left",
+              "frame": 12,
+              "expected": 12,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 2400,
+              "texture": "sw3d_idle_unarmed_left",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 4800,
+              "texture": "sw3d_idle_unarmed_left",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            }
+          ],
+          "cache": {
+            "loaded": 9,
+            "pending": 0,
+            "limit": 16,
+            "failed": []
+          }
+        },
+        {
+          "action": "idle_unarmed",
+          "direction": "down_left",
+          "texture": "sw3d_idle_unarmed_down_left",
+          "scale": 1.0926829268292684,
+          "origin": {
+            "x": 0.5,
+            "y": 0.7
+          },
+          "samples": [
+            {
+              "elapsed": 0,
+              "texture": "sw3d_idle_unarmed_down_left",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 1200,
+              "texture": "sw3d_idle_unarmed_down_left",
+              "frame": 12,
+              "expected": 12,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 2400,
+              "texture": "sw3d_idle_unarmed_down_left",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 4800,
+              "texture": "sw3d_idle_unarmed_down_left",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            }
+          ],
+          "cache": {
+            "loaded": 9,
+            "pending": 0,
+            "limit": 16,
+            "failed": []
+          }
+        },
+        {
+          "action": "idle_unarmed",
+          "direction": "down",
+          "texture": "sw3d_idle_unarmed_down",
+          "scale": 1.0926829268292684,
+          "origin": {
+            "x": 0.5,
+            "y": 0.7
+          },
+          "samples": [
+            {
+              "elapsed": 0,
+              "texture": "sw3d_idle_unarmed_down",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 1200,
+              "texture": "sw3d_idle_unarmed_down",
+              "frame": 12,
+              "expected": 12,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 2400,
+              "texture": "sw3d_idle_unarmed_down",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 4800,
+              "texture": "sw3d_idle_unarmed_down",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            }
+          ],
+          "cache": {
+            "loaded": 9,
+            "pending": 0,
+            "limit": 16,
+            "failed": []
+          }
+        },
+        {
+          "action": "idle_unarmed",
+          "direction": "down_right",
+          "texture": "sw3d_idle_unarmed_down_right",
+          "scale": 1.0926829268292684,
+          "origin": {
+            "x": 0.5,
+            "y": 0.7
+          },
+          "samples": [
+            {
+              "elapsed": 0,
+              "texture": "sw3d_idle_unarmed_down_right",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 1200,
+              "texture": "sw3d_idle_unarmed_down_right",
+              "frame": 12,
+              "expected": 12,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 2400,
+              "texture": "sw3d_idle_unarmed_down_right",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 4800,
+              "texture": "sw3d_idle_unarmed_down_right",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            }
+          ],
+          "cache": {
+            "loaded": 9,
+            "pending": 0,
+            "limit": 16,
+            "failed": []
+          }
+        }
+      ],
+      "errors": []
+    },
+    {
+      "protocol": "http",
+      "checks": [
+        {
+          "id": "initial_load_is_bounded_and_uses_3d_only",
+          "pass": true,
+          "evidence": {
+            "loaded": 9,
+            "pending": 0,
+            "limit": 16,
+            "failed": []
+          }
+        },
+        {
+          "id": "auto_preview_plays_entire_authored_idle_cycle",
+          "pass": true,
+          "evidence": {
+            "duration": 2400,
+            "due": 2760,
+            "stillIdle": true
+          }
+        },
+        {
+          "id": "all_selected_actions_and_directions_use_authored_frames",
+          "pass": true,
+          "evidence": {
+            "clips": 8,
+            "samples": 32
+          }
+        },
+        {
+          "id": "shared_scale_origin_no_distortion_or_old_overlay",
+          "pass": true
+        },
+        {
+          "id": "collider_dimensions_stay_35_2_by_41_6_world_pixels",
+          "pass": true
+        },
+        {
+          "id": "weapon_socket_follows_exported_render_frame",
+          "pass": true
+        },
+        {
+          "id": "cache_remains_bounded",
+          "pass": true,
+          "evidence": {
+            "loaded": 9,
+            "pending": 0,
+            "limit": 16,
+            "failed": []
+          }
+        },
+        {
+          "id": "no_browser_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "rows": [
+        {
+          "action": "idle_unarmed",
+          "direction": "right",
+          "texture": "sw3d_idle_unarmed_right",
+          "scale": 1.0926829268292684,
+          "origin": {
+            "x": 0.5,
+            "y": 0.7
+          },
+          "samples": [
+            {
+              "elapsed": 0,
+              "texture": "sw3d_idle_unarmed_right",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 1200,
+              "texture": "sw3d_idle_unarmed_right",
+              "frame": 12,
+              "expected": 12,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 2400,
+              "texture": "sw3d_idle_unarmed_right",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 4800,
+              "texture": "sw3d_idle_unarmed_right",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            }
+          ],
+          "cache": {
+            "loaded": 9,
+            "pending": 0,
+            "limit": 16,
+            "failed": []
+          }
+        },
+        {
+          "action": "idle_unarmed",
+          "direction": "up_right",
+          "texture": "sw3d_idle_unarmed_up_right",
+          "scale": 1.0926829268292684,
+          "origin": {
+            "x": 0.5,
+            "y": 0.7
+          },
+          "samples": [
+            {
+              "elapsed": 0,
+              "texture": "sw3d_idle_unarmed_up_right",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 1200,
+              "texture": "sw3d_idle_unarmed_up_right",
+              "frame": 12,
+              "expected": 12,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 2400,
+              "texture": "sw3d_idle_unarmed_up_right",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 4800,
+              "texture": "sw3d_idle_unarmed_up_right",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            }
+          ],
+          "cache": {
+            "loaded": 9,
+            "pending": 0,
+            "limit": 16,
+            "failed": []
+          }
+        },
+        {
+          "action": "idle_unarmed",
+          "direction": "up",
+          "texture": "sw3d_idle_unarmed_up",
+          "scale": 1.0926829268292684,
+          "origin": {
+            "x": 0.5,
+            "y": 0.7
+          },
+          "samples": [
+            {
+              "elapsed": 0,
+              "texture": "sw3d_idle_unarmed_up",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 1200,
+              "texture": "sw3d_idle_unarmed_up",
+              "frame": 12,
+              "expected": 12,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 2400,
+              "texture": "sw3d_idle_unarmed_up",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 4800,
+              "texture": "sw3d_idle_unarmed_up",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            }
+          ],
+          "cache": {
+            "loaded": 9,
+            "pending": 0,
+            "limit": 16,
+            "failed": []
+          }
+        },
+        {
+          "action": "idle_unarmed",
+          "direction": "up_left",
+          "texture": "sw3d_idle_unarmed_up_left",
+          "scale": 1.0926829268292684,
+          "origin": {
+            "x": 0.5,
+            "y": 0.7
+          },
+          "samples": [
+            {
+              "elapsed": 0,
+              "texture": "sw3d_idle_unarmed_up_left",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 1200,
+              "texture": "sw3d_idle_unarmed_up_left",
+              "frame": 12,
+              "expected": 12,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 2400,
+              "texture": "sw3d_idle_unarmed_up_left",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 4800,
+              "texture": "sw3d_idle_unarmed_up_left",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            }
+          ],
+          "cache": {
+            "loaded": 9,
+            "pending": 0,
+            "limit": 16,
+            "failed": []
+          }
+        },
+        {
+          "action": "idle_unarmed",
+          "direction": "left",
+          "texture": "sw3d_idle_unarmed_left",
+          "scale": 1.0926829268292684,
+          "origin": {
+            "x": 0.5,
+            "y": 0.7
+          },
+          "samples": [
+            {
+              "elapsed": 0,
+              "texture": "sw3d_idle_unarmed_left",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 1200,
+              "texture": "sw3d_idle_unarmed_left",
+              "frame": 12,
+              "expected": 12,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 2400,
+              "texture": "sw3d_idle_unarmed_left",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 4800,
+              "texture": "sw3d_idle_unarmed_left",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            }
+          ],
+          "cache": {
+            "loaded": 9,
+            "pending": 0,
+            "limit": 16,
+            "failed": []
+          }
+        },
+        {
+          "action": "idle_unarmed",
+          "direction": "down_left",
+          "texture": "sw3d_idle_unarmed_down_left",
+          "scale": 1.0926829268292684,
+          "origin": {
+            "x": 0.5,
+            "y": 0.7
+          },
+          "samples": [
+            {
+              "elapsed": 0,
+              "texture": "sw3d_idle_unarmed_down_left",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 1200,
+              "texture": "sw3d_idle_unarmed_down_left",
+              "frame": 12,
+              "expected": 12,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 2400,
+              "texture": "sw3d_idle_unarmed_down_left",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 4800,
+              "texture": "sw3d_idle_unarmed_down_left",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            }
+          ],
+          "cache": {
+            "loaded": 9,
+            "pending": 0,
+            "limit": 16,
+            "failed": []
+          }
+        },
+        {
+          "action": "idle_unarmed",
+          "direction": "down",
+          "texture": "sw3d_idle_unarmed_down",
+          "scale": 1.0926829268292684,
+          "origin": {
+            "x": 0.5,
+            "y": 0.7
+          },
+          "samples": [
+            {
+              "elapsed": 0,
+              "texture": "sw3d_idle_unarmed_down",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 1200,
+              "texture": "sw3d_idle_unarmed_down",
+              "frame": 12,
+              "expected": 12,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 2400,
+              "texture": "sw3d_idle_unarmed_down",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 4800,
+              "texture": "sw3d_idle_unarmed_down",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            }
+          ],
+          "cache": {
+            "loaded": 9,
+            "pending": 0,
+            "limit": 16,
+            "failed": []
+          }
+        },
+        {
+          "action": "idle_unarmed",
+          "direction": "down_right",
+          "texture": "sw3d_idle_unarmed_down_right",
+          "scale": 1.0926829268292684,
+          "origin": {
+            "x": 0.5,
+            "y": 0.7
+          },
+          "samples": [
+            {
+              "elapsed": 0,
+              "texture": "sw3d_idle_unarmed_down_right",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 1200,
+              "texture": "sw3d_idle_unarmed_down_right",
+              "frame": 12,
+              "expected": 12,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 2400,
+              "texture": "sw3d_idle_unarmed_down_right",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            },
+            {
+              "elapsed": 4800,
+              "texture": "sw3d_idle_unarmed_down_right",
+              "frame": 0,
+              "expected": 0,
+              "scale": [
+                1.0926829268292684,
+                1.0926829268292684
+              ],
+              "origin": [
+                0.5,
+                0.7
+              ],
+              "rotation": 0,
+              "overlay": 0,
+              "weaponOverlay": false,
+              "collider": [
+                35.2,
+                41.6
+              ],
+              "shadow": [
+                0,
+                0
+              ],
+              "muzzleError": null,
+              "socketExpected": false,
+              "socketPresent": false
+            }
+          ],
+          "cache": {
+            "loaded": 9,
+            "pending": 0,
+            "limit": 16,
+            "failed": []
+          }
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "failed": []
+}

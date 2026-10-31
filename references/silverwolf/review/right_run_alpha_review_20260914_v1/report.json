@@ -1,0 +1,2779 @@
+{
+  "kind": "four-masked-run-candidates-offline-review",
+  "runtimeModified": false,
+  "visualAccepted": false,
+  "recipeSha256": "84dabc9017a4c52b89705b15131aed2c972c7e77dbbe69a4045b021e54eb6183",
+  "toolSha256": "7a6bc73b54a09f441db96f65e62c1fe202653431a52b747516db4a39c74580df",
+  "configSha256": "3e2e4a2edb5f7c2bdf26a04664f3fa4673ac04874372a3d0dd0364b034b50b7c",
+  "registrationSha256": "57f56b061dab8858dc0f2ede8907bbd647f1731929422ac6ee085ef6673eb912",
+  "maskItems": [
+    {
+      "id": "contact_a",
+      "source": "references/silverwolf/review/right_run_corrections_20260914_v1/contact_a/candidate.png",
+      "sourceSha256": "d0868b22675902820ef16594af4e84341e0f6fc5d475b1f2242b41630a4ff4fe",
+      "imageSha256": "8b62b26d3e71fc92e02155919f245167e6b4bf46d893a592c0757a18a657d59f",
+      "maskSha256": "4b5234dc7fd0724503e2df722381291b6bd9b19bfa0e37f34f96c385bb860231",
+      "removedPixels": 1201056,
+      "characterCheckpoints": 17,
+      "pixelChecks": {
+        "sameCanvas": true,
+        "rgbExactlyPreserved": true,
+        "unmaskedRgbaExactlyPreserved": true,
+        "allMaskedAlphaZero": true,
+        "alphaChangesExactlyMatchMask": true
+      }
+    },
+    {
+      "id": "passing_a",
+      "source": "references/silverwolf/review/right_run_corrections_20260914_v1/passing_a/candidate.png",
+      "sourceSha256": "0e38a201dffc8cb718dde970377ea8d2843dab7a6e6945faf58e2eaeec09aaf8",
+      "imageSha256": "8589f545a5cb7318a3863aa3edabead74d4c07bebe8dfa7c61f4daa0ac4e505e",
+      "maskSha256": "c7eccf1224c6eee73683a520f2f1241eaeeb555239bdaf0c89927fdf89514ec6",
+      "removedPixels": 1234591,
+      "characterCheckpoints": 17,
+      "pixelChecks": {
+        "sameCanvas": true,
+        "rgbExactlyPreserved": true,
+        "unmaskedRgbaExactlyPreserved": true,
+        "allMaskedAlphaZero": true,
+        "alphaChangesExactlyMatchMask": true
+      }
+    },
+    {
+      "id": "contact_b",
+      "source": "references/silverwolf/review/right_run_rebuild_20260913_v1/contact_b/candidate.png",
+      "sourceSha256": "a712ab8f1deff2a420fd7431263fb64c2025f170835b6daec8887cd98185da6f",
+      "imageSha256": "cbff57e85cc2abe57096b49bdf6654cf8c84240358da56ea40e58ae4eb30ba40",
+      "maskSha256": "3ed4e5af5b76f07fb68e64e6fa399e3447e37769c6fe52ca71d79cefdb8f1def",
+      "removedPixels": 1203769,
+      "characterCheckpoints": 17,
+      "pixelChecks": {
+        "sameCanvas": true,
+        "rgbExactlyPreserved": true,
+        "unmaskedRgbaExactlyPreserved": true,
+        "allMaskedAlphaZero": true,
+        "alphaChangesExactlyMatchMask": true
+      }
+    },
+    {
+      "id": "passing_b",
+      "source": "references/silverwolf/review/right_run_corrections_20260914_v1/passing_b/candidate.png",
+      "sourceSha256": "fdcdc34f59e835111f782e18f50bd5dc412d41d660e87283a62f14d0f6280844",
+      "imageSha256": "12da015de785105d42b3c5fc36757e4249c32db6bb2e156c4403ac9cee6062c6",
+      "maskSha256": "514a3484be6e5a6a6807fe248c51e0a9c103c0d000b9ab0267b9cdd46738e878",
+      "removedPixels": 1241134,
+      "characterCheckpoints": 17,
+      "pixelChecks": {
+        "sameCanvas": true,
+        "rgbExactlyPreserved": true,
+        "unmaskedRgbaExactlyPreserved": true,
+        "allMaskedAlphaZero": true,
+        "alphaChangesExactlyMatchMask": true
+      }
+    }
+  ],
+  "sourceHashes": {
+    "public/assets/sprites/silverwolf/run/silverwolf_run_right_00_restored_v1.png": "710be7664d86f2ce28fa5d464dafa6aad5b66aee65268d9655f68baa808b5761",
+    "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_a_masked.png": "8b62b26d3e71fc92e02155919f245167e6b4bf46d893a592c0757a18a657d59f",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_right_01_restored_v1.png": "3ce20f447869099f1d12f30be90681ed328413189caf56eef6895d0beb0b9346",
+    "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_a_masked.png": "8589f545a5cb7318a3863aa3edabead74d4c07bebe8dfa7c61f4daa0ac4e505e",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_right_02_restored_v1.png": "1d5b253e9943fd45d26b6359af241e3f1f24107e9cae6e24a660c7582c93eb0c",
+    "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_b_masked.png": "cbff57e85cc2abe57096b49bdf6654cf8c84240358da56ea40e58ae4eb30ba40",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_right_03_restored_v1.png": "d204f46ddd9590e92f5e29c3c9903f8d9b3d463aae9b2a1820485bd3446b30fe",
+    "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_b_masked.png": "12da015de785105d42b3c5fc36757e4249c32db6bb2e156c4403ac9cee6062c6",
+    "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png": "9348e518fcb9c6be1746986a77415edc2e9567b3ccc1f706d6985bd96aba3476",
+    "references/silverwolf/review/right_transition_mask_20260913_v1/frames/right_start_v1_masked.png": "02ebd31a0706d30ab8e80b55f034175a3c2ed6edb5ff64dadb956a8c3a737f06",
+    "references/silverwolf/review/right_transition_mask_20260913_v1/frames/right_settle_v1_masked.png": "774f220331cfb4479cb51a1d7ad4abd01ccf8cac2735af127ba4fcfa46c2687e"
+  },
+  "sourceCopies": {
+    "public/assets/sprites/silverwolf/run/silverwolf_run_right_00_restored_v1.png": "sources/00_silverwolf_run_right_00_restored_v1.png",
+    "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_a_masked.png": "sources/01_contact_a_masked.png",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_right_01_restored_v1.png": "sources/02_silverwolf_run_right_01_restored_v1.png",
+    "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_a_masked.png": "sources/03_passing_a_masked.png",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_right_02_restored_v1.png": "sources/04_silverwolf_run_right_02_restored_v1.png",
+    "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_b_masked.png": "sources/05_contact_b_masked.png",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_right_03_restored_v1.png": "sources/06_silverwolf_run_right_03_restored_v1.png",
+    "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_b_masked.png": "sources/07_passing_b_masked.png",
+    "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png": "sources/08_right_costume_v1_masked.png",
+    "references/silverwolf/review/right_transition_mask_20260913_v1/frames/right_start_v1_masked.png": "sources/09_right_start_v1_masked.png",
+    "references/silverwolf/review/right_transition_mask_20260913_v1/frames/right_settle_v1_masked.png": "sources/10_right_settle_v1_masked.png"
+  },
+  "candidateOriginIn768Units": [
+    469.1291866028708,
+    566.555023923445
+  ],
+  "displayScale": 0.32,
+  "displayCanvas": 768,
+  "uniqueRunPoses": 4,
+  "uniqueCandidatePosesIncludingStills": 7,
+  "frameWeights": [
+    1.25,
+    0.85,
+    1.25,
+    0.85
+  ],
+  "runCycleMs": 480,
+  "sampleStepMs": 40,
+  "gifTiming": {
+    "run_comparison": {
+      "encodedFrames": 50,
+      "durationMs": 2000,
+      "samples": 50
+    },
+    "transition": {
+      "encodedFrames": 50,
+      "durationMs": 2000,
+      "samples": 50
+    }
+  },
+  "traces": {
+    "run_comparison": [
+      {
+        "timeMs": 0,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 40,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 80,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 120,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 160,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 200,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 240,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 280,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 320,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 360,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 400,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 0,
+            "source": "public/assets/sprites/silverwolf/run/silverwolf_run_right_00_restored_v1.png",
+            "originIn768Units": [
+              472,
+              537.5999999999999
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 0,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 440,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 0,
+            "source": "public/assets/sprites/silverwolf/run/silverwolf_run_right_00_restored_v1.png",
+            "originIn768Units": [
+              472,
+              537.5999999999999
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 0,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 480,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 0,
+            "source": "public/assets/sprites/silverwolf/run/silverwolf_run_right_00_restored_v1.png",
+            "originIn768Units": [
+              472,
+              537.5999999999999
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 0,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 520,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 0,
+            "source": "public/assets/sprites/silverwolf/run/silverwolf_run_right_00_restored_v1.png",
+            "originIn768Units": [
+              472,
+              537.5999999999999
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 0,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 560,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 1,
+            "source": "public/assets/sprites/silverwolf/run/silverwolf_run_right_01_restored_v1.png",
+            "originIn768Units": [
+              462,
+              537.5999999999999
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 1,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 600,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 1,
+            "source": "public/assets/sprites/silverwolf/run/silverwolf_run_right_01_restored_v1.png",
+            "originIn768Units": [
+              462,
+              537.5999999999999
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 1,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 640,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 1,
+            "source": "public/assets/sprites/silverwolf/run/silverwolf_run_right_01_restored_v1.png",
+            "originIn768Units": [
+              462,
+              537.5999999999999
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 1,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 680,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 2,
+            "source": "public/assets/sprites/silverwolf/run/silverwolf_run_right_02_restored_v1.png",
+            "originIn768Units": [
+              425,
+              537.5999999999999
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 2,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_b_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 720,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 2,
+            "source": "public/assets/sprites/silverwolf/run/silverwolf_run_right_02_restored_v1.png",
+            "originIn768Units": [
+              425,
+              537.5999999999999
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 2,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_b_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 760,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 2,
+            "source": "public/assets/sprites/silverwolf/run/silverwolf_run_right_02_restored_v1.png",
+            "originIn768Units": [
+              425,
+              537.5999999999999
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 2,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_b_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 800,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 3,
+            "source": "public/assets/sprites/silverwolf/run/silverwolf_run_right_03_restored_v1.png",
+            "originIn768Units": [
+              334,
+              537.5999999999999
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 3,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_b_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 840,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 3,
+            "source": "public/assets/sprites/silverwolf/run/silverwolf_run_right_03_restored_v1.png",
+            "originIn768Units": [
+              334,
+              537.5999999999999
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 3,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_b_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 880,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 0,
+            "source": "public/assets/sprites/silverwolf/run/silverwolf_run_right_00_restored_v1.png",
+            "originIn768Units": [
+              472,
+              537.5999999999999
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 0,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 920,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 0,
+            "source": "public/assets/sprites/silverwolf/run/silverwolf_run_right_00_restored_v1.png",
+            "originIn768Units": [
+              472,
+              537.5999999999999
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 0,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 960,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 0,
+            "source": "public/assets/sprites/silverwolf/run/silverwolf_run_right_00_restored_v1.png",
+            "originIn768Units": [
+              472,
+              537.5999999999999
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 0,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1000,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 0,
+            "source": "public/assets/sprites/silverwolf/run/silverwolf_run_right_00_restored_v1.png",
+            "originIn768Units": [
+              472,
+              537.5999999999999
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 0,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1040,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 1,
+            "source": "public/assets/sprites/silverwolf/run/silverwolf_run_right_01_restored_v1.png",
+            "originIn768Units": [
+              462,
+              537.5999999999999
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 1,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1080,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 1,
+            "source": "public/assets/sprites/silverwolf/run/silverwolf_run_right_01_restored_v1.png",
+            "originIn768Units": [
+              462,
+              537.5999999999999
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 1,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1120,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 1,
+            "source": "public/assets/sprites/silverwolf/run/silverwolf_run_right_01_restored_v1.png",
+            "originIn768Units": [
+              462,
+              537.5999999999999
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 1,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1160,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 2,
+            "source": "public/assets/sprites/silverwolf/run/silverwolf_run_right_02_restored_v1.png",
+            "originIn768Units": [
+              425,
+              537.5999999999999
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 2,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_b_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1200,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 2,
+            "source": "public/assets/sprites/silverwolf/run/silverwolf_run_right_02_restored_v1.png",
+            "originIn768Units": [
+              425,
+              537.5999999999999
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 2,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_b_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1240,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 2,
+            "source": "public/assets/sprites/silverwolf/run/silverwolf_run_right_02_restored_v1.png",
+            "originIn768Units": [
+              425,
+              537.5999999999999
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 2,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_b_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1280,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 3,
+            "source": "public/assets/sprites/silverwolf/run/silverwolf_run_right_03_restored_v1.png",
+            "originIn768Units": [
+              334,
+              537.5999999999999
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 3,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_b_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1320,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 3,
+            "source": "public/assets/sprites/silverwolf/run/silverwolf_run_right_03_restored_v1.png",
+            "originIn768Units": [
+              334,
+              537.5999999999999
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 3,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_b_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1360,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1400,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1440,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1480,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1520,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1560,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1600,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1640,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1680,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1720,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1760,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1800,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1840,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1880,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1920,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1960,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      }
+    ],
+    "transition": [
+      {
+        "timeMs": 0,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 40,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 80,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 120,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 160,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 200,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 240,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 280,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 320,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 360,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 400,
+        "columns": [
+          {
+            "pose": "start",
+            "source": "references/silverwolf/review/right_transition_mask_20260913_v1/frames/right_start_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "start",
+            "source": "references/silverwolf/review/right_transition_mask_20260913_v1/frames/right_start_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 440,
+        "columns": [
+          {
+            "pose": "start",
+            "source": "references/silverwolf/review/right_transition_mask_20260913_v1/frames/right_start_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "start",
+            "source": "references/silverwolf/review/right_transition_mask_20260913_v1/frames/right_start_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 480,
+        "columns": [
+          {
+            "pose": "start",
+            "source": "references/silverwolf/review/right_transition_mask_20260913_v1/frames/right_start_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "start",
+            "source": "references/silverwolf/review/right_transition_mask_20260913_v1/frames/right_start_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 520,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 0,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 0,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 560,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 0,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 0,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 600,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 0,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 0,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 640,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 0,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 0,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 680,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 1,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 1,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 720,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 1,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 1,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 760,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 1,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 1,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 800,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 2,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_b_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 2,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_b_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 840,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 2,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_b_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 2,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_b_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 880,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 2,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_b_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 2,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_b_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 920,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 3,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_b_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 3,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_b_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 960,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 3,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_b_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 3,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_b_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1000,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 0,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 0,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1040,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 0,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 0,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1080,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 0,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 0,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1120,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 0,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 0,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1160,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 1,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 1,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1200,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 1,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 1,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1240,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 1,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 1,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_a_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1280,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 2,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_b_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 2,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_b_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1320,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 2,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_b_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 2,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_b_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1360,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 2,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_b_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 2,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/contact_b_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1400,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 3,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_b_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 3,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_b_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1440,
+        "columns": [
+          {
+            "pose": "run",
+            "phaseIndex": 3,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_b_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "run",
+            "phaseIndex": 3,
+            "source": "references/silverwolf/review/right_run_mask_20260914_v1/frames/passing_b_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1480,
+        "columns": [
+          {
+            "pose": "settle",
+            "source": "references/silverwolf/review/right_transition_mask_20260913_v1/frames/right_settle_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "settle",
+            "source": "references/silverwolf/review/right_transition_mask_20260913_v1/frames/right_settle_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1520,
+        "columns": [
+          {
+            "pose": "settle",
+            "source": "references/silverwolf/review/right_transition_mask_20260913_v1/frames/right_settle_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "settle",
+            "source": "references/silverwolf/review/right_transition_mask_20260913_v1/frames/right_settle_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1560,
+        "columns": [
+          {
+            "pose": "settle",
+            "source": "references/silverwolf/review/right_transition_mask_20260913_v1/frames/right_settle_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "settle",
+            "source": "references/silverwolf/review/right_transition_mask_20260913_v1/frames/right_settle_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1600,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1640,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1680,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1720,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1760,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1800,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1840,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1880,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1920,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      },
+      {
+        "timeMs": 1960,
+        "columns": [
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          },
+          {
+            "pose": "neutral",
+            "source": "references/silverwolf/review/right_costume_mask_20260913_v1/frames/right_costume_v1_masked.png",
+            "originIn768Units": [
+              469.1291866028708,
+              566.555023923445
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "exact_four_selected_source_paths",
+      "pass": true
+    },
+    {
+      "id": "processing_recipe_hash",
+      "pass": true
+    },
+    {
+      "id": "processing_tool_hash",
+      "pass": true
+    },
+    {
+      "id": "processing_item_count",
+      "pass": true
+    },
+    {
+      "id": "contact_a_sameCanvas",
+      "pass": true
+    },
+    {
+      "id": "contact_a_rgbExactlyPreserved",
+      "pass": true
+    },
+    {
+      "id": "contact_a_unmaskedRgbaExactlyPreserved",
+      "pass": true
+    },
+    {
+      "id": "contact_a_allMaskedAlphaZero",
+      "pass": true
+    },
+    {
+      "id": "contact_a_alphaChangesExactlyMatchMask",
+      "pass": true
+    },
+    {
+      "id": "contact_a_hashes",
+      "pass": true
+    },
+    {
+      "id": "contact_a_rgb_to_rgba_original_size",
+      "pass": true
+    },
+    {
+      "id": "contact_a_no_geometry_or_exterior_erase",
+      "pass": true
+    },
+    {
+      "id": "contact_a_reviewed_background_seeds_clear",
+      "pass": true
+    },
+    {
+      "id": "contact_a_character_checkpoints_preserved",
+      "pass": true
+    },
+    {
+      "id": "contact_a_probe_pixels_unchanged",
+      "pass": true
+    },
+    {
+      "id": "passing_a_sameCanvas",
+      "pass": true
+    },
+    {
+      "id": "passing_a_rgbExactlyPreserved",
+      "pass": true
+    },
+    {
+      "id": "passing_a_unmaskedRgbaExactlyPreserved",
+      "pass": true
+    },
+    {
+      "id": "passing_a_allMaskedAlphaZero",
+      "pass": true
+    },
+    {
+      "id": "passing_a_alphaChangesExactlyMatchMask",
+      "pass": true
+    },
+    {
+      "id": "passing_a_hashes",
+      "pass": true
+    },
+    {
+      "id": "passing_a_rgb_to_rgba_original_size",
+      "pass": true
+    },
+    {
+      "id": "passing_a_no_geometry_or_exterior_erase",
+      "pass": true
+    },
+    {
+      "id": "passing_a_reviewed_background_seeds_clear",
+      "pass": true
+    },
+    {
+      "id": "passing_a_character_checkpoints_preserved",
+      "pass": true
+    },
+    {
+      "id": "passing_a_probe_pixels_unchanged",
+      "pass": true
+    },
+    {
+      "id": "contact_b_sameCanvas",
+      "pass": true
+    },
+    {
+      "id": "contact_b_rgbExactlyPreserved",
+      "pass": true
+    },
+    {
+      "id": "contact_b_unmaskedRgbaExactlyPreserved",
+      "pass": true
+    },
+    {
+      "id": "contact_b_allMaskedAlphaZero",
+      "pass": true
+    },
+    {
+      "id": "contact_b_alphaChangesExactlyMatchMask",
+      "pass": true
+    },
+    {
+      "id": "contact_b_hashes",
+      "pass": true
+    },
+    {
+      "id": "contact_b_rgb_to_rgba_original_size",
+      "pass": true
+    },
+    {
+      "id": "contact_b_no_geometry_or_exterior_erase",
+      "pass": true
+    },
+    {
+      "id": "contact_b_reviewed_background_seeds_clear",
+      "pass": true
+    },
+    {
+      "id": "contact_b_character_checkpoints_preserved",
+      "pass": true
+    },
+    {
+      "id": "contact_b_probe_pixels_unchanged",
+      "pass": true
+    },
+    {
+      "id": "passing_b_sameCanvas",
+      "pass": true
+    },
+    {
+      "id": "passing_b_rgbExactlyPreserved",
+      "pass": true
+    },
+    {
+      "id": "passing_b_unmaskedRgbaExactlyPreserved",
+      "pass": true
+    },
+    {
+      "id": "passing_b_allMaskedAlphaZero",
+      "pass": true
+    },
+    {
+      "id": "passing_b_alphaChangesExactlyMatchMask",
+      "pass": true
+    },
+    {
+      "id": "passing_b_hashes",
+      "pass": true
+    },
+    {
+      "id": "passing_b_rgb_to_rgba_original_size",
+      "pass": true
+    },
+    {
+      "id": "passing_b_no_geometry_or_exterior_erase",
+      "pass": true
+    },
+    {
+      "id": "passing_b_reviewed_background_seeds_clear",
+      "pass": true
+    },
+    {
+      "id": "passing_b_character_checkpoints_preserved",
+      "pass": true
+    },
+    {
+      "id": "passing_b_probe_pixels_unchanged",
+      "pass": true
+    },
+    {
+      "id": "run_comparison_gif_duration",
+      "pass": true
+    },
+    {
+      "id": "transition_gif_duration",
+      "pass": true
+    },
+    {
+      "id": "all_new_poses_share_one_origin",
+      "pass": true
+    },
+    {
+      "id": "same_run_phase_in_both_comparison_columns",
+      "pass": true
+    },
+    {
+      "id": "four_unique_run_images",
+      "pass": true
+    },
+    {
+      "id": "all_sources_and_byte_copies_unchanged",
+      "pass": true
+    },
+    {
+      "id": "python_tests.txt_passed",
+      "pass": true
+    },
+    {
+      "id": "node_tests.tap_passed",
+      "pass": true
+    },
+    {
+      "id": "config_check.txt_passed",
+      "pass": true
+    },
+    {
+      "id": "public_all_161_files_unchanged_from_v14",
+      "pass": true
+    },
+    {
+      "id": "public_142_pngs_unchanged",
+      "pass": true
+    }
+  ],
+  "testRuns": [
+    {
+      "command": [
+        "C:\\Users\\hengxing\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tools",
+        "-p",
+        "test_*.py"
+      ],
+      "exitCode": 0,
+      "log": "python_tests.txt",
+      "sha256": "e4ff3e314aa39817229e7b63fd1bfa48e010e885d87451ab39e530b562688439"
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "tools/test_runtime_rules.cjs",
+        "tools/test_replay_rules.cjs",
+        "tools/test_action_timeline.cjs",
+        "tools/test_body_animation.cjs",
+        "tools/test_lab_motion.cjs",
+        "tools/test_input_sequence_rules.cjs"
+      ],
+      "exitCode": 0,
+      "log": "node_tests.tap",
+      "sha256": "a29488c23e25e0aa285ef66c21a63d4e0554b10a6163901e07fdc73018997a7a"
+    },
+    {
+      "command": [
+        "node",
+        "tools/build_runtime_config.cjs",
+        "--check"
+      ],
+      "exitCode": 0,
+      "log": "config_check.txt",
+      "sha256": "c03af2f3d403f491432dfe51f77c760eba1e811d57cfb2673642cea18ee6a35c"
+    }
+  ],
+  "publicHashes": {
+    "public/action-lab.js": "509a421143cda5c860f188517dfa241d1ee8a1d4e0083c2d421f77c28f4a4d12",
+    "public/action-rules.js": "48c1de16386c797827be389ad8ca12ae0f8e4c6f4cf8b15a63438bcc2b260aa9",
+    "public/action-timeline.js": "0a2326148b1279cdcb590975f22b6842c59181b3cedfcab81bab8b398f043985",
+    "public/body-animation.js": "22b01db4fa7b0d794f3526898b976547806acc9fb8de1fb09551bfc9823e844a",
+    "public/game.js": "671a26551766637508b82739379dc6833798ce51912e1062dfb269591f9ce024",
+    "public/index.html": "be74a0ea820eb0cc2bd581c9c7bcbd40f3d1a00c96c92302cd067928fe5bd1c5",
+    "public/lab-motion.js": "b021eba912aae4b1fc33d27b29321e3c5493cf44d8f03ac643c8f6486360c688",
+    "public/motion-review.html": "b5fe7b7adcb7e962259249c1abe0b562a195a2a211a3cdf13c784a441584c836",
+    "public/motion-review.js": "917f3827021d8167d146570264c29c98ca047f6c5b95231ba325254d777a9151",
+    "public/player-ui.js": "0523d7098e3d08602590fb5b9b5d034dcd34eb42470c63d13c46a87df2bd4b1c",
+    "public/README.md": "bc5112e942d7b6f7894d8485f5f12e3453ce35212a40e2a532b196cef2fa1acd",
+    "public/replay-rules.js": "a26dc8a6e0b24ac1e6bfa8587cf4211c8f229e01f0ae3c1cb42875130970064a",
+    "public/styles.css": "baa5d44078044f140f14ce4552dc6415b2daffab60536c96defd2eada6c4cb40",
+    "public/vendor/phaser.min.js": "e92ddef111ba42e92d316979c732311757093688ea1810591cb7aa2858eba7a7",
+    "public/assets/backgrounds/starfield.png": "7ed77960ad450d3774f33cf957f75bcbe600ddd1ff2d585420cac9f307458265",
+    "public/assets/data/silverwolf_action_manifest_v1.json": "1dd8f609dba2d7f292e29e22c5a0c3e4775db18d76ca82cf24f3a71f5a142700",
+    "public/assets/data/silverwolf_runtime_v1.js": "1b75c020b4ee3da0c48ef09d8cf5751ce0bf4cdbf3869901949a97642a7542ac",
+    "public/assets/data/silverwolf_runtime_v1.json": "3e2e4a2edb5f7c2bdf26a04664f3fa4673ac04874372a3d0dd0364b034b50b7c",
+    "public/assets/data/weapon_rig_manifest_v1.json": "a7842782cbe50588b918299374c32d565e364f497d86f60722e9ae20ff7e96d6",
+    "public/assets/source/generated-sprite-atlas-alpha.png": "21c0341664cb5c47989c7161027194d87a6511f2b9696ea4684cfb017e8a6917",
+    "public/assets/source/generated-sprite-atlas.png": "8ff612826bff6f0a58c843c191326e59e9138feb39f45d1aea688f105766f8c4",
+    "public/assets/sprites/march7th/run/march7th_run_down_00_v1.png": "79bc0ed8382ed33d8ea88cef9a74a674929c6a0b23b6738394f9347d092fafd6",
+    "public/assets/sprites/march7th/run/march7th_run_down_01_v1.png": "3addcda5b62d46830821a861e7a850b620bf5e3d8f2f2b810797bba049c7092a",
+    "public/assets/sprites/march7th/run/march7th_run_down_02_v1.png": "78df32d9861d6667c587b316d84adf9421db27d24d5e34fd77d8b66bbe76ec62",
+    "public/assets/sprites/march7th/run/march7th_run_down_03_v1.png": "02ff52bb472cbcd81634c4ce60d596772dac513b509332376f096f08d9a26404",
+    "public/assets/sprites/march7th/run/march7th_run_down_left_00_v1.png": "4c7477c0a5bd30101018f5d66dbef8411aeadcd688e0473711e674bd65875935",
+    "public/assets/sprites/march7th/run/march7th_run_down_left_01_v1.png": "496eb8f290e4b0bd8995688d7af515b83c0fd5ab3e4ef6334913f6935e92346f",
+    "public/assets/sprites/march7th/run/march7th_run_down_left_02_v1.png": "9fbc8f7016f30c4998a159892aeae2dd70f78d5304cc934f7fcc7ae0087ccaea",
+    "public/assets/sprites/march7th/run/march7th_run_down_left_03_v1.png": "4fefccfeac66ecb0c04bd795d78f0fc65b35b27297f22490d5880b2152f9d698",
+    "public/assets/sprites/march7th/run/march7th_run_down_right_00_v1.png": "5b2ec7cb2c5e2bdf94e98a8064bfd3da003d752b64968dd492bd324b4351de55",
+    "public/assets/sprites/march7th/run/march7th_run_down_right_01_v1.png": "2574ca38a22ba2a829fbb6d3974ff27edcd133b3ff0861895807f8c7bde41d34",
+    "public/assets/sprites/march7th/run/march7th_run_down_right_02_v1.png": "1432232d9808eca78a969eab0ae13faf0dcf3ba332cbcee1f348952a81614caa",
+    "public/assets/sprites/march7th/run/march7th_run_down_right_03_v1.png": "40f14df6861ed2db1f5d369cffe89c0d7a43cb1da65c04e68e6a065f17f035e3",
+    "public/assets/sprites/march7th/run/march7th_run_left_00_v1.png": "53c28396e5820c25277cf6d4dda032f21b4ef09ac0eabc371ca28edcfd88634e",
+    "public/assets/sprites/march7th/run/march7th_run_left_01_v1.png": "f83fcb266bbe1b849dd61d5540207632b99fd93ea128ad2c6ee049ce6825aec4",
+    "public/assets/sprites/march7th/run/march7th_run_left_02_v1.png": "cd2d24b9bc75366f43b3a798b96766ba3f23de1d80d59f2dffbb8ad5b1c25556",
+    "public/assets/sprites/march7th/run/march7th_run_left_03_v1.png": "35722bd73b6498e62ddd1bd5819b13579a57a8662f75b3d1ff7dbffb2d343c85",
+    "public/assets/sprites/march7th/run/march7th_run_right_00_v1.png": "f936afa911301bc60952e8f7278655cf827b0d7259fe3c7344bfcb66daccd00d",
+    "public/assets/sprites/march7th/run/march7th_run_right_01_v1.png": "e8e0c16637082695c968f739bfb2af6863ca353627a6edfd023aac2aaafbfef5",
+    "public/assets/sprites/march7th/run/march7th_run_right_02_v1.png": "c21ef1df6ebdeeff4553eecbee2898580137cfe3809f7868cd04675582228e91",
+    "public/assets/sprites/march7th/run/march7th_run_right_03_v1.png": "6bd5d61d7e606e5894dcbf7ff680fc255b92d25acea00f72d9976e76d32a9c57",
+    "public/assets/sprites/march7th/run/march7th_run_up_00_v1.png": "3b73beafafb61024f24e05bdd8ef0f18a030b4c66b0df5fe6eedcde21f696aa2",
+    "public/assets/sprites/march7th/run/march7th_run_up_01_v1.png": "6ac9ac2ad56ed46e2ec5197c255adda61ef6862e2015fd24e3b97364a62cf4de",
+    "public/assets/sprites/march7th/run/march7th_run_up_02_v1.png": "4206a1771b3308f09fefd14924f6251561760f944faa8cd3c654ed18e8266ca5",
+    "public/assets/sprites/march7th/run/march7th_run_up_03_v1.png": "a8b28c7e5c29974ba87aa972b8fb7cb7d51c12eecc868f6cfa3512280880749d",
+    "public/assets/sprites/march7th/run/march7th_run_up_left_00_v1.png": "355b2cc9f09caeeb07b6140afe8767841e55509ee1c4d53e0c0faf975c2aeb9e",
+    "public/assets/sprites/march7th/run/march7th_run_up_left_01_v1.png": "16f4f576c5a0072a33f7124920ce61ad0e3ad22b34b266cfc8c2027ef96b9044",
+    "public/assets/sprites/march7th/run/march7th_run_up_left_02_v1.png": "3e732bc409429b78eb377eab373055d971acf23e0be22df05e1a64d1e12fcd54",
+    "public/assets/sprites/march7th/run/march7th_run_up_left_03_v1.png": "bb762bd28bf74e51396b9ad6497bae7611c841abedd1eb927175448881e446fb",
+    "public/assets/sprites/march7th/run/march7th_run_up_right_00_v1.png": "65a386144fb01999af7aeb6edff450f4d4e073c8dfc18e4c91f223f35a8f2c54",
+    "public/assets/sprites/march7th/run/march7th_run_up_right_01_v1.png": "2b97f8cfa6815815d71c3db769709bc26d53b5bb677c6cb960e176c5285e58cb",
+    "public/assets/sprites/march7th/run/march7th_run_up_right_02_v1.png": "a78105c96dffcc9cdf5b8872b9ed30961659c89ebea9509c7a09f15252747c9e",
+    "public/assets/sprites/march7th/run/march7th_run_up_right_03_v1.png": "9e9b2ed4e57ef46889afba42791a4b9c2c611a9c0030c0a235875d4d0c5168b7",
+    "public/assets/sprites/silverwolf/idle/silverwolf_idle_down_00_restored_v1.png": "402f8f8a7ecd9eaa9acbe17ca698b257f5f82551b188d65c011d0b2e77e402a4",
+    "public/assets/sprites/silverwolf/idle/silverwolf_idle_down_left_00_restored_v1.png": "c2d213fbcce24f8462b4158bf3b4f97a8a41169400a59883ab317cd2cd673b5b",
+    "public/assets/sprites/silverwolf/idle/silverwolf_idle_down_right_00_restored_v1.png": "80c253dd2083af23e4d319c6fc9191977eaead2f9022529f85750f9ae0b966ba",
+    "public/assets/sprites/silverwolf/idle/silverwolf_idle_down_right_00_v1.png": "17221cb698116909e3bf00c7afc63b0074b47d264cb40055592e1a043acff266",
+    "public/assets/sprites/silverwolf/idle/silverwolf_idle_left_00_restored_v1.png": "774d0dd988b5af6d705f0e89210e76be7fe26475527475a6889f956785c1db56",
+    "public/assets/sprites/silverwolf/idle/silverwolf_idle_right_00_restored_v1.png": "162ecb35503a8d268a9de690e5a2148555cff8425d21fd5c1dba3d828f5287b5",
+    "public/assets/sprites/silverwolf/idle/silverwolf_idle_up_00_restored_v1.png": "0df7573d88b3f4c88d26fed2e79331336fcfa5efb8137e0704bbfd4eb2955601",
+    "public/assets/sprites/silverwolf/idle/silverwolf_idle_up_left_00_restored_v1.png": "e2d6d5afd85d6bdfcec7738c007bcb0ddbf9927076314f2f424d03203fd3acf6",
+    "public/assets/sprites/silverwolf/idle/silverwolf_idle_up_right_00_restored_v1.png": "a7ec8072175b56fe16a45de8864b75b9b323d66902d668ef9dd686a4f59e90f7",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_down_00_restored_v1.png": "74060b3bfda6fb45dc20529384dde5ff4dd878666f2d10ce6ccc26b683d0ee75",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_down_00_v1.png": "b2f5b9cdb52d83c776cec3c2a562e08138ab0c8fb531a53757914f2a2715dc5b",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_down_01_restored_v1.png": "07d5d6b89a874f4ad77ff00073cf2f9277bd53874d896d9fb722e6faf2ab0c19",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_down_01_v1.png": "b7f52b04aacbd66bac66eb0590951c53f75699beef44f99006123577dd52107d",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_down_02_restored_v1.png": "fabac42030803bad8e1b67f827900b05b9cf3963e99cf39d68fb882b308210bb",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_down_02_v1.png": "09a876c4a8d79d1e30996232d97354bf3d34c801507b6f23a4c194f4467d3abb",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_down_03_restored_v1.png": "80486be9378465adbd1e557e68194224f989e067fa3bc62cd6d8f1023a7b70c0",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_down_03_v1.png": "16c04316e53ea179393d592e1ff3fbc23ca47f918a37b1c544bbc1e6b44d742c",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_down_left_00_restored_v1.png": "cbbf9b6a4d82a5335a3d246029b939215d8ed9943db075117b093acf452a7624",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_down_left_00_v1.png": "03f9f2036209ecc7e1d93fe6cceaaa78faa6fb99ffda989e4fab2ab9ef1658ec",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_down_left_01_restored_v1.png": "0efa89b54d599aa78ade1a5d43403002177d3bd2157645fa8a751d92780aefc2",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_down_left_01_v1.png": "ad0632579d8ad73d95d203d078c499ed49ca8ecbd4d83246b112049d296b6346",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_down_left_02_restored_v1.png": "ffe6b9f51ef1cd5d0863143235312208e6dd66afcbb849aa1606a8543c3f1cbc",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_down_left_02_v1.png": "6853d2ecb6a1aa04905d94a3c628601ed7641aa7471c2eb702b6b05a58aba87d",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_down_left_03_restored_v1.png": "0fcd47c71fa1481614889d8e88ed9ef73c744d7092a2c1c7057aec236eeed1d5",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_down_left_03_v1.png": "6a184eb8c161c1f926897b71bea5e690504795de3677987c265b368c4dbf968a",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_down_right_00_v1.png": "ec1e066d59b30466b6e41a5648eb5853fca3741570cc3f6aeea31f0e7f9d7a9a",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_down_right_00_v2.png": "b52c370eff5c04481f8166a21d0a87516e046a3aeb37661db39ab0899396bd62",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_down_right_01_v1.png": "d7065fb25a55aafa1c99642c8bc9a379461c90596584f61918d5297c973b4225",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_down_right_01_v2.png": "a909f8573b12effba19292de87e95b308212c0ecaa06d8e368d5a0deda0801ca",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_down_right_02_v1.png": "b9d550265c9537e810542fdd1de9a373c9c72f27b17ce3569e5da72b55c89879",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_down_right_02_v2.png": "3e6982551654646b35faad594ed8716ef468398519c06f20a04943afec10da0a",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_down_right_03_v1.png": "92311277ad6d971d5e05acede24cb0b6a0512674fd022333d5558998b5c29750",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_down_right_03_v2.png": "97dd70a81d25b0dd997aff260981a25182b2575297a50d1dd2996bf3d147aa85",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_down_right_04_v2.png": "7962aee9438c23a8d9c22e49201257e9f76e814de1e4a7ac13077a37429a1e11",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_down_right_05_v2.png": "a82faaa254d41c0fe8e83b6f377d81615688b402ec6db4410e7ef0fa1b46206b",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_left_00_restored_v1.png": "ef2e2e2aa5c066e83dac0bfaad7f0d11b6ba8ae494b47c9f79c8e3a8740a7553",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_left_00_v1.png": "a8260a1e4e8941c2f67dc31abe9462fc19b78345e57c119359fb2751800cbbe9",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_left_01_restored_v1.png": "b59916c79e57e0a19d5e82e40b6f4c88edce9914e10e514899d79c4ac4cfe9b9",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_left_01_v1.png": "87b7824b11228682fa5f2484a40ebed03639e84c0cb9cde44691c14b0d422d2a",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_left_02_restored_v1.png": "00ef3b77e0a78eb39767565b1eadf7b17fcaae152e63524c0e68a45f1045b1e5",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_left_02_v1.png": "124fa760dc56ffa71fb822600deda95313b2127680175be0335aad87b266e607",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_left_03_restored_v1.png": "c9b18e7e83fd3396f089643462db5d370cd732067ef3071462cbe1318631508c",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_left_03_v1.png": "097f3f729dfb600b93724c1cd9f4b550a8a175293e17898a031fc1b76a468ff0",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_right_00_restored_v1.png": "710be7664d86f2ce28fa5d464dafa6aad5b66aee65268d9655f68baa808b5761",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_right_00_v1.png": "b1ac93744af19dc09735a8a9e996f2186d98bf78d6819d6a4e13f2c8b48d0a0b",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_right_01_restored_v1.png": "3ce20f447869099f1d12f30be90681ed328413189caf56eef6895d0beb0b9346",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_right_01_v1.png": "f5168d5489c0d38cb3e8abed2e7a737667a562cfc81d29379fbc276f09bca167",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_right_02_restored_v1.png": "1d5b253e9943fd45d26b6359af241e3f1f24107e9cae6e24a660c7582c93eb0c",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_right_02_v1.png": "3c3b00183089eb30a659dc774daafa451f18b0b22a1eec238c137787d2d6c7ea",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_right_03_restored_v1.png": "d204f46ddd9590e92f5e29c3c9903f8d9b3d463aae9b2a1820485bd3446b30fe",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_right_03_v1.png": "52b29ef861bb3f2c25a319b162e81fe45edea5b5d170d79cb046f1f3ca2f34eb",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_up_00_restored_v1.png": "5c846229e6523223fe816c7fbc67b5ef8caf35657cd984d161e00158e75c8270",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_up_00_v1.png": "1999ae1a12cc18002640b3170cf9ef681ccb89152c922c1b811a2476cd49a7da",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_up_01_restored_v1.png": "dbd1c88409dac8787a9f7508c04124f50884a3a049cfd2390094a65272e64085",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_up_01_v1.png": "46cdde4684035119296acbb0333871af68b80c538042a7f003b9bb009453ffc6",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_up_02_restored_v1.png": "cb5678a742da4829f6484cc3d03b6765153069abfe9709e86c81eb951f050b15",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_up_02_v1.png": "0266b5f31d8d394ec1b77ce82b5ae8eb68d6ec401f32cb24c881bb87152863b9",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_up_03_restored_v1.png": "448575e04997130e9d91e6de9f210a135ce33d2270900243d55304acd7d4a11d",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_up_03_v1.png": "d706bd3abdf808e7a7aa8b3fbe7eec1415ed9271a8defc89cf1f47c4f2d9013e",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_up_left_00_restored_v1.png": "3dda6b09dc3fe18274ca3af3702637130db8bb8b165808e191c8e8e10f5eeea7",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_up_left_00_v1.png": "a6173834b17720da79a54f0ef999b09550b95be06a6dc90955f472a6597ccad2",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_up_left_01_restored_v1.png": "5b996c107e1d6b448605649442135437ce0d78c1d6806ae9ca315df28ec77759",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_up_left_01_v1.png": "d21d0bb943e65f294ca8993a18367539736d2d064fbc01291100482e2346c486",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_up_left_02_restored_v1.png": "abaa26b91cc703819f4e71f4b0437484b42a8c675649a76ad05afeac246d0a09",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_up_left_02_v1.png": "761d08b6780c0e4226bea8226eb5064979cf86259982f1153374fcdb2e245879",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_up_left_03_restored_v1.png": "5caf00c75e5c8b20846e056b05c7dba474af7954535876d94a9e103585456e77",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_up_left_03_v1.png": "7174c202f00355edaadaa0510f02f96fb78a7c0b662e6ec0e351773dd5787e8b",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_up_right_00_restored_v1.png": "2bb25b9b7c41ea00d5489bbbaf188a206bd4c8ac0ea3b226bf711f47ced514f5",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_up_right_00_v1.png": "93d16e49dd052fa38bb94bc5b042977e1b71433b148c91ce61d25ff1a74e821a",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_up_right_01_restored_v1.png": "6523aa09ca9268bf0dfb0956943868b87d1a171d61797964713aa2f1df73b5c1",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_up_right_01_v1.png": "ef2f4ef716333380de6c11409511671e1b6d96141fbedf1b246838a699504b4b",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_up_right_02_restored_v1.png": "9c650cd7802fdec299722434c5d8829c3f3caf643f74f98f3fcfa10064d50e42",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_up_right_02_v1.png": "caf2b0b19820f1396c825822f02203fe27274a09923a375856939edb96b37701",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_up_right_03_restored_v1.png": "197aef172bc32bbd43dc05c7267f46ae722193cff6aff56914f2636c3a9667b5",
+    "public/assets/sprites/silverwolf/run/silverwolf_run_up_right_03_v1.png": "cdaacfd89e584074239aff2c896e0f67016588238b49088b1197af50b6834223",
+    "public/assets/sprites/silverwolf/shoot/manifest.json": "b9b0129d0cee445cda25a20af0adb6a9db3b6ff29371a0c96baca80238be2524",
+    "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_00_v1.png": "6f19f52b14b13d6fbdee0518df01a0a6a3f89bea59ae59ac1aec2e61d8434363",
+    "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_01_v1.png": "f6a92d36a7cc3f32d36a11061d1ffa0d4698d2232d609bd9e7431a7433c422e4",
+    "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_02_v1.png": "4d3400203d1cfc11a1b622e8db148c9c071abaa6d8f41a60c38b40e5f1920d32",
+    "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_left_00_v1.png": "2c96ccb27a30589aa4c95f67ecdc2f217a4f9db30025f1dfdd21f0abf4c264d8",
+    "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_left_01_v1.png": "3498455dd324bacf523b79b5c5951a463b328d3356d899eca39c6d18d24f9fc8",
+    "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_left_02_v1.png": "5d88803a536a0bc5ceb85834d0474706ab1769e2acf595bba8c77a3be5177be8",
+    "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_right_00_v1.png": "2e44f91a6b1dd4011df181e06f15e4a680ac1ea6214c1bf3fd5718d2fdc576b5",
+    "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_right_00_v2.png": "99596a3d9b314477c5ef8036eff98d72ec97e321eddcc6c781c42b535f21b20d",
+    "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_right_01_v1.png": "c60a2786e9a175c4447496f3b54ff414342a18f1a721499b8b147f3b7150fb0b",
+    "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_right_01_v2.png": "82f5455e6bb6934b7bab102bf3a92c5539c4f7d7355d8a7978cd44bb3773081f",
+    "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_right_02_v1.png": "c9c7fb051da9659405920b8f732e30b920c495c23e5281aa1abb735c1373ce73",
+    "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_right_02_v2.png": "d48a74e8164b6b9577c50001cb2def0d6cded5f5a15e553daf703eeded9de8ad",
+    "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_right_03_v2.png": "052f19efd9bfb7c0d65cb63c209f939fa817c841ec9d852a7a20abfaf248e81d",
+    "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_right_04_v2.png": "907de01eeb16161de9b7fa6020ed5fca9d8d29121aa88e991b6de6d4ff85c1ac",
+    "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_left_00_v1.png": "a4258181f7b723c25bbf6d192bd1d9e6838df5613481820dd70a6223cec576f4",
+    "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_left_01_v1.png": "49f98914e93a575f79cdf94536c39e98eaa2febdfc7e4ec49c562f74be4ab80b",
+    "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_left_02_v1.png": "da64d754c57fc6b3ea226d23cc0fce4d3c7624655699cc9ff4e4c7cefa2c8889",
+    "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_right_00_v1.png": "ceb0f980fae145ac0a4bef6c92247e772589e07a4dbe6b7d3dcd8f82aafde1be",
+    "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_right_01_v1.png": "10afce97955335500df84b5bb92f92e068344e5ccc33ef5918942dbe7d36445f",
+    "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_right_02_v1.png": "f7e66f10faba3f4ef0fa5f3c625f132571112d9f304239991ccedc6ead5b45ef",
+    "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_up_00_v1.png": "89b75b1edde99b4166c659378f3a2a352d3719afa1e92b67b091c492ff875d41",
+    "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_up_01_v1.png": "d3de69d9fba04f910c2b78bd957a26b21d32c7ce7e3cac557ab30d1bf648c02c",
+    "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_up_02_v1.png": "2030f79b1c9e4c22bbcf21db2ebea607c0fa594b4e85781825116d999b7132ff",
+    "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_up_left_00_v1.png": "d16bbdd4c8a2d50465232e9398de207393575ef2000d6c62a63e8f3595dcd3bf",
+    "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_up_left_01_v1.png": "8a5bfd0cd6fc767eb2d4cc8e4ea9047217f5957c5e481716df4dd5986f6b9f87",
+    "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_up_left_02_v1.png": "d0702b271eb48d8b2d14e4e44d915696828a77c928f5a4f82da41f7631e09290",
+    "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_up_right_00_v1.png": "436dab0c57b2baef5945c5a0640d941a9c3c334b61f3d0176553f4c8aa1b0f6a",
+    "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_up_right_01_v1.png": "1dc98dc4e7449508a8351f967f641a4ca283a337037c47484fe23f56e3f1334a",
+    "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_up_right_02_v1.png": "03850bbbf586580bf90eae6d5868c251b16a042e6a1c223208b9f1bb9403a409",
+    "public/assets/sprites/weapons/universal_set_v1/universal_melee_combat_knife_right_v1.png": "2c330fe043d8bf38ba3dddb1dc4a11f3c2508bd0d07593490548d47f2b19519a",
+    "public/assets/sprites/weapons/universal_set_v1/universal_primary_compact_rifle_right_v1.png": "cf97a0db971fb6b913d9ca4f7143b608aba959b91eb6ce31a3370b95c69a1174",
+    "public/assets/sprites/weapons/universal_set_v1/universal_secondary_tactical_pistol_right_v1.png": "6863d2197aadc0a387361d808024d6105921f8f602a5d1050665d30c9c8c06b1"
+  },
+  "summary": {
+    "checks": 59,
+    "failed": []
+  },
+  "limitations": "Full 1254x1254 RGBA sources unchanged; normalization only in preview. New poses share one prior neutral origin, not automatically registered per foot. Old run uses v14 per-frame origins; both runs use the same v14 weighted clock. Transition has 400ms neutral, 120ms start, two 480ms runs, 120ms settle, 400ms neutral. Illustrative schedule only; no live input, collision, weapon, performance or full motion acceptance. Binary background masks retain original RGB, not matte decontamination."
+}

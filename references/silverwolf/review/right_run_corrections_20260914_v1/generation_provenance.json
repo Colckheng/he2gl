@@ -1,0 +1,9 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "intent": "Three targeted image-generation corrections after user continued on 2026-09-14. Not script repainting, no alpha edits by scripts.",
+  "records": [
+    {"pose":"contact_a","originalGeneratedPath":"C:/Users/hengxing/.codex/generated_images/01a06f96-7106-71e2-ad78-9a58ca620569/exec-62118126-e12b-4616-9659-a51f5d3b58af.png","inputs":["references/silverwolf/review/right_run_rebuild_20260913_v1/contact_a/candidate.png"],"visualAccepted":false,"targetedCorrectionObserved":true,"observation":"Extra blue circle removed from strapped forward thigh; overall pose preserved visually, not pixel-exact."},
+    {"pose":"passing_a","originalGeneratedPath":"C:/Users/hengxing/.codex/generated_images/01a06f96-7106-71e2-ad78-9a58ca620569/exec-db21946c-2bd1-4572-969e-911e63d40a3f.png","inputs":["references/silverwolf/review/right_run_rebuild_20260913_v1/passing_a/candidate.png"],"visualAccepted":false,"targetedCorrectionObserved":true,"observation":"Wrong strap removed from blue-circle raised thigh. Leg contour and boot-cuff overlap also changed slightly; no pixel-locality claim."},
+    {"pose":"passing_b","originalGeneratedPath":"C:/Users/hengxing/.codex/generated_images/01a06f96-7106-71e2-ad78-9a58ca620569/exec-2f3ac514-9ffd-4e2a-8bee-e99dcbfba0f4.png","inputs":["references/silverwolf/review/right_run_rebuild_20260913_v1/passing_b/candidate.png","references/silverwolf/review/right_run_rebuild_20260913_v1/contact_b/candidate.png"],"visualAccepted":false,"targetedCorrectionObserved":true,"observation":"Silver-backplate near glove now swings forward and far hand back, while compact leg pose remains. Collar/sleeve overlap redrawn; full gait still unaccepted."}
+  ]
+}

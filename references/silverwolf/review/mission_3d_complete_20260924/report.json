@@ -1,0 +1,92 @@
+{
+  "protocols": [
+    {
+      "protocol": "file",
+      "checks": [
+        {
+          "id": "formal_game_uses_3d_model_and_fixed_foot_collider",
+          "pass": false,
+          "evidence": {
+            "phase": "approach",
+            "hp": 100,
+            "dead": false,
+            "time": 7.530000000074506,
+            "missionTime": 7.530000000074506,
+            "action": "idle_armed_primary",
+            "texture": "sw3d_idle_armed_primary_down",
+            "frame": 0,
+            "x": 530,
+            "y": 1290,
+            "footError": 0.9999999999999772,
+            "shadowError": 0,
+            "scale": [
+              1.0926829268292684,
+              1.0926829268292684
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "rotation": 0,
+            "blend": 0,
+            "bullets": 0,
+            "cache": {
+              "loaded": 9,
+              "pending": 0,
+              "limit": 16,
+              "failed": []
+            }
+          }
+        }
+      ],
+      "errors": [],
+      "error": "Error: formal_game_uses_3d_model_and_fixed_foot_collider\n    at check (D:\\github\\he2gl\\tools\\test_3d_mission_browser.cjs:15:87)\n    at main (D:\\github\\he2gl\\tools\\test_3d_mission_browser.cjs:29:9)"
+    },
+    {
+      "protocol": "http",
+      "checks": [
+        {
+          "id": "formal_game_uses_3d_model_and_fixed_foot_collider",
+          "pass": false,
+          "evidence": {
+            "phase": "approach",
+            "hp": 100,
+            "dead": false,
+            "time": 15.379999999925484,
+            "missionTime": 15.379999999925484,
+            "action": "idle_armed_primary",
+            "texture": "sw3d_idle_armed_primary_down",
+            "frame": 0,
+            "x": 530,
+            "y": 1290,
+            "footError": 0.9999999999999772,
+            "shadowError": 0,
+            "scale": [
+              1.0926829268292684,
+              1.0926829268292684
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "rotation": 0,
+            "blend": 0,
+            "bullets": 0,
+            "cache": {
+              "loaded": 9,
+              "pending": 0,
+              "limit": 16,
+              "failed": []
+            }
+          }
+        }
+      ],
+      "errors": [],
+      "error": "Error: formal_game_uses_3d_model_and_fixed_foot_collider\n    at check (D:\\github\\he2gl\\tools\\test_3d_mission_browser.cjs:15:87)\n    at main (D:\\github\\he2gl\\tools\\test_3d_mission_browser.cjs:29:9)"
+    }
+  ],
+  "failed": [
+    "file: Error: formal_game_uses_3d_model_and_fixed_foot_collider\n    at check (D:\\github\\he2gl\\tools\\test_3d_mission_browser.cjs:15:87)\n    at main (D:\\github\\he2gl\\tools\\test_3d_mission_browser.cjs:29:9)",
+    "http: Error: formal_game_uses_3d_model_and_fixed_foot_collider\n    at check (D:\\github\\he2gl\\tools\\test_3d_mission_browser.cjs:15:87)\n    at main (D:\\github\\he2gl\\tools\\test_3d_mission_browser.cjs:29:9)"
+  ]
+}

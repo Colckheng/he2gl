@@ -1,0 +1,115 @@
+{
+  "createdAt": "2026-09-13T13:22:16.967Z",
+  "scope": "New masked candidate only; current playable build unchanged.",
+  "checks": [
+    {
+      "id": "candidate_1_original_hash_preserved",
+      "pass": true
+    },
+    {
+      "id": "candidate_1_rgb_rejection_recorded",
+      "pass": true
+    },
+    {
+      "id": "candidate_2_original_hash_preserved",
+      "pass": true
+    },
+    {
+      "id": "candidate_2_rgb_rejection_recorded",
+      "pass": true
+    },
+    {
+      "id": "recipe_hash_matches_frozen_processing",
+      "pass": true
+    },
+    {
+      "id": "processing_tool_unchanged",
+      "pass": true
+    },
+    {
+      "id": "source_and_byte_copy_preserved",
+      "pass": true
+    },
+    {
+      "id": "mask_and_output_match_reviewed_hashes",
+      "pass": true
+    },
+    {
+      "id": "no_resize_translation_or_global_edge_deletion",
+      "pass": true
+    },
+    {
+      "id": "five_pixel_integrity_checks_passed",
+      "pass": true
+    },
+    {
+      "id": "inspected_bytes_match_final_mask",
+      "pass": true
+    },
+    {
+      "id": "transition_preview_is_same_sources_and_current_config",
+      "pass": true
+    },
+    {
+      "id": "preview_has_no_runtime_promotion",
+      "pass": true
+    },
+    {
+      "id": "all_161_public_files_unchanged",
+      "pass": true
+    },
+    {
+      "id": "all_142_public_pngs_unchanged",
+      "pass": true
+    },
+    {
+      "id": "28_python_tests_passed",
+      "pass": true
+    },
+    {
+      "id": "43_node_tests_passed",
+      "pass": true
+    }
+  ],
+  "evidence": [
+    {
+      "file": "references/silverwolf/review/right_stance_20260913_v1/prompt.md",
+      "sha256": "ee1077b3ec16df45efcc0b30e6abed8cb89d8a5a537c7299cfac912729651b4b"
+    },
+    {
+      "file": "references/silverwolf/review/right_stance_20260913_v2/prompt.md",
+      "sha256": "287aa0cd95b4f666c51d1506c58f4036a3f6fc6a22dc7cb39b56b216276c9064"
+    },
+    {
+      "file": "tools/right_stance_masks_20260913_v1.json",
+      "sha256": "f58e67024dc19cfab9a4ff79cf54385b3f16da08b064cd9985c9f70e7c40789d"
+    },
+    {
+      "file": "references/silverwolf/review/right_stance_mask_20260913_v1/report.json",
+      "sha256": "841d68fc6e1a04ec0ed8e5c3d639aeda27f2a564fb8cf19b1c3407311ce9e57b"
+    },
+    {
+      "file": "references/silverwolf/review/right_stance_mask_inspect_20260913_v1/report.json",
+      "sha256": "8c891e35aa64324e62c9e3ae30bf3c240969fa50ca40c6a40e914e5351b03065"
+    },
+    {
+      "file": "references/silverwolf/review/right_stance_transition_20260913_v1/report.json",
+      "sha256": "308304ee1e6bb2a74858364a07306101cd2a712b61a7c3952014816e40c7c237"
+    },
+    {
+      "file": "references/silverwolf/review/right_stance_mask_inspect_20260913_v1/python_tests.txt",
+      "sha256": "f614bec32b71bd16be97ae4ba2dbe7233565a74ae3355b4b2d20b3ad0ccb2490"
+    },
+    {
+      "file": "references/silverwolf/review/right_stance_mask_inspect_20260913_v1/node_tests.tap",
+      "sha256": "41047b7f19b6c53123797da1d84fce3684786eccf9c8fed3b3d4a1a2b7b05b24"
+    }
+  ],
+  "summary": {
+    "checks": 17,
+    "failed": [],
+    "nodeTests": 43,
+    "pythonTests": 28,
+    "runtimeModified": false
+  }
+}

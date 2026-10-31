@@ -1,0 +1,1441 @@
+{
+  "capture": "CDP screencast, every third rendered frame",
+  "frames": [
+    {
+      "filename": "frame_000000.jpg",
+      "timestamp": 1789008029.60974
+    },
+    {
+      "filename": "frame_000001.jpg",
+      "timestamp": 1789008030.310678
+    },
+    {
+      "filename": "frame_000002.jpg",
+      "timestamp": 1789008030.343078
+    },
+    {
+      "filename": "frame_000003.jpg",
+      "timestamp": 1789008030.491414
+    },
+    {
+      "filename": "frame_000004.jpg",
+      "timestamp": 1789008030.710787
+    },
+    {
+      "filename": "frame_000005.jpg",
+      "timestamp": 1789008031.027214
+    },
+    {
+      "filename": "frame_000006.jpg",
+      "timestamp": 1789008031.054923
+    },
+    {
+      "filename": "frame_000007.jpg",
+      "timestamp": 1789008031.112168
+    },
+    {
+      "filename": "frame_000008.jpg",
+      "timestamp": 1789008031.162007
+    },
+    {
+      "filename": "frame_000009.jpg",
+      "timestamp": 1789008031.204658
+    },
+    {
+      "filename": "frame_000010.jpg",
+      "timestamp": 1789008031.275266
+    },
+    {
+      "filename": "frame_000011.jpg",
+      "timestamp": 1789008031.338339
+    },
+    {
+      "filename": "frame_000012.jpg",
+      "timestamp": 1789008031.487256
+    },
+    {
+      "filename": "frame_000013.jpg",
+      "timestamp": 1789008031.549656
+    },
+    {
+      "filename": "frame_000014.jpg",
+      "timestamp": 1789008031.696381
+    },
+    {
+      "filename": "frame_000015.jpg",
+      "timestamp": 1789008031.812424
+    },
+    {
+      "filename": "frame_000016.jpg",
+      "timestamp": 1789008031.921532
+    },
+    {
+      "filename": "frame_000017.jpg",
+      "timestamp": 1789008031.962486
+    },
+    {
+      "filename": "frame_000018.jpg",
+      "timestamp": 1789008032.012678
+    },
+    {
+      "filename": "frame_000019.jpg",
+      "timestamp": 1789008032.085382
+    },
+    {
+      "filename": "frame_000020.jpg",
+      "timestamp": 1789008032.106618
+    },
+    {
+      "filename": "frame_000021.jpg",
+      "timestamp": 1789008032.140344
+    },
+    {
+      "filename": "frame_000022.jpg",
+      "timestamp": 1789008032.185561
+    },
+    {
+      "filename": "frame_000023.jpg",
+      "timestamp": 1789008032.244164
+    },
+    {
+      "filename": "frame_000024.jpg",
+      "timestamp": 1789008032.286279
+    },
+    {
+      "filename": "frame_000025.jpg",
+      "timestamp": 1789008032.343831
+    },
+    {
+      "filename": "frame_000026.jpg",
+      "timestamp": 1789008032.383197
+    },
+    {
+      "filename": "frame_000027.jpg",
+      "timestamp": 1789008032.425176
+    },
+    {
+      "filename": "frame_000028.jpg",
+      "timestamp": 1789008032.457542
+    },
+    {
+      "filename": "frame_000029.jpg",
+      "timestamp": 1789008032.564754
+    },
+    {
+      "filename": "frame_000030.jpg",
+      "timestamp": 1789008032.570847
+    },
+    {
+      "filename": "frame_000031.jpg",
+      "timestamp": 1789008032.592091
+    },
+    {
+      "filename": "frame_000032.jpg",
+      "timestamp": 1789008032.662587
+    },
+    {
+      "filename": "frame_000033.jpg",
+      "timestamp": 1789008032.705658
+    },
+    {
+      "filename": "frame_000034.jpg",
+      "timestamp": 1789008032.762866
+    },
+    {
+      "filename": "frame_000035.jpg",
+      "timestamp": 1789008032.794492
+    },
+    {
+      "filename": "frame_000036.jpg",
+      "timestamp": 1789008032.847323
+    },
+    {
+      "filename": "frame_000037.jpg",
+      "timestamp": 1789008032.898803
+    },
+    {
+      "filename": "frame_000038.jpg",
+      "timestamp": 1789008032.941109
+    },
+    {
+      "filename": "frame_000039.jpg",
+      "timestamp": 1789008032.991985
+    },
+    {
+      "filename": "frame_000040.jpg",
+      "timestamp": 1789008033.118332
+    },
+    {
+      "filename": "frame_000041.jpg",
+      "timestamp": 1789008033.224671
+    },
+    {
+      "filename": "frame_000042.jpg",
+      "timestamp": 1789008033.228304
+    },
+    {
+      "filename": "frame_000043.jpg",
+      "timestamp": 1789008033.339073
+    },
+    {
+      "filename": "frame_000044.jpg",
+      "timestamp": 1789008033.700141
+    },
+    {
+      "filename": "frame_000045.jpg",
+      "timestamp": 1789008034.104068
+    },
+    {
+      "filename": "frame_000046.jpg",
+      "timestamp": 1789008034.155374
+    },
+    {
+      "filename": "frame_000047.jpg",
+      "timestamp": 1789008034.28398
+    },
+    {
+      "filename": "frame_000048.jpg",
+      "timestamp": 1789008035.145554
+    },
+    {
+      "filename": "frame_000049.jpg",
+      "timestamp": 1789008035.57257
+    },
+    {
+      "filename": "frame_000050.jpg",
+      "timestamp": 1789008035.765035
+    },
+    {
+      "filename": "frame_000051.jpg",
+      "timestamp": 1789008037.259921
+    },
+    {
+      "filename": "frame_000052.jpg",
+      "timestamp": 1789008037.316793
+    },
+    {
+      "filename": "frame_000053.jpg",
+      "timestamp": 1789008037.395171
+    },
+    {
+      "filename": "frame_000054.jpg",
+      "timestamp": 1789008037.455625
+    },
+    {
+      "filename": "frame_000055.jpg",
+      "timestamp": 1789008037.525409
+    },
+    {
+      "filename": "frame_000056.jpg",
+      "timestamp": 1789008037.58187
+    },
+    {
+      "filename": "frame_000057.jpg",
+      "timestamp": 1789008037.645551
+    },
+    {
+      "filename": "frame_000058.jpg",
+      "timestamp": 1789008037.706163
+    },
+    {
+      "filename": "frame_000059.jpg",
+      "timestamp": 1789008037.744932
+    },
+    {
+      "filename": "frame_000060.jpg",
+      "timestamp": 1789008037.841224
+    },
+    {
+      "filename": "frame_000061.jpg",
+      "timestamp": 1789008037.886088
+    },
+    {
+      "filename": "frame_000062.jpg",
+      "timestamp": 1789008037.933431
+    },
+    {
+      "filename": "frame_000063.jpg",
+      "timestamp": 1789008038.036918
+    },
+    {
+      "filename": "frame_000064.jpg",
+      "timestamp": 1789008038.041617
+    },
+    {
+      "filename": "frame_000065.jpg",
+      "timestamp": 1789008038.077905
+    },
+    {
+      "filename": "frame_000066.jpg",
+      "timestamp": 1789008038.124132
+    },
+    {
+      "filename": "frame_000067.jpg",
+      "timestamp": 1789008038.188692
+    },
+    {
+      "filename": "frame_000068.jpg",
+      "timestamp": 1789008038.226684
+    },
+    {
+      "filename": "frame_000069.jpg",
+      "timestamp": 1789008038.286611
+    },
+    {
+      "filename": "frame_000070.jpg",
+      "timestamp": 1789008038.320288
+    },
+    {
+      "filename": "frame_000071.jpg",
+      "timestamp": 1789008038.364861
+    },
+    {
+      "filename": "frame_000072.jpg",
+      "timestamp": 1789008038.426731
+    },
+    {
+      "filename": "frame_000073.jpg",
+      "timestamp": 1789008038.480627
+    },
+    {
+      "filename": "frame_000074.jpg",
+      "timestamp": 1789008038.542922
+    },
+    {
+      "filename": "frame_000075.jpg",
+      "timestamp": 1789008038.63569
+    },
+    {
+      "filename": "frame_000076.jpg",
+      "timestamp": 1789008038.640811
+    },
+    {
+      "filename": "frame_000077.jpg",
+      "timestamp": 1789008038.684419
+    },
+    {
+      "filename": "frame_000078.jpg",
+      "timestamp": 1789008038.734901
+    },
+    {
+      "filename": "frame_000079.jpg",
+      "timestamp": 1789008038.796368
+    },
+    {
+      "filename": "frame_000080.jpg",
+      "timestamp": 1789008038.844172
+    },
+    {
+      "filename": "frame_000081.jpg",
+      "timestamp": 1789008038.906395
+    },
+    {
+      "filename": "frame_000082.jpg",
+      "timestamp": 1789008038.964295
+    },
+    {
+      "filename": "frame_000083.jpg",
+      "timestamp": 1789008039.001171
+    },
+    {
+      "filename": "frame_000084.jpg",
+      "timestamp": 1789008039.043915
+    },
+    {
+      "filename": "frame_000085.jpg",
+      "timestamp": 1789008039.089636
+    },
+    {
+      "filename": "frame_000086.jpg",
+      "timestamp": 1789008039.135491
+    },
+    {
+      "filename": "frame_000087.jpg",
+      "timestamp": 1789008039.251992
+    },
+    {
+      "filename": "frame_000088.jpg",
+      "timestamp": 1789008039.257483
+    },
+    {
+      "filename": "frame_000089.jpg",
+      "timestamp": 1789008039.302252
+    },
+    {
+      "filename": "frame_000090.jpg",
+      "timestamp": 1789008039.395792
+    },
+    {
+      "filename": "frame_000091.jpg",
+      "timestamp": 1789008039.440492
+    },
+    {
+      "filename": "frame_000092.jpg",
+      "timestamp": 1789008039.503624
+    },
+    {
+      "filename": "frame_000093.jpg",
+      "timestamp": 1789008039.616772
+    },
+    {
+      "filename": "frame_000094.jpg",
+      "timestamp": 1789008039.685017
+    },
+    {
+      "filename": "frame_000095.jpg",
+      "timestamp": 1789008040.098629
+    },
+    {
+      "filename": "frame_000096.jpg",
+      "timestamp": 1789008040.434496
+    },
+    {
+      "filename": "frame_000097.jpg",
+      "timestamp": 1789008040.487027
+    },
+    {
+      "filename": "frame_000098.jpg",
+      "timestamp": 1789008040.677467
+    },
+    {
+      "filename": "frame_000099.jpg",
+      "timestamp": 1789008041.318428
+    },
+    {
+      "filename": "frame_000100.jpg",
+      "timestamp": 1789008041.366389
+    },
+    {
+      "filename": "frame_000101.jpg",
+      "timestamp": 1789008041.811594
+    },
+    {
+      "filename": "frame_000102.jpg",
+      "timestamp": 1789008042.203564
+    },
+    {
+      "filename": "frame_000103.jpg",
+      "timestamp": 1789008042.265273
+    },
+    {
+      "filename": "frame_000104.jpg",
+      "timestamp": 1789008042.30553
+    },
+    {
+      "filename": "frame_000105.jpg",
+      "timestamp": 1789008042.379385
+    },
+    {
+      "filename": "frame_000106.jpg",
+      "timestamp": 1789008042.431055
+    },
+    {
+      "filename": "frame_000107.jpg",
+      "timestamp": 1789008042.470077
+    },
+    {
+      "filename": "frame_000108.jpg",
+      "timestamp": 1789008042.532651
+    },
+    {
+      "filename": "frame_000109.jpg",
+      "timestamp": 1789008042.603353
+    },
+    {
+      "filename": "frame_000110.jpg",
+      "timestamp": 1789008042.733852
+    },
+    {
+      "filename": "frame_000111.jpg",
+      "timestamp": 1789008042.838456
+    },
+    {
+      "filename": "frame_000112.jpg",
+      "timestamp": 1789008042.994949
+    },
+    {
+      "filename": "frame_000113.jpg",
+      "timestamp": 1789008043.190418
+    },
+    {
+      "filename": "frame_000114.jpg",
+      "timestamp": 1789008043.48048
+    },
+    {
+      "filename": "frame_000115.jpg",
+      "timestamp": 1789008043.867685
+    },
+    {
+      "filename": "frame_000116.jpg",
+      "timestamp": 1789008043.936031
+    },
+    {
+      "filename": "frame_000117.jpg",
+      "timestamp": 1789008044.156624
+    },
+    {
+      "filename": "frame_000118.jpg",
+      "timestamp": 1789008044.200241
+    },
+    {
+      "filename": "frame_000119.jpg",
+      "timestamp": 1789008044.232825
+    },
+    {
+      "filename": "frame_000120.jpg",
+      "timestamp": 1789008044.330882
+    },
+    {
+      "filename": "frame_000121.jpg",
+      "timestamp": 1789008044.412083
+    },
+    {
+      "filename": "frame_000122.jpg",
+      "timestamp": 1789008044.458808
+    },
+    {
+      "filename": "frame_000123.jpg",
+      "timestamp": 1789008044.508009
+    },
+    {
+      "filename": "frame_000124.jpg",
+      "timestamp": 1789008044.537558
+    },
+    {
+      "filename": "frame_000125.jpg",
+      "timestamp": 1789008044.5987
+    },
+    {
+      "filename": "frame_000126.jpg",
+      "timestamp": 1789008044.734577
+    },
+    {
+      "filename": "frame_000127.jpg",
+      "timestamp": 1789008044.846074
+    },
+    {
+      "filename": "frame_000128.jpg",
+      "timestamp": 1789008044.993731
+    },
+    {
+      "filename": "frame_000129.jpg",
+      "timestamp": 1789008044.998705
+    },
+    {
+      "filename": "frame_000130.jpg",
+      "timestamp": 1789008045.034647
+    },
+    {
+      "filename": "frame_000131.jpg",
+      "timestamp": 1789008045.21244
+    },
+    {
+      "filename": "frame_000132.jpg",
+      "timestamp": 1789008045.278788
+    },
+    {
+      "filename": "frame_000133.jpg",
+      "timestamp": 1789008045.323918
+    },
+    {
+      "filename": "frame_000134.jpg",
+      "timestamp": 1789008045.364169
+    },
+    {
+      "filename": "frame_000135.jpg",
+      "timestamp": 1789008045.437569
+    },
+    {
+      "filename": "frame_000136.jpg",
+      "timestamp": 1789008045.491312
+    },
+    {
+      "filename": "frame_000137.jpg",
+      "timestamp": 1789008045.597284
+    },
+    {
+      "filename": "frame_000138.jpg",
+      "timestamp": 1789008045.649755
+    },
+    {
+      "filename": "frame_000139.jpg",
+      "timestamp": 1789008045.732043
+    },
+    {
+      "filename": "frame_000140.jpg",
+      "timestamp": 1789008045.757061
+    },
+    {
+      "filename": "frame_000141.jpg",
+      "timestamp": 1789008045.818911
+    },
+    {
+      "filename": "frame_000142.jpg",
+      "timestamp": 1789008045.910971
+    },
+    {
+      "filename": "frame_000143.jpg",
+      "timestamp": 1789008045.955198
+    },
+    {
+      "filename": "frame_000144.jpg",
+      "timestamp": 1789008046.030246
+    },
+    {
+      "filename": "frame_000145.jpg",
+      "timestamp": 1789008046.183758
+    },
+    {
+      "filename": "frame_000146.jpg",
+      "timestamp": 1789008046.551074
+    },
+    {
+      "filename": "frame_000147.jpg",
+      "timestamp": 1789008046.855553
+    },
+    {
+      "filename": "frame_000148.jpg",
+      "timestamp": 1789008047.62155
+    },
+    {
+      "filename": "frame_000149.jpg",
+      "timestamp": 1789008047.696879
+    },
+    {
+      "filename": "frame_000150.jpg",
+      "timestamp": 1789008049.030949
+    },
+    {
+      "filename": "frame_000151.jpg",
+      "timestamp": 1789008049.32674
+    },
+    {
+      "filename": "frame_000152.jpg",
+      "timestamp": 1789008049.397951
+    },
+    {
+      "filename": "frame_000153.jpg",
+      "timestamp": 1789008051.475299
+    },
+    {
+      "filename": "frame_000154.jpg",
+      "timestamp": 1789008051.547663
+    },
+    {
+      "filename": "frame_000155.jpg",
+      "timestamp": 1789008051.649152
+    },
+    {
+      "filename": "frame_000156.jpg",
+      "timestamp": 1789008051.710649
+    },
+    {
+      "filename": "frame_000157.jpg",
+      "timestamp": 1789008051.770088
+    },
+    {
+      "filename": "frame_000158.jpg",
+      "timestamp": 1789008051.848851
+    },
+    {
+      "filename": "frame_000159.jpg",
+      "timestamp": 1789008051.899553
+    },
+    {
+      "filename": "frame_000160.jpg",
+      "timestamp": 1789008051.967141
+    },
+    {
+      "filename": "frame_000161.jpg",
+      "timestamp": 1789008052.009833
+    },
+    {
+      "filename": "frame_000162.jpg",
+      "timestamp": 1789008052.146567
+    },
+    {
+      "filename": "frame_000163.jpg",
+      "timestamp": 1789008052.151415
+    },
+    {
+      "filename": "frame_000164.jpg",
+      "timestamp": 1789008052.212205
+    },
+    {
+      "filename": "frame_000165.jpg",
+      "timestamp": 1789008052.286856
+    },
+    {
+      "filename": "frame_000166.jpg",
+      "timestamp": 1789008052.34077
+    },
+    {
+      "filename": "frame_000167.jpg",
+      "timestamp": 1789008052.450098
+    },
+    {
+      "filename": "frame_000168.jpg",
+      "timestamp": 1789008052.476579
+    },
+    {
+      "filename": "frame_000169.jpg",
+      "timestamp": 1789008052.53157
+    },
+    {
+      "filename": "frame_000170.jpg",
+      "timestamp": 1789008052.614696
+    },
+    {
+      "filename": "frame_000171.jpg",
+      "timestamp": 1789008052.702944
+    },
+    {
+      "filename": "frame_000172.jpg",
+      "timestamp": 1789008052.754959
+    },
+    {
+      "filename": "frame_000173.jpg",
+      "timestamp": 1789008052.824584
+    },
+    {
+      "filename": "frame_000174.jpg",
+      "timestamp": 1789008052.879591
+    },
+    {
+      "filename": "frame_000175.jpg",
+      "timestamp": 1789008052.987254
+    },
+    {
+      "filename": "frame_000176.jpg",
+      "timestamp": 1789008053.003873
+    },
+    {
+      "filename": "frame_000177.jpg",
+      "timestamp": 1789008053.103462
+    },
+    {
+      "filename": "frame_000178.jpg",
+      "timestamp": 1789008053.14964
+    },
+    {
+      "filename": "frame_000179.jpg",
+      "timestamp": 1789008053.221525
+    },
+    {
+      "filename": "frame_000180.jpg",
+      "timestamp": 1789008053.284728
+    },
+    {
+      "filename": "frame_000181.jpg",
+      "timestamp": 1789008053.32401
+    },
+    {
+      "filename": "frame_000182.jpg",
+      "timestamp": 1789008053.41105
+    },
+    {
+      "filename": "frame_000183.jpg",
+      "timestamp": 1789008053.486238
+    },
+    {
+      "filename": "frame_000184.jpg",
+      "timestamp": 1789008053.588307
+    },
+    {
+      "filename": "frame_000185.jpg",
+      "timestamp": 1789008053.60937
+    },
+    {
+      "filename": "frame_000186.jpg",
+      "timestamp": 1789008053.647456
+    },
+    {
+      "filename": "frame_000187.jpg",
+      "timestamp": 1789008053.712249
+    },
+    {
+      "filename": "frame_000188.jpg",
+      "timestamp": 1789008053.820355
+    },
+    {
+      "filename": "frame_000189.jpg",
+      "timestamp": 1789008053.872792
+    },
+    {
+      "filename": "frame_000190.jpg",
+      "timestamp": 1789008054.186995
+    },
+    {
+      "filename": "frame_000191.jpg",
+      "timestamp": 1789008054.739503
+    },
+    {
+      "filename": "frame_000192.jpg",
+      "timestamp": 1789008054.834465
+    },
+    {
+      "filename": "frame_000193.jpg",
+      "timestamp": 1789008054.938885
+    },
+    {
+      "filename": "frame_000194.jpg",
+      "timestamp": 1789008055.417386
+    },
+    {
+      "filename": "frame_000195.jpg",
+      "timestamp": 1789008055.569767
+    },
+    {
+      "filename": "frame_000196.jpg",
+      "timestamp": 1789008055.797865
+    },
+    {
+      "filename": "frame_000197.jpg",
+      "timestamp": 1789008055.839107
+    },
+    {
+      "filename": "frame_000198.jpg",
+      "timestamp": 1789008055.949171
+    },
+    {
+      "filename": "frame_000199.jpg",
+      "timestamp": 1789008056.003977
+    },
+    {
+      "filename": "frame_000200.jpg",
+      "timestamp": 1789008056.057503
+    },
+    {
+      "filename": "frame_000201.jpg",
+      "timestamp": 1789008056.16711
+    },
+    {
+      "filename": "frame_000202.jpg",
+      "timestamp": 1789008056.227287
+    },
+    {
+      "filename": "frame_000203.jpg",
+      "timestamp": 1789008056.290711
+    },
+    {
+      "filename": "frame_000204.jpg",
+      "timestamp": 1789008056.347809
+    },
+    {
+      "filename": "frame_000205.jpg",
+      "timestamp": 1789008056.419892
+    },
+    {
+      "filename": "frame_000206.jpg",
+      "timestamp": 1789008056.521202
+    },
+    {
+      "filename": "frame_000207.jpg",
+      "timestamp": 1789008056.53699
+    },
+    {
+      "filename": "frame_000208.jpg",
+      "timestamp": 1789008056.589554
+    },
+    {
+      "filename": "frame_000209.jpg",
+      "timestamp": 1789008056.713743
+    },
+    {
+      "filename": "frame_000210.jpg",
+      "timestamp": 1789008056.772563
+    },
+    {
+      "filename": "frame_000211.jpg",
+      "timestamp": 1789008056.833329
+    },
+    {
+      "filename": "frame_000212.jpg",
+      "timestamp": 1789008056.910038
+    },
+    {
+      "filename": "frame_000213.jpg",
+      "timestamp": 1789008056.945556
+    },
+    {
+      "filename": "frame_000214.jpg",
+      "timestamp": 1789008056.996289
+    },
+    {
+      "filename": "frame_000215.jpg",
+      "timestamp": 1789008057.100102
+    },
+    {
+      "filename": "frame_000216.jpg",
+      "timestamp": 1789008057.137302
+    },
+    {
+      "filename": "frame_000217.jpg",
+      "timestamp": 1789008057.209587
+    },
+    {
+      "filename": "frame_000218.jpg",
+      "timestamp": 1789008057.266744
+    },
+    {
+      "filename": "frame_000219.jpg",
+      "timestamp": 1789008057.318879
+    },
+    {
+      "filename": "frame_000220.jpg",
+      "timestamp": 1789008057.380393
+    },
+    {
+      "filename": "frame_000221.jpg",
+      "timestamp": 1789008057.420056
+    },
+    {
+      "filename": "frame_000222.jpg",
+      "timestamp": 1789008057.501471
+    },
+    {
+      "filename": "frame_000223.jpg",
+      "timestamp": 1789008057.647108
+    },
+    {
+      "filename": "frame_000224.jpg",
+      "timestamp": 1789008057.654078
+    },
+    {
+      "filename": "frame_000225.jpg",
+      "timestamp": 1789008057.663072
+    },
+    {
+      "filename": "frame_000226.jpg",
+      "timestamp": 1789008057.767819
+    },
+    {
+      "filename": "frame_000227.jpg",
+      "timestamp": 1789008057.861001
+    },
+    {
+      "filename": "frame_000228.jpg",
+      "timestamp": 1789008057.905213
+    },
+    {
+      "filename": "frame_000229.jpg",
+      "timestamp": 1789008057.96968
+    },
+    {
+      "filename": "frame_000230.jpg",
+      "timestamp": 1789008058.03506
+    },
+    {
+      "filename": "frame_000231.jpg",
+      "timestamp": 1789008058.10307
+    },
+    {
+      "filename": "frame_000232.jpg",
+      "timestamp": 1789008058.270609
+    },
+    {
+      "filename": "frame_000233.jpg",
+      "timestamp": 1789008058.718201
+    },
+    {
+      "filename": "frame_000234.jpg",
+      "timestamp": 1789008058.782459
+    },
+    {
+      "filename": "frame_000235.jpg",
+      "timestamp": 1789008058.927562
+    },
+    {
+      "filename": "frame_000236.jpg",
+      "timestamp": 1789008059.303837
+    },
+    {
+      "filename": "frame_000237.jpg",
+      "timestamp": 1789008059.691417
+    },
+    {
+      "filename": "frame_000238.jpg",
+      "timestamp": 1789008059.755535
+    },
+    {
+      "filename": "frame_000239.jpg",
+      "timestamp": 1789008059.806745
+    },
+    {
+      "filename": "frame_000240.jpg",
+      "timestamp": 1789008059.854814
+    },
+    {
+      "filename": "frame_000241.jpg",
+      "timestamp": 1789008059.895843
+    },
+    {
+      "filename": "frame_000242.jpg",
+      "timestamp": 1789008059.933714
+    },
+    {
+      "filename": "frame_000243.jpg",
+      "timestamp": 1789008059.978608
+    },
+    {
+      "filename": "frame_000244.jpg",
+      "timestamp": 1789008060.018834
+    },
+    {
+      "filename": "frame_000245.jpg",
+      "timestamp": 1789008060.069482
+    },
+    {
+      "filename": "frame_000246.jpg",
+      "timestamp": 1789008060.101329
+    },
+    {
+      "filename": "frame_000247.jpg",
+      "timestamp": 1789008060.140361
+    },
+    {
+      "filename": "frame_000248.jpg",
+      "timestamp": 1789008060.176539
+    },
+    {
+      "filename": "frame_000249.jpg",
+      "timestamp": 1789008060.224471
+    },
+    {
+      "filename": "frame_000250.jpg",
+      "timestamp": 1789008060.27047
+    },
+    {
+      "filename": "frame_000251.jpg",
+      "timestamp": 1789008060.352368
+    },
+    {
+      "filename": "frame_000252.jpg",
+      "timestamp": 1789008060.349002
+    },
+    {
+      "filename": "frame_000253.jpg",
+      "timestamp": 1789008060.409392
+    },
+    {
+      "filename": "frame_000254.jpg",
+      "timestamp": 1789008060.449693
+    },
+    {
+      "filename": "frame_000255.jpg",
+      "timestamp": 1789008060.50369
+    },
+    {
+      "filename": "frame_000256.jpg",
+      "timestamp": 1789008060.561265
+    },
+    {
+      "filename": "frame_000257.jpg",
+      "timestamp": 1789008060.600086
+    },
+    {
+      "filename": "frame_000258.jpg",
+      "timestamp": 1789008060.666844
+    },
+    {
+      "filename": "frame_000259.jpg",
+      "timestamp": 1789008060.753854
+    },
+    {
+      "filename": "frame_000260.jpg",
+      "timestamp": 1789008060.828598
+    },
+    {
+      "filename": "frame_000261.jpg",
+      "timestamp": 1789008060.853287
+    },
+    {
+      "filename": "frame_000262.jpg",
+      "timestamp": 1789008060.894349
+    },
+    {
+      "filename": "frame_000263.jpg",
+      "timestamp": 1789008060.951026
+    },
+    {
+      "filename": "frame_000264.jpg",
+      "timestamp": 1789008060.987642
+    },
+    {
+      "filename": "frame_000265.jpg",
+      "timestamp": 1789008061.040456
+    },
+    {
+      "filename": "frame_000266.jpg",
+      "timestamp": 1789008061.083092
+    },
+    {
+      "filename": "frame_000267.jpg",
+      "timestamp": 1789008061.125579
+    },
+    {
+      "filename": "frame_000268.jpg",
+      "timestamp": 1789008061.159145
+    },
+    {
+      "filename": "frame_000269.jpg",
+      "timestamp": 1789008061.212101
+    },
+    {
+      "filename": "frame_000270.jpg",
+      "timestamp": 1789008061.258088
+    },
+    {
+      "filename": "frame_000271.jpg",
+      "timestamp": 1789008061.339159
+    },
+    {
+      "filename": "frame_000272.jpg",
+      "timestamp": 1789008061.350948
+    },
+    {
+      "filename": "frame_000273.jpg",
+      "timestamp": 1789008061.412783
+    },
+    {
+      "filename": "frame_000274.jpg",
+      "timestamp": 1789008061.470217
+    },
+    {
+      "filename": "frame_000275.jpg",
+      "timestamp": 1789008061.949239
+    },
+    {
+      "filename": "frame_000276.jpg",
+      "timestamp": 1789008061.996953
+    },
+    {
+      "filename": "frame_000277.jpg",
+      "timestamp": 1789008062.114577
+    },
+    {
+      "filename": "frame_000278.jpg",
+      "timestamp": 1789008062.413227
+    },
+    {
+      "filename": "frame_000279.jpg",
+      "timestamp": 1789008062.698185
+    },
+    {
+      "filename": "frame_000280.jpg",
+      "timestamp": 1789008062.747446
+    },
+    {
+      "filename": "frame_000281.jpg",
+      "timestamp": 1789008062.795788
+    },
+    {
+      "filename": "frame_000282.jpg",
+      "timestamp": 1789008062.836622
+    },
+    {
+      "filename": "frame_000283.jpg",
+      "timestamp": 1789008062.873013
+    },
+    {
+      "filename": "frame_000284.jpg",
+      "timestamp": 1789008062.928331
+    },
+    {
+      "filename": "frame_000285.jpg",
+      "timestamp": 1789008062.972956
+    },
+    {
+      "filename": "frame_000286.jpg",
+      "timestamp": 1789008063.011489
+    },
+    {
+      "filename": "frame_000287.jpg",
+      "timestamp": 1789008063.059412
+    },
+    {
+      "filename": "frame_000288.jpg",
+      "timestamp": 1789008063.105972
+    },
+    {
+      "filename": "frame_000289.jpg",
+      "timestamp": 1789008063.153399
+    },
+    {
+      "filename": "frame_000290.jpg",
+      "timestamp": 1789008063.179836
+    },
+    {
+      "filename": "frame_000291.jpg",
+      "timestamp": 1789008063.286669
+    },
+    {
+      "filename": "frame_000292.jpg",
+      "timestamp": 1789008063.290947
+    },
+    {
+      "filename": "frame_000293.jpg",
+      "timestamp": 1789008063.330529
+    },
+    {
+      "filename": "frame_000294.jpg",
+      "timestamp": 1789008063.366464
+    },
+    {
+      "filename": "frame_000295.jpg",
+      "timestamp": 1789008063.414544
+    },
+    {
+      "filename": "frame_000296.jpg",
+      "timestamp": 1789008063.45582
+    },
+    {
+      "filename": "frame_000297.jpg",
+      "timestamp": 1789008063.503212
+    },
+    {
+      "filename": "frame_000298.jpg",
+      "timestamp": 1789008063.559884
+    },
+    {
+      "filename": "frame_000299.jpg",
+      "timestamp": 1789008063.611128
+    },
+    {
+      "filename": "frame_000300.jpg",
+      "timestamp": 1789008063.703101
+    },
+    {
+      "filename": "frame_000301.jpg",
+      "timestamp": 1789008063.709563
+    },
+    {
+      "filename": "frame_000302.jpg",
+      "timestamp": 1789008063.743706
+    },
+    {
+      "filename": "frame_000303.jpg",
+      "timestamp": 1789008063.788177
+    },
+    {
+      "filename": "frame_000304.jpg",
+      "timestamp": 1789008063.837202
+    },
+    {
+      "filename": "frame_000305.jpg",
+      "timestamp": 1789008063.877221
+    },
+    {
+      "filename": "frame_000306.jpg",
+      "timestamp": 1789008063.913351
+    },
+    {
+      "filename": "frame_000307.jpg",
+      "timestamp": 1789008063.957265
+    },
+    {
+      "filename": "frame_000308.jpg",
+      "timestamp": 1789008064.018152
+    },
+    {
+      "filename": "frame_000309.jpg",
+      "timestamp": 1789008064.049075
+    },
+    {
+      "filename": "frame_000310.jpg",
+      "timestamp": 1789008064.090466
+    },
+    {
+      "filename": "frame_000311.jpg",
+      "timestamp": 1789008064.176289
+    },
+    {
+      "filename": "frame_000312.jpg",
+      "timestamp": 1789008064.186333
+    },
+    {
+      "filename": "frame_000313.jpg",
+      "timestamp": 1789008064.22864
+    },
+    {
+      "filename": "frame_000314.jpg",
+      "timestamp": 1789008064.282378
+    },
+    {
+      "filename": "frame_000315.jpg",
+      "timestamp": 1789008064.374473
+    },
+    {
+      "filename": "frame_000316.jpg",
+      "timestamp": 1789008064.573779
+    },
+    {
+      "filename": "frame_000317.jpg",
+      "timestamp": 1789008064.786248
+    },
+    {
+      "filename": "frame_000318.jpg",
+      "timestamp": 1789008064.839449
+    },
+    {
+      "filename": "frame_000319.jpg",
+      "timestamp": 1789008065.083706
+    },
+    {
+      "filename": "frame_000320.jpg",
+      "timestamp": 1789008065.405101
+    },
+    {
+      "filename": "frame_000321.jpg",
+      "timestamp": 1789008065.54181
+    },
+    {
+      "filename": "frame_000322.jpg",
+      "timestamp": 1789008065.581156
+    },
+    {
+      "filename": "frame_000323.jpg",
+      "timestamp": 1789008065.625984
+    },
+    {
+      "filename": "frame_000324.jpg",
+      "timestamp": 1789008065.659048
+    },
+    {
+      "filename": "frame_000325.jpg",
+      "timestamp": 1789008065.717337
+    },
+    {
+      "filename": "frame_000326.jpg",
+      "timestamp": 1789008065.761376
+    },
+    {
+      "filename": "frame_000327.jpg",
+      "timestamp": 1789008065.793071
+    },
+    {
+      "filename": "frame_000328.jpg",
+      "timestamp": 1789008065.830075
+    },
+    {
+      "filename": "frame_000329.jpg",
+      "timestamp": 1789008065.863872
+    },
+    {
+      "filename": "frame_000330.jpg",
+      "timestamp": 1789008065.900969
+    },
+    {
+      "filename": "frame_000331.jpg",
+      "timestamp": 1789008065.945533
+    },
+    {
+      "filename": "frame_000332.jpg",
+      "timestamp": 1789008065.98436
+    },
+    {
+      "filename": "frame_000333.jpg",
+      "timestamp": 1789008066.022097
+    },
+    {
+      "filename": "frame_000334.jpg",
+      "timestamp": 1789008066.108325
+    },
+    {
+      "filename": "frame_000335.jpg",
+      "timestamp": 1789008066.113375
+    },
+    {
+      "filename": "frame_000336.jpg",
+      "timestamp": 1789008066.146558
+    },
+    {
+      "filename": "frame_000337.jpg",
+      "timestamp": 1789008066.182315
+    },
+    {
+      "filename": "frame_000338.jpg",
+      "timestamp": 1789008066.226664
+    },
+    {
+      "filename": "frame_000339.jpg",
+      "timestamp": 1789008066.261755
+    },
+    {
+      "filename": "frame_000340.jpg",
+      "timestamp": 1789008066.293866
+    },
+    {
+      "filename": "frame_000341.jpg",
+      "timestamp": 1789008066.327827
+    },
+    {
+      "filename": "frame_000342.jpg",
+      "timestamp": 1789008066.364362
+    },
+    {
+      "filename": "frame_000343.jpg",
+      "timestamp": 1789008066.385374
+    },
+    {
+      "filename": "frame_000344.jpg",
+      "timestamp": 1789008066.416812
+    },
+    {
+      "filename": "frame_000345.jpg",
+      "timestamp": 1789008066.48713
+    },
+    {
+      "filename": "frame_000346.jpg",
+      "timestamp": 1789008066.49356
+    },
+    {
+      "filename": "frame_000347.jpg",
+      "timestamp": 1789008066.524843
+    },
+    {
+      "filename": "frame_000348.jpg",
+      "timestamp": 1789008066.559861
+    },
+    {
+      "filename": "frame_000349.jpg",
+      "timestamp": 1789008066.60129
+    },
+    {
+      "filename": "frame_000350.jpg",
+      "timestamp": 1789008066.632452
+    },
+    {
+      "filename": "frame_000351.jpg",
+      "timestamp": 1789008066.687442
+    },
+    {
+      "filename": "frame_000352.jpg",
+      "timestamp": 1789008066.72855
+    },
+    {
+      "filename": "frame_000353.jpg",
+      "timestamp": 1789008066.769409
+    },
+    {
+      "filename": "frame_000354.jpg",
+      "timestamp": 1789008066.802979
+    },
+    {
+      "filename": "frame_000355.jpg",
+      "timestamp": 1789008066.85243
+    },
+    {
+      "filename": "frame_000356.jpg",
+      "timestamp": 1789008066.890421
+    },
+    {
+      "filename": "frame_000357.jpg",
+      "timestamp": 1789008066.942697
+    },
+    {
+      "filename": "frame_000358.jpg",
+      "timestamp": 1789008066.961848
+    }
+  ]
+}

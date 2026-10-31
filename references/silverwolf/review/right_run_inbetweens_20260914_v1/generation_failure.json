@@ -1,0 +1,15 @@
+{
+  "kind": "built-in-image-generation-failure",
+  "tool": "image_gen.imagegen",
+  "pose": "push_off_far",
+  "attempt": 1,
+  "httpStatus": 429,
+  "errorType": "usage_limit_reached",
+  "message": "The usage limit has been reached",
+  "resetsAtUnixSeconds": 1789374238,
+  "resetsInSecondsAtResponse": 12077,
+  "originalError": "image generation failed: http 429 Too Many Requests: Some(\"{\\\"error\\\":{\\\"type\\\":\\\"usage_limit_reached\\\",\\\"message\\\":\\\"The usage limit has been reached\\\",\\\"plan_type\\\":\\\"team\\\",\\\"resets_at\\\":1789374238,\\\"eligible_promo\\\":null,\\\"resets_in_seconds\\\":12077}}\")",
+  "outputCreated": false,
+  "nextPoseFlightNearLead": "not attempted after explicit quota limit",
+  "fallback": "No CLI/API fallback or usage-reset redemption authorized; no fallback performed. Continue read-only inspection of two saved candidates."
+}

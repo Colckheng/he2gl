@@ -1,0 +1,797 @@
+{
+  "version": 1,
+  "character": "silverwolf",
+  "generatedFrom": "silverwolf_runtime_v1.json",
+  "delivery": {
+    "directions": [
+      "right",
+      "up_right",
+      "up",
+      "up_left",
+      "left",
+      "down_left",
+      "down",
+      "down_right"
+    ],
+    "bodySource": "source-restored crisp run keyframes; planted standing bases; procedural action placeholders",
+    "weaponSystem": "independent universal weapon layer plus runtime hand-cover layer",
+    "renderTargetFps": 120,
+    "timelineFrames": 60
+  },
+  "statePriority": [
+    "death",
+    "hit",
+    "skill",
+    "melee",
+    "reload",
+    "switch",
+    "shoot",
+    "dash",
+    "locomotion"
+  ],
+  "bodyAnimationProfiles": {
+    "run_unarmed": {
+      "down_right": {
+        "id": "down-right-unarmed-crisp-v1",
+        "blendStrength": 0,
+        "visualAccepted": false,
+        "note": "Six original run frames without overlay ghosting; missing contact poses remain unaccepted."
+      }
+    }
+  },
+  "staticBodyPoses": {
+    "idle_unarmed": {
+      "down_right": {
+        "texture": "idle_unarmed_down_right_0",
+        "path": "assets/sprites/silverwolf/idle/silverwolf_idle_down_right_00_v1.png",
+        "sha256": "17221cb698116909e3bf00c7afc63b0074b47d264cb40055592e1a043acff266",
+        "origin": {
+          "x": 0.60546875,
+          "y": 0.7
+        },
+        "stage": "single-neutral-base",
+        "visualAccepted": false,
+        "registrationNote": "Whole 768 canvas unchanged. Manual sole-center estimate x=465; origin compensates +81 source px, collider offset compensates equally. No auto bbox alignment.",
+        "note": "One independent planted standing pose. Static base only: no breathing keyframes or accepted idle/run transition."
+      }
+    }
+  },
+  "standingBodyPoses": {
+    "down": {
+      "texture": "idle_standing_down_0",
+      "path": "assets/sprites/silverwolf/idle/silverwolf_idle_down_00_restored_v1.png",
+      "sha256": "402f8f8a7ecd9eaa9acbe17ca698b257f5f82551b188d65c011d0b2e77e402a4",
+      "origin": {
+        "x": 0.5,
+        "y": 0.71484375
+      },
+      "stage": "restored-standing-base",
+      "visualAccepted": false,
+      "note": "Source-restored planted base for idle/standing fire/aim; no authored breathing or weapon-arm animation.",
+      "registrationNote": "Manual sole midpoint 384,699; collider offset compensates origin. No silhouette fitting."
+    },
+    "right": {
+      "texture": "idle_standing_right_0",
+      "path": "assets/sprites/silverwolf/idle/silverwolf_idle_right_00_restored_v1.png",
+      "sha256": "162ecb35503a8d268a9de690e5a2148555cff8425d21fd5c1dba3d828f5287b5",
+      "origin": {
+        "x": 0.5247395833333334,
+        "y": 0.6744791666666666
+      },
+      "stage": "restored-standing-base",
+      "visualAccepted": false,
+      "note": "Source-restored planted base for idle/standing fire/aim; no authored breathing or weapon-arm animation.",
+      "registrationNote": "Manual sole midpoint 403,668; collider offset compensates origin. No silhouette fitting."
+    },
+    "up": {
+      "texture": "idle_standing_up_0",
+      "path": "assets/sprites/silverwolf/idle/silverwolf_idle_up_00_restored_v1.png",
+      "sha256": "0df7573d88b3f4c88d26fed2e79331336fcfa5efb8137e0704bbfd4eb2955601",
+      "origin": {
+        "x": 0.5,
+        "y": 0.7122395833333334
+      },
+      "stage": "restored-standing-base",
+      "visualAccepted": false,
+      "note": "Source-restored planted base for idle/standing fire/aim; no authored breathing or weapon-arm animation.",
+      "registrationNote": "Manual sole midpoint 384,697; collider offset compensates origin. No silhouette fitting."
+    },
+    "left": {
+      "texture": "idle_standing_left_0",
+      "path": "assets/sprites/silverwolf/idle/silverwolf_idle_left_00_restored_v1.png",
+      "sha256": "774d0dd988b5af6d705f0e89210e76be7fe26475527475a6889f956785c1db56",
+      "origin": {
+        "x": 0.5,
+        "y": 0.6744791666666666
+      },
+      "stage": "restored-standing-base",
+      "visualAccepted": false,
+      "note": "Source-restored planted base for idle/standing fire/aim; no authored breathing or weapon-arm animation.",
+      "registrationNote": "Manual sole midpoint 384,668; collider offset compensates origin. No silhouette fitting."
+    },
+    "down_right": {
+      "texture": "idle_standing_down_right_0",
+      "path": "assets/sprites/silverwolf/idle/silverwolf_idle_down_right_00_restored_v1.png",
+      "sha256": "80c253dd2083af23e4d319c6fc9191977eaead2f9022529f85750f9ae0b966ba",
+      "origin": {
+        "x": 0.5546875,
+        "y": 0.64453125
+      },
+      "stage": "restored-standing-base",
+      "visualAccepted": false,
+      "note": "Source-restored planted base for idle/standing fire/aim; no authored breathing or weapon-arm animation.",
+      "registrationNote": "Manual sole midpoint 426,645; collider offset compensates origin. No silhouette fitting."
+    },
+    "up_right": {
+      "texture": "idle_standing_up_right_0",
+      "path": "assets/sprites/silverwolf/idle/silverwolf_idle_up_right_00_restored_v1.png",
+      "sha256": "a7ec8072175b56fe16a45de8864b75b9b323d66902d668ef9dd686a4f59e90f7",
+      "origin": {
+        "x": 0.4166666666666667,
+        "y": 0.6184895833333334
+      },
+      "stage": "restored-standing-base",
+      "visualAccepted": false,
+      "note": "Source-restored planted base for idle/standing fire/aim; no authored breathing or weapon-arm animation.",
+      "registrationNote": "Manual sole midpoint 320,625; collider offset compensates origin. No silhouette fitting."
+    },
+    "up_left": {
+      "texture": "idle_standing_up_left_0",
+      "path": "assets/sprites/silverwolf/idle/silverwolf_idle_up_left_00_restored_v1.png",
+      "sha256": "e2d6d5afd85d6bdfcec7738c007bcb0ddbf9927076314f2f424d03203fd3acf6",
+      "origin": {
+        "x": 0.4505208333333333,
+        "y": 0.5143229166666666
+      },
+      "stage": "restored-standing-base",
+      "visualAccepted": false,
+      "note": "Source-restored planted base for idle/standing fire/aim; no authored breathing or weapon-arm animation.",
+      "registrationNote": "Manual sole midpoint 346,545; collider offset compensates origin. No silhouette fitting."
+    },
+    "down_left": {
+      "texture": "idle_standing_down_left_0",
+      "path": "assets/sprites/silverwolf/idle/silverwolf_idle_down_left_00_restored_v1.png",
+      "sha256": "c2d213fbcce24f8462b4158bf3b4f97a8a41169400a59883ab317cd2cd673b5b",
+      "origin": {
+        "x": 0.4270833333333333,
+        "y": 0.5494791666666666
+      },
+      "stage": "restored-standing-base",
+      "visualAccepted": false,
+      "note": "Source-restored planted base for idle/standing fire/aim; no authored breathing or weapon-arm animation.",
+      "registrationNote": "Manual sole midpoint 328,572; collider offset compensates origin. No silhouette fitting."
+    }
+  },
+  "actions": [
+    {
+      "id": "idle_unarmed",
+      "tier": "P0",
+      "stance": "unarmed",
+      "loop": true,
+      "frames": 60,
+      "cycleMs": 1200,
+      "priority": 10,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "restored planted standing bases; weapon arms not separately authored",
+      "visualAccepted": false
+    },
+    {
+      "id": "run_unarmed",
+      "tier": "P0",
+      "stance": "unarmed",
+      "loop": true,
+      "frames": 60,
+      "cycleMs": 480,
+      "priority": 10,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "idle_armed_primary",
+      "tier": "P0",
+      "stance": "primary",
+      "loop": true,
+      "frames": 60,
+      "cycleMs": 1200,
+      "priority": 10,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "restored planted standing bases; weapon arms not separately authored",
+      "visualAccepted": false
+    },
+    {
+      "id": "run_armed_primary",
+      "tier": "P0",
+      "stance": "primary",
+      "loop": true,
+      "frames": 60,
+      "cycleMs": 480,
+      "priority": 10,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "shoot_stand_primary",
+      "tier": "P0",
+      "stance": "primary",
+      "loop": true,
+      "frames": 60,
+      "cycleMs": 360,
+      "priority": 30,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "restored planted standing bases; weapon arms not separately authored",
+      "visualAccepted": false
+    },
+    {
+      "id": "shoot_run_primary",
+      "tier": "P0",
+      "stance": "primary",
+      "loop": true,
+      "frames": 60,
+      "cycleMs": 480,
+      "priority": 30,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "switch_to_primary",
+      "tier": "P0",
+      "stance": "primary",
+      "loop": false,
+      "frames": 18,
+      "cycleMs": 280,
+      "priority": 40,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "idle_armed_secondary",
+      "tier": "P1",
+      "stance": "secondary",
+      "loop": true,
+      "frames": 60,
+      "cycleMs": 1200,
+      "priority": 10,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "restored planted standing bases; weapon arms not separately authored",
+      "visualAccepted": false
+    },
+    {
+      "id": "run_armed_secondary",
+      "tier": "P1",
+      "stance": "secondary",
+      "loop": true,
+      "frames": 60,
+      "cycleMs": 480,
+      "priority": 10,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "shoot_stand_secondary",
+      "tier": "P1",
+      "stance": "secondary",
+      "loop": true,
+      "frames": 60,
+      "cycleMs": 360,
+      "priority": 30,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "restored planted standing bases; weapon arms not separately authored",
+      "visualAccepted": false
+    },
+    {
+      "id": "shoot_run_secondary",
+      "tier": "P1",
+      "stance": "secondary",
+      "loop": true,
+      "frames": 60,
+      "cycleMs": 480,
+      "priority": 30,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "reload_primary",
+      "tier": "P1",
+      "stance": "primary",
+      "loop": false,
+      "frames": 36,
+      "cycleMs": 760,
+      "priority": 50,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "switch_to_secondary",
+      "tier": "P1",
+      "stance": "secondary",
+      "loop": false,
+      "frames": 18,
+      "cycleMs": 240,
+      "priority": 40,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "switch_to_melee",
+      "tier": "P1",
+      "stance": "melee",
+      "loop": false,
+      "frames": 18,
+      "cycleMs": 240,
+      "priority": 40,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "idle_armed_melee",
+      "tier": "P1",
+      "stance": "melee",
+      "loop": true,
+      "frames": 60,
+      "cycleMs": 1200,
+      "priority": 10,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "restored planted standing bases; weapon arms not separately authored",
+      "visualAccepted": false
+    },
+    {
+      "id": "run_armed_melee",
+      "tier": "P1",
+      "stance": "melee",
+      "loop": true,
+      "frames": 60,
+      "cycleMs": 480,
+      "priority": 10,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "melee_ready",
+      "tier": "P1",
+      "stance": "melee",
+      "loop": true,
+      "frames": 60,
+      "cycleMs": 1200,
+      "priority": 60,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "melee_slash_1",
+      "tier": "P1",
+      "stance": "melee",
+      "loop": false,
+      "frames": 20,
+      "cycleMs": 310,
+      "priority": 60,
+      "events": [],
+      "meleeWindow": {
+        "startMs": 90,
+        "endMs": 190
+      },
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "dash",
+      "tier": "P1",
+      "stance": "any",
+      "loop": false,
+      "frames": 18,
+      "cycleMs": 250,
+      "priority": 20,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "hit_light",
+      "tier": "P1",
+      "stance": "any",
+      "loop": false,
+      "frames": 12,
+      "cycleMs": 210,
+      "priority": 80,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "reload_secondary",
+      "tier": "P2",
+      "stance": "secondary",
+      "loop": false,
+      "frames": 30,
+      "cycleMs": 600,
+      "priority": 50,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "charged_shot_primary",
+      "tier": "P2",
+      "stance": "primary",
+      "loop": false,
+      "frames": 60,
+      "cycleMs": 800,
+      "priority": 70,
+      "events": [
+        {
+          "type": "fire",
+          "atMs": 800
+        }
+      ],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "aim_hold_primary",
+      "tier": "P2",
+      "stance": "primary",
+      "loop": true,
+      "frames": 60,
+      "cycleMs": 1200,
+      "priority": 10,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "restored planted standing bases; weapon arms not separately authored",
+      "visualAccepted": false
+    },
+    {
+      "id": "aim_hold_secondary",
+      "tier": "P2",
+      "stance": "secondary",
+      "loop": true,
+      "frames": 60,
+      "cycleMs": 1200,
+      "priority": 10,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "restored planted standing bases; weapon arms not separately authored",
+      "visualAccepted": false
+    },
+    {
+      "id": "melee_slash_2",
+      "tier": "P2",
+      "stance": "melee",
+      "loop": false,
+      "frames": 22,
+      "cycleMs": 350,
+      "priority": 60,
+      "events": [],
+      "meleeWindow": {
+        "startMs": 100,
+        "endMs": 220
+      },
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "melee_dash_slash",
+      "tier": "P2",
+      "stance": "melee",
+      "loop": false,
+      "frames": 26,
+      "cycleMs": 420,
+      "priority": 60,
+      "events": [],
+      "meleeWindow": {
+        "startMs": 120,
+        "endMs": 280
+      },
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "hit_heavy",
+      "tier": "P2",
+      "stance": "any",
+      "loop": false,
+      "frames": 18,
+      "cycleMs": 390,
+      "priority": 80,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "knockback",
+      "tier": "P2",
+      "stance": "any",
+      "loop": false,
+      "frames": 22,
+      "cycleMs": 440,
+      "priority": 80,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "skill_cast_short",
+      "tier": "P2",
+      "stance": "any",
+      "loop": false,
+      "frames": 40,
+      "cycleMs": 640,
+      "priority": 70,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "hack_interact",
+      "tier": "P2",
+      "stance": "any",
+      "loop": false,
+      "frames": 40,
+      "cycleMs": 840,
+      "priority": 70,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "interact",
+      "tier": "P2",
+      "stance": "any",
+      "loop": false,
+      "frames": 30,
+      "cycleMs": 440,
+      "priority": 10,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "pickup",
+      "tier": "P2",
+      "stance": "any",
+      "loop": false,
+      "frames": 30,
+      "cycleMs": 460,
+      "priority": 10,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "holster_weapon",
+      "tier": "P2",
+      "stance": "unarmed",
+      "loop": false,
+      "frames": 18,
+      "cycleMs": 280,
+      "priority": 40,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "stop_skid",
+      "tier": "P3",
+      "stance": "any",
+      "loop": false,
+      "frames": 12,
+      "cycleMs": 240,
+      "priority": 10,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "turn_in_place",
+      "tier": "P3",
+      "stance": "any",
+      "loop": false,
+      "frames": 12,
+      "cycleMs": 180,
+      "priority": 10,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "stun_loop",
+      "tier": "P3",
+      "stance": "any",
+      "loop": true,
+      "frames": 60,
+      "cycleMs": 600,
+      "priority": 80,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "downed",
+      "tier": "P3",
+      "stance": "any",
+      "loop": false,
+      "frames": 40,
+      "cycleMs": 680,
+      "priority": 80,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "death",
+      "tier": "P3",
+      "stance": "unarmed",
+      "loop": true,
+      "frames": 60,
+      "cycleMs": 900,
+      "priority": 90,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "revive",
+      "tier": "P3",
+      "stance": "unarmed",
+      "loop": false,
+      "frames": 60,
+      "cycleMs": 720,
+      "priority": 110,
+      "events": [
+        {
+          "type": "revive",
+          "atMs": 720
+        }
+      ],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "skill_cast_long",
+      "tier": "P3",
+      "stance": "any",
+      "loop": false,
+      "frames": 60,
+      "cycleMs": 980,
+      "priority": 70,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "ultimate_start",
+      "tier": "P3",
+      "stance": "any",
+      "loop": false,
+      "frames": 60,
+      "cycleMs": 860,
+      "priority": 70,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "ultimate_loop",
+      "tier": "P3",
+      "stance": "any",
+      "loop": true,
+      "frames": 60,
+      "cycleMs": 900,
+      "priority": 70,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "ultimate_end",
+      "tier": "P3",
+      "stance": "any",
+      "loop": false,
+      "frames": 60,
+      "cycleMs": 600,
+      "priority": 70,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "taunt",
+      "tier": "P3",
+      "stance": "any",
+      "loop": false,
+      "frames": 60,
+      "cycleMs": 820,
+      "priority": 10,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "victory",
+      "tier": "P3",
+      "stance": "any",
+      "loop": false,
+      "frames": 60,
+      "cycleMs": 900,
+      "priority": 10,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "open_chest",
+      "tier": "P3",
+      "stance": "any",
+      "loop": false,
+      "frames": 40,
+      "cycleMs": 820,
+      "priority": 10,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    },
+    {
+      "id": "use_terminal",
+      "tier": "P3",
+      "stance": "any",
+      "loop": true,
+      "frames": 60,
+      "cycleMs": 900,
+      "priority": 10,
+      "events": [],
+      "meleeWindow": null,
+      "bodySource": "shared run keyframes / procedural pose",
+      "visualAccepted": false
+    }
+  ]
+}

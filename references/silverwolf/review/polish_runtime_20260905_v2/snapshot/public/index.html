@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Silver Wolf Action System Demo</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main id="shell">
+      <div id="game-root" aria-label="Silver Wolf top-down shooter prototype"></div>
+      <section id="hud" aria-live="polite">
+        <div class="hud-row">
+          <span class="hud-label">HP</span>
+          <span id="hud-hp" class="hud-value">100</span>
+        </div>
+        <div class="hud-row">
+          <span class="hud-label">ACTION</span>
+          <span id="hud-action" class="hud-value">IDLE_UNARMED</span>
+        </div>
+        <div class="hud-row">
+          <span class="hud-label">STANCE</span>
+          <span id="hud-stance" class="hud-value">PRIMARY</span>
+        </div>
+        <div class="hud-row">
+          <span class="hud-label">DIR</span>
+          <span id="hud-dir" class="hud-value">DOWN</span>
+        </div>
+        <div class="hud-row">
+          <span class="hud-label">WEAPON</span>
+          <span id="hud-weapon" class="hud-value">RIFLE</span>
+        </div>
+        <div class="hud-row">
+          <span class="hud-label">FRAME</span>
+          <span id="hud-frame" class="hud-value">00 / 60</span>
+        </div>
+        <div class="hud-row">
+          <span class="hud-label">FPS</span>
+          <span id="hud-fps" class="hud-value">120 TARGET</span>
+        </div>
+        <div class="hud-row">
+          <span class="hud-label">RIG</span>
+          <span id="hud-debug" class="hud-value">OFF</span>
+        </div>
+        <div class="hud-row">
+          <span class="hud-label">HITS</span>
+          <span id="hud-hits" class="hud-value">0</span>
+        </div>
+      </section>
+      <section id="action-console" aria-label="Action preview controls">
+        <label for="action-select">ACTION LAB</label>
+        <div class="action-controls">
+          <select id="action-select"></select>
+          <button id="action-play" type="button">PLAY</button>
+          <button id="action-auto" type="button">AUTO</button>
+        </div>
+        <div class="action-options">
+          <select id="action-direction" aria-label="Preview direction"></select>
+          <select id="action-speed" aria-label="Preview speed">
+            <option value="1">1×</option><option value="0.5">0.5×</option><option value="0.25">0.25×</option>
+          </select>
+          <button id="action-pause" type="button">PAUSE</button>
+          <button id="action-step" type="button" title="Advance 1/60 second">STEP</button>
+          <button id="action-stop" type="button">LIVE</button>
+        </div>
+        <output id="action-status" aria-live="off">LIVE · choose an action to inspect</output>
+      </section>
+    </main>
+    <script src="./vendor/phaser.min.js"></script>
+    <script src="./assets/data/silverwolf_runtime_v1.js"></script>
+    <script src="./action-rules.js"></script>
+    <script src="./game.js"></script>
+  </body>
+</html>

@@ -1,0 +1,202 @@
+{
+  "protocols": [
+    {
+      "protocol": "file",
+      "checks": [
+        {
+          "id": "fresh_key_after_countdown_moves_without_canvas_click",
+          "pass": true,
+          "evidence": {
+            "before": {
+              "phase": "running",
+              "x": 1300,
+              "y": 1094,
+              "shots": 0,
+              "dash": 0,
+              "suspended": true,
+              "physicsPaused": false,
+              "focus": "game-root"
+            },
+            "after": {
+              "phase": "running",
+              "x": 1384,
+              "y": 1094,
+              "shots": 0,
+              "dash": 0,
+              "suspended": false,
+              "physicsPaused": false,
+              "focus": "game-root"
+            }
+          }
+        },
+        {
+          "id": "held_keys_do_not_move_during_countdown",
+          "pass": true
+        },
+        {
+          "id": "countdown_clears_held_input_until_fresh_press",
+          "pass": true,
+          "evidence": {
+            "before": {
+              "phase": "countdown",
+              "x": 1300,
+              "y": 1094,
+              "shots": 0,
+              "dash": 0,
+              "suspended": true,
+              "physicsPaused": true,
+              "focus": "game-root"
+            },
+            "after": {
+              "phase": "running",
+              "x": 1300,
+              "y": 1094,
+              "shots": 0,
+              "dash": 0,
+              "suspended": true,
+              "physicsPaused": false,
+              "focus": "game-root"
+            }
+          }
+        },
+        {
+          "id": "held_fire_and_dash_do_not_trigger_at_start",
+          "pass": true,
+          "evidence": {
+            "phase": "running",
+            "x": 1300,
+            "y": 1094,
+            "shots": 0,
+            "dash": 0,
+            "suspended": true,
+            "physicsPaused": false,
+            "focus": "game-root"
+          }
+        },
+        {
+          "id": "releasing_held_movement_stops",
+          "pass": true
+        },
+        {
+          "id": "pause_resume_still_clears_stale_movement",
+          "pass": true
+        },
+        {
+          "id": "fresh_movement_after_resume_works",
+          "pass": true
+        },
+        {
+          "id": "free_mode_movement_works",
+          "pass": true
+        },
+        {
+          "id": "no_browser_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "protocol": "http",
+      "checks": [
+        {
+          "id": "fresh_key_after_countdown_moves_without_canvas_click",
+          "pass": false,
+          "evidence": {
+            "before": {
+              "phase": "running",
+              "x": 1300,
+              "y": 1094,
+              "shots": 0,
+              "dash": 0,
+              "suspended": true,
+              "physicsPaused": false,
+              "focus": "game-root"
+            },
+            "after": {
+              "phase": "running",
+              "x": 1321,
+              "y": 1094,
+              "shots": 0,
+              "dash": 0,
+              "suspended": false,
+              "physicsPaused": false,
+              "focus": "game-root"
+            }
+          }
+        },
+        {
+          "id": "held_keys_do_not_move_during_countdown",
+          "pass": true
+        },
+        {
+          "id": "countdown_clears_held_input_until_fresh_press",
+          "pass": true,
+          "evidence": {
+            "before": {
+              "phase": "countdown",
+              "x": 1300,
+              "y": 1094,
+              "shots": 0,
+              "dash": 0,
+              "suspended": true,
+              "physicsPaused": true,
+              "focus": "game-root"
+            },
+            "after": {
+              "phase": "running",
+              "x": 1300,
+              "y": 1094,
+              "shots": 0,
+              "dash": 0,
+              "suspended": true,
+              "physicsPaused": false,
+              "focus": "game-root"
+            }
+          }
+        },
+        {
+          "id": "held_fire_and_dash_do_not_trigger_at_start",
+          "pass": true,
+          "evidence": {
+            "phase": "running",
+            "x": 1300,
+            "y": 1094,
+            "shots": 0,
+            "dash": 0,
+            "suspended": true,
+            "physicsPaused": false,
+            "focus": "game-root"
+          }
+        },
+        {
+          "id": "releasing_held_movement_stops",
+          "pass": true
+        },
+        {
+          "id": "pause_resume_still_clears_stale_movement",
+          "pass": true
+        },
+        {
+          "id": "fresh_movement_after_resume_works",
+          "pass": true
+        },
+        {
+          "id": "free_mode_movement_works",
+          "pass": false
+        },
+        {
+          "id": "no_browser_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "failed": [
+    "http:fresh_key_after_countdown_moves_without_canvas_click",
+    "http:free_mode_movement_works"
+  ]
+}

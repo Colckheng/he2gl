@@ -1,0 +1,1040 @@
+{
+  "scope": "Offline evaluated supporting-ankle motion with the currently authored rifle clips, nominal 315 px/s movement. Not browser-frame, collision, or full-shoe friction measurement.",
+  "actions": [
+    {
+      "action": "run_armed_primary",
+      "pairs": [
+        {
+          "facing": "right",
+          "movement": "right",
+          "cycleMs": 607.153108788231,
+          "samples": 16,
+          "meanSlipPxPerSecond": 0.22486907365507475,
+          "maxSlipPxPerSecond": 0.376095136299954
+        },
+        {
+          "facing": "right",
+          "movement": "up_right",
+          "cycleMs": 607.153108788231,
+          "samples": 16,
+          "meanSlipPxPerSecond": 241.1364023999282,
+          "maxSlipPxPerSecond": 241.34241065276427
+        },
+        {
+          "facing": "right",
+          "movement": "up",
+          "cycleMs": 607.153108788231,
+          "samples": 16,
+          "meanSlipPxPerSecond": 445.5269707583321,
+          "maxSlipPxPerSecond": 445.8109096775224
+        },
+        {
+          "facing": "right",
+          "movement": "up_left",
+          "cycleMs": 607.153108788231,
+          "samples": 16,
+          "meanSlipPxPerSecond": 582.0901381650285,
+          "maxSlipPxPerSecond": 582.4088146171467
+        },
+        {
+          "facing": "right",
+          "movement": "left",
+          "cycleMs": 607.153108788231,
+          "samples": 16,
+          "meanSlipPxPerSecond": 630.0353979772607,
+          "maxSlipPxPerSecond": 630.3403483748841
+        },
+        {
+          "facing": "right",
+          "movement": "down_left",
+          "cycleMs": 607.153108788231,
+          "samples": 16,
+          "meanSlipPxPerSecond": 582.0634773650031,
+          "maxSlipPxPerSecond": 582.3085924791081
+        },
+        {
+          "facing": "right",
+          "movement": "down",
+          "cycleMs": 607.153108788231,
+          "samples": 16,
+          "meanSlipPxPerSecond": 445.47770661397203,
+          "maxSlipPxPerSecond": 445.7055502234631
+        },
+        {
+          "facing": "right",
+          "movement": "down_right",
+          "cycleMs": 607.153108788231,
+          "samples": 16,
+          "meanSlipPxPerSecond": 241.07203758161293,
+          "maxSlipPxPerSecond": 241.26573985247575
+        },
+        {
+          "facing": "up_right",
+          "movement": "right",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 241.05978561481894,
+          "maxSlipPxPerSecond": 241.25229718789726
+        },
+        {
+          "facing": "up_right",
+          "movement": "up_right",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 0.21396075919621887,
+          "maxSlipPxPerSecond": 0.5379262919294903
+        },
+        {
+          "facing": "up_right",
+          "movement": "up",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 241.10867116946443,
+          "maxSlipPxPerSecond": 241.2535884610061
+        },
+        {
+          "facing": "up_right",
+          "movement": "up_left",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 445.48408375377585,
+          "maxSlipPxPerSecond": 445.76750117512194
+        },
+        {
+          "facing": "up_right",
+          "movement": "left",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 582.0386516528523,
+          "maxSlipPxPerSecond": 582.4250723000771
+        },
+        {
+          "facing": "up_right",
+          "movement": "down_left",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 629.9831216241207,
+          "maxSlipPxPerSecond": 630.4136910592916
+        },
+        {
+          "facing": "up_right",
+          "movement": "down",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 582.0184066353706,
+          "maxSlipPxPerSecond": 582.4276443795401
+        },
+        {
+          "facing": "up_right",
+          "movement": "down_right",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 445.44666893251093,
+          "maxSlipPxPerSecond": 445.7722826002439
+        },
+        {
+          "facing": "up",
+          "movement": "right",
+          "cycleMs": 303.5765543941154,
+          "samples": 16,
+          "meanSlipPxPerSecond": 445.4528766227556,
+          "maxSlipPxPerSecond": 445.7747294037651
+        },
+        {
+          "facing": "up",
+          "movement": "up_right",
+          "cycleMs": 303.5765543941154,
+          "samples": 16,
+          "meanSlipPxPerSecond": 241.0774863671776,
+          "maxSlipPxPerSecond": 241.2563490906768
+        },
+        {
+          "facing": "up",
+          "movement": "up",
+          "cycleMs": 303.5765543941154,
+          "samples": 16,
+          "meanSlipPxPerSecond": 0.2108997449315418,
+          "maxSlipPxPerSecond": 0.6060982971729689
+        },
+        {
+          "facing": "up",
+          "movement": "up_left",
+          "cycleMs": 303.5765543941154,
+          "samples": 16,
+          "meanSlipPxPerSecond": 241.07748606379135,
+          "maxSlipPxPerSecond": 241.25727401598692
+        },
+        {
+          "facing": "up",
+          "movement": "left",
+          "cycleMs": 303.5765543941154,
+          "samples": 16,
+          "meanSlipPxPerSecond": 445.4528741983928,
+          "maxSlipPxPerSecond": 445.7764293903391
+        },
+        {
+          "facing": "up",
+          "movement": "down_left",
+          "cycleMs": 303.5765543941154,
+          "samples": 16,
+          "meanSlipPxPerSecond": 582.0121788328031,
+          "maxSlipPxPerSecond": 582.4303136964112
+        },
+        {
+          "facing": "up",
+          "movement": "down",
+          "cycleMs": 303.5765543941154,
+          "samples": 16,
+          "meanSlipPxPerSecond": 629.9654327030445,
+          "maxSlipPxPerSecond": 630.4144966379703
+        },
+        {
+          "facing": "up",
+          "movement": "down_right",
+          "cycleMs": 303.5765543941154,
+          "samples": 16,
+          "meanSlipPxPerSecond": 582.0121789586839,
+          "maxSlipPxPerSecond": 582.4280333762275
+        },
+        {
+          "facing": "up_left",
+          "movement": "right",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 582.0385428850138,
+          "maxSlipPxPerSecond": 582.4250723000771
+        },
+        {
+          "facing": "up_left",
+          "movement": "up_right",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 445.4839676499198,
+          "maxSlipPxPerSecond": 445.76750117512194
+        },
+        {
+          "facing": "up_left",
+          "movement": "up",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 241.10856108416064,
+          "maxSlipPxPerSecond": 241.2518235844291
+        },
+        {
+          "facing": "up_left",
+          "movement": "up_left",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 0.21338726706806063,
+          "maxSlipPxPerSecond": 0.5359121400043543
+        },
+        {
+          "facing": "up_left",
+          "movement": "left",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 241.0598302297344,
+          "maxSlipPxPerSecond": 241.25229718789726
+        },
+        {
+          "facing": "up_left",
+          "movement": "down_left",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 445.44666446318115,
+          "maxSlipPxPerSecond": 445.7722826002439
+        },
+        {
+          "facing": "up_left",
+          "movement": "down",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 582.0183596883544,
+          "maxSlipPxPerSecond": 582.4276443795401
+        },
+        {
+          "facing": "up_left",
+          "movement": "down_right",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 629.9830366532112,
+          "maxSlipPxPerSecond": 630.4136910592916
+        },
+        {
+          "facing": "left",
+          "movement": "right",
+          "cycleMs": 607.153108788231,
+          "samples": 16,
+          "meanSlipPxPerSecond": 630.0351002847615,
+          "maxSlipPxPerSecond": 630.3403478762233
+        },
+        {
+          "facing": "left",
+          "movement": "up_right",
+          "cycleMs": 607.153108788231,
+          "samples": 16,
+          "meanSlipPxPerSecond": 582.0898321112866,
+          "maxSlipPxPerSecond": 582.4078923958706
+        },
+        {
+          "facing": "left",
+          "movement": "up",
+          "cycleMs": 607.153108788231,
+          "samples": 16,
+          "meanSlipPxPerSecond": 445.5267054655024,
+          "maxSlipPxPerSecond": 445.81004222650705
+        },
+        {
+          "facing": "left",
+          "movement": "up_left",
+          "cycleMs": 607.153108788231,
+          "samples": 16,
+          "meanSlipPxPerSecond": 241.13621643046002,
+          "maxSlipPxPerSecond": 241.34194127251794
+        },
+        {
+          "facing": "left",
+          "movement": "left",
+          "cycleMs": 607.153108788231,
+          "samples": 16,
+          "meanSlipPxPerSecond": 0.2249574609672595,
+          "maxSlipPxPerSecond": 0.3772461399648126
+        },
+        {
+          "facing": "left",
+          "movement": "down_left",
+          "cycleMs": 607.153108788231,
+          "samples": 16,
+          "meanSlipPxPerSecond": 241.0719928019999,
+          "maxSlipPxPerSecond": 241.26661414618164
+        },
+        {
+          "facing": "left",
+          "movement": "down",
+          "cycleMs": 607.153108788231,
+          "samples": 16,
+          "meanSlipPxPerSecond": 445.47754484487155,
+          "maxSlipPxPerSecond": 445.70596214040035
+        },
+        {
+          "facing": "left",
+          "movement": "down_right",
+          "cycleMs": 607.153108788231,
+          "samples": 16,
+          "meanSlipPxPerSecond": 582.0632297937002,
+          "maxSlipPxPerSecond": 582.3091559687174
+        },
+        {
+          "facing": "down_left",
+          "movement": "right",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 582.0656253222988,
+          "maxSlipPxPerSecond": 582.3018137905376
+        },
+        {
+          "facing": "down_left",
+          "movement": "up_right",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 630.032912828459,
+          "maxSlipPxPerSecond": 630.2363643903769
+        },
+        {
+          "facing": "down_left",
+          "movement": "up",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 582.0834179056944,
+          "maxSlipPxPerSecond": 582.2377192511234
+        },
+        {
+          "facing": "down_left",
+          "movement": "up_left",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 445.51700496201187,
+          "maxSlipPxPerSecond": 445.60817398207564
+        },
+        {
+          "facing": "down_left",
+          "movement": "left",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 241.12469846102962,
+          "maxSlipPxPerSecond": 241.2335547341777
+        },
+        {
+          "facing": "down_left",
+          "movement": "down_left",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 0.1886420778064255,
+          "maxSlipPxPerSecond": 0.387016462354252
+        },
+        {
+          "facing": "down_left",
+          "movement": "down",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 241.0817300996232,
+          "maxSlipPxPerSecond": 241.3707477939798
+        },
+        {
+          "facing": "down_left",
+          "movement": "down_right",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 445.48411968374126,
+          "maxSlipPxPerSecond": 445.76836850554565
+        },
+        {
+          "facing": "down",
+          "movement": "right",
+          "cycleMs": 303.5765543941154,
+          "samples": 16,
+          "meanSlipPxPerSecond": 445.5514987689112,
+          "maxSlipPxPerSecond": 445.9044793310558
+        },
+        {
+          "facing": "down",
+          "movement": "up_right",
+          "cycleMs": 303.5765543941154,
+          "samples": 16,
+          "meanSlipPxPerSecond": 582.1408720404775,
+          "maxSlipPxPerSecond": 582.6000852857816
+        },
+        {
+          "facing": "down",
+          "movement": "up",
+          "cycleMs": 303.5765543941154,
+          "samples": 16,
+          "meanSlipPxPerSecond": 630.1046009094814,
+          "maxSlipPxPerSecond": 630.600210127698
+        },
+        {
+          "facing": "down",
+          "movement": "up_left",
+          "cycleMs": 303.5765543941154,
+          "samples": 16,
+          "meanSlipPxPerSecond": 582.1406411903952,
+          "maxSlipPxPerSecond": 582.5983453729078
+        },
+        {
+          "facing": "down",
+          "movement": "left",
+          "cycleMs": 303.5765543941154,
+          "samples": 16,
+          "meanSlipPxPerSecond": 445.5510732114095,
+          "maxSlipPxPerSecond": 445.9036208223701
+        },
+        {
+          "facing": "down",
+          "movement": "down_left",
+          "cycleMs": 303.5765543941154,
+          "samples": 16,
+          "meanSlipPxPerSecond": 241.1304639609715,
+          "maxSlipPxPerSecond": 241.32442181117932
+        },
+        {
+          "facing": "down",
+          "movement": "down",
+          "cycleMs": 303.5765543941154,
+          "samples": 16,
+          "meanSlipPxPerSecond": 0.22435203213265717,
+          "maxSlipPxPerSecond": 0.6002611590082465
+        },
+        {
+          "facing": "down",
+          "movement": "down_right",
+          "cycleMs": 303.5765543941154,
+          "samples": 16,
+          "meanSlipPxPerSecond": 241.1310212824781,
+          "maxSlipPxPerSecond": 241.32424173389109
+        },
+        {
+          "facing": "down_right",
+          "movement": "right",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 241.12470250050794,
+          "maxSlipPxPerSecond": 241.2335547341777
+        },
+        {
+          "facing": "down_right",
+          "movement": "up_right",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 445.5168887257157,
+          "maxSlipPxPerSecond": 445.60628049842364
+        },
+        {
+          "facing": "down_right",
+          "movement": "up",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 582.083194455784,
+          "maxSlipPxPerSecond": 582.2380815386005
+        },
+        {
+          "facing": "down_right",
+          "movement": "up_left",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 630.0326169077209,
+          "maxSlipPxPerSecond": 630.2370213856053
+        },
+        {
+          "facing": "down_right",
+          "movement": "left",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 582.0652995544532,
+          "maxSlipPxPerSecond": 582.2993417800676
+        },
+        {
+          "facing": "down_right",
+          "movement": "down_left",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 445.483817216945,
+          "maxSlipPxPerSecond": 445.76647583191925
+        },
+        {
+          "facing": "down_right",
+          "movement": "down",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 241.08149927016905,
+          "maxSlipPxPerSecond": 241.36971406369005
+        },
+        {
+          "facing": "down_right",
+          "movement": "down_right",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 0.18833903946968844,
+          "maxSlipPxPerSecond": 0.387977642630707
+        }
+      ]
+    },
+    {
+      "action": "shoot_run_primary",
+      "pairs": [
+        {
+          "facing": "right",
+          "movement": "right",
+          "cycleMs": 607.153108788231,
+          "samples": 16,
+          "meanSlipPxPerSecond": 0.22486907365507475,
+          "maxSlipPxPerSecond": 0.376095136299954
+        },
+        {
+          "facing": "right",
+          "movement": "up_right",
+          "cycleMs": 607.153108788231,
+          "samples": 16,
+          "meanSlipPxPerSecond": 241.1364023999282,
+          "maxSlipPxPerSecond": 241.34241065276427
+        },
+        {
+          "facing": "right",
+          "movement": "up",
+          "cycleMs": 607.153108788231,
+          "samples": 16,
+          "meanSlipPxPerSecond": 445.5269707583321,
+          "maxSlipPxPerSecond": 445.8109096775224
+        },
+        {
+          "facing": "right",
+          "movement": "up_left",
+          "cycleMs": 607.153108788231,
+          "samples": 16,
+          "meanSlipPxPerSecond": 582.0901381650285,
+          "maxSlipPxPerSecond": 582.4088146171467
+        },
+        {
+          "facing": "right",
+          "movement": "left",
+          "cycleMs": 607.153108788231,
+          "samples": 16,
+          "meanSlipPxPerSecond": 630.0353979772607,
+          "maxSlipPxPerSecond": 630.3403483748841
+        },
+        {
+          "facing": "right",
+          "movement": "down_left",
+          "cycleMs": 607.153108788231,
+          "samples": 16,
+          "meanSlipPxPerSecond": 582.0634773650031,
+          "maxSlipPxPerSecond": 582.3085924791081
+        },
+        {
+          "facing": "right",
+          "movement": "down",
+          "cycleMs": 607.153108788231,
+          "samples": 16,
+          "meanSlipPxPerSecond": 445.47770661397203,
+          "maxSlipPxPerSecond": 445.7055502234631
+        },
+        {
+          "facing": "right",
+          "movement": "down_right",
+          "cycleMs": 607.153108788231,
+          "samples": 16,
+          "meanSlipPxPerSecond": 241.07203758161293,
+          "maxSlipPxPerSecond": 241.26573985247575
+        },
+        {
+          "facing": "up_right",
+          "movement": "right",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 241.05978561481894,
+          "maxSlipPxPerSecond": 241.25229718789726
+        },
+        {
+          "facing": "up_right",
+          "movement": "up_right",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 0.21396075919621887,
+          "maxSlipPxPerSecond": 0.5379262919294903
+        },
+        {
+          "facing": "up_right",
+          "movement": "up",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 241.10867116946443,
+          "maxSlipPxPerSecond": 241.2535884610061
+        },
+        {
+          "facing": "up_right",
+          "movement": "up_left",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 445.48408375377585,
+          "maxSlipPxPerSecond": 445.76750117512194
+        },
+        {
+          "facing": "up_right",
+          "movement": "left",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 582.0386516528523,
+          "maxSlipPxPerSecond": 582.4250723000771
+        },
+        {
+          "facing": "up_right",
+          "movement": "down_left",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 629.9831216241207,
+          "maxSlipPxPerSecond": 630.4136910592916
+        },
+        {
+          "facing": "up_right",
+          "movement": "down",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 582.0184066353706,
+          "maxSlipPxPerSecond": 582.4276443795401
+        },
+        {
+          "facing": "up_right",
+          "movement": "down_right",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 445.44666893251093,
+          "maxSlipPxPerSecond": 445.7722826002439
+        },
+        {
+          "facing": "up",
+          "movement": "right",
+          "cycleMs": 303.5765543941154,
+          "samples": 16,
+          "meanSlipPxPerSecond": 445.4528766227556,
+          "maxSlipPxPerSecond": 445.7747294037651
+        },
+        {
+          "facing": "up",
+          "movement": "up_right",
+          "cycleMs": 303.5765543941154,
+          "samples": 16,
+          "meanSlipPxPerSecond": 241.0774863671776,
+          "maxSlipPxPerSecond": 241.2563490906768
+        },
+        {
+          "facing": "up",
+          "movement": "up",
+          "cycleMs": 303.5765543941154,
+          "samples": 16,
+          "meanSlipPxPerSecond": 0.2108997449315418,
+          "maxSlipPxPerSecond": 0.6060982971729689
+        },
+        {
+          "facing": "up",
+          "movement": "up_left",
+          "cycleMs": 303.5765543941154,
+          "samples": 16,
+          "meanSlipPxPerSecond": 241.07748606379135,
+          "maxSlipPxPerSecond": 241.25727401598692
+        },
+        {
+          "facing": "up",
+          "movement": "left",
+          "cycleMs": 303.5765543941154,
+          "samples": 16,
+          "meanSlipPxPerSecond": 445.4528741983928,
+          "maxSlipPxPerSecond": 445.7764293903391
+        },
+        {
+          "facing": "up",
+          "movement": "down_left",
+          "cycleMs": 303.5765543941154,
+          "samples": 16,
+          "meanSlipPxPerSecond": 582.0121788328031,
+          "maxSlipPxPerSecond": 582.4303136964112
+        },
+        {
+          "facing": "up",
+          "movement": "down",
+          "cycleMs": 303.5765543941154,
+          "samples": 16,
+          "meanSlipPxPerSecond": 629.9654327030445,
+          "maxSlipPxPerSecond": 630.4144966379703
+        },
+        {
+          "facing": "up",
+          "movement": "down_right",
+          "cycleMs": 303.5765543941154,
+          "samples": 16,
+          "meanSlipPxPerSecond": 582.0121789586839,
+          "maxSlipPxPerSecond": 582.4280333762275
+        },
+        {
+          "facing": "up_left",
+          "movement": "right",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 582.0385428850138,
+          "maxSlipPxPerSecond": 582.4250723000771
+        },
+        {
+          "facing": "up_left",
+          "movement": "up_right",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 445.4839676499198,
+          "maxSlipPxPerSecond": 445.76750117512194
+        },
+        {
+          "facing": "up_left",
+          "movement": "up",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 241.10856108416064,
+          "maxSlipPxPerSecond": 241.2518235844291
+        },
+        {
+          "facing": "up_left",
+          "movement": "up_left",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 0.21338726706806063,
+          "maxSlipPxPerSecond": 0.5359121400043543
+        },
+        {
+          "facing": "up_left",
+          "movement": "left",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 241.0598302297344,
+          "maxSlipPxPerSecond": 241.25229718789726
+        },
+        {
+          "facing": "up_left",
+          "movement": "down_left",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 445.44666446318115,
+          "maxSlipPxPerSecond": 445.7722826002439
+        },
+        {
+          "facing": "up_left",
+          "movement": "down",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 582.0183596883544,
+          "maxSlipPxPerSecond": 582.4276443795401
+        },
+        {
+          "facing": "up_left",
+          "movement": "down_right",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 629.9830366532112,
+          "maxSlipPxPerSecond": 630.4136910592916
+        },
+        {
+          "facing": "left",
+          "movement": "right",
+          "cycleMs": 607.153108788231,
+          "samples": 16,
+          "meanSlipPxPerSecond": 630.0351002847615,
+          "maxSlipPxPerSecond": 630.3403478762233
+        },
+        {
+          "facing": "left",
+          "movement": "up_right",
+          "cycleMs": 607.153108788231,
+          "samples": 16,
+          "meanSlipPxPerSecond": 582.0898321112866,
+          "maxSlipPxPerSecond": 582.4078923958706
+        },
+        {
+          "facing": "left",
+          "movement": "up",
+          "cycleMs": 607.153108788231,
+          "samples": 16,
+          "meanSlipPxPerSecond": 445.5267054655024,
+          "maxSlipPxPerSecond": 445.81004222650705
+        },
+        {
+          "facing": "left",
+          "movement": "up_left",
+          "cycleMs": 607.153108788231,
+          "samples": 16,
+          "meanSlipPxPerSecond": 241.13621643046002,
+          "maxSlipPxPerSecond": 241.34194127251794
+        },
+        {
+          "facing": "left",
+          "movement": "left",
+          "cycleMs": 607.153108788231,
+          "samples": 16,
+          "meanSlipPxPerSecond": 0.2249574609672595,
+          "maxSlipPxPerSecond": 0.3772461399648126
+        },
+        {
+          "facing": "left",
+          "movement": "down_left",
+          "cycleMs": 607.153108788231,
+          "samples": 16,
+          "meanSlipPxPerSecond": 241.0719928019999,
+          "maxSlipPxPerSecond": 241.26661414618164
+        },
+        {
+          "facing": "left",
+          "movement": "down",
+          "cycleMs": 607.153108788231,
+          "samples": 16,
+          "meanSlipPxPerSecond": 445.47754484487155,
+          "maxSlipPxPerSecond": 445.70596214040035
+        },
+        {
+          "facing": "left",
+          "movement": "down_right",
+          "cycleMs": 607.153108788231,
+          "samples": 16,
+          "meanSlipPxPerSecond": 582.0632297937002,
+          "maxSlipPxPerSecond": 582.3091559687174
+        },
+        {
+          "facing": "down_left",
+          "movement": "right",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 582.0656253222988,
+          "maxSlipPxPerSecond": 582.3018137905376
+        },
+        {
+          "facing": "down_left",
+          "movement": "up_right",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 630.032912828459,
+          "maxSlipPxPerSecond": 630.2363643903769
+        },
+        {
+          "facing": "down_left",
+          "movement": "up",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 582.0834179056944,
+          "maxSlipPxPerSecond": 582.2377192511234
+        },
+        {
+          "facing": "down_left",
+          "movement": "up_left",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 445.51700496201187,
+          "maxSlipPxPerSecond": 445.60817398207564
+        },
+        {
+          "facing": "down_left",
+          "movement": "left",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 241.12469846102962,
+          "maxSlipPxPerSecond": 241.2335547341777
+        },
+        {
+          "facing": "down_left",
+          "movement": "down_left",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 0.1886420778064255,
+          "maxSlipPxPerSecond": 0.387016462354252
+        },
+        {
+          "facing": "down_left",
+          "movement": "down",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 241.0817300996232,
+          "maxSlipPxPerSecond": 241.3707477939798
+        },
+        {
+          "facing": "down_left",
+          "movement": "down_right",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 445.48411968374126,
+          "maxSlipPxPerSecond": 445.76836850554565
+        },
+        {
+          "facing": "down",
+          "movement": "right",
+          "cycleMs": 303.5765543941154,
+          "samples": 16,
+          "meanSlipPxPerSecond": 445.5514987689112,
+          "maxSlipPxPerSecond": 445.9044793310558
+        },
+        {
+          "facing": "down",
+          "movement": "up_right",
+          "cycleMs": 303.5765543941154,
+          "samples": 16,
+          "meanSlipPxPerSecond": 582.1408720404775,
+          "maxSlipPxPerSecond": 582.6000852857816
+        },
+        {
+          "facing": "down",
+          "movement": "up",
+          "cycleMs": 303.5765543941154,
+          "samples": 16,
+          "meanSlipPxPerSecond": 630.1046009094814,
+          "maxSlipPxPerSecond": 630.600210127698
+        },
+        {
+          "facing": "down",
+          "movement": "up_left",
+          "cycleMs": 303.5765543941154,
+          "samples": 16,
+          "meanSlipPxPerSecond": 582.1406411903952,
+          "maxSlipPxPerSecond": 582.5983453729078
+        },
+        {
+          "facing": "down",
+          "movement": "left",
+          "cycleMs": 303.5765543941154,
+          "samples": 16,
+          "meanSlipPxPerSecond": 445.5510732114095,
+          "maxSlipPxPerSecond": 445.9036208223701
+        },
+        {
+          "facing": "down",
+          "movement": "down_left",
+          "cycleMs": 303.5765543941154,
+          "samples": 16,
+          "meanSlipPxPerSecond": 241.1304639609715,
+          "maxSlipPxPerSecond": 241.32442181117932
+        },
+        {
+          "facing": "down",
+          "movement": "down",
+          "cycleMs": 303.5765543941154,
+          "samples": 16,
+          "meanSlipPxPerSecond": 0.22435203213265717,
+          "maxSlipPxPerSecond": 0.6002611590082465
+        },
+        {
+          "facing": "down",
+          "movement": "down_right",
+          "cycleMs": 303.5765543941154,
+          "samples": 16,
+          "meanSlipPxPerSecond": 241.1310212824781,
+          "maxSlipPxPerSecond": 241.32424173389109
+        },
+        {
+          "facing": "down_right",
+          "movement": "right",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 241.12470250050794,
+          "maxSlipPxPerSecond": 241.2335547341777
+        },
+        {
+          "facing": "down_right",
+          "movement": "up_right",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 445.5168887257157,
+          "maxSlipPxPerSecond": 445.60628049842364
+        },
+        {
+          "facing": "down_right",
+          "movement": "up",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 582.083194455784,
+          "maxSlipPxPerSecond": 582.2380815386005
+        },
+        {
+          "facing": "down_right",
+          "movement": "up_left",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 630.0326169077209,
+          "maxSlipPxPerSecond": 630.2370213856053
+        },
+        {
+          "facing": "down_right",
+          "movement": "left",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 582.0652995544532,
+          "maxSlipPxPerSecond": 582.2993417800676
+        },
+        {
+          "facing": "down_right",
+          "movement": "down_left",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 445.483817216945,
+          "maxSlipPxPerSecond": 445.76647583191925
+        },
+        {
+          "facing": "down_right",
+          "movement": "down",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 241.08149927016905,
+          "maxSlipPxPerSecond": 241.36971406369005
+        },
+        {
+          "facing": "down_right",
+          "movement": "down_right",
+          "cycleMs": 383.9973424445608,
+          "samples": 16,
+          "meanSlipPxPerSecond": 0.18833903946968844,
+          "maxSlipPxPerSecond": 0.387977642630707
+        }
+      ]
+    }
+  ],
+  "sourceCanvasWorldSize": 419.59024390243906
+}

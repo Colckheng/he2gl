@@ -1,0 +1,16 @@
+{
+  "first": {
+    "cells": 64,
+    "cases": 12,
+    "video": 4,
+    "bodyText": "身体朝右，向左移动：平均滑移 630.04，最大 630.34 世界像素/秒；当前循环 607.2 ms。",
+    "overflow": false
+  },
+  "second": {
+    "cells": 64,
+    "cases": 13,
+    "video": 4,
+    "src": "../relative_movement_baseline_20260927/index/03_backward_fire.mp4"
+  },
+  "errors": []
+}

@@ -1,0 +1,1500 @@
+{
+  "scope": "Real keyboard route and mouse combat; direct state fixtures separately named. Not human difficulty or performance acceptance.",
+  "protocols": [
+    {
+      "protocol": "file",
+      "url": "file:///D:/github/he2gl/public/index.html",
+      "checks": [
+        {
+          "id": "floor_texture_loaded",
+          "pass": true
+        },
+        {
+          "id": "actual_mouse_combat_clears_both_waves",
+          "pass": true,
+          "evidence": {
+            "mission": {
+              "phase": "extract",
+              "paused": false,
+              "elapsed": 64018.18999999973,
+              "upload": 60000,
+              "wave": 2,
+              "remaining": 0,
+              "between": 0,
+              "kills": 10,
+              "hp": 76,
+              "invulnerable": 0
+            },
+            "x": 1532.75,
+            "y": 1189.086407375636,
+            "time": 64018.18999999973,
+            "bullets": 3,
+            "enemyShots": 0,
+            "children": 53,
+            "colliders": 1,
+            "texture": "run_right_3",
+            "offset": {
+              "x": 279,
+              "y": 622
+            },
+            "targets": [],
+            "scroll": {
+              "x": 892.7499999725861,
+              "y": 789.9127190882576
+            }
+          }
+        },
+        {
+          "id": "actual_route_reaches_win",
+          "pass": true,
+          "evidence": {
+            "mission": {
+              "phase": "won",
+              "paused": false,
+              "elapsed": 68827.92999999976,
+              "upload": 60000,
+              "wave": 2,
+              "remaining": 0,
+              "between": 0,
+              "kills": 10,
+              "hp": 76,
+              "invulnerable": 0
+            },
+            "x": 2078.75,
+            "y": 354.3364073756361,
+            "time": 68827.92999999976,
+            "bullets": 0,
+            "enemyShots": 0,
+            "children": 46,
+            "colliders": 1,
+            "texture": "run_down_left_0",
+            "offset": {
+              "x": 312,
+              "y": 622
+            },
+            "targets": [],
+            "scroll": {
+              "x": 1220,
+              "y": 100
+            }
+          }
+        },
+        {
+          "id": "result_world_is_frozen",
+          "pass": true
+        },
+        {
+          "id": "restart_1_fresh_state",
+          "pass": true
+        },
+        {
+          "id": "restart_1_real_projectile_hurts",
+          "pass": true
+        },
+        {
+          "id": "restart_2_fresh_state",
+          "pass": true
+        },
+        {
+          "id": "restart_2_real_projectile_hurts",
+          "pass": true
+        },
+        {
+          "id": "restart_3_fresh_state",
+          "pass": true
+        },
+        {
+          "id": "restart_3_real_projectile_hurts",
+          "pass": true
+        },
+        {
+          "id": "restart_resource_counts_stable",
+          "pass": true,
+          "evidence": [
+            {
+              "children": 46,
+              "colliders": 0
+            },
+            {
+              "children": 46,
+              "colliders": 0
+            },
+            {
+              "children": 46,
+              "colliders": 0
+            }
+          ]
+        },
+        {
+          "id": "foot_collision_blocks_walking",
+          "pass": true,
+          "evidence": {
+            "mission": {
+              "phase": "approach",
+              "paused": false,
+              "elapsed": 787.5899999999992,
+              "upload": 0,
+              "wave": 0,
+              "remaining": 0,
+              "between": 0,
+              "kills": 0,
+              "hp": 100,
+              "invulnerable": 0
+            },
+            "x": 540,
+            "y": 1078.216248559946,
+            "time": 787.5899999999992,
+            "bullets": 0,
+            "enemyShots": 0,
+            "children": 46,
+            "colliders": 1,
+            "texture": "run_up_2",
+            "offset": {
+              "x": 327,
+              "y": 622
+            },
+            "targets": [],
+            "scroll": {
+              "x": 100,
+              "y": 719.9655533014571
+            }
+          }
+        },
+        {
+          "id": "foot_collision_blocks_dash",
+          "pass": true,
+          "evidence": {
+            "mission": {
+              "phase": "approach",
+              "paused": false,
+              "elapsed": 1278.9,
+              "upload": 0,
+              "wave": 0,
+              "remaining": 0,
+              "between": 0,
+              "kills": 0,
+              "hp": 100,
+              "invulnerable": 0
+            },
+            "x": 540,
+            "y": 1078.234196108924,
+            "time": 1278.9,
+            "bullets": 0,
+            "enemyShots": 0,
+            "children": 46,
+            "colliders": 1,
+            "texture": "run_up_2",
+            "offset": {
+              "x": 327,
+              "y": 622
+            },
+            "targets": [],
+            "scroll": {
+              "x": 100,
+              "y": 718.3887811597357
+            }
+          }
+        },
+        {
+          "id": "swept_bullet_hits_device",
+          "pass": true
+        },
+        {
+          "id": "blur_pauses_and_clears_input",
+          "pass": true,
+          "evidence": {
+            "mission": {
+              "phase": "approach",
+              "paused": false,
+              "elapsed": 1278.9,
+              "upload": 0,
+              "wave": 0,
+              "remaining": 0,
+              "between": 0,
+              "kills": 0,
+              "hp": 100,
+              "invulnerable": 0
+            },
+            "x": 540,
+            "y": 1078.234196108924,
+            "time": 1278.9,
+            "bullets": 0,
+            "enemyShots": 0,
+            "children": 47,
+            "colliders": 1,
+            "texture": "run_up_2",
+            "offset": {
+              "x": 327,
+              "y": 622
+            },
+            "targets": [],
+            "scroll": {
+              "x": 100,
+              "y": 718.3887811597357
+            }
+          }
+        },
+        {
+          "id": "no_browser_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "samples": [
+        {
+          "mission": {
+            "phase": "upload",
+            "paused": false,
+            "elapsed": 4307.529999999628,
+            "upload": 384.98000000000025,
+            "wave": 1,
+            "remaining": 4,
+            "between": 0,
+            "kills": 0,
+            "hp": 100,
+            "invulnerable": 0
+          },
+          "x": 1301.75,
+          "y": 880.5,
+          "time": 4307.529999999628,
+          "bullets": 0,
+          "enemyShots": 0,
+          "children": 50,
+          "colliders": 1,
+          "texture": "idle_standing_right_0",
+          "offset": {
+            "x": 348,
+            "y": 602.4
+          },
+          "targets": [
+            {
+              "id": 1,
+              "x": 360,
+              "y": 322,
+              "hp": 5,
+              "active": true,
+              "spawnAt": 5539.249999999627
+            },
+            {
+              "id": 2,
+              "x": 2240,
+              "y": 892,
+              "hp": 4,
+              "active": true,
+              "spawnAt": 5889.249999999627
+            },
+            {
+              "id": 3,
+              "x": 740,
+              "y": 1462,
+              "hp": 5,
+              "active": true,
+              "spawnAt": 6239.249999999627
+            },
+            {
+              "id": 4,
+              "x": 1470,
+              "y": 302,
+              "hp": 4,
+              "active": true,
+              "spawnAt": 6589.249999999627
+            }
+          ],
+          "scroll": {
+            "x": 657.6003391231615,
+            "y": 520.5000153660911
+          }
+        },
+        {
+          "mission": {
+            "phase": "upload",
+            "paused": false,
+            "elapsed": 14390.879999999617,
+            "upload": 10468.33,
+            "wave": 1,
+            "remaining": 3,
+            "between": 0,
+            "kills": 1,
+            "hp": 100,
+            "invulnerable": 0
+          },
+          "x": 1517,
+          "y": 1168.0105,
+          "time": 14390.879999999617,
+          "bullets": 0,
+          "enemyShots": 0,
+          "children": 50,
+          "colliders": 1,
+          "texture": "idle_standing_up_right_0",
+          "offset": {
+            "x": 265,
+            "y": 559.4000000000001
+          },
+          "targets": [
+            {
+              "id": 1,
+              "x": 767.9192308481657,
+              "y": 814.8555202225502,
+              "hp": 5,
+              "active": true,
+              "spawnAt": 5539.249999999627
+            },
+            {
+              "id": 2,
+              "x": 1924.6642571570542,
+              "y": 991.9505149400885,
+              "hp": 4,
+              "active": true,
+              "spawnAt": 5889.249999999627
+            },
+            {
+              "id": 4,
+              "x": 1165.0955493701993,
+              "y": 794.2950712126394,
+              "hp": 4,
+              "active": true,
+              "spawnAt": 6589.249999999627
+            }
+          ],
+          "scroll": {
+            "x": 876.9692025045352,
+            "y": 808.0105000000035
+          }
+        },
+        {
+          "mission": {
+            "phase": "upload",
+            "paused": false,
+            "elapsed": 24423.119999999577,
+            "upload": 20500.569999999967,
+            "wave": 1,
+            "remaining": 2,
+            "between": 0,
+            "kills": 2,
+            "hp": 88,
+            "invulnerable": 0
+          },
+          "x": 1270.25,
+          "y": 1168.0105,
+          "time": 24423.119999999577,
+          "bullets": 1,
+          "enemyShots": 0,
+          "children": 52,
+          "colliders": 1,
+          "texture": "run_up_left_0",
+          "offset": {
+            "x": 339,
+            "y": 622
+          },
+          "targets": [
+            {
+              "id": 1,
+              "x": 1094.9158636471395,
+              "y": 1015.9441740185891,
+              "hp": 5,
+              "active": true,
+              "spawnAt": 5539.249999999627
+            },
+            {
+              "id": 2,
+              "x": 1924.7190603374434,
+              "y": 997.9208946825565,
+              "hp": 4,
+              "active": true,
+              "spawnAt": 5889.249999999627
+            }
+          ],
+          "scroll": {
+            "x": 584.4920005623163,
+            "y": 808.0105000474084
+          }
+        },
+        {
+          "mission": {
+            "phase": "upload",
+            "paused": false,
+            "elapsed": 34455.02999999964,
+            "upload": 30532.47999999998,
+            "wave": 1,
+            "remaining": 1,
+            "between": 0,
+            "kills": 3,
+            "hp": 88,
+            "invulnerable": 0
+          },
+          "x": 1170.5,
+          "y": 868.7605000000001,
+          "time": 34455.02999999964,
+          "bullets": 5,
+          "enemyShots": 0,
+          "children": 56,
+          "colliders": 1,
+          "texture": "idle_standing_up_right_0",
+          "offset": {
+            "x": 265,
+            "y": 559.4000000000001
+          },
+          "targets": [
+            {
+              "id": 2,
+              "x": 1879.9027198776064,
+              "y": 960.503481024112,
+              "hp": 4,
+              "active": true,
+              "spawnAt": 5889.249999999627
+            }
+          ],
+          "scroll": {
+            "x": 530.5000002333343,
+            "y": 526.2112101507012
+          }
+        },
+        {
+          "mission": {
+            "phase": "upload",
+            "paused": false,
+            "elapsed": 44526.3599999996,
+            "upload": 40603.80999999999,
+            "wave": 2,
+            "remaining": 5,
+            "between": 0,
+            "kills": 5,
+            "hp": 88,
+            "invulnerable": 0
+          },
+          "x": 1139,
+          "y": 1283.5105000000003,
+          "time": 44526.3599999996,
+          "bullets": 4,
+          "enemyShots": 0,
+          "children": 59,
+          "colliders": 1,
+          "texture": "idle_standing_down_left_0",
+          "offset": {
+            "x": 273,
+            "y": 506.4
+          },
+          "targets": [
+            {
+              "id": 5,
+              "x": 2134.3016191683882,
+              "y": 927.1966833534184,
+              "hp": 5,
+              "active": true,
+              "spawnAt": 43264.45999999959
+            },
+            {
+              "id": 7,
+              "x": 1453.7283534385479,
+              "y": 349.0211504178788,
+              "hp": 5,
+              "active": true,
+              "spawnAt": 43964.45999999959
+            },
+            {
+              "id": 8,
+              "x": 2052.186495915687,
+              "y": 1388.0543987742162,
+              "hp": 4,
+              "active": true,
+              "spawnAt": 44314.45999999959
+            },
+            {
+              "id": 9,
+              "x": 360,
+              "y": 762,
+              "hp": 5,
+              "active": true,
+              "spawnAt": 44664.45999999959
+            },
+            {
+              "id": 10,
+              "x": 360,
+              "y": 322,
+              "hp": 4,
+              "active": true,
+              "spawnAt": 45014.45999999959
+            }
+          ],
+          "scroll": {
+            "x": 499.0211533368934,
+            "y": 923.5104999996014
+          }
+        },
+        {
+          "mission": {
+            "phase": "upload",
+            "paused": false,
+            "elapsed": 54607.53999999963,
+            "upload": 50684.99000000002,
+            "wave": 2,
+            "remaining": 4,
+            "between": 0,
+            "kills": 6,
+            "hp": 88,
+            "invulnerable": 0
+          },
+          "x": 1349,
+          "y": 1267.8364073756359,
+          "time": 54607.53999999963,
+          "bullets": 2,
+          "enemyShots": 0,
+          "children": 55,
+          "colliders": 1,
+          "texture": "run_up_right_2",
+          "offset": {
+            "x": 371,
+            "y": 622
+          },
+          "targets": [
+            {
+              "id": 5,
+              "x": 1924.5030339998916,
+              "y": 982.4152116305326,
+              "hp": 5,
+              "active": true,
+              "spawnAt": 43264.45999999959
+            },
+            {
+              "id": 7,
+              "x": 1291.6859402746147,
+              "y": 627.8160750936693,
+              "hp": 5,
+              "active": true,
+              "spawnAt": 43964.45999999959
+            },
+            {
+              "id": 9,
+              "x": 1104.2461821547363,
+              "y": 1017.4122927057635,
+              "hp": 5,
+              "active": true,
+              "spawnAt": 44664.45999999959
+            },
+            {
+              "id": 10,
+              "x": 1072.048414463077,
+              "y": 969.6490597190511,
+              "hp": 4,
+              "active": true,
+              "spawnAt": 45014.45999999959
+            }
+          ],
+          "scroll": {
+            "x": 761.0206763924023,
+            "y": 907.8364071167495
+          }
+        }
+      ],
+      "combatEnd": {
+        "mission": {
+          "phase": "extract",
+          "paused": false,
+          "elapsed": 64018.18999999973,
+          "upload": 60000,
+          "wave": 2,
+          "remaining": 0,
+          "between": 0,
+          "kills": 10,
+          "hp": 76,
+          "invulnerable": 0
+        },
+        "x": 1532.75,
+        "y": 1189.086407375636,
+        "time": 64018.18999999973,
+        "bullets": 3,
+        "enemyShots": 0,
+        "children": 53,
+        "colliders": 1,
+        "texture": "run_right_3",
+        "offset": {
+          "x": 279,
+          "y": 622
+        },
+        "targets": [],
+        "scroll": {
+          "x": 892.7499999725861,
+          "y": 789.9127190882576
+        }
+      }
+    },
+    {
+      "protocol": "http",
+      "url": "http://127.0.0.1:21699/index.html",
+      "checks": [
+        {
+          "id": "floor_texture_loaded",
+          "pass": true
+        },
+        {
+          "id": "actual_mouse_combat_clears_both_waves",
+          "pass": false,
+          "evidence": {
+            "mission": {
+              "phase": "upload",
+              "paused": false,
+              "elapsed": 159620.146666667,
+              "upload": 60000,
+              "wave": 2,
+              "remaining": 1,
+              "between": 0,
+              "kills": 9,
+              "hp": 76,
+              "invulnerable": 0
+            },
+            "x": 1538,
+            "y": 1267.7502866974219,
+            "time": 159620.146666667,
+            "bullets": 1,
+            "enemyShots": 0,
+            "children": 51,
+            "colliders": 1,
+            "texture": "idle_standing_down_0",
+            "offset": {
+              "x": 329,
+              "y": 633.4000000000001
+            },
+            "targets": [
+              {
+                "id": 5,
+                "x": 1924.0268778931204,
+                "y": 1002.0489694339651,
+                "hp": 5,
+                "active": true,
+                "spawnAt": 67316.97666666681
+              }
+            ],
+            "scroll": {
+              "x": 897.9990526836418,
+              "y": 888.3687651094706
+            }
+          }
+        }
+      ],
+      "samples": [
+        {
+          "mission": {
+            "phase": "upload",
+            "paused": false,
+            "elapsed": 4408.436666666667,
+            "upload": 401.1799999999996,
+            "wave": 1,
+            "remaining": 4,
+            "between": 0,
+            "kills": 0,
+            "hp": 100,
+            "invulnerable": 0
+          },
+          "x": 1317.5,
+          "y": 875.25,
+          "time": 4408.436666666667,
+          "bullets": 0,
+          "enemyShots": 0,
+          "children": 50,
+          "colliders": 1,
+          "texture": "idle_standing_right_0",
+          "offset": {
+            "x": 348,
+            "y": 602.4
+          },
+          "targets": [
+            {
+              "id": 1,
+              "x": 360,
+              "y": 322,
+              "hp": 5,
+              "active": true,
+              "spawnAt": 5625.856666666668
+            },
+            {
+              "id": 2,
+              "x": 2240,
+              "y": 892,
+              "hp": 4,
+              "active": true,
+              "spawnAt": 5975.856666666668
+            },
+            {
+              "id": 3,
+              "x": 740,
+              "y": 1462,
+              "hp": 5,
+              "active": true,
+              "spawnAt": 6325.856666666668
+            },
+            {
+              "id": 4,
+              "x": 1470,
+              "y": 302,
+              "hp": 4,
+              "active": true,
+              "spawnAt": 6675.856666666668
+            }
+          ],
+          "scroll": {
+            "x": 669.1567754395656,
+            "y": 515.2513080696798
+          }
+        },
+        {
+          "mission": {
+            "phase": "upload",
+            "paused": false,
+            "elapsed": 14387.966666666667,
+            "upload": 10380.710000000006,
+            "wave": 1,
+            "remaining": 3,
+            "between": 0,
+            "kills": 1,
+            "hp": 100,
+            "invulnerable": 0
+          },
+          "x": 1522.25,
+          "y": 1168.2345185461797,
+          "time": 14387.966666666667,
+          "bullets": 0,
+          "enemyShots": 0,
+          "children": 52,
+          "colliders": 1,
+          "texture": "idle_standing_up_right_0",
+          "offset": {
+            "x": 265,
+            "y": 559.4000000000001
+          },
+          "targets": [
+            {
+              "id": 1,
+              "x": 765.6220836947965,
+              "y": 814.4695879948084,
+              "hp": 5,
+              "active": true,
+              "spawnAt": 5625.856666666668
+            },
+            {
+              "id": 2,
+              "x": 1924.7465154519828,
+              "y": 994.1470095234587,
+              "hp": 4,
+              "active": true,
+              "spawnAt": 5975.856666666668
+            },
+            {
+              "id": 4,
+              "x": 1165.234651623869,
+              "y": 784.0673372035504,
+              "hp": 4,
+              "active": true,
+              "spawnAt": 6675.856666666668
+            }
+          ],
+          "scroll": {
+            "x": 881.911857967922,
+            "y": 808.2345168929829
+          }
+        },
+        {
+          "mission": {
+            "phase": "upload",
+            "paused": false,
+            "elapsed": 23952.476666666706,
+            "upload": 19945.22000000001,
+            "wave": 1,
+            "remaining": 2,
+            "between": 0,
+            "kills": 2,
+            "hp": 88,
+            "invulnerable": 0
+          },
+          "x": 1133.75,
+          "y": 1168.1088252343795,
+          "time": 23952.476666666706,
+          "bullets": 0,
+          "enemyShots": 0,
+          "children": 52,
+          "colliders": 1,
+          "texture": "run_up_2",
+          "offset": {
+            "x": 327,
+            "y": 622
+          },
+          "targets": [
+            {
+              "id": 1,
+              "x": 1072.7193126818802,
+              "y": 1017.2286263672977,
+              "hp": 5,
+              "active": true,
+              "spawnAt": 5625.856666666668
+            },
+            {
+              "id": 2,
+              "x": 1924.2289053318611,
+              "y": 991.3894097483252,
+              "hp": 4,
+              "active": true,
+              "spawnAt": 5975.856666666668
+            }
+          ],
+          "scroll": {
+            "x": 493.7500009993153,
+            "y": 808.1517015421425
+          }
+        },
+        {
+          "mission": {
+            "phase": "upload",
+            "paused": false,
+            "elapsed": 33142.69666666667,
+            "upload": 29135.43999999997,
+            "wave": 1,
+            "remaining": 1,
+            "between": 0,
+            "kills": 3,
+            "hp": 88,
+            "invulnerable": 0
+          },
+          "x": 1160,
+          "y": 1246.8493482177303,
+          "time": 33142.69666666667,
+          "bullets": 4,
+          "enemyShots": 0,
+          "children": 53,
+          "colliders": 1,
+          "texture": "run_up_right_0",
+          "offset": {
+            "x": 410,
+            "y": 622
+          },
+          "targets": [
+            {
+              "id": 2,
+              "x": 1924.6536196822215,
+              "y": 1004.3808338612007,
+              "hp": 4,
+              "active": true,
+              "spawnAt": 5975.856666666668
+            }
+          ],
+          "scroll": {
+            "x": 520.0706559568968,
+            "y": 908.664368704794
+          }
+        },
+        {
+          "mission": {
+            "phase": "upload",
+            "paused": false,
+            "elapsed": 42919.356666666776,
+            "upload": 38912.10000000009,
+            "wave": 1,
+            "remaining": 1,
+            "between": 0,
+            "kills": 3,
+            "hp": 88,
+            "invulnerable": 0
+          },
+          "x": 1259.75,
+          "y": 1273.0105,
+          "time": 42919.356666666776,
+          "bullets": 2,
+          "enemyShots": 0,
+          "children": 51,
+          "colliders": 1,
+          "texture": "run_up_right_0",
+          "offset": {
+            "x": 410,
+            "y": 622
+          },
+          "targets": [
+            {
+              "id": 2,
+              "x": 1924.2808017027196,
+              "y": 1002.1944359255856,
+              "hp": 4,
+              "active": true,
+              "spawnAt": 5975.856666666668
+            }
+          ],
+          "scroll": {
+            "x": 686.8770951146594,
+            "y": 913.0104977398202
+          }
+        },
+        {
+          "mission": {
+            "phase": "upload",
+            "paused": false,
+            "elapsed": 52837.62666666683,
+            "upload": 48830.37000000015,
+            "wave": 1,
+            "remaining": 1,
+            "between": 0,
+            "kills": 3,
+            "hp": 88,
+            "invulnerable": 0
+          },
+          "x": 1543.25,
+          "y": 1273.254407146374,
+          "time": 52837.62666666683,
+          "bullets": 1,
+          "enemyShots": 0,
+          "children": 49,
+          "colliders": 1,
+          "texture": "idle_standing_up_right_0",
+          "offset": {
+            "x": 265,
+            "y": 559.4000000000001
+          },
+          "targets": [
+            {
+              "id": 2,
+              "x": 1925.724436518659,
+              "y": 997.3509359774441,
+              "hp": 4,
+              "active": true,
+              "spawnAt": 5975.856666666668
+            }
+          ],
+          "scroll": {
+            "x": 903.249999209871,
+            "y": 913.2083223689755
+          }
+        },
+        {
+          "mission": {
+            "phase": "upload",
+            "paused": false,
+            "elapsed": 62568.93666666675,
+            "upload": 58561.680000000066,
+            "wave": 1,
+            "remaining": 0,
+            "between": 3128.120000000027,
+            "kills": 4,
+            "hp": 88,
+            "invulnerable": 0
+          },
+          "x": 1511.75,
+          "y": 874.254407146374,
+          "time": 62568.93666666675,
+          "bullets": 7,
+          "enemyShots": 0,
+          "children": 54,
+          "colliders": 1,
+          "texture": "idle_standing_right_0",
+          "offset": {
+            "x": 348,
+            "y": 602.4
+          },
+          "targets": [],
+          "scroll": {
+            "x": 871.6687314637173,
+            "y": 514.2544072031865
+          }
+        },
+        {
+          "mission": {
+            "phase": "upload",
+            "paused": false,
+            "elapsed": 72185.13666666675,
+            "upload": 60000,
+            "wave": 2,
+            "remaining": 4,
+            "between": 0,
+            "kills": 6,
+            "hp": 88,
+            "invulnerable": 0
+          },
+          "x": 1170.5,
+          "y": 1168.081496690172,
+          "time": 72185.13666666675,
+          "bullets": 6,
+          "enemyShots": 0,
+          "children": 56,
+          "colliders": 1,
+          "texture": "run_right_1",
+          "offset": {
+            "x": 407,
+            "y": 622
+          },
+          "targets": [
+            {
+              "id": 5,
+              "x": 1924.3898006676332,
+              "y": 972.2624593312212,
+              "hp": 5,
+              "active": true,
+              "spawnAt": 67316.97666666681
+            },
+            {
+              "id": 7,
+              "x": 1334.4374403790841,
+              "y": 627.7193745369661,
+              "hp": 5,
+              "active": true,
+              "spawnAt": 68016.97666666681
+            },
+            {
+              "id": 9,
+              "x": 634.5383085442328,
+              "y": 896.8412048441155,
+              "hp": 5,
+              "active": true,
+              "spawnAt": 68716.97666666681
+            },
+            {
+              "id": 10,
+              "x": 502.3786178162451,
+              "y": 596.6236045268505,
+              "hp": 4,
+              "active": true,
+              "spawnAt": 69066.97666666681
+            }
+          ],
+          "scroll": {
+            "x": 516.5974753457764,
+            "y": 808.1553621172005
+          }
+        },
+        {
+          "mission": {
+            "phase": "upload",
+            "paused": false,
+            "elapsed": 81809.24666666683,
+            "upload": 60000,
+            "wave": 2,
+            "remaining": 4,
+            "between": 0,
+            "kills": 6,
+            "hp": 88,
+            "invulnerable": 0
+          },
+          "x": 1154.75,
+          "y": 1168.3416848130144,
+          "time": 81809.24666666683,
+          "bullets": 1,
+          "enemyShots": 1,
+          "children": 58,
+          "colliders": 1,
+          "texture": "run_up_2",
+          "offset": {
+            "x": 327,
+            "y": 622
+          },
+          "targets": [
+            {
+              "id": 5,
+              "x": 1924.149992030066,
+              "y": 985.3028524950084,
+              "hp": 5,
+              "active": true,
+              "spawnAt": 67316.97666666681
+            },
+            {
+              "id": 7,
+              "x": 1164.0996177062398,
+              "y": 697.8123492042828,
+              "hp": 5,
+              "active": true,
+              "spawnAt": 68016.97666666681
+            },
+            {
+              "id": 9,
+              "x": 1092.6100316602835,
+              "y": 1017.3455061616996,
+              "hp": 5,
+              "active": true,
+              "spawnAt": 68716.97666666681
+            },
+            {
+              "id": 10,
+              "x": 1092.9211349039895,
+              "y": 1015.6333837003283,
+              "hp": 4,
+              "active": true,
+              "spawnAt": 69066.97666666681
+            }
+          ],
+          "scroll": {
+            "x": 514.7542387719865,
+            "y": 817.6514457274817
+          }
+        },
+        {
+          "mission": {
+            "phase": "upload",
+            "paused": false,
+            "elapsed": 91526.79666666678,
+            "upload": 60000,
+            "wave": 2,
+            "remaining": 2,
+            "between": 0,
+            "kills": 8,
+            "hp": 76,
+            "invulnerable": 0
+          },
+          "x": 1139,
+          "y": 1283.500435890039,
+          "time": 91526.79666666678,
+          "bullets": 3,
+          "enemyShots": 1,
+          "children": 53,
+          "colliders": 1,
+          "texture": "idle_standing_up_right_0",
+          "offset": {
+            "x": 265,
+            "y": 559.4000000000001
+          },
+          "targets": [
+            {
+              "id": 5,
+              "x": 1924.8936451794725,
+              "y": 986.9646911858598,
+              "hp": 5,
+              "active": true,
+              "spawnAt": 67316.97666666681
+            },
+            {
+              "id": 7,
+              "x": 1332.7336739765183,
+              "y": 1056.599161925478,
+              "hp": 5,
+              "active": true,
+              "spawnAt": 68016.97666666681
+            }
+          ],
+          "scroll": {
+            "x": 516.5487009462813,
+            "y": 923.5004358357478
+          }
+        },
+        {
+          "mission": {
+            "phase": "upload",
+            "paused": false,
+            "elapsed": 101292.3866666668,
+            "upload": 60000,
+            "wave": 2,
+            "remaining": 1,
+            "between": 0,
+            "kills": 9,
+            "hp": 76,
+            "invulnerable": 0
+          },
+          "x": 1538,
+          "y": 1262.5002365390667,
+          "time": 101292.3866666668,
+          "bullets": 0,
+          "enemyShots": 0,
+          "children": 49,
+          "colliders": 1,
+          "texture": "idle_standing_up_right_0",
+          "offset": {
+            "x": 265,
+            "y": 559.4000000000001
+          },
+          "targets": [
+            {
+              "id": 5,
+              "x": 1925.084656060109,
+              "y": 985.9933760138086,
+              "hp": 5,
+              "active": true,
+              "spawnAt": 67316.97666666681
+            }
+          ],
+          "scroll": {
+            "x": 897.999999224958,
+            "y": 902.4928892624883
+          }
+        },
+        {
+          "mission": {
+            "phase": "upload",
+            "paused": false,
+            "elapsed": 111191.01666666684,
+            "upload": 60000,
+            "wave": 2,
+            "remaining": 1,
+            "between": 0,
+            "kills": 9,
+            "hp": 76,
+            "invulnerable": 0
+          },
+          "x": 1538,
+          "y": 1194.2502365390667,
+          "time": 111191.01666666684,
+          "bullets": 0,
+          "enemyShots": 0,
+          "children": 50,
+          "colliders": 1,
+          "texture": "run_up_right_0",
+          "offset": {
+            "x": 410,
+            "y": 622
+          },
+          "targets": [
+            {
+              "id": 5,
+              "x": 1924.0144603609235,
+              "y": 979.706697675129,
+              "hp": 5,
+              "active": true,
+              "spawnAt": 67316.97666666681
+            }
+          ],
+          "scroll": {
+            "x": 897.9949953908803,
+            "y": 814.2926095748157
+          }
+        },
+        {
+          "mission": {
+            "phase": "upload",
+            "paused": false,
+            "elapsed": 120887.32666666698,
+            "upload": 60000,
+            "wave": 2,
+            "remaining": 1,
+            "between": 0,
+            "kills": 9,
+            "hp": 76,
+            "invulnerable": 0
+          },
+          "x": 1391,
+          "y": 1168.0002787692629,
+          "time": 120887.32666666698,
+          "bullets": 7,
+          "enemyShots": 0,
+          "children": 54,
+          "colliders": 1,
+          "texture": "run_up_right_3",
+          "offset": {
+            "x": 328,
+            "y": 622
+          },
+          "targets": [
+            {
+              "id": 5,
+              "x": 1924.8121718458935,
+              "y": 980.9113006144349,
+              "hp": 5,
+              "active": true,
+              "spawnAt": 67316.97666666681
+            }
+          ],
+          "scroll": {
+            "x": 685.1883598824189,
+            "y": 808.0041723295709
+          }
+        },
+        {
+          "mission": {
+            "phase": "upload",
+            "paused": false,
+            "elapsed": 130784.15666666692,
+            "upload": 60000,
+            "wave": 2,
+            "remaining": 1,
+            "between": 0,
+            "kills": 9,
+            "hp": 76,
+            "invulnerable": 0
+          },
+          "x": 1149.5,
+          "y": 1168.4598515708756,
+          "time": 130784.15666666692,
+          "bullets": 8,
+          "enemyShots": 0,
+          "children": 57,
+          "colliders": 1,
+          "texture": "run_up_right_2",
+          "offset": {
+            "x": 371,
+            "y": 622
+          },
+          "targets": [
+            {
+              "id": 5,
+              "x": 1924.5408256771805,
+              "y": 995.4437655195808,
+              "hp": 5,
+              "active": true,
+              "spawnAt": 67316.97666666681
+            }
+          ],
+          "scroll": {
+            "x": 509.5000049272917,
+            "y": 808.2254040059241
+          }
+        },
+        {
+          "mission": {
+            "phase": "upload",
+            "paused": false,
+            "elapsed": 140572.49666666705,
+            "upload": 60000,
+            "wave": 2,
+            "remaining": 1,
+            "between": 0,
+            "kills": 9,
+            "hp": 76,
+            "invulnerable": 0
+          },
+          "x": 1144.25,
+          "y": 1257.2502675633161,
+          "time": 140572.49666666705,
+          "bullets": 4,
+          "enemyShots": 0,
+          "children": 54,
+          "colliders": 1,
+          "texture": "idle_standing_up_right_0",
+          "offset": {
+            "x": 265,
+            "y": 559.4000000000001
+          },
+          "targets": [
+            {
+              "id": 5,
+              "x": 1924.5098260700859,
+              "y": 998.1692269423272,
+              "hp": 5,
+              "active": true,
+              "spawnAt": 67316.97666666681
+            }
+          ],
+          "scroll": {
+            "x": 504.3151838354435,
+            "y": 897.2502675628571
+          }
+        },
+        {
+          "mission": {
+            "phase": "upload",
+            "paused": false,
+            "elapsed": 150371.0166666669,
+            "upload": 60000,
+            "wave": 2,
+            "remaining": 1,
+            "between": 0,
+            "kills": 9,
+            "hp": 76,
+            "invulnerable": 0
+          },
+          "x": 1454,
+          "y": 1268.02215597178,
+          "time": 150371.0166666669,
+          "bullets": 1,
+          "enemyShots": 0,
+          "children": 52,
+          "colliders": 1,
+          "texture": "run_up_right_0",
+          "offset": {
+            "x": 410,
+            "y": 622
+          },
+          "targets": [
+            {
+              "id": 5,
+              "x": 1924.3057482966926,
+              "y": 1002.9826903784215,
+              "hp": 5,
+              "active": true,
+              "spawnAt": 67316.97666666681
+            }
+          ],
+          "scroll": {
+            "x": 859.1107356272963,
+            "y": 908.0221357730944
+          }
+        }
+      ],
+      "combatEnd": {
+        "mission": {
+          "phase": "upload",
+          "paused": false,
+          "elapsed": 159620.146666667,
+          "upload": 60000,
+          "wave": 2,
+          "remaining": 1,
+          "between": 0,
+          "kills": 9,
+          "hp": 76,
+          "invulnerable": 0
+        },
+        "x": 1538,
+        "y": 1267.7502866974219,
+        "time": 159620.146666667,
+        "bullets": 1,
+        "enemyShots": 0,
+        "children": 51,
+        "colliders": 1,
+        "texture": "idle_standing_down_0",
+        "offset": {
+          "x": 329,
+          "y": 633.4000000000001
+        },
+        "targets": [
+          {
+            "id": 5,
+            "x": 1924.0268778931204,
+            "y": 1002.0489694339651,
+            "hp": 5,
+            "active": true,
+            "spawnAt": 67316.97666666681
+          }
+        ],
+        "scroll": {
+          "x": 897.9990526836418,
+          "y": 888.3687651094706
+        }
+      },
+      "error": "Error: actual_mouse_combat_clears_both_waves\n    at check (D:\\github\\he2gl\\tools\\test_relay_gameplay.cjs:16:99)\n    at main (D:\\github\\he2gl\\tools\\test_relay_gameplay.cjs:53:9)",
+      "lastState": {
+        "mission": {
+          "phase": "upload",
+          "paused": false,
+          "elapsed": 159977.95666666699,
+          "upload": 60000,
+          "wave": 2,
+          "remaining": 1,
+          "between": 0,
+          "kills": 9,
+          "hp": 76,
+          "invulnerable": 0
+        },
+        "x": 1538,
+        "y": 1267.7502866974219,
+        "time": 159977.95666666699,
+        "bullets": 0,
+        "enemyShots": 0,
+        "children": 47,
+        "colliders": 1,
+        "texture": "idle_standing_down_0",
+        "offset": {
+          "x": 329,
+          "y": 633.4000000000001
+        },
+        "targets": [
+          {
+            "id": 5,
+            "x": 1924.2911324991633,
+            "y": 1005.7002262365486,
+            "hp": 5,
+            "active": true,
+            "spawnAt": 67316.97666666681
+          }
+        ],
+        "scroll": {
+          "x": 897.9998093667263,
+          "y": 903.8500448410009
+        }
+      }
+    }
+  ],
+  "summary": {
+    "checks": 18,
+    "failed": [
+      "http:Error: actual_mouse_combat_clears_both_waves\n    at check (D:\\github\\he2gl\\tools\\test_relay_gameplay.cjs:16:99)\n    at main (D:\\github\\he2gl\\tools\\test_relay_gameplay.cjs:53:9)"
+    ]
+  }
+}

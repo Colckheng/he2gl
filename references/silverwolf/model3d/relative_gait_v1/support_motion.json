@@ -1,0 +1,95 @@
+{
+  "scope": "Continuous evaluated support ankle motion, nominal 315 screen-world px/s. Not full shoe contact, browser discrete frame, collision, or all 64 movement/aim combinations.",
+  "metrics": {
+    "forward": {
+      "samples": 86,
+      "meanSupportSlipPxPerSecond": 0.6326613235358465,
+      "maxSupportSlipPxPerSecond": 1.8965274322682035,
+      "loopAnkleErrorMetres": 0.0,
+      "maxBoneLengthVariationMetres": 1.04469838307919e-06,
+      "minAnkleSeparationMetres": 0.2417871912371353,
+      "supportAnkleHeightRangeMetres": 9.573251008987427e-05,
+      "maxGripErrorMetres": 0.0,
+      "maxSupportHandErrorMetres": 2.0914776396182476e-07
+    },
+    "backward": {
+      "samples": 100,
+      "meanSupportSlipPxPerSecond": 1.284432269966346,
+      "maxSupportSlipPxPerSecond": 3.199766678052609,
+      "loopAnkleErrorMetres": 0.0,
+      "maxBoneLengthVariationMetres": 8.676819981401351e-07,
+      "minAnkleSeparationMetres": 0.194619283711028,
+      "supportAnkleHeightRangeMetres": 9.550899267196655e-05,
+      "maxGripErrorMetres": 0.0,
+      "maxSupportHandErrorMetres": 2.0914776396182476e-07
+    },
+    "strafe_left": {
+      "samples": 86,
+      "meanSupportSlipPxPerSecond": 1.3680781206792985,
+      "maxSupportSlipPxPerSecond": 4.978601324003049,
+      "loopAnkleErrorMetres": 0.0,
+      "maxBoneLengthVariationMetres": 1.189205917739855e-06,
+      "minAnkleSeparationMetres": 0.22121717079793615,
+      "supportAnkleHeightRangeMetres": 3.929436206817627e-05,
+      "maxGripErrorMetres": 0.0,
+      "maxSupportHandErrorMetres": 2.0914776396182476e-07
+    },
+    "strafe_right": {
+      "samples": 86,
+      "meanSupportSlipPxPerSecond": 1.3680928170635391,
+      "maxSupportSlipPxPerSecond": 4.980373475902546,
+      "loopAnkleErrorMetres": 0.0,
+      "maxBoneLengthVariationMetres": 1.1429634547699408e-06,
+      "minAnkleSeparationMetres": 0.22121715816795906,
+      "supportAnkleHeightRangeMetres": 3.906339406967163e-05,
+      "maxGripErrorMetres": 0.0,
+      "maxSupportHandErrorMetres": 2.0914776396182476e-07
+    }
+  },
+  "baselineMetrics": {
+    "forward": {
+      "samples": 86,
+      "meanSupportSlipPxPerSecond": 0.6326613235358465,
+      "maxSupportSlipPxPerSecond": 1.8965274322682035,
+      "loopAnkleErrorMetres": 0.0,
+      "maxBoneLengthVariationMetres": 1.04469838307919e-06,
+      "minAnkleSeparationMetres": 0.2417871912371353,
+      "supportAnkleHeightRangeMetres": 9.573251008987427e-05,
+      "maxGripErrorMetres": 0.0,
+      "maxSupportHandErrorMetres": 2.0914776396182476e-07
+    },
+    "backward": {
+      "samples": 86,
+      "meanSupportSlipPxPerSecond": 629.975894825303,
+      "maxSupportSlipPxPerSecond": 631.3974384721505,
+      "loopAnkleErrorMetres": 0.0,
+      "maxBoneLengthVariationMetres": 1.04469838307919e-06,
+      "minAnkleSeparationMetres": 0.2417871912371353,
+      "supportAnkleHeightRangeMetres": 9.573251008987427e-05,
+      "maxGripErrorMetres": 0.0,
+      "maxSupportHandErrorMetres": 2.0914776396182476e-07
+    },
+    "strafe_left": {
+      "samples": 86,
+      "meanSupportSlipPxPerSecond": 445.47005992267873,
+      "maxSupportSlipPxPerSecond": 446.26341891589095,
+      "loopAnkleErrorMetres": 0.0,
+      "maxBoneLengthVariationMetres": 1.04469838307919e-06,
+      "minAnkleSeparationMetres": 0.2417871912371353,
+      "supportAnkleHeightRangeMetres": 9.573251008987427e-05,
+      "maxGripErrorMetres": 0.0,
+      "maxSupportHandErrorMetres": 2.0914776396182476e-07
+    },
+    "strafe_right": {
+      "samples": 86,
+      "meanSupportSlipPxPerSecond": 445.45111396113356,
+      "maxSupportSlipPxPerSecond": 446.9686615133101,
+      "loopAnkleErrorMetres": 0.0,
+      "maxBoneLengthVariationMetres": 1.04469838307919e-06,
+      "minAnkleSeparationMetres": 0.2417871912371353,
+      "supportAnkleHeightRangeMetres": 9.573251008987427e-05,
+      "maxGripErrorMetres": 0.0,
+      "maxSupportHandErrorMetres": 2.0914776396182476e-07
+    }
+  }
+}

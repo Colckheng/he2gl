@@ -1,0 +1,2309 @@
+{
+  "checks": 384,
+  "rows": [
+    {
+      "key": "run/right/right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 1.4600096599955427e-07
+    },
+    {
+      "key": "run/right/right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 8.429369702178807e-08
+    },
+    {
+      "key": "run/right/right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 8.429369702178807e-08
+    },
+    {
+      "key": "shoot/right/right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/right/right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/right/right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "run/right/up_right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 8.429369702178807e-08
+    },
+    {
+      "key": "run/right/up_right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 8.429369702178807e-08
+    },
+    {
+      "key": "run/right/up_right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 8.429369702178807e-08
+    },
+    {
+      "key": "shoot/right/up_right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/right/up_right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/right/up_right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "run/right/up",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 8.429369702178807e-08
+    },
+    {
+      "key": "run/right/up",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 8.429369702178807e-08
+    },
+    {
+      "key": "run/right/up",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 8.429369702178807e-08
+    },
+    {
+      "key": "shoot/right/up",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/right/up",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/right/up",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "run/right/up_left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 8.429369702178807e-08
+    },
+    {
+      "key": "run/right/up_left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 8.429369702178807e-08
+    },
+    {
+      "key": "run/right/up_left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 8.429369702178807e-08
+    },
+    {
+      "key": "shoot/right/up_left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/right/up_left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/right/up_left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "run/right/left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 8.429369702178807e-08
+    },
+    {
+      "key": "run/right/left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 8.429369702178807e-08
+    },
+    {
+      "key": "run/right/left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 8.429369702178807e-08
+    },
+    {
+      "key": "shoot/right/left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/right/left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/right/left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "run/right/down_left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 8.429369702178807e-08
+    },
+    {
+      "key": "run/right/down_left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 8.429369702178807e-08
+    },
+    {
+      "key": "run/right/down_left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 8.429369702178807e-08
+    },
+    {
+      "key": "shoot/right/down_left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/right/down_left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/right/down_left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "run/right/down",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 8.429369702178807e-08
+    },
+    {
+      "key": "run/right/down",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 8.429369702178807e-08
+    },
+    {
+      "key": "run/right/down",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 8.429369702178807e-08
+    },
+    {
+      "key": "shoot/right/down",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/right/down",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/right/down",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "run/right/down_right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 8.429369702178807e-08
+    },
+    {
+      "key": "run/right/down_right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 8.429369702178807e-08
+    },
+    {
+      "key": "run/right/down_right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 8.429369702178807e-08
+    },
+    {
+      "key": "shoot/right/down_right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/right/down_right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/right/down_right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "run/up_right/right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 6.143906154658885e-08
+    },
+    {
+      "key": "run/up_right/right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 6.143906154658885e-08
+    },
+    {
+      "key": "run/up_right/right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 1.4901161193847656e-08
+    },
+    {
+      "key": "shoot/up_right/right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/up_right/right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/up_right/right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "run/up_right/up_right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 1.4901161193847656e-08
+    },
+    {
+      "key": "run/up_right/up_right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 6.143906154658885e-08
+    },
+    {
+      "key": "run/up_right/up_right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 1.4901161193847656e-08
+    },
+    {
+      "key": "shoot/up_right/up_right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/up_right/up_right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/up_right/up_right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "run/up_right/up",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 1.4901161193847656e-08
+    },
+    {
+      "key": "run/up_right/up",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 6.143906154658885e-08
+    },
+    {
+      "key": "run/up_right/up",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 1.4901161193847656e-08
+    },
+    {
+      "key": "shoot/up_right/up",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/up_right/up",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/up_right/up",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "run/up_right/up_left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 1.4901161193847656e-08
+    },
+    {
+      "key": "run/up_right/up_left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 6.143906154658885e-08
+    },
+    {
+      "key": "run/up_right/up_left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 1.4901161193847656e-08
+    },
+    {
+      "key": "shoot/up_right/up_left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/up_right/up_left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/up_right/up_left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "run/up_right/left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 1.4901161193847656e-08
+    },
+    {
+      "key": "run/up_right/left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 6.143906154658885e-08
+    },
+    {
+      "key": "run/up_right/left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 1.4901161193847656e-08
+    },
+    {
+      "key": "shoot/up_right/left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/up_right/left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/up_right/left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "run/up_right/down_left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 1.4901161193847656e-08
+    },
+    {
+      "key": "run/up_right/down_left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 6.143906154658885e-08
+    },
+    {
+      "key": "run/up_right/down_left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 1.4901161193847656e-08
+    },
+    {
+      "key": "shoot/up_right/down_left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/up_right/down_left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/up_right/down_left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "run/up_right/down",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 1.4901161193847656e-08
+    },
+    {
+      "key": "run/up_right/down",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 6.143906154658885e-08
+    },
+    {
+      "key": "run/up_right/down",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 1.4901161193847656e-08
+    },
+    {
+      "key": "shoot/up_right/down",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/up_right/down",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/up_right/down",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "run/up_right/down_right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 1.4901161193847656e-08
+    },
+    {
+      "key": "run/up_right/down_right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 6.143906154658885e-08
+    },
+    {
+      "key": "run/up_right/down_right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 1.4901161193847656e-08
+    },
+    {
+      "key": "shoot/up_right/down_right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/up_right/down_right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/up_right/down_right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "run/up/right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "run/up/right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "run/up/right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/up/right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 6.664001874625056e-08
+    },
+    {
+      "key": "shoot/up/right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/up/right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 6.664001874625056e-08
+    },
+    {
+      "key": "run/up/up_right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "run/up/up_right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "run/up/up_right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/up/up_right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 6.664001874625056e-08
+    },
+    {
+      "key": "shoot/up/up_right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/up/up_right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 6.664001874625056e-08
+    },
+    {
+      "key": "run/up/up",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "run/up/up",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "run/up/up",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/up/up",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 6.664001874625056e-08
+    },
+    {
+      "key": "shoot/up/up",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/up/up",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 6.664001874625056e-08
+    },
+    {
+      "key": "run/up/up_left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "run/up/up_left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "run/up/up_left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/up/up_left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 6.664001874625056e-08
+    },
+    {
+      "key": "shoot/up/up_left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/up/up_left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 6.664001874625056e-08
+    },
+    {
+      "key": "run/up/left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "run/up/left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "run/up/left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/up/left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 6.664001874625056e-08
+    },
+    {
+      "key": "shoot/up/left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/up/left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 6.664001874625056e-08
+    },
+    {
+      "key": "run/up/down_left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "run/up/down_left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "run/up/down_left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/up/down_left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 6.664001874625056e-08
+    },
+    {
+      "key": "shoot/up/down_left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/up/down_left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 6.664001874625056e-08
+    },
+    {
+      "key": "run/up/down",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "run/up/down",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "run/up/down",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/up/down",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 6.664001874625056e-08
+    },
+    {
+      "key": "shoot/up/down",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/up/down",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 6.664001874625056e-08
+    },
+    {
+      "key": "run/up/down_right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "run/up/down_right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "run/up/down_right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/up/down_right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 6.664001874625056e-08
+    },
+    {
+      "key": "shoot/up/down_right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/up/down_right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 6.664001874625056e-08
+    },
+    {
+      "key": "run/up_left/right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 5.960464477539063e-08
+    },
+    {
+      "key": "run/up_left/right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 5.960464477539063e-08
+    },
+    {
+      "key": "run/up_left/right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 1.1920928955078125e-07
+    },
+    {
+      "key": "shoot/up_left/right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/up_left/right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/up_left/right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/up_left/up_right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 1.1920928955078125e-07
+    },
+    {
+      "key": "run/up_left/up_right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 5.960464477539063e-08
+    },
+    {
+      "key": "run/up_left/up_right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 1.1920928955078125e-07
+    },
+    {
+      "key": "shoot/up_left/up_right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/up_left/up_right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/up_left/up_right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/up_left/up",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 1.1920928955078125e-07
+    },
+    {
+      "key": "run/up_left/up",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 5.960464477539063e-08
+    },
+    {
+      "key": "run/up_left/up",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 1.1920928955078125e-07
+    },
+    {
+      "key": "shoot/up_left/up",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/up_left/up",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/up_left/up",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/up_left/up_left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 1.1920928955078125e-07
+    },
+    {
+      "key": "run/up_left/up_left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 5.960464477539063e-08
+    },
+    {
+      "key": "run/up_left/up_left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 1.1920928955078125e-07
+    },
+    {
+      "key": "shoot/up_left/up_left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/up_left/up_left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/up_left/up_left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/up_left/left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 1.1920928955078125e-07
+    },
+    {
+      "key": "run/up_left/left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 5.960464477539063e-08
+    },
+    {
+      "key": "run/up_left/left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 1.1920928955078125e-07
+    },
+    {
+      "key": "shoot/up_left/left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/up_left/left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/up_left/left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/up_left/down_left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 1.1920928955078125e-07
+    },
+    {
+      "key": "run/up_left/down_left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 5.960464477539063e-08
+    },
+    {
+      "key": "run/up_left/down_left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 1.1920928955078125e-07
+    },
+    {
+      "key": "shoot/up_left/down_left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/up_left/down_left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/up_left/down_left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/up_left/down",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 1.1920928955078125e-07
+    },
+    {
+      "key": "run/up_left/down",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 5.960464477539063e-08
+    },
+    {
+      "key": "run/up_left/down",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 1.1920928955078125e-07
+    },
+    {
+      "key": "shoot/up_left/down",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/up_left/down",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/up_left/down",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/up_left/down_right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 1.1920928955078125e-07
+    },
+    {
+      "key": "run/up_left/down_right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 5.960464477539063e-08
+    },
+    {
+      "key": "run/up_left/down_right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 1.1920928955078125e-07
+    },
+    {
+      "key": "shoot/up_left/down_right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/up_left/down_right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/up_left/down_right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/left/right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "run/left/right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "run/left/right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/left/right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/left/right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/left/right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/left/up_right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "run/left/up_right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "run/left/up_right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/left/up_right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/left/up_right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/left/up_right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/left/up",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "run/left/up",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "run/left/up",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/left/up",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/left/up",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/left/up",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/left/up_left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "run/left/up_left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "run/left/up_left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/left/up_left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/left/up_left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/left/up_left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/left/left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "run/left/left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "run/left/left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/left/left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/left/left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/left/left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/left/down_left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "run/left/down_left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "run/left/down_left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/left/down_left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/left/down_left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/left/down_left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/left/down",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "run/left/down",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "run/left/down",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/left/down",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/left/down",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/left/down",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/left/down_right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "run/left/down_right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "run/left/down_right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/left/down_right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/left/down_right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/left/down_right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/down_left/right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 6.143906154658885e-08
+    },
+    {
+      "key": "run/down_left/right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 6.143906154658885e-08
+    },
+    {
+      "key": "run/down_left/right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 1.4901161193847656e-08
+    },
+    {
+      "key": "shoot/down_left/right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/down_left/right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/down_left/right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "run/down_left/up_right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 1.4901161193847656e-08
+    },
+    {
+      "key": "run/down_left/up_right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 6.143906154658885e-08
+    },
+    {
+      "key": "run/down_left/up_right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 1.4901161193847656e-08
+    },
+    {
+      "key": "shoot/down_left/up_right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/down_left/up_right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/down_left/up_right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "run/down_left/up",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 1.4901161193847656e-08
+    },
+    {
+      "key": "run/down_left/up",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 6.143906154658885e-08
+    },
+    {
+      "key": "run/down_left/up",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 1.4901161193847656e-08
+    },
+    {
+      "key": "shoot/down_left/up",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/down_left/up",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/down_left/up",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "run/down_left/up_left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 1.4901161193847656e-08
+    },
+    {
+      "key": "run/down_left/up_left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 6.143906154658885e-08
+    },
+    {
+      "key": "run/down_left/up_left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 1.4901161193847656e-08
+    },
+    {
+      "key": "shoot/down_left/up_left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/down_left/up_left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/down_left/up_left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "run/down_left/left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 1.4901161193847656e-08
+    },
+    {
+      "key": "run/down_left/left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 6.143906154658885e-08
+    },
+    {
+      "key": "run/down_left/left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 1.4901161193847656e-08
+    },
+    {
+      "key": "shoot/down_left/left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/down_left/left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/down_left/left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "run/down_left/down_left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 1.4901161193847656e-08
+    },
+    {
+      "key": "run/down_left/down_left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 6.143906154658885e-08
+    },
+    {
+      "key": "run/down_left/down_left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 1.4901161193847656e-08
+    },
+    {
+      "key": "shoot/down_left/down_left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/down_left/down_left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/down_left/down_left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "run/down_left/down",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 1.4901161193847656e-08
+    },
+    {
+      "key": "run/down_left/down",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 6.143906154658885e-08
+    },
+    {
+      "key": "run/down_left/down",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 1.4901161193847656e-08
+    },
+    {
+      "key": "shoot/down_left/down",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/down_left/down",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/down_left/down",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "run/down_left/down_right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 1.4901161193847656e-08
+    },
+    {
+      "key": "run/down_left/down_right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 6.143906154658885e-08
+    },
+    {
+      "key": "run/down_left/down_right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 1.4901161193847656e-08
+    },
+    {
+      "key": "shoot/down_left/down_right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/down_left/down_right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "shoot/down_left/down_right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 4.2146848510894035e-08
+    },
+    {
+      "key": "run/down/right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 1.0745380149674383e-07
+    },
+    {
+      "key": "run/down/right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 1.0745380149674383e-07
+    },
+    {
+      "key": "run/down/right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 1.0745380149674383e-07
+    },
+    {
+      "key": "shoot/down/right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/down/right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 5.960464477539063e-08
+    },
+    {
+      "key": "shoot/down/right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "run/down/up_right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 1.0745380149674383e-07
+    },
+    {
+      "key": "run/down/up_right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 1.0745380149674383e-07
+    },
+    {
+      "key": "run/down/up_right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 1.0745380149674383e-07
+    },
+    {
+      "key": "shoot/down/up_right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/down/up_right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 5.960464477539063e-08
+    },
+    {
+      "key": "shoot/down/up_right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "run/down/up",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 1.0745380149674383e-07
+    },
+    {
+      "key": "run/down/up",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 1.0745380149674383e-07
+    },
+    {
+      "key": "run/down/up",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 1.0745380149674383e-07
+    },
+    {
+      "key": "shoot/down/up",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/down/up",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 5.960464477539063e-08
+    },
+    {
+      "key": "shoot/down/up",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "run/down/up_left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 1.0745380149674383e-07
+    },
+    {
+      "key": "run/down/up_left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 1.0745380149674383e-07
+    },
+    {
+      "key": "run/down/up_left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 1.0745380149674383e-07
+    },
+    {
+      "key": "shoot/down/up_left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/down/up_left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 5.960464477539063e-08
+    },
+    {
+      "key": "shoot/down/up_left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "run/down/left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 1.0745380149674383e-07
+    },
+    {
+      "key": "run/down/left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 1.0745380149674383e-07
+    },
+    {
+      "key": "run/down/left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 1.0745380149674383e-07
+    },
+    {
+      "key": "shoot/down/left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/down/left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 5.960464477539063e-08
+    },
+    {
+      "key": "shoot/down/left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "run/down/down_left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 1.0745380149674383e-07
+    },
+    {
+      "key": "run/down/down_left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 1.0745380149674383e-07
+    },
+    {
+      "key": "run/down/down_left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 1.0745380149674383e-07
+    },
+    {
+      "key": "shoot/down/down_left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/down/down_left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 5.960464477539063e-08
+    },
+    {
+      "key": "shoot/down/down_left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "run/down/down",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 1.0745380149674383e-07
+    },
+    {
+      "key": "run/down/down",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 1.0745380149674383e-07
+    },
+    {
+      "key": "run/down/down",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 1.0745380149674383e-07
+    },
+    {
+      "key": "shoot/down/down",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/down/down",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 5.960464477539063e-08
+    },
+    {
+      "key": "shoot/down/down",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "run/down/down_right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 1.0745380149674383e-07
+    },
+    {
+      "key": "run/down/down_right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 1.0745380149674383e-07
+    },
+    {
+      "key": "run/down/down_right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 1.0745380149674383e-07
+    },
+    {
+      "key": "shoot/down/down_right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "shoot/down/down_right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 5.960464477539063e-08
+    },
+    {
+      "key": "shoot/down/down_right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 2.9802322387695312e-08
+    },
+    {
+      "key": "run/down_right/right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/down_right/right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/down_right/right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/down_right/right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/down_right/right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/down_right/right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/down_right/up_right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/down_right/up_right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/down_right/up_right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/down_right/up_right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/down_right/up_right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/down_right/up_right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/down_right/up",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/down_right/up",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/down_right/up",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/down_right/up",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/down_right/up",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/down_right/up",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/down_right/up_left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/down_right/up_left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/down_right/up_left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/down_right/up_left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/down_right/up_left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/down_right/up_left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/down_right/left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/down_right/left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/down_right/left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/down_right/left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/down_right/left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/down_right/left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/down_right/down_left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/down_right/down_left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/down_right/down_left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/down_right/down_left",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/down_right/down_left",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/down_right/down_left",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/down_right/down",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/down_right/down",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/down_right/down",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/down_right/down",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/down_right/down",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/down_right/down",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/down_right/down_right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/down_right/down_right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "run/down_right/down_right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/down_right/down_right",
+      "phase": 0,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/down_right/down_right",
+      "phase": 0.5,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    },
+    {
+      "key": "shoot/down_right/down_right",
+      "phase": 1,
+      "ankleError": 0.0,
+      "muzzleError": 0.0
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Runtime config and compatibility manifests are in sync.

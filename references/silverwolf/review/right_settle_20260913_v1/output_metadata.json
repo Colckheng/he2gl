@@ -1,0 +1,42 @@
+[
+  {
+    "path": "references/silverwolf/review/right_settle_20260913_v1/candidate.png",
+    "sha256": "20c9cec067e1888b1c5bd479049ca7bd7b1c1290976aa233eece7c27c155cd90",
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGB",
+    "alpha_extrema": [
+      255,
+      255
+    ],
+    "transparent_fraction": 0.0,
+    "alpha_bboxes": {
+      "1": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "16": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "128": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "255": [
+        0,
+        0,
+        1254,
+        1254
+      ]
+    }
+  }
+]

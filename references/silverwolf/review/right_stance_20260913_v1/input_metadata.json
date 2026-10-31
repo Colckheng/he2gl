@@ -1,0 +1,42 @@
+[
+  {
+    "path": "references/silverwolf/review/right_stance_20260913_v1/input_run_right.png",
+    "sha256": "710be7664d86f2ce28fa5d464dafa6aad5b66aee65268d9655f68baa808b5761",
+    "size": [
+      768,
+      768
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "transparent_fraction": 0.7709079318576388,
+    "alpha_bboxes": {
+      "1": [
+        283,
+        50,
+        691,
+        722
+      ],
+      "16": [
+        288,
+        55,
+        686,
+        697
+      ],
+      "128": [
+        288,
+        56,
+        685,
+        697
+      ],
+      "255": [
+        289,
+        57,
+        684,
+        697
+      ]
+    }
+  }
+]

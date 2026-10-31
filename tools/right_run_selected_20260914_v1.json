@@ -1,0 +1,13 @@
+{
+  "kind": "four-selected-raw-running-candidates",
+  "runtimeModified": false,
+  "visualAccepted": false,
+  "alphaProcessing": "not-authorized-yet; no script masks applied to these new outputs",
+  "neutral": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png",
+  "phases": [
+    {"id":"contact_a","before":"references/silverwolf/review/right_run_rebuild_20260913_v1/contact_a/candidate.png","selected":"references/silverwolf/review/right_run_corrections_20260914_v1/contact_a/candidate.png"},
+    {"id":"passing_a","before":"references/silverwolf/review/right_run_rebuild_20260913_v1/passing_a/candidate.png","selected":"references/silverwolf/review/right_run_corrections_20260914_v1/passing_a/candidate.png"},
+    {"id":"contact_b","before":"references/silverwolf/review/right_run_rebuild_20260913_v1/contact_b/candidate.png","selected":"references/silverwolf/review/right_run_rebuild_20260913_v1/contact_b/candidate.png"},
+    {"id":"passing_b","before":"references/silverwolf/review/right_run_rebuild_20260913_v1/passing_b/candidate.png","selected":"references/silverwolf/review/right_run_corrections_20260914_v1/passing_b/candidate.png"}
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "newImages": 2,
+  "savedFileHashes": {
+    "references\\silverwolf\\review\\right_run_bridge_review_20260914_v1\\README.md": "66144c8b0940004c97d3d81472f7780e90264f628253e88375e8d70378686246",
+    "references/silverwolf/review/right_run_inbetweens_20260914_v1/push_off_near/prompt.md": "1c7c40626e2dffb7f32923cbf8ca2abc386a8029995f853b3d4c5575584b7a81",
+    "references/silverwolf/review/right_run_inbetweens_20260914_v1/flight_far_lead/prompt.md": "5ecb2c965acfaaf86b50cfea57f2523bdec69b8396c0ccb243041e3df93b876c",
+    "references/silverwolf/review/right_run_inbetweens_20260914_v1/push_off_far/prompt.md": "699836d12f8bc7f6d6b61b05058ff9c36cb8a457c15821426b30df2da6ac9978",
+    "tools/test_run_bridge_review.py": "0319d53542d33b78560baf6751472d7cc355419030a83dcb2a1944deeeb22ad6",
+    "docs/plans/2026-09-14-right-run-inbetweens-design.md": "756a440793647cbe687c60e55a3d067d4106c468b27f695b9f748d1ab8a4fd4a",
+    "docs/SILVERWOLF_FOURTEENTH_BATCH_REPORT.md": "147f11b18dd4e3da8d332a8e6e6b3844bcb124d5de63c7936a337a40aab02a65",
+    "docs/SILVERWOLF_POLISH_EXECUTION_PLAN.md": "c5b7d347ea7ac77e60f0489c5009cccad0ae9ff5bb8c785adb5606fa7e8dfd1f",
+    "tools/build_run_bridge_review.py": "5dc55ba5ccd985396aebf0f064120ead1db198e846ce5b26c6a181291ace4e39"
+  },
+  "note": "Service-supplied reset time only. No retry schedule, API fallback, usage-reset credit redemption, or new candidate alpha edit.",
+  "summary": {
+    "failed": [],
+    "checks": 10
+  },
+  "runtimeModified": false,
+  "date": "2026-09-14",
+  "imageServiceResetShanghai": "2026-09-14 16:23:58 +08:00",
+  "checks": [
+    {
+      "id": "review_bundle_unchanged",
+      "failed": [],
+      "files": 13,
+      "pass": true
+    },
+    {
+      "id": "review_input_descriptions_unchanged",
+      "failed": [],
+      "pass": true
+    },
+    {
+      "id": "references/silverwolf/review/right_run_inbetweens_20260914_v1/push_off_near/prompt.md_links",
+      "broken": [],
+      "pass": true
+    },
+    {
+      "id": "references/silverwolf/review/right_run_inbetweens_20260914_v1/flight_far_lead/prompt.md_links",
+      "broken": [],
+      "pass": true
+    },
+    {
+      "id": "references/silverwolf/review/right_run_inbetweens_20260914_v1/push_off_far/prompt.md_links",
+      "broken": [],
+      "pass": true
+    },
+    {
+      "id": "docs/SILVERWOLF_FOURTEENTH_BATCH_REPORT.md_links",
+      "broken": [],
+      "pass": true
+    },
+    {
+      "id": "docs/plans/2026-09-14-right-run-inbetweens-design.md_links",
+      "broken": [],
+      "pass": true
+    },
+    {
+      "id": "docs/SILVERWOLF_POLISH_EXECUTION_PLAN.md_links",
+      "broken": [],
+      "pass": true
+    },
+    {
+      "id": "references\\silverwolf\\review\\right_run_bridge_review_20260914_v1\\README.md_links",
+      "broken": [],
+      "pass": true
+    },
+    {
+      "pngs": 142,
+      "id": "public_still_v14_after_docs",
+      "files": 161,
+      "pass": true
+    }
+  ],
+  "completeRunCycle": false,
+  "kind": "batch14-read-only-closeout"
+}

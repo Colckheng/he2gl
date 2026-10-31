@@ -1,0 +1,30 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "intendedNewPoseCount": 4,
+  "actualNewPoseCount": 2,
+  "runtimeModified": false,
+  "newCandidateScriptAlphaApplied": false,
+  "alphaAuthorization": "Asked asynchronously for at most four new batch-14 candidates; no reply received at generation time. Prior batches remain unchanged.",
+  "records": [
+    {
+      "pose": "push_off_near",
+      "originalGeneratedPath": "C:/Users/hengxing/.codex/generated_images/01a06f96-7106-71e2-ad78-9a58ca620569/exec-de0ee11c-870b-42ef-992e-51bc2b383b20.png",
+      "inputs": ["inputs/passing_a.png", "inputs/contact_b.png"],
+      "inputRoles": ["pose edit target", "upcoming contact clothing and arm reference"],
+      "visualAccepted": false,
+      "observation": "Near strapped leg extends back, boot heel elevated with toe near prior reference plane; far blue-circle knee swings forward. Distinct from prior flat-foot passing pose. Near silver glove advances, but sleeve emblem appears on rear upper arm instead of following near arm. More stride extension and torso rise require fixed-scale review. RGB checkerboard, not genuine alpha."
+    },
+    {
+      "pose": "flight_far_lead",
+      "originalGeneratedPath": "C:/Users/hengxing/.codex/generated_images/01a06f96-7106-71e2-ad78-9a58ca620569/exec-e3adad74-2953-49ef-bcc2-f4d021fc1d5d.png",
+      "inputs": ["push_off_near/candidate.png", "inputs/contact_b.png"],
+      "inputRoles": ["toe-off edit target", "upcoming far-leg contact reference"],
+      "visualAccepted": false,
+      "observation": "Far blue-circle lower leg extends toward next landing; near strapped trailing leg folds back, both boots above prior reference ground. Not just a whole-sprite upward translation. Forward foot reaches farther than next contact; waist/arm/emblem and extent remain unaccepted. RGB checkerboard, not genuine alpha."
+    }
+  ],
+  "missing": [
+    {"pose":"push_off_far","reason":"429 usage_limit_reached; see generation_failure.json","promptSaved":true},
+    {"pose":"flight_near_lead","reason":"not attempted after quota response","promptSaved":false}
+  ]
+}

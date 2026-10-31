@@ -1,0 +1,15 @@
+{
+  "config_check.txt": "c03af2f3d403f491432dfe51f77c760eba1e811d57cfb2673642cea18ee6a35c",
+  "incomplete_eight_slot_layout.png": "504f8fa4a3168a2ff023e208b4ff51157ea2fff2911fbdd76f1e4e2063906af0",
+  "node_tests.tap": "8ea73a7203ff6ec4393daa72acd3b0a04e0c08872d2348c7140ba983b4fcf792",
+  "one_side_bridge.png": "9add9c0c9c2e21dfdbe724428d515a6597c28456ca7a1223469fd6a20a015de7",
+  "one_side_study.gif": "34a33cfa0e0e6000112cf1380cd83b871d5ce3155c8f777156f6625996996e8e",
+  "python_tests.txt": "2f7fb7f36b8e61bc818471a85cf4c36db892e4048ef3b2c161ade8af952d8c81",
+  "report.json": "a7f5437a88c3e3732c5c78bc5e1afea1d2db0eace8be6a3a6cfdfd9fe46ea6f9",
+  "sources/00_inputs_passing_a.png": "8589f545a5cb7318a3863aa3edabead74d4c07bebe8dfa7c61f4daa0ac4e505e",
+  "sources/01_push_off_near_candidate.png": "2530279630e218eb3339b76d9956195b78a731ceb09afb4864f409b8aec71b80",
+  "sources/02_flight_far_lead_candidate.png": "9dc89fee9b84e07b5ee52e6f4ae4d476502432b0e8fc8a616e337c8ce0588e8f",
+  "sources/03_inputs_contact_b.png": "cbff57e85cc2abe57096b49bdf6654cf8c84240358da56ea40e58ae4eb30ba40",
+  "sources/04_inputs_contact_a.png": "8b62b26d3e71fc92e02155919f245167e6b4bf46d893a592c0757a18a657d59f",
+  "sources/05_inputs_passing_b.png": "12da015de785105d42b3c5fc36757e4249c32db6bb2e156c4403ac9cee6062c6"
+}

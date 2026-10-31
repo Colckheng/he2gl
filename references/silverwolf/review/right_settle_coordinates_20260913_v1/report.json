@@ -1,0 +1,25 @@
+{
+  "source": "references\\silverwolf\\review\\right_settle_20260913_v1\\candidate.png",
+  "sha256": "20c9cec067e1888b1c5bd479049ca7bd7b1c1290976aa233eece7c27c155cd90",
+  "regions": {
+    "hair": [
+      320,
+      100,
+      970,
+      560
+    ],
+    "body": [
+      470,
+      440,
+      990,
+      900
+    ],
+    "boots": [
+      390,
+      930,
+      980,
+      1220
+    ]
+  },
+  "purpose": "Coordinate review, RGB only; not an alpha or runtime preview."
+}

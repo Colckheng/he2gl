@@ -1,0 +1,37 @@
+[
+  {
+    "name": "silverwolf_run_down_00_restored_v1.png",
+    "source": "references/silverwolf/generated/run_8dir_v2/frames/silverwolf_run_down_00_v1.png",
+    "before": "public/assets/sprites/silverwolf/run/silverwolf_run_down_00_v1.png",
+    "sha256": "b181260c30a4f5d93ab2f59ec71de75ff4db0e5a2b480da9a22f8460c5c8f28d",
+    "group": "pilot",
+    "region": [[280,680],[700,680],[700,767],[280,767]],
+    "seeds": [[380,740]],
+    "preserve_points": [[430,612],[510,617],[501,704],[490,481]],
+    "offset": [0,-48],
+    "exterior_white_band": 2
+  },
+  {
+    "name": "silverwolf_run_right_00_restored_v1.png",
+    "source": "references/silverwolf/generated/run_8dir_v2/frames/silverwolf_run_right_00_v1.png",
+    "before": "public/assets/sprites/silverwolf/run/silverwolf_run_right_00_v1.png",
+    "sha256": "b13888c571d592f23203ba7671bccda5790b7f2276f15666e75df84bd58bc266",
+    "group": "pilot",
+    "region": [[260,610],[735,610],[735,767],[260,767]],
+    "seeds": [[460,742]],
+    "preserve_points": [[478,598],[590,598],[647,699]],
+    "offset": [0,-48],
+    "exterior_white_band": 2
+  },
+  {
+    "name": "silverwolf_idle_down_00_restored_v1.png",
+    "source": "references/silverwolf/generated/core_directions_v2/silverwolf_body_core_down_v1.png",
+    "sha256": "7c4428f7ebbc6238e568f16f77ad25f839eb3ae27e0670324bc480b2e6940a65",
+    "group": "pilot",
+    "region": [[240,560],[540,560],[540,740],[240,740]],
+    "seeds": [[385,650]],
+    "preserve_points": [[335,572],[439,574],[310,665]],
+    "offset": [0,0],
+    "exterior_white_band": 0
+  }
+]

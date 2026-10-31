@@ -1,0 +1,42 @@
+[
+  {
+    "path": "references/silverwolf/review/idle_breath_candidate_20260908_v2/inhale.png",
+    "sha256": "8b158e5a02a5930c89ccf3c6c953c10feb85b47f84cebd701c86608355f2edb6",
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGB",
+    "alpha_extrema": [
+      255,
+      255
+    ],
+    "transparent_fraction": 0.0,
+    "alpha_bboxes": {
+      "1": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "16": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "128": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "255": [
+        0,
+        0,
+        1254,
+        1254
+      ]
+    }
+  }
+]

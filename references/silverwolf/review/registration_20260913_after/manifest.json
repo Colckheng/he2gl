@@ -1,0 +1,205 @@
+{
+  "configHash": "3e2e4a2edb5f7c2bdf26a04664f3fa4673ac04874372a3d0dd0364b034b50b7c",
+  "files": [
+    {
+      "path": "assets/sprites/silverwolf/idle/silverwolf_idle_right_00_restored_v1.png",
+      "sha256": "162ecb35503a8d268a9de690e5a2148555cff8425d21fd5c1dba3d828f5287b5"
+    },
+    {
+      "path": "assets/sprites/silverwolf/idle/silverwolf_idle_right_00_restored_v1.png",
+      "sha256": "162ecb35503a8d268a9de690e5a2148555cff8425d21fd5c1dba3d828f5287b5"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_right_00_restored_v1.png",
+      "sha256": "710be7664d86f2ce28fa5d464dafa6aad5b66aee65268d9655f68baa808b5761"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_right_01_restored_v1.png",
+      "sha256": "3ce20f447869099f1d12f30be90681ed328413189caf56eef6895d0beb0b9346"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_right_02_restored_v1.png",
+      "sha256": "1d5b253e9943fd45d26b6359af241e3f1f24107e9cae6e24a660c7582c93eb0c"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_right_03_restored_v1.png",
+      "sha256": "d204f46ddd9590e92f5e29c3c9903f8d9b3d463aae9b2a1820485bd3446b30fe"
+    },
+    {
+      "path": "assets/sprites/silverwolf/idle/silverwolf_idle_up_right_00_restored_v1.png",
+      "sha256": "a7ec8072175b56fe16a45de8864b75b9b323d66902d668ef9dd686a4f59e90f7"
+    },
+    {
+      "path": "assets/sprites/silverwolf/idle/silverwolf_idle_up_right_00_restored_v1.png",
+      "sha256": "a7ec8072175b56fe16a45de8864b75b9b323d66902d668ef9dd686a4f59e90f7"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_up_right_00_restored_v1.png",
+      "sha256": "2bb25b9b7c41ea00d5489bbbaf188a206bd4c8ac0ea3b226bf711f47ced514f5"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_up_right_01_restored_v1.png",
+      "sha256": "6523aa09ca9268bf0dfb0956943868b87d1a171d61797964713aa2f1df73b5c1"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_up_right_02_restored_v1.png",
+      "sha256": "9c650cd7802fdec299722434c5d8829c3f3caf643f74f98f3fcfa10064d50e42"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_up_right_03_restored_v1.png",
+      "sha256": "197aef172bc32bbd43dc05c7267f46ae722193cff6aff56914f2636c3a9667b5"
+    },
+    {
+      "path": "assets/sprites/silverwolf/idle/silverwolf_idle_up_00_restored_v1.png",
+      "sha256": "0df7573d88b3f4c88d26fed2e79331336fcfa5efb8137e0704bbfd4eb2955601"
+    },
+    {
+      "path": "assets/sprites/silverwolf/idle/silverwolf_idle_up_00_restored_v1.png",
+      "sha256": "0df7573d88b3f4c88d26fed2e79331336fcfa5efb8137e0704bbfd4eb2955601"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_up_00_restored_v1.png",
+      "sha256": "5c846229e6523223fe816c7fbc67b5ef8caf35657cd984d161e00158e75c8270"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_up_01_restored_v1.png",
+      "sha256": "dbd1c88409dac8787a9f7508c04124f50884a3a049cfd2390094a65272e64085"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_up_02_restored_v1.png",
+      "sha256": "cb5678a742da4829f6484cc3d03b6765153069abfe9709e86c81eb951f050b15"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_up_03_restored_v1.png",
+      "sha256": "448575e04997130e9d91e6de9f210a135ce33d2270900243d55304acd7d4a11d"
+    },
+    {
+      "path": "assets/sprites/silverwolf/idle/silverwolf_idle_up_left_00_restored_v1.png",
+      "sha256": "e2d6d5afd85d6bdfcec7738c007bcb0ddbf9927076314f2f424d03203fd3acf6"
+    },
+    {
+      "path": "assets/sprites/silverwolf/idle/silverwolf_idle_up_left_00_restored_v1.png",
+      "sha256": "e2d6d5afd85d6bdfcec7738c007bcb0ddbf9927076314f2f424d03203fd3acf6"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_up_left_00_restored_v1.png",
+      "sha256": "3dda6b09dc3fe18274ca3af3702637130db8bb8b165808e191c8e8e10f5eeea7"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_up_left_01_restored_v1.png",
+      "sha256": "5b996c107e1d6b448605649442135437ce0d78c1d6806ae9ca315df28ec77759"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_up_left_02_restored_v1.png",
+      "sha256": "abaa26b91cc703819f4e71f4b0437484b42a8c675649a76ad05afeac246d0a09"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_up_left_03_restored_v1.png",
+      "sha256": "5caf00c75e5c8b20846e056b05c7dba474af7954535876d94a9e103585456e77"
+    },
+    {
+      "path": "assets/sprites/silverwolf/idle/silverwolf_idle_left_00_restored_v1.png",
+      "sha256": "774d0dd988b5af6d705f0e89210e76be7fe26475527475a6889f956785c1db56"
+    },
+    {
+      "path": "assets/sprites/silverwolf/idle/silverwolf_idle_left_00_restored_v1.png",
+      "sha256": "774d0dd988b5af6d705f0e89210e76be7fe26475527475a6889f956785c1db56"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_left_00_restored_v1.png",
+      "sha256": "ef2e2e2aa5c066e83dac0bfaad7f0d11b6ba8ae494b47c9f79c8e3a8740a7553"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_left_01_restored_v1.png",
+      "sha256": "b59916c79e57e0a19d5e82e40b6f4c88edce9914e10e514899d79c4ac4cfe9b9"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_left_02_restored_v1.png",
+      "sha256": "00ef3b77e0a78eb39767565b1eadf7b17fcaae152e63524c0e68a45f1045b1e5"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_left_03_restored_v1.png",
+      "sha256": "c9b18e7e83fd3396f089643462db5d370cd732067ef3071462cbe1318631508c"
+    },
+    {
+      "path": "assets/sprites/silverwolf/idle/silverwolf_idle_down_left_00_restored_v1.png",
+      "sha256": "c2d213fbcce24f8462b4158bf3b4f97a8a41169400a59883ab317cd2cd673b5b"
+    },
+    {
+      "path": "assets/sprites/silverwolf/idle/silverwolf_idle_down_left_00_restored_v1.png",
+      "sha256": "c2d213fbcce24f8462b4158bf3b4f97a8a41169400a59883ab317cd2cd673b5b"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_down_left_00_restored_v1.png",
+      "sha256": "cbbf9b6a4d82a5335a3d246029b939215d8ed9943db075117b093acf452a7624"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_down_left_01_restored_v1.png",
+      "sha256": "0efa89b54d599aa78ade1a5d43403002177d3bd2157645fa8a751d92780aefc2"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_down_left_02_restored_v1.png",
+      "sha256": "ffe6b9f51ef1cd5d0863143235312208e6dd66afcbb849aa1606a8543c3f1cbc"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_down_left_03_restored_v1.png",
+      "sha256": "0fcd47c71fa1481614889d8e88ed9ef73c744d7092a2c1c7057aec236eeed1d5"
+    },
+    {
+      "path": "assets/sprites/silverwolf/idle/silverwolf_idle_down_00_restored_v1.png",
+      "sha256": "402f8f8a7ecd9eaa9acbe17ca698b257f5f82551b188d65c011d0b2e77e402a4"
+    },
+    {
+      "path": "assets/sprites/silverwolf/idle/silverwolf_idle_down_00_restored_v1.png",
+      "sha256": "402f8f8a7ecd9eaa9acbe17ca698b257f5f82551b188d65c011d0b2e77e402a4"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_down_00_restored_v1.png",
+      "sha256": "74060b3bfda6fb45dc20529384dde5ff4dd878666f2d10ce6ccc26b683d0ee75"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_down_01_restored_v1.png",
+      "sha256": "07d5d6b89a874f4ad77ff00073cf2f9277bd53874d896d9fb722e6faf2ab0c19"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_down_02_restored_v1.png",
+      "sha256": "fabac42030803bad8e1b67f827900b05b9cf3963e99cf39d68fb882b308210bb"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_down_03_restored_v1.png",
+      "sha256": "80486be9378465adbd1e557e68194224f989e067fa3bc62cd6d8f1023a7b70c0"
+    },
+    {
+      "path": "assets/sprites/silverwolf/idle/silverwolf_idle_down_right_00_restored_v1.png",
+      "sha256": "80c253dd2083af23e4d319c6fc9191977eaead2f9022529f85750f9ae0b966ba"
+    },
+    {
+      "path": "assets/sprites/silverwolf/idle/silverwolf_idle_down_right_00_v1.png",
+      "sha256": "17221cb698116909e3bf00c7afc63b0074b47d264cb40055592e1a043acff266"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_down_right_00_v2.png",
+      "sha256": "b52c370eff5c04481f8166a21d0a87516e046a3aeb37661db39ab0899396bd62"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_down_right_01_v2.png",
+      "sha256": "a909f8573b12effba19292de87e95b308212c0ecaa06d8e368d5a0deda0801ca"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_down_right_02_v2.png",
+      "sha256": "3e6982551654646b35faad594ed8716ef468398519c06f20a04943afec10da0a"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_down_right_03_v2.png",
+      "sha256": "97dd70a81d25b0dd997aff260981a25182b2575297a50d1dd2996bf3d147aa85"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_down_right_04_v2.png",
+      "sha256": "7962aee9438c23a8d9c22e49201257e9f76e814de1e4a7ac13077a37429a1e11"
+    },
+    {
+      "path": "assets/sprites/silverwolf/run/silverwolf_run_down_right_05_v2.png",
+      "sha256": "a82faaa254d41c0fe8e83b6f377d81615688b402ec6db4410e7ef0fa1b46206b"
+    }
+  ]
+}

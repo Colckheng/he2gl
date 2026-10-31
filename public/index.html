@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>霓虹中继站 · 银狼行动</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./relay.css">
+  <link rel="stylesheet" href="./combat-feedback.css">
+</head>
+<body>
+  <main><div id="game-root" tabindex="-1" aria-label="霓虹中继站：WASD 移动，鼠标瞄准，左键攻击，Shift 冲刺，E 交互"></div></main>
+  <div class="relay-vignette"></div>
+  <header id="relay-hud" hidden>
+    <div><div class="relay-id"><div class="relay-mark"><span>✧</span></div><div><small>SILVER WOLF / 07</small><strong>霓虹中继站</strong></div></div>
+      <div class="relay-hp-row">生命 <strong id="relay-hp">100</strong> / 100</div><div id="relay-health" role="progressbar" aria-label="生命值" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><div id="relay-health-fill"></div></div>
+    </div>
+    <section class="relay-objective-box" aria-label="当前任务"><small id="relay-stage">01 / 接入</small><strong id="relay-objective">前往中央终端</strong><p id="relay-detail">沿青色导线前进</p><div id="relay-upload" hidden><div id="relay-upload-fill"></div></div></section>
+    <div class="relay-status" data-game-ui><div><small>行动时间</small><output id="relay-timer">00:00</output></div><button id="relay-help" type="button" aria-label="暂停并查看按键帮助">?</button><button id="relay-pause" type="button">暂停</button></div>
+  </header>
+  <footer id="relay-keys" hidden><div class="relay-key-list"><span><kbd>WASD</kbd>移动</span><span><kbd>鼠标</kbd>瞄准 · 左键射击</span><span><kbd>Shift</kbd><span id="relay-dash">冲刺就绪</span></span><span><kbd>E</kbd>交互</span><span><kbd>Esc</kbd>暂停</span></div><div class="relay-weapon">脉冲步枪 / PRIMARY<small>∞ 无限能量 · 无需换弹</small></div></footer>
+  <div id="relay-prompt" hidden><kbd>E</kbd> 启动中继终端</div>
+  <div id="relay-toast" role="status" hidden></div>
+  <section id="relay-modal" role="dialog" aria-modal="true" aria-labelledby="relay-title" data-game-ui>
+    <div class="relay-modal-card">
+      <div class="relay-brief"><span id="relay-kicker" class="relay-kicker">OPERATION 07 / 单人任务</span><h1 id="relay-title">霓虹中继站</h1><div class="relay-decor-line"></div><p id="relay-description">接管中央终端，挡住无人机的反扑。数据上传完成后，前往北侧平台撤离。</p>
+        <div id="relay-briefing"><div class="relay-step"><b>01</b>接入终端</div><div class="relay-step"><b>02</b>抵御入侵</div><div class="relay-step"><b>03</b>安全撤离</div></div>
+        <p id="relay-result" hidden></p>
+        <div class="relay-modal-actions"><button id="relay-primary" type="button" disabled>正在加载角色…</button><a class="relay-training" href="./training.html">动作训练场 ↗</a></div>
+      </div>
+      <aside class="relay-right"><div class="relay-schematic" aria-label="路线示意：入口，中央中继，北侧撤离"><div class="relay-route"></div><span class="relay-node node-a">01 / ENTRY</span><span class="relay-node node-b">02 / RELAY</span><span class="relay-node node-c">03 / EXIT</span><span class="relay-map-caption">SECTOR 07 · ROUTE SCHEMATIC</span></div>
+        <div id="relay-controls"><h2>行动须知</h2><div class="relay-controls-grid"><span><kbd>WASD</kbd> / 方向键移动</span><span><kbd>鼠标</kbd>瞄准</span><span><kbd>左键</kbd> / 空格射击</span><span><kbd>Shift</kbd>冲刺躲避</span><span><kbd>E</kbd>靠近终端交互</span><span><kbd>Esc</kbd>暂停 / 继续</span></div><p class="relay-limit">红色瞄准线是攻击预警，利用设备掩护并保持移动。步枪能量无限，冲刺不是无敌。当前支持键盘与鼠标。</p></div>
+        <section id="feedback-mission-settings" class="feedback-settings" data-feedback-panel data-game-ui aria-labelledby="feedback-mission-title">
+          <h2 id="feedback-mission-title">声音与画面</h2>
+          <div class="feedback-grid">
+            <label class="feedback-slider" for="feedback-volume">音量<output id="feedback-volume-value" for="feedback-volume">45%</output><input id="feedback-volume" data-feedback-setting="volume" type="range" min="0" max="100" step="1" value="45"></label>
+            <label class="feedback-slider" for="feedback-intensity">反馈强度<output id="feedback-intensity-value" for="feedback-intensity">55%</output><input id="feedback-intensity" data-feedback-setting="intensity" type="range" min="0" max="100" step="1" value="55"></label>
+            <label class="feedback-check"><input id="feedback-muted" data-feedback-setting="muted" type="checkbox">静音</label>
+            <label class="feedback-check"><input id="feedback-shake" data-feedback-setting="shake" type="checkbox">画面轻震</label>
+          </div>
+          <p class="feedback-note">设置自动保存，暂停时也可调整。</p>
+        </section>
+        <span id="relay-short-label">一次短途行动，一条清晰目标。</span>
+      </aside>
+    </div>
+  </section>
+  <noscript>请启用 JavaScript 后试玩。</noscript>
+  <script src="./vendor/phaser.min.js"></script>
+  <script src="./assets/data/silverwolf_runtime_v1.js"></script>
+  <script src="./assets/data/silverwolf_3d_actions.js"></script>
+  <script src="./assets/data/silverwolf_relative_gaits.js"></script>
+  <script src="./character-3d.js"></script>
+  <script src="./action-rules.js"></script>
+  <script src="./aim-input.js"></script>
+  <script src="./body-animation.js"></script>
+  <script src="./action-timeline.js"></script>
+  <script src="./replay-rules.js"></script>
+  <script src="./lab-motion.js"></script>
+  <script src="./relay-rules.js"></script>
+  <script src="./drone-combat.js"></script>
+  <script src="./relay-ui.js"></script>
+  <script src="./relay-scene.js"></script>
+  <script src="./combat-feedback.js"></script>
+  <script src="./game.js"></script>
+</body>
+</html>

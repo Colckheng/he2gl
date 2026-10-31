@@ -1,0 +1,138 @@
+{
+  "createdAt": "2026-09-13T03:07:58.990Z",
+  "scope": "Same public build; snapshot plus actual test evidence. No visual acceptance promotion.",
+  "checks": [
+    {
+      "id": "player_experience_20260913_v1:complete_and_passed",
+      "pass": true
+    },
+    {
+      "id": "player_experience_20260913_v1:source_hashes_match_current",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "player_feedback_events_20260913_v1:complete_and_passed",
+      "pass": true
+    },
+    {
+      "id": "player_feedback_events_20260913_v1:source_hashes_match_current",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "player_feedback_lab_20260913_v1:complete_and_passed",
+      "pass": true
+    },
+    {
+      "id": "player_feedback_lab_20260913_v1:source_hashes_match_current",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "player_feedback_travel_20260913_v1:complete_and_passed",
+      "pass": true
+    },
+    {
+      "id": "player_feedback_travel_20260913_v1:source_hashes_match_current",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "player_feedback_motion_20260913_v2:complete_and_passed",
+      "pass": true
+    },
+    {
+      "id": "player_feedback_motion_20260913_v2:source_hashes_match_current",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "frozen_baseline_passed",
+      "pass": true
+    },
+    {
+      "id": "entire_snapshot_integrity",
+      "pass": true,
+      "detail": {
+        "files": 235,
+        "broken": []
+      }
+    },
+    {
+      "id": "current_public_matches_frozen_version",
+      "pass": true,
+      "detail": {
+        "files": 161
+      }
+    },
+    {
+      "id": "asset_recovery_checks_passed",
+      "pass": true
+    },
+    {
+      "id": "saved_node_tests_passed",
+      "pass": true
+    },
+    {
+      "id": "saved_python_tests_passed",
+      "pass": true
+    }
+  ],
+  "evidence": [
+    {
+      "file": "references/silverwolf/review/player_experience_20260913_v1/report.json",
+      "sha256": "4bfdba3493ee630f9902b0beb01899debece46642defb2ac5a9f9311d79dac56",
+      "checks": 66
+    },
+    {
+      "file": "references/silverwolf/review/player_feedback_events_20260913_v1/report.json",
+      "sha256": "76f9775525ff50ff9c50eae5f32d759697b7e861485872ceacedd5aa15b59cab",
+      "checks": 46
+    },
+    {
+      "file": "references/silverwolf/review/player_feedback_lab_20260913_v1/report.json",
+      "sha256": "93e7dc85b6d35a1979af44ff2c67d506d42e44afeeec5b6404c3deb986c2409b",
+      "checks": 46
+    },
+    {
+      "file": "references/silverwolf/review/player_feedback_travel_20260913_v1/report.json",
+      "sha256": "ca5db42fb782f1f80870f25bf11dfbd0c2790400ca488bd24ba68cca7a2eea3b",
+      "checks": 62
+    },
+    {
+      "file": "references/silverwolf/review/player_feedback_motion_20260913_v2/report.json",
+      "sha256": "576772a81c94dbb4431e13ce210a733c3b98cde353543c7fc21452a8ef4eb2e7",
+      "checks": 46
+    },
+    {
+      "file": "references/silverwolf/review/player_asset_restore_20260913_v2/audit.json",
+      "sha256": "3e93bb5fd7604874028f1957bad48709486066bbdfa4e9ef496f6b16888e990d",
+      "checks": 138
+    },
+    {
+      "file": "references/silverwolf/review/player_experience_20260913_v1/node_tests.tap",
+      "sha256": "000de730362194efa471250d6ab69f2596f6d8e3794119e29ef9120e561d6467"
+    },
+    {
+      "file": "references/silverwolf/review/player_experience_20260913_v1/python_tests_v2.txt",
+      "sha256": "977d43c4e489e3cb8aeee59a2a1e7c1ee6408d1974c8e1a34a0cf51d858d8095"
+    },
+    {
+      "file": "references/silverwolf/review/polish_runtime_20260913_v13/baseline.json",
+      "sha256": "0d3a33be8f0ae76c9252ef54e76842c2d4234ae0720d0a970a20c396f31c62cd"
+    },
+    {
+      "file": "references/silverwolf/review/polish_runtime_20260913_v13/snapshot_manifest.json",
+      "sha256": "3698b8c58b27eeb6273745efc550eec23c278eed7e1de9d6780633d165c956f7"
+    }
+  ],
+  "summary": {
+    "checks": 16,
+    "failed": [],
+    "browserChecks": 348,
+    "nodeTests": 40,
+    "pythonTests": 24,
+    "assetChecks": 138
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "checks": [
+    {
+      "action": "idle_armed_primary",
+      "view": "down",
+      "loaded": true
+    },
+    {
+      "action": "idle_armed_primary",
+      "view": "right",
+      "loaded": true
+    },
+    {
+      "action": "idle_armed_primary",
+      "view": "down_right",
+      "loaded": true
+    },
+    {
+      "action": "idle_armed_primary",
+      "view": "up",
+      "loaded": true
+    },
+    {
+      "action": "aim_hold_primary",
+      "view": "down",
+      "loaded": true
+    },
+    {
+      "action": "aim_hold_primary",
+      "view": "right",
+      "loaded": true
+    },
+    {
+      "action": "aim_hold_primary",
+      "view": "down_right",
+      "loaded": true
+    },
+    {
+      "action": "aim_hold_primary",
+      "view": "up",
+      "loaded": true
+    }
+  ],
+  "zoom": true,
+  "errors": []
+}

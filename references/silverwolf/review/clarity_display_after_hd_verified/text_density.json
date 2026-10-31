@@ -1,0 +1,170 @@
+[
+  {
+    "protocol": "file",
+    "density": 2,
+    "pass": true,
+    "dpr": 2,
+    "canvasWidth": 2880,
+    "texts": [
+      {
+        "styleResolution": 2,
+        "textureResolution": 2,
+        "width": 98,
+        "renderedWorldWidth": 98
+      },
+      {
+        "styleResolution": 2,
+        "textureResolution": 2,
+        "width": 12,
+        "renderedWorldWidth": 12
+      }
+    ]
+  },
+  {
+    "protocol": "file",
+    "density": 1,
+    "pass": true,
+    "dpr": 1,
+    "canvasWidth": 1440,
+    "texts": [
+      {
+        "styleResolution": 1,
+        "textureResolution": 1,
+        "width": 98,
+        "renderedWorldWidth": 98
+      },
+      {
+        "styleResolution": 1,
+        "textureResolution": 1,
+        "width": 12,
+        "renderedWorldWidth": 12
+      }
+    ]
+  },
+  {
+    "protocol": "file",
+    "density": 1.25,
+    "pass": true,
+    "dpr": 1.25,
+    "canvasWidth": 1800,
+    "texts": [
+      {
+        "styleResolution": 1.25,
+        "textureResolution": 1.25,
+        "width": 98,
+        "renderedWorldWidth": 98
+      },
+      {
+        "styleResolution": 1.25,
+        "textureResolution": 1.25,
+        "width": 12,
+        "renderedWorldWidth": 12
+      }
+    ]
+  },
+  {
+    "protocol": "file",
+    "density": 2,
+    "pass": true,
+    "dpr": 2,
+    "canvasWidth": 2880,
+    "texts": [
+      {
+        "styleResolution": 2,
+        "textureResolution": 2,
+        "width": 98,
+        "renderedWorldWidth": 98
+      },
+      {
+        "styleResolution": 2,
+        "textureResolution": 2,
+        "width": 12,
+        "renderedWorldWidth": 12
+      }
+    ]
+  },
+  {
+    "protocol": "http",
+    "density": 2,
+    "pass": true,
+    "dpr": 2,
+    "canvasWidth": 2880,
+    "texts": [
+      {
+        "styleResolution": 2,
+        "textureResolution": 2,
+        "width": 98,
+        "renderedWorldWidth": 98
+      },
+      {
+        "styleResolution": 2,
+        "textureResolution": 2,
+        "width": 12,
+        "renderedWorldWidth": 12
+      }
+    ]
+  },
+  {
+    "protocol": "http",
+    "density": 1,
+    "pass": true,
+    "dpr": 1,
+    "canvasWidth": 1440,
+    "texts": [
+      {
+        "styleResolution": 1,
+        "textureResolution": 1,
+        "width": 98,
+        "renderedWorldWidth": 98
+      },
+      {
+        "styleResolution": 1,
+        "textureResolution": 1,
+        "width": 12,
+        "renderedWorldWidth": 12
+      }
+    ]
+  },
+  {
+    "protocol": "http",
+    "density": 1.25,
+    "pass": true,
+    "dpr": 1.25,
+    "canvasWidth": 1800,
+    "texts": [
+      {
+        "styleResolution": 1.25,
+        "textureResolution": 1.25,
+        "width": 98,
+        "renderedWorldWidth": 98
+      },
+      {
+        "styleResolution": 1.25,
+        "textureResolution": 1.25,
+        "width": 12,
+        "renderedWorldWidth": 12
+      }
+    ]
+  },
+  {
+    "protocol": "http",
+    "density": 2,
+    "pass": true,
+    "dpr": 2,
+    "canvasWidth": 2880,
+    "texts": [
+      {
+        "styleResolution": 2,
+        "textureResolution": 2,
+        "width": 98,
+        "renderedWorldWidth": 98
+      },
+      {
+        "styleResolution": 2,
+        "textureResolution": 2,
+        "width": 12,
+        "renderedWorldWidth": 12
+      }
+    ]
+  }
+]

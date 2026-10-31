@@ -1,0 +1,34 @@
+[
+  {
+    "path": "public/training-session.js",
+    "sha256": "50FBA57A801CE89D9C64BC853B05A9B00EBEEC474915736FCE7AF1EDC1214BD2"
+  },
+  {
+    "path": "public/training-session.css",
+    "sha256": "EB03DC273120E350FB64CC8CE26E5F980607EB4690E23D00EA63941641E743B7"
+  },
+  {
+    "path": "public/training-environment.js",
+    "sha256": "6A211AFA134442B33E3F729BDDB837A188BC5015E25792BD8FA523C844B4A0CD"
+  },
+  {
+    "path": "public/training.html",
+    "sha256": "9323F1DA41FA9AB42F503F4E3A0E67A49A12CA237FE098CA4122AFADD10EE9AB"
+  },
+  {
+    "path": "public/player-ui.js",
+    "sha256": "BE28088CC28D7B111EF08631D0910AA84495D5E1BE0112565532D1C419684914"
+  },
+  {
+    "path": "public/action-lab.js",
+    "sha256": "43CBBEDBF25E4DBC2B6FBEE859F181F15D7FB4B1296E0398C686147B60054E80"
+  },
+  {
+    "path": "tools/test_training_session.cjs",
+    "sha256": "480DB4B864C2DF18F81F6DB70C8C1E6FC1F26A763CA5B516D28382DD966DDBA2"
+  },
+  {
+    "path": "tools/test_training_challenge_browser.cjs",
+    "sha256": "996A202A9D00752AA7CC016597A07762E6D10B37F327111E9329F5B131A97EDC"
+  }
+]

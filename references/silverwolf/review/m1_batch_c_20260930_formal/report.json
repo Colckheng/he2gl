@@ -1,0 +1,1927 @@
+{
+  "created": "2026-09-30T06:47:13.799Z",
+  "scope": "M1-04 real CDP keyboard and pointer; file protocol; 64 pairs on training and mission, run and shoot_run.",
+  "fixtures": "Between cases only: body.reset, footBefore/locomotionPosition synchronization, camera.centerOn. Warm matrix cases use real asset cache requests; cold loading measured separately. No controller, phase, timing, collision or input-state patches. Helper fixes Math.random seed only.",
+  "timing": "Each warm pair has 160ms run, 160ms shoot, 50ms release-fire, 120ms release-move observation. CDP/asset loading overhead is additional. Browser samples are not a device performance benchmark.",
+  "pages": [
+    {
+      "entry": "index",
+      "checks": [
+        {
+          "id": "right/right/run",
+          "pass": true,
+          "evidence": {
+            "samples": 11,
+            "actions": [
+              "run_armed_primary"
+            ],
+            "desired": [
+              "swrel_run_right_right"
+            ],
+            "displayed": [
+              "swrel_run_right_right"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "right/right/shoot",
+          "pass": true,
+          "evidence": {
+            "samples": 21,
+            "actions": [
+              "shoot_run_primary"
+            ],
+            "desired": [
+              "swrel_shoot_right_right"
+            ],
+            "displayed": [
+              "swrel_shoot_right_right"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "right/right/distance_phase",
+          "pass": true,
+          "evidence": {
+            "samples": 44,
+            "maxError": 0
+          }
+        },
+        {
+          "id": "right/right/registration",
+          "pass": true,
+          "evidence": {
+            "samples": 56,
+            "source": [
+              768,
+              768
+            ],
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "collider": [
+              35.2,
+              41.6
+            ]
+          }
+        },
+        {
+          "id": "right/right/authored_stop",
+          "pass": true,
+          "evidence": {
+            "samples": 10,
+            "clips": [
+              "swrel_stop_right_right"
+            ],
+            "lastAction": "idle_armed_primary"
+          }
+        },
+        {
+          "id": "right/down_right/run",
+          "pass": true,
+          "evidence": {
+            "samples": 14,
+            "actions": [
+              "run_armed_primary"
+            ],
+            "desired": [
+              "swrel_run_right_down_right"
+            ],
+            "displayed": [
+              "swrel_run_right_down_right"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "right/down_right/shoot",
+          "pass": true,
+          "evidence": {
+            "samples": 21,
+            "actions": [
+              "shoot_run_primary"
+            ],
+            "desired": [
+              "swrel_shoot_right_down_right"
+            ],
+            "displayed": [
+              "swrel_shoot_right_down_right"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "right/down_right/distance_phase",
+          "pass": true,
+          "evidence": {
+            "samples": 52,
+            "maxError": 1.1102230246251565e-16
+          }
+        },
+        {
+          "id": "right/down_right/registration",
+          "pass": true,
+          "evidence": {
+            "samples": 70,
+            "source": [
+              768,
+              768
+            ],
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "collider": [
+              35.2,
+              41.6
+            ]
+          }
+        },
+        {
+          "id": "right/down_right/authored_stop",
+          "pass": false,
+          "evidence": {
+            "samples": 15,
+            "clips": [
+              "swrel_stop_right_right"
+            ],
+            "lastAction": "idle_armed_primary"
+          }
+        },
+        {
+          "id": "right/down/run",
+          "pass": true,
+          "evidence": {
+            "samples": 17,
+            "actions": [
+              "run_armed_primary"
+            ],
+            "desired": [
+              "swrel_run_right_down"
+            ],
+            "displayed": [
+              "swrel_run_right_down"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "right/down/shoot",
+          "pass": true,
+          "evidence": {
+            "samples": 19,
+            "actions": [
+              "shoot_run_primary"
+            ],
+            "desired": [
+              "swrel_shoot_right_down"
+            ],
+            "displayed": [
+              "swrel_shoot_right_down"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "right/down/distance_phase",
+          "pass": true,
+          "evidence": {
+            "samples": 50,
+            "maxError": 5.551115123125783e-17
+          }
+        },
+        {
+          "id": "right/down/registration",
+          "pass": true,
+          "evidence": {
+            "samples": 60,
+            "source": [
+              768,
+              768
+            ],
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "collider": [
+              35.2,
+              41.6
+            ]
+          }
+        },
+        {
+          "id": "right/down/authored_stop",
+          "pass": true,
+          "evidence": {
+            "samples": 8,
+            "clips": [
+              "swrel_stop_right_down"
+            ],
+            "lastAction": "idle_armed_primary"
+          }
+        },
+        {
+          "id": "right/down_left/run",
+          "pass": true,
+          "evidence": {
+            "samples": 17,
+            "actions": [
+              "run_armed_primary"
+            ],
+            "desired": [
+              "swrel_run_right_down_left"
+            ],
+            "displayed": [
+              "swrel_run_right_down_left"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "right/down_left/shoot",
+          "pass": true,
+          "evidence": {
+            "samples": 16,
+            "actions": [
+              "shoot_run_primary"
+            ],
+            "desired": [
+              "swrel_shoot_right_down_left"
+            ],
+            "displayed": [
+              "swrel_shoot_right_down_left"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "right/down_left/distance_phase",
+          "pass": true,
+          "evidence": {
+            "samples": 45,
+            "maxError": 1.1102230246251565e-16
+          }
+        },
+        {
+          "id": "right/down_left/registration",
+          "pass": true,
+          "evidence": {
+            "samples": 52,
+            "source": [
+              768,
+              768
+            ],
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "collider": [
+              35.2,
+              41.6
+            ]
+          }
+        },
+        {
+          "id": "right/down_left/authored_stop",
+          "pass": true,
+          "evidence": {
+            "samples": 5,
+            "clips": [
+              "swrel_stop_right_down_left"
+            ],
+            "lastAction": "idle_armed_primary"
+          }
+        },
+        {
+          "id": "right/left/run",
+          "pass": true,
+          "evidence": {
+            "samples": 17,
+            "actions": [
+              "run_armed_primary"
+            ],
+            "desired": [
+              "swrel_run_right_left"
+            ],
+            "displayed": [
+              "swrel_run_right_left"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "right/left/shoot",
+          "pass": true,
+          "evidence": {
+            "samples": 17,
+            "actions": [
+              "shoot_run_primary"
+            ],
+            "desired": [
+              "swrel_shoot_right_left"
+            ],
+            "displayed": [
+              "swrel_shoot_right_left"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "right/left/distance_phase",
+          "pass": true,
+          "evidence": {
+            "samples": 45,
+            "maxError": 2.7755575615628914e-17
+          }
+        },
+        {
+          "id": "right/left/registration",
+          "pass": true,
+          "evidence": {
+            "samples": 55,
+            "source": [
+              768,
+              768
+            ],
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "collider": [
+              35.2,
+              41.6
+            ]
+          }
+        },
+        {
+          "id": "right/left/authored_stop",
+          "pass": true,
+          "evidence": {
+            "samples": 8,
+            "clips": [
+              "swrel_stop_right_left"
+            ],
+            "lastAction": "idle_armed_primary"
+          }
+        },
+        {
+          "id": "right/up_left/run",
+          "pass": true,
+          "evidence": {
+            "samples": 3,
+            "actions": [
+              "run_armed_primary"
+            ],
+            "desired": [
+              "swrel_run_right_up_left"
+            ],
+            "displayed": [
+              "swrel_run_right_up_left"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "right/up_left/shoot",
+          "pass": true,
+          "evidence": {
+            "samples": 21,
+            "actions": [
+              "shoot_run_primary"
+            ],
+            "desired": [
+              "swrel_shoot_right_up_left"
+            ],
+            "displayed": [
+              "swrel_shoot_right_up_left"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "right/up_left/distance_phase",
+          "pass": true,
+          "evidence": {
+            "samples": 41,
+            "maxError": 1.1102230246251565e-16
+          }
+        },
+        {
+          "id": "right/up_left/registration",
+          "pass": true,
+          "evidence": {
+            "samples": 46,
+            "source": [
+              768,
+              768
+            ],
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "collider": [
+              35.2,
+              41.6
+            ]
+          }
+        },
+        {
+          "id": "right/up_left/authored_stop",
+          "pass": true,
+          "evidence": {
+            "samples": 3,
+            "clips": [
+              "swrel_stop_right_up_left"
+            ],
+            "lastAction": "idle_armed_primary"
+          }
+        },
+        {
+          "id": "right/up/run",
+          "pass": true,
+          "evidence": {
+            "samples": 12,
+            "actions": [
+              "run_armed_primary"
+            ],
+            "desired": [
+              "swrel_run_right_up"
+            ],
+            "displayed": [
+              "swrel_run_right_up"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "right/up/shoot",
+          "pass": true,
+          "evidence": {
+            "samples": 17,
+            "actions": [
+              "shoot_run_primary"
+            ],
+            "desired": [
+              "swrel_shoot_right_up"
+            ],
+            "displayed": [
+              "swrel_shoot_right_up"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "right/up/distance_phase",
+          "pass": true,
+          "evidence": {
+            "samples": 42,
+            "maxError": 5.551115123125783e-17
+          }
+        },
+        {
+          "id": "right/up/registration",
+          "pass": true,
+          "evidence": {
+            "samples": 55,
+            "source": [
+              768,
+              768
+            ],
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "collider": [
+              35.2,
+              41.6
+            ]
+          }
+        },
+        {
+          "id": "right/up/authored_stop",
+          "pass": true,
+          "evidence": {
+            "samples": 11,
+            "clips": [
+              "swrel_stop_right_up"
+            ],
+            "lastAction": "idle_armed_primary"
+          }
+        },
+        {
+          "id": "right/up_right/run",
+          "pass": true,
+          "evidence": {
+            "samples": 14,
+            "actions": [
+              "run_armed_primary"
+            ],
+            "desired": [
+              "swrel_run_right_up_right"
+            ],
+            "displayed": [
+              "swrel_run_right_up_right"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "right/up_right/shoot",
+          "pass": true,
+          "evidence": {
+            "samples": 15,
+            "actions": [
+              "shoot_run_primary"
+            ],
+            "desired": [
+              "swrel_shoot_right_up_right"
+            ],
+            "displayed": [
+              "swrel_shoot_right_up_right"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "right/up_right/distance_phase",
+          "pass": true,
+          "evidence": {
+            "samples": 38,
+            "maxError": 1.1102230246251565e-16
+          }
+        },
+        {
+          "id": "right/up_right/registration",
+          "pass": true,
+          "evidence": {
+            "samples": 45,
+            "source": [
+              768,
+              768
+            ],
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "collider": [
+              35.2,
+              41.6
+            ]
+          }
+        },
+        {
+          "id": "right/up_right/authored_stop",
+          "pass": true,
+          "evidence": {
+            "samples": 5,
+            "clips": [
+              "swrel_stop_right_up_right"
+            ],
+            "lastAction": "idle_armed_primary"
+          }
+        },
+        {
+          "id": "down_right/right/run",
+          "pass": true,
+          "evidence": {
+            "samples": 3,
+            "actions": [
+              "run_armed_primary"
+            ],
+            "desired": [
+              "swrel_run_down_right_right"
+            ],
+            "displayed": [
+              "swrel_run_down_right_right"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "down_right/right/shoot",
+          "pass": true,
+          "evidence": {
+            "samples": 17,
+            "actions": [
+              "shoot_run_primary"
+            ],
+            "desired": [
+              "swrel_shoot_down_right_right"
+            ],
+            "displayed": [
+              "swrel_shoot_down_right_right"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "down_right/right/distance_phase",
+          "pass": true,
+          "evidence": {
+            "samples": 32,
+            "maxError": 0
+          }
+        },
+        {
+          "id": "down_right/right/registration",
+          "pass": true,
+          "evidence": {
+            "samples": 41,
+            "source": [
+              768,
+              768
+            ],
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "collider": [
+              35.2,
+              41.6
+            ]
+          }
+        },
+        {
+          "id": "down_right/right/authored_stop",
+          "pass": true,
+          "evidence": {
+            "samples": 7,
+            "clips": [
+              "swrel_stop_down_right_right"
+            ],
+            "lastAction": "idle_armed_primary"
+          }
+        },
+        {
+          "id": "down_right/down_right/run",
+          "pass": true,
+          "evidence": {
+            "samples": 16,
+            "actions": [
+              "run_armed_primary"
+            ],
+            "desired": [
+              "swrel_run_down_right_down_right"
+            ],
+            "displayed": [
+              "swrel_run_down_right_down_right"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "down_right/down_right/shoot",
+          "pass": true,
+          "evidence": {
+            "samples": 19,
+            "actions": [
+              "shoot_run_primary"
+            ],
+            "desired": [
+              "swrel_shoot_down_right_down_right"
+            ],
+            "displayed": [
+              "swrel_shoot_down_right_down_right"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "down_right/down_right/distance_phase",
+          "pass": true,
+          "evidence": {
+            "samples": 48,
+            "maxError": 1.1102230246251565e-16
+          }
+        },
+        {
+          "id": "down_right/down_right/registration",
+          "pass": true,
+          "evidence": {
+            "samples": 61,
+            "source": [
+              768,
+              768
+            ],
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "collider": [
+              35.2,
+              41.6
+            ]
+          }
+        },
+        {
+          "id": "down_right/down_right/authored_stop",
+          "pass": true,
+          "evidence": {
+            "samples": 12,
+            "clips": [
+              "swrel_stop_down_right_down_right"
+            ],
+            "lastAction": "idle_armed_primary"
+          }
+        },
+        {
+          "id": "down_right/down/run",
+          "pass": true,
+          "evidence": {
+            "samples": 16,
+            "actions": [
+              "run_armed_primary"
+            ],
+            "desired": [
+              "swrel_run_down_right_down"
+            ],
+            "displayed": [
+              "swrel_run_down_right_down"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "down_right/down/shoot",
+          "pass": true,
+          "evidence": {
+            "samples": 18,
+            "actions": [
+              "shoot_run_primary"
+            ],
+            "desired": [
+              "swrel_shoot_down_right_down"
+            ],
+            "displayed": [
+              "swrel_shoot_down_right_down"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "down_right/down/distance_phase",
+          "pass": true,
+          "evidence": {
+            "samples": 51,
+            "maxError": 5.551115123125783e-17
+          }
+        },
+        {
+          "id": "down_right/down/registration",
+          "pass": true,
+          "evidence": {
+            "samples": 66,
+            "source": [
+              768,
+              768
+            ],
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "collider": [
+              35.2,
+              41.6
+            ]
+          }
+        },
+        {
+          "id": "down_right/down/authored_stop",
+          "pass": true,
+          "evidence": {
+            "samples": 13,
+            "clips": [
+              "swrel_stop_down_right_down"
+            ],
+            "lastAction": "idle_armed_primary"
+          }
+        },
+        {
+          "id": "down_right/down_left/run",
+          "pass": true,
+          "evidence": {
+            "samples": 24,
+            "actions": [
+              "run_armed_primary"
+            ],
+            "desired": [
+              "swrel_run_down_right_down_left"
+            ],
+            "displayed": [
+              "swrel_run_down_right_down_left"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "down_right/down_left/shoot",
+          "pass": true,
+          "evidence": {
+            "samples": 20,
+            "actions": [
+              "shoot_run_primary"
+            ],
+            "desired": [
+              "swrel_shoot_down_right_down_left"
+            ],
+            "displayed": [
+              "swrel_shoot_down_right_down_left"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "down_right/down_left/distance_phase",
+          "pass": true,
+          "evidence": {
+            "samples": 62,
+            "maxError": 1.1102230246251565e-16
+          }
+        },
+        {
+          "id": "down_right/down_left/registration",
+          "pass": true,
+          "evidence": {
+            "samples": 76,
+            "source": [
+              768,
+              768
+            ],
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "collider": [
+              35.2,
+              41.6
+            ]
+          }
+        },
+        {
+          "id": "down_right/down_left/authored_stop",
+          "pass": true,
+          "evidence": {
+            "samples": 12,
+            "clips": [
+              "swrel_stop_down_right_down_left"
+            ],
+            "lastAction": "idle_armed_primary"
+          }
+        },
+        {
+          "id": "down_right/left/run",
+          "pass": true,
+          "evidence": {
+            "samples": 20,
+            "actions": [
+              "run_armed_primary"
+            ],
+            "desired": [
+              "swrel_run_down_right_left"
+            ],
+            "displayed": [
+              "swrel_run_down_right_left"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "down_right/left/shoot",
+          "pass": true,
+          "evidence": {
+            "samples": 23,
+            "actions": [
+              "shoot_run_primary"
+            ],
+            "desired": [
+              "swrel_shoot_down_right_left"
+            ],
+            "displayed": [
+              "swrel_shoot_down_right_left"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "down_right/left/distance_phase",
+          "pass": true,
+          "evidence": {
+            "samples": 59,
+            "maxError": 2.7755575615628914e-17
+          }
+        },
+        {
+          "id": "down_right/left/registration",
+          "pass": true,
+          "evidence": {
+            "samples": 65,
+            "source": [
+              768,
+              768
+            ],
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "collider": [
+              35.2,
+              41.6
+            ]
+          }
+        },
+        {
+          "id": "down_right/left/authored_stop",
+          "pass": true,
+          "evidence": {
+            "samples": 4,
+            "clips": [
+              "swrel_stop_down_right_left"
+            ],
+            "lastAction": "idle_armed_primary"
+          }
+        },
+        {
+          "id": "down_right/up_left/run",
+          "pass": true,
+          "evidence": {
+            "samples": 20,
+            "actions": [
+              "run_armed_primary"
+            ],
+            "desired": [
+              "swrel_run_down_right_up_left"
+            ],
+            "displayed": [
+              "swrel_run_down_right_up_left"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "down_right/up_left/shoot",
+          "pass": true,
+          "evidence": {
+            "samples": 19,
+            "actions": [
+              "shoot_run_primary"
+            ],
+            "desired": [
+              "swrel_shoot_down_right_up_left"
+            ],
+            "displayed": [
+              "swrel_shoot_down_right_up_left"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "down_right/up_left/distance_phase",
+          "pass": true,
+          "evidence": {
+            "samples": 57,
+            "maxError": 1.1102230246251565e-16
+          }
+        },
+        {
+          "id": "down_right/up_left/registration",
+          "pass": true,
+          "evidence": {
+            "samples": 74,
+            "source": [
+              768,
+              768
+            ],
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "collider": [
+              35.2,
+              41.6
+            ]
+          }
+        },
+        {
+          "id": "down_right/up_left/authored_stop",
+          "pass": true,
+          "evidence": {
+            "samples": 15,
+            "clips": [
+              "swrel_stop_down_right_up_left"
+            ],
+            "lastAction": "idle_armed_primary"
+          }
+        },
+        {
+          "id": "down_right/up/run",
+          "pass": true,
+          "evidence": {
+            "samples": 23,
+            "actions": [
+              "run_armed_primary"
+            ],
+            "desired": [
+              "swrel_run_down_right_up"
+            ],
+            "displayed": [
+              "swrel_run_down_right_up"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "down_right/up/shoot",
+          "pass": true,
+          "evidence": {
+            "samples": 17,
+            "actions": [
+              "shoot_run_primary"
+            ],
+            "desired": [
+              "swrel_shoot_down_right_up"
+            ],
+            "displayed": [
+              "swrel_shoot_down_right_up"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "down_right/up/distance_phase",
+          "pass": true,
+          "evidence": {
+            "samples": 58,
+            "maxError": 5.551115123125783e-17
+          }
+        },
+        {
+          "id": "down_right/up/registration",
+          "pass": true,
+          "evidence": {
+            "samples": 72,
+            "source": [
+              768,
+              768
+            ],
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "collider": [
+              35.2,
+              41.6
+            ]
+          }
+        },
+        {
+          "id": "down_right/up/authored_stop",
+          "pass": true,
+          "evidence": {
+            "samples": 12,
+            "clips": [
+              "swrel_stop_down_right_up"
+            ],
+            "lastAction": "idle_armed_primary"
+          }
+        },
+        {
+          "id": "down_right/up_right/run",
+          "pass": true,
+          "evidence": {
+            "samples": 21,
+            "actions": [
+              "run_armed_primary"
+            ],
+            "desired": [
+              "swrel_run_down_right_up_right"
+            ],
+            "displayed": [
+              "swrel_run_down_right_up_right"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "down_right/up_right/shoot",
+          "pass": true,
+          "evidence": {
+            "samples": 19,
+            "actions": [
+              "shoot_run_primary"
+            ],
+            "desired": [
+              "swrel_shoot_down_right_up_right"
+            ],
+            "displayed": [
+              "swrel_shoot_down_right_up_right"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "down_right/up_right/distance_phase",
+          "pass": true,
+          "evidence": {
+            "samples": 57,
+            "maxError": 1.1102230246251565e-16
+          }
+        },
+        {
+          "id": "down_right/up_right/registration",
+          "pass": true,
+          "evidence": {
+            "samples": 74,
+            "source": [
+              768,
+              768
+            ],
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "collider": [
+              35.2,
+              41.6
+            ]
+          }
+        },
+        {
+          "id": "down_right/up_right/authored_stop",
+          "pass": true,
+          "evidence": {
+            "samples": 15,
+            "clips": [
+              "swrel_stop_down_right_up_right"
+            ],
+            "lastAction": "idle_armed_primary"
+          }
+        },
+        {
+          "id": "down/right/run",
+          "pass": true,
+          "evidence": {
+            "samples": 13,
+            "actions": [
+              "run_armed_primary"
+            ],
+            "desired": [
+              "swrel_run_down_right"
+            ],
+            "displayed": [
+              "swrel_run_down_right"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "down/right/shoot",
+          "pass": true,
+          "evidence": {
+            "samples": 20,
+            "actions": [
+              "shoot_run_primary"
+            ],
+            "desired": [
+              "swrel_shoot_down_right"
+            ],
+            "displayed": [
+              "swrel_shoot_down_right"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "down/right/distance_phase",
+          "pass": true,
+          "evidence": {
+            "samples": 48,
+            "maxError": 2.7755575615628914e-17
+          }
+        },
+        {
+          "id": "down/right/registration",
+          "pass": true,
+          "evidence": {
+            "samples": 62,
+            "source": [
+              768,
+              768
+            ],
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "collider": [
+              35.2,
+              41.6
+            ]
+          }
+        },
+        {
+          "id": "down/right/authored_stop",
+          "pass": true,
+          "evidence": {
+            "samples": 12,
+            "clips": [
+              "swrel_stop_down_right"
+            ],
+            "lastAction": "idle_armed_primary"
+          }
+        },
+        {
+          "id": "down/down_right/run",
+          "pass": true,
+          "evidence": {
+            "samples": 22,
+            "actions": [
+              "run_armed_primary"
+            ],
+            "desired": [
+              "swrel_run_down_down_right"
+            ],
+            "displayed": [
+              "swrel_run_down_down_right"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "down/down_right/shoot",
+          "pass": true,
+          "evidence": {
+            "samples": 14,
+            "actions": [
+              "shoot_run_primary"
+            ],
+            "desired": [
+              "swrel_shoot_down_down_right"
+            ],
+            "displayed": [
+              "swrel_shoot_down_down_right"
+            ],
+            "loading": 0
+          }
+        },
+        {
+          "id": "down/down_right/distance_phase",
+          "pass": true,
+          "evidence": {
+            "samples": 44,
+            "maxError": 1.1102230246251565e-16
+          }
+        },
+        {
+          "id": "down/down_right/registration",
+          "pass": true,
+          "evidence": {
+            "samples": 55,
+            "source": [
+              768,
+              768
+            ],
+            "scale": [
+              0.5463414634146342,
+              0.5463414634146342
+            ],
+            "origin": [
+              0.5,
+              0.7
+            ],
+            "collider": [
+              35.2,
+              41.6
+            ]
+          }
+        },
+        {
+          "id": "down/down_right/authored_stop",
+          "pass": true,
+          "evidence": {
+            "samples": 9,
+            "clips": [
+              "swrel_stop_down_down_right"
+            ],
+            "lastAction": "idle_armed_primary"
+          }
+        }
+      ],
+      "pairs": [
+        {
+          "body": "right",
+          "move": "right",
+          "prewarm": [
+            {
+              "texture": "swrel_run_right_right",
+              "ready": true
+            },
+            {
+              "texture": "swrel_shoot_right_right",
+              "ready": true
+            },
+            {
+              "texture": "swrel_stop_right_right",
+              "ready": true
+            },
+            {
+              "texture": "sw3d_shoot_stand_primary_right",
+              "ready": true
+            }
+          ],
+          "phase": {
+            "samples": 44,
+            "maxError": 0
+          },
+          "samples": 56
+        },
+        {
+          "body": "right",
+          "move": "down_right",
+          "prewarm": [
+            {
+              "texture": "swrel_run_right_down_right",
+              "ready": true
+            },
+            {
+              "texture": "swrel_shoot_right_down_right",
+              "ready": true
+            },
+            {
+              "texture": "swrel_stop_right_down_right",
+              "ready": true
+            },
+            {
+              "texture": "sw3d_shoot_stand_primary_right",
+              "ready": true
+            }
+          ],
+          "phase": {
+            "samples": 52,
+            "maxError": 1.1102230246251565e-16
+          },
+          "samples": 70
+        },
+        {
+          "body": "right",
+          "move": "down",
+          "prewarm": [
+            {
+              "texture": "swrel_run_right_down",
+              "ready": true
+            },
+            {
+              "texture": "swrel_shoot_right_down",
+              "ready": true
+            },
+            {
+              "texture": "swrel_stop_right_down",
+              "ready": true
+            },
+            {
+              "texture": "sw3d_shoot_stand_primary_right",
+              "ready": true
+            }
+          ],
+          "phase": {
+            "samples": 50,
+            "maxError": 5.551115123125783e-17
+          },
+          "samples": 60
+        },
+        {
+          "body": "right",
+          "move": "down_left",
+          "prewarm": [
+            {
+              "texture": "swrel_run_right_down_left",
+              "ready": true
+            },
+            {
+              "texture": "swrel_shoot_right_down_left",
+              "ready": true
+            },
+            {
+              "texture": "swrel_stop_right_down_left",
+              "ready": true
+            },
+            {
+              "texture": "sw3d_shoot_stand_primary_right",
+              "ready": true
+            }
+          ],
+          "phase": {
+            "samples": 45,
+            "maxError": 1.1102230246251565e-16
+          },
+          "samples": 52
+        },
+        {
+          "body": "right",
+          "move": "left",
+          "prewarm": [
+            {
+              "texture": "swrel_run_right_left",
+              "ready": true
+            },
+            {
+              "texture": "swrel_shoot_right_left",
+              "ready": true
+            },
+            {
+              "texture": "swrel_stop_right_left",
+              "ready": true
+            },
+            {
+              "texture": "sw3d_shoot_stand_primary_right",
+              "ready": true
+            }
+          ],
+          "phase": {
+            "samples": 45,
+            "maxError": 2.7755575615628914e-17
+          },
+          "samples": 55
+        },
+        {
+          "body": "right",
+          "move": "up_left",
+          "prewarm": [
+            {
+              "texture": "swrel_run_right_up_left",
+              "ready": true
+            },
+            {
+              "texture": "swrel_shoot_right_up_left",
+              "ready": true
+            },
+            {
+              "texture": "swrel_stop_right_up_left",
+              "ready": true
+            },
+            {
+              "texture": "sw3d_shoot_stand_primary_right",
+              "ready": true
+            }
+          ],
+          "phase": {
+            "samples": 41,
+            "maxError": 1.1102230246251565e-16
+          },
+          "samples": 46
+        },
+        {
+          "body": "right",
+          "move": "up",
+          "prewarm": [
+            {
+              "texture": "swrel_run_right_up",
+              "ready": true
+            },
+            {
+              "texture": "swrel_shoot_right_up",
+              "ready": true
+            },
+            {
+              "texture": "swrel_stop_right_up",
+              "ready": true
+            },
+            {
+              "texture": "sw3d_shoot_stand_primary_right",
+              "ready": true
+            }
+          ],
+          "phase": {
+            "samples": 42,
+            "maxError": 5.551115123125783e-17
+          },
+          "samples": 55
+        },
+        {
+          "body": "right",
+          "move": "up_right",
+          "prewarm": [
+            {
+              "texture": "swrel_run_right_up_right",
+              "ready": true
+            },
+            {
+              "texture": "swrel_shoot_right_up_right",
+              "ready": true
+            },
+            {
+              "texture": "swrel_stop_right_up_right",
+              "ready": true
+            },
+            {
+              "texture": "sw3d_shoot_stand_primary_right",
+              "ready": true
+            }
+          ],
+          "phase": {
+            "samples": 38,
+            "maxError": 1.1102230246251565e-16
+          },
+          "samples": 45
+        },
+        {
+          "body": "down_right",
+          "move": "right",
+          "prewarm": [
+            {
+              "texture": "swrel_run_down_right_right",
+              "ready": true
+            },
+            {
+              "texture": "swrel_shoot_down_right_right",
+              "ready": true
+            },
+            {
+              "texture": "swrel_stop_down_right_right",
+              "ready": true
+            },
+            {
+              "texture": "sw3d_shoot_stand_primary_down_right",
+              "ready": true
+            }
+          ],
+          "phase": {
+            "samples": 32,
+            "maxError": 0
+          },
+          "samples": 41
+        },
+        {
+          "body": "down_right",
+          "move": "down_right",
+          "prewarm": [
+            {
+              "texture": "swrel_run_down_right_down_right",
+              "ready": true
+            },
+            {
+              "texture": "swrel_shoot_down_right_down_right",
+              "ready": true
+            },
+            {
+              "texture": "swrel_stop_down_right_down_right",
+              "ready": true
+            },
+            {
+              "texture": "sw3d_shoot_stand_primary_down_right",
+              "ready": true
+            }
+          ],
+          "phase": {
+            "samples": 48,
+            "maxError": 1.1102230246251565e-16
+          },
+          "samples": 61
+        },
+        {
+          "body": "down_right",
+          "move": "down",
+          "prewarm": [
+            {
+              "texture": "swrel_run_down_right_down",
+              "ready": true
+            },
+            {
+              "texture": "swrel_shoot_down_right_down",
+              "ready": true
+            },
+            {
+              "texture": "swrel_stop_down_right_down",
+              "ready": true
+            },
+            {
+              "texture": "sw3d_shoot_stand_primary_down_right",
+              "ready": true
+            }
+          ],
+          "phase": {
+            "samples": 51,
+            "maxError": 5.551115123125783e-17
+          },
+          "samples": 66
+        },
+        {
+          "body": "down_right",
+          "move": "down_left",
+          "prewarm": [
+            {
+              "texture": "swrel_run_down_right_down_left",
+              "ready": true
+            },
+            {
+              "texture": "swrel_shoot_down_right_down_left",
+              "ready": true
+            },
+            {
+              "texture": "swrel_stop_down_right_down_left",
+              "ready": true
+            },
+            {
+              "texture": "sw3d_shoot_stand_primary_down_right",
+              "ready": true
+            }
+          ],
+          "phase": {
+            "samples": 62,
+            "maxError": 1.1102230246251565e-16
+          },
+          "samples": 76
+        },
+        {
+          "body": "down_right",
+          "move": "left",
+          "prewarm": [
+            {
+              "texture": "swrel_run_down_right_left",
+              "ready": true
+            },
+            {
+              "texture": "swrel_shoot_down_right_left",
+              "ready": true
+            },
+            {
+              "texture": "swrel_stop_down_right_left",
+              "ready": true
+            },
+            {
+              "texture": "sw3d_shoot_stand_primary_down_right",
+              "ready": true
+            }
+          ],
+          "phase": {
+            "samples": 59,
+            "maxError": 2.7755575615628914e-17
+          },
+          "samples": 65
+        },
+        {
+          "body": "down_right",
+          "move": "up_left",
+          "prewarm": [
+            {
+              "texture": "swrel_run_down_right_up_left",
+              "ready": true
+            },
+            {
+              "texture": "swrel_shoot_down_right_up_left",
+              "ready": true
+            },
+            {
+              "texture": "swrel_stop_down_right_up_left",
+              "ready": true
+            },
+            {
+              "texture": "sw3d_shoot_stand_primary_down_right",
+              "ready": true
+            }
+          ],
+          "phase": {
+            "samples": 57,
+            "maxError": 1.1102230246251565e-16
+          },
+          "samples": 74
+        },
+        {
+          "body": "down_right",
+          "move": "up",
+          "prewarm": [
+            {
+              "texture": "swrel_run_down_right_up",
+              "ready": true
+            },
+            {
+              "texture": "swrel_shoot_down_right_up",
+              "ready": true
+            },
+            {
+              "texture": "swrel_stop_down_right_up",
+              "ready": true
+            },
+            {
+              "texture": "sw3d_shoot_stand_primary_down_right",
+              "ready": true
+            }
+          ],
+          "phase": {
+            "samples": 58,
+            "maxError": 5.551115123125783e-17
+          },
+          "samples": 72
+        },
+        {
+          "body": "down_right",
+          "move": "up_right",
+          "prewarm": [
+            {
+              "texture": "swrel_run_down_right_up_right",
+              "ready": true
+            },
+            {
+              "texture": "swrel_shoot_down_right_up_right",
+              "ready": true
+            },
+            {
+              "texture": "swrel_stop_down_right_up_right",
+              "ready": true
+            },
+            {
+              "texture": "sw3d_shoot_stand_primary_down_right",
+              "ready": true
+            }
+          ],
+          "phase": {
+            "samples": 57,
+            "maxError": 1.1102230246251565e-16
+          },
+          "samples": 74
+        },
+        {
+          "body": "down",
+          "move": "right",
+          "prewarm": [
+            {
+              "texture": "swrel_run_down_right",
+              "ready": true
+            },
+            {
+              "texture": "swrel_shoot_down_right",
+              "ready": true
+            },
+            {
+              "texture": "swrel_stop_down_right",
+              "ready": true
+            },
+            {
+              "texture": "sw3d_shoot_stand_primary_down",
+              "ready": true
+            }
+          ],
+          "phase": {
+            "samples": 48,
+            "maxError": 2.7755575615628914e-17
+          },
+          "samples": 62
+        },
+        {
+          "body": "down",
+          "move": "down_right",
+          "prewarm": [
+            {
+              "texture": "swrel_run_down_down_right",
+              "ready": true
+            },
+            {
+              "texture": "swrel_shoot_down_down_right",
+              "ready": true
+            },
+            {
+              "texture": "swrel_stop_down_down_right",
+              "ready": true
+            },
+            {
+              "texture": "sw3d_shoot_stand_primary_down",
+              "ready": true
+            }
+          ],
+          "phase": {
+            "samples": 44,
+            "maxError": 1.1102230246251565e-16
+          },
+          "samples": 55
+        },
+        {
+          "body": "down",
+          "move": "down",
+          "prewarm": [
+            {
+              "texture": "swrel_run_down_down",
+              "ready": true
+            },
+            {
+              "texture": "swrel_shoot_down_down",
+              "ready": true
+            },
+            {
+              "texture": "swrel_stop_down_down",
+              "ready": true
+            },
+            {
+              "texture": "sw3d_shoot_stand_primary_down",
+              "ready": true
+            }
+          ]
+        }
+      ],
+      "cold": {
+        "samples": 56,
+        "loadingSamples": 4,
+        "initialDesired": "sw3d_idle_armed_primary_up_left",
+        "readySamples": 50,
+        "firstReadyAfterMs": 70.5,
+        "note": "A separate un-prewarmed pair, not a zero-wait claim; fallback is expected during image decode."
+      },
+      "errors": [],
+      "error": "Error: Pointer target is not canvas: {\"x\":640,\"y\":911.25}\n    at mouse (D:\\github\\he2gl\\tools\\test_relative_runtime_browser.cjs:21:29)\n    at async hold (D:\\github\\he2gl\\tools\\test_relative_runtime_browser.cjs:60:66)\n    at async main (D:\\github\\he2gl\\tools\\test_relative_runtime_browser.cjs:87:48)"
+    }
+  ],
+  "sources": [
+    {
+      "file": "public/game.js",
+      "sha256": "a0b56efb1ca1954f71003cea5259ad7b6d8e4cf895d943e298fdbecddcb1a2ca"
+    },
+    {
+      "file": "public/character-3d.js",
+      "sha256": "5d0eddf4116ae3c8aa203fe939583f45d124a5ccc5aadd03301b9aa57e4b216d"
+    },
+    {
+      "file": "public/relay-scene.js",
+      "sha256": "2abf169f8ea101d31485510f9d4312c29ddb2528df36ab303763515fec2e50c4"
+    },
+    {
+      "file": "public/assets/data/silverwolf_relative_gaits.json",
+      "sha256": "7f10b1c4ac4c20aed596f57dcd7c12fa2bf257881ebfe05f7e55bd96ece35469"
+    }
+  ],
+  "summary": {
+    "pairs": 19,
+    "checks": 90,
+    "failed": [
+      "index: Error: Pointer target is not canvas: {\"x\":640,\"y\":911.25}\n    at mouse (D:\\github\\he2gl\\tools\\test_relative_runtime_browser.cjs:21:29)\n    at async hold (D:\\github\\he2gl\\tools\\test_relative_runtime_browser.cjs:60:66)\n    at async main (D:\\github\\he2gl\\tools\\test_relative_runtime_browser.cjs:87:48)",
+      "index/right/down_right/authored_stop"
+    ]
+  }
+}

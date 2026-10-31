@@ -1,0 +1,304 @@
+{
+  "version": 1,
+  "coordinateSpace": "Character anchors are world offsets. Weapon grip/support/muzzle are source-image pixel coordinates transformed with the rendered sprite.",
+  "directions": [
+    "right",
+    "up_right",
+    "up",
+    "up_left",
+    "left",
+    "down_left",
+    "down",
+    "down_right"
+  ],
+  "generationDirections": [
+    "right",
+    "down_right",
+    "down",
+    "up_right",
+    "up"
+  ],
+  "mirrorDirections": {
+    "left": "right",
+    "down_left": "down_right",
+    "up_left": "up_right"
+  },
+  "characterAnchors": {
+    "description": "Offsets are relative to player origin after normalized Silver Wolf run frames are placed at origin 0.5, 0.7.",
+    "aimPoses": {
+      "right": {
+        "grip": {
+          "x": 35,
+          "y": -42
+        },
+        "front": true
+      },
+      "up_right": {
+        "grip": {
+          "x": 25,
+          "y": -58
+        },
+        "front": false
+      },
+      "up": {
+        "grip": {
+          "x": 2,
+          "y": -66
+        },
+        "front": false
+      },
+      "up_left": {
+        "grip": {
+          "x": -25,
+          "y": -58
+        },
+        "front": false
+      },
+      "left": {
+        "grip": {
+          "x": -35,
+          "y": -42
+        },
+        "front": true
+      },
+      "down_left": {
+        "grip": {
+          "x": -27,
+          "y": -31
+        },
+        "front": true
+      },
+      "down": {
+        "grip": {
+          "x": 0,
+          "y": -27
+        },
+        "front": true
+      },
+      "down_right": {
+        "grip": {
+          "x": 27,
+          "y": -31
+        },
+        "front": true
+      }
+    }
+  },
+  "weaponPointRules": {
+    "guns": {
+      "requiredPoints": [
+        "grip",
+        "support",
+        "muzzle"
+      ],
+      "image2Instruction": "Keep every direction on the same transparent canvas size, same weapon scale, same pivot/grip placement, no labels, no background, no character body."
+    },
+    "melee": {
+      "requiredPoints": [
+        "grip",
+        "tip",
+        "slashCenter"
+      ],
+      "image2Instruction": "Treat melee weapons as swing poses, not guns. The important point is blade tip and swing arc readability, not muzzle."
+    }
+  },
+  "qualityGates": [
+    "muzzle or melee tip must stay 24-104 px from grip at runtime scale",
+    "muzzle or melee tip direction must align with aim vector",
+    "front-facing weapons must render above the player body; back-facing weapons must render behind it",
+    "moving-shoot samples must not jump more than 46 px between 70 ms samples"
+  ],
+  "generatedFrom": "silverwolf_runtime_v1.json",
+  "runtimeProfiles": {
+    "compact_rifle": {
+      "type": "gun",
+      "texture": "assets/sprites/weapons/universal_set_v1/universal_primary_compact_rifle_right_v1.png",
+      "scale": 0.145,
+      "grip": {
+        "x": 426,
+        "y": 318
+      },
+      "muzzle": {
+        "x": 824,
+        "y": 210
+      },
+      "support": {
+        "x": 585,
+        "y": 282
+      },
+      "directions": {
+        "right": {
+          "muzzleForward": 84,
+          "muzzleSide": -2,
+          "supportForward": 31,
+          "supportSide": 9
+        },
+        "up_right": {
+          "muzzleForward": 66,
+          "muzzleSide": -3,
+          "supportForward": 25,
+          "supportSide": 7
+        },
+        "up": {
+          "muzzleForward": 48,
+          "muzzleSide": -1,
+          "supportForward": 18,
+          "supportSide": 5
+        },
+        "up_left": {
+          "muzzleForward": 66,
+          "muzzleSide": 3,
+          "supportForward": 25,
+          "supportSide": -7
+        },
+        "left": {
+          "muzzleForward": 84,
+          "muzzleSide": 2,
+          "supportForward": 31,
+          "supportSide": -9
+        },
+        "down_left": {
+          "muzzleForward": 66,
+          "muzzleSide": 3,
+          "supportForward": 25,
+          "supportSide": -7
+        },
+        "down": {
+          "muzzleForward": 49,
+          "muzzleSide": 0,
+          "supportForward": 18,
+          "supportSide": -5
+        },
+        "down_right": {
+          "muzzleForward": 66,
+          "muzzleSide": -3,
+          "supportForward": 25,
+          "supportSide": 7
+        }
+      },
+      "directionNotes": "Legacy direction offsets retained for future art calibration; gun muzzle and support now use the rendered image transform."
+    },
+    "tactical_pistol": {
+      "type": "gun",
+      "texture": "assets/sprites/weapons/universal_set_v1/universal_secondary_tactical_pistol_right_v1.png",
+      "scale": 0.13,
+      "grip": {
+        "x": 395,
+        "y": 330
+      },
+      "muzzle": {
+        "x": 778,
+        "y": 160
+      },
+      "support": null,
+      "directions": {
+        "right": {
+          "muzzleForward": 58,
+          "muzzleSide": -2
+        },
+        "up_right": {
+          "muzzleForward": 47,
+          "muzzleSide": -2
+        },
+        "up": {
+          "muzzleForward": 35,
+          "muzzleSide": -1
+        },
+        "up_left": {
+          "muzzleForward": 47,
+          "muzzleSide": 2
+        },
+        "left": {
+          "muzzleForward": 58,
+          "muzzleSide": 2
+        },
+        "down_left": {
+          "muzzleForward": 47,
+          "muzzleSide": 2
+        },
+        "down": {
+          "muzzleForward": 36,
+          "muzzleSide": 0
+        },
+        "down_right": {
+          "muzzleForward": 47,
+          "muzzleSide": -2
+        }
+      },
+      "directionNotes": "Legacy direction offsets retained for future art calibration; gun muzzle and support now use the rendered image transform."
+    },
+    "combat_knife": {
+      "type": "melee",
+      "texture": "assets/sprites/weapons/universal_set_v1/universal_melee_combat_knife_right_v1.png",
+      "scale": 0.15,
+      "grip": {
+        "x": 270,
+        "y": 260
+      },
+      "muzzle": {
+        "x": 820,
+        "y": 220
+      },
+      "support": null,
+      "directions": {
+        "right": {
+          "tipForward": 58,
+          "tipSide": -2,
+          "slashForward": 42,
+          "slashSide": 0,
+          "slashRadius": 72
+        },
+        "up_right": {
+          "tipForward": 48,
+          "tipSide": -3,
+          "slashForward": 36,
+          "slashSide": -4,
+          "slashRadius": 66
+        },
+        "up": {
+          "tipForward": 38,
+          "tipSide": 0,
+          "slashForward": 30,
+          "slashSide": 0,
+          "slashRadius": 58
+        },
+        "up_left": {
+          "tipForward": 48,
+          "tipSide": 3,
+          "slashForward": 36,
+          "slashSide": 4,
+          "slashRadius": 66
+        },
+        "left": {
+          "tipForward": 58,
+          "tipSide": 2,
+          "slashForward": 42,
+          "slashSide": 0,
+          "slashRadius": 72
+        },
+        "down_left": {
+          "tipForward": 48,
+          "tipSide": 3,
+          "slashForward": 36,
+          "slashSide": 4,
+          "slashRadius": 66
+        },
+        "down": {
+          "tipForward": 38,
+          "tipSide": 0,
+          "slashForward": 30,
+          "slashSide": 0,
+          "slashRadius": 58
+        },
+        "down_right": {
+          "tipForward": 48,
+          "tipSide": -3,
+          "slashForward": 36,
+          "slashSide": -4,
+          "slashRadius": 66
+        }
+      },
+      "directionNotes": "Legacy direction offsets retained for future art calibration; gun muzzle and support now use the rendered image transform."
+    }
+  }
+}

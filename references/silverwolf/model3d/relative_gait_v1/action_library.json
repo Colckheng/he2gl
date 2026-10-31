@@ -1,0 +1,26 @@
+{
+  "forward": {
+    "body": "relative_forward__body",
+    "face": "relative_forward__face",
+    "root": "relative_forward__root",
+    "weapon": "relative_forward__weapon"
+  },
+  "backward": {
+    "body": "relative_backward__body",
+    "face": "relative_backward__face",
+    "root": "relative_backward__root",
+    "weapon": "relative_backward__weapon"
+  },
+  "strafe_left": {
+    "body": "relative_strafe_left__body",
+    "face": "relative_strafe_left__face",
+    "root": "relative_strafe_left__root",
+    "weapon": "relative_strafe_left__weapon"
+  },
+  "strafe_right": {
+    "body": "relative_strafe_right__body",
+    "face": "relative_strafe_right__face",
+    "root": "relative_strafe_right__root",
+    "weapon": "relative_strafe_right__weapon"
+  }
+}

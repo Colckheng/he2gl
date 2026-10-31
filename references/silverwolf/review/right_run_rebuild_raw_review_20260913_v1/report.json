@@ -1,0 +1,863 @@
+{
+  "kind": "raw-read-only-running-rebuild-review",
+  "runtimeModified": false,
+  "visualAccepted": false,
+  "scriptMaskApplied": false,
+  "configSha256": "3e2e4a2edb5f7c2bdf26a04664f3fa4673ac04874372a3d0dd0364b034b50b7c",
+  "landmarksSha256": "a10c0f53937fc61c6609bed8692f1b6d6d9372df42551783092fb142031d9c85",
+  "registrationSha256": "57f56b061dab8858dc0f2ede8907bbd647f1731929422ac6ee085ef6673eb912",
+  "toolSha256": "a10ef41216715a79aa7ed381b909cbcb725aa2e4f0a8c33125660f9c8170789a",
+  "rows": [
+    {
+      "id": "neutral",
+      "group": "neutral",
+      "source": "references/silverwolf/review/right_run_rebuild_20260913_v1/input_identity.png",
+      "crown": [
+        761,
+        199
+      ],
+      "chin": [
+        858,
+        513
+      ],
+      "eye": [
+        842,
+        439
+      ],
+      "waist": [
+        765,
+        706
+      ],
+      "sole": [
+        863,
+        1170
+      ],
+      "sourceSha256": "9348e518fcb9c6be1746986a77415edc2e9567b3ccc1f706d6985bd96aba3476",
+      "sourceMode": "RGBA",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "originIn768Units": [
+        469.1291866028708,
+        566.555023923445
+      ],
+      "displayPoints": {
+        "crown": [
+          -0.9799043062200872,
+          -142.2974162679426
+        ],
+        "chin": [
+          18.030239234449745,
+          -80.75942583732058
+        ],
+        "eye": [
+          14.89454545454546,
+          -95.26200956937801
+        ],
+        "waist": [
+          -0.19598086124402472,
+          -42.935119617224885
+        ],
+        "sole": [
+          19.01014354066987,
+          48.0
+        ]
+      },
+      "headHeightDisplayPx": 61.537990430622,
+      "eyeFromWaistDisplayPx": [
+        15.090526315789473,
+        -52.32688995215311
+      ]
+    },
+    {
+      "id": "old_0",
+      "group": "old",
+      "frame": 0,
+      "source": "public/assets/sprites/silverwolf/run/silverwolf_run_right_00_restored_v1.png",
+      "crown": [
+        552,
+        129
+      ],
+      "chin": [
+        602,
+        326
+      ],
+      "eye": [
+        587,
+        276
+      ],
+      "waist": [
+        492,
+        455
+      ],
+      "sole": [
+        658,
+        690
+      ],
+      "sourceSha256": "710be7664d86f2ce28fa5d464dafa6aad5b66aee65268d9655f68baa808b5761",
+      "sourceMode": "RGBA",
+      "sourceSize": [
+        768,
+        768
+      ],
+      "originIn768Units": [
+        472,
+        537.5999999999999
+      ],
+      "displayPoints": {
+        "crown": [
+          25.6,
+          -130.75199999999998
+        ],
+        "chin": [
+          41.6,
+          -67.71199999999997
+        ],
+        "eye": [
+          36.800000000000004,
+          -83.71199999999997
+        ],
+        "waist": [
+          6.4,
+          -26.43199999999997
+        ],
+        "sole": [
+          59.52,
+          48.76800000000003
+        ]
+      },
+      "headHeightDisplayPx": 63.04,
+      "eyeFromWaistDisplayPx": [
+        30.400000000000002,
+        -57.28
+      ]
+    },
+    {
+      "id": "old_1",
+      "group": "old",
+      "frame": 1,
+      "source": "public/assets/sprites/silverwolf/run/silverwolf_run_right_01_restored_v1.png",
+      "crown": [
+        516,
+        125
+      ],
+      "chin": [
+        565,
+        326
+      ],
+      "eye": [
+        552,
+        276
+      ],
+      "waist": [
+        482,
+        456
+      ],
+      "sole": [
+        612,
+        695
+      ],
+      "sourceSha256": "3ce20f447869099f1d12f30be90681ed328413189caf56eef6895d0beb0b9346",
+      "sourceMode": "RGBA",
+      "sourceSize": [
+        768,
+        768
+      ],
+      "originIn768Units": [
+        462,
+        537.5999999999999
+      ],
+      "displayPoints": {
+        "crown": [
+          17.28,
+          -132.03199999999998
+        ],
+        "chin": [
+          32.96,
+          -67.71199999999997
+        ],
+        "eye": [
+          28.8,
+          -83.71199999999997
+        ],
+        "waist": [
+          6.4,
+          -26.11199999999997
+        ],
+        "sole": [
+          48.0,
+          50.36800000000003
+        ]
+      },
+      "headHeightDisplayPx": 64.32000000000001,
+      "eyeFromWaistDisplayPx": [
+        22.400000000000002,
+        -57.6
+      ]
+    },
+    {
+      "id": "old_2",
+      "group": "old",
+      "frame": 2,
+      "source": "public/assets/sprites/silverwolf/run/silverwolf_run_right_02_restored_v1.png",
+      "crown": [
+        487,
+        147
+      ],
+      "chin": [
+        535,
+        347
+      ],
+      "eye": [
+        521,
+        293
+      ],
+      "waist": [
+        445,
+        473
+      ],
+      "sole": [
+        571,
+        715
+      ],
+      "sourceSha256": "1d5b253e9943fd45d26b6359af241e3f1f24107e9cae6e24a660c7582c93eb0c",
+      "sourceMode": "RGBA",
+      "sourceSize": [
+        768,
+        768
+      ],
+      "originIn768Units": [
+        425,
+        537.5999999999999
+      ],
+      "displayPoints": {
+        "crown": [
+          19.84,
+          -124.99199999999998
+        ],
+        "chin": [
+          35.2,
+          -60.99199999999997
+        ],
+        "eye": [
+          30.72,
+          -78.27199999999998
+        ],
+        "waist": [
+          6.4,
+          -20.671999999999972
+        ],
+        "sole": [
+          46.72,
+          56.76800000000003
+        ]
+      },
+      "headHeightDisplayPx": 64.0,
+      "eyeFromWaistDisplayPx": [
+        24.32,
+        -57.6
+      ]
+    },
+    {
+      "id": "old_3",
+      "group": "old",
+      "frame": 3,
+      "source": "public/assets/sprites/silverwolf/run/silverwolf_run_right_03_restored_v1.png",
+      "crown": [
+        394,
+        128
+      ],
+      "chin": [
+        435,
+        332
+      ],
+      "eye": [
+        423,
+        279
+      ],
+      "waist": [
+        354,
+        455
+      ],
+      "sole": [
+        225,
+        687
+      ],
+      "sourceSha256": "d204f46ddd9590e92f5e29c3c9903f8d9b3d463aae9b2a1820485bd3446b30fe",
+      "sourceMode": "RGBA",
+      "sourceSize": [
+        768,
+        768
+      ],
+      "originIn768Units": [
+        334,
+        537.5999999999999
+      ],
+      "displayPoints": {
+        "crown": [
+          19.2,
+          -131.07199999999997
+        ],
+        "chin": [
+          32.32,
+          -65.79199999999997
+        ],
+        "eye": [
+          28.48,
+          -82.75199999999997
+        ],
+        "waist": [
+          6.4,
+          -26.43199999999997
+        ],
+        "sole": [
+          -34.88,
+          47.80800000000003
+        ]
+      },
+      "headHeightDisplayPx": 65.28,
+      "eyeFromWaistDisplayPx": [
+        22.080000000000002,
+        -56.32
+      ]
+    },
+    {
+      "id": "contact_a",
+      "group": "new",
+      "source": "references/silverwolf/review/right_run_rebuild_20260913_v1/contact_a/candidate.png",
+      "crown": [
+        760,
+        197
+      ],
+      "chin": [
+        851,
+        514
+      ],
+      "eye": [
+        839,
+        440
+      ],
+      "waist": [
+        725,
+        700
+      ],
+      "sole": [
+        866,
+        1179
+      ],
+      "sourceSha256": "5f8fab77ee220413993c925863687c1b9356c6fc6eede1f5a4282dc83944881f",
+      "sourceMode": "RGB",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "originIn768Units": [
+        469.1291866028708,
+        566.555023923445
+      ],
+      "displayPoints": {
+        "crown": [
+          -1.175885167464112,
+          -142.68937799043061
+        ],
+        "chin": [
+          16.658373205741647,
+          -80.56344497607657
+        ],
+        "eye": [
+          14.306602870813386,
+          -95.06602870813398
+        ],
+        "waist": [
+          -8.035215311004777,
+          -44.111004784689015
+        ],
+        "sole": [
+          19.598086124401906,
+          49.76382775119615
+        ]
+      },
+      "headHeightDisplayPx": 62.12593301435407,
+      "eyeFromWaistDisplayPx": [
+        22.34181818181818,
+        -50.955023923444976
+      ]
+    },
+    {
+      "id": "passing_a",
+      "group": "new",
+      "source": "references/silverwolf/review/right_run_rebuild_20260913_v1/passing_a/candidate.png",
+      "crown": [
+        744,
+        190
+      ],
+      "chin": [
+        837,
+        500
+      ],
+      "eye": [
+        827,
+        422
+      ],
+      "waist": [
+        715,
+        684
+      ],
+      "sole": [
+        748,
+        1183
+      ],
+      "sourceSha256": "08a5928aa46758cba3df9f9694c83bd149944377373d40ad65cbd7dc9dd0dbfa",
+      "sourceMode": "RGB",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "originIn768Units": [
+        469.1291866028708,
+        566.555023923445
+      ],
+      "displayPoints": {
+        "crown": [
+          -4.3115789473684165,
+          -144.06124401913877
+        ],
+        "chin": [
+          13.914641148325373,
+          -83.30717703349283
+        ],
+        "eye": [
+          11.954832535885162,
+          -98.59368421052632
+        ],
+        "waist": [
+          -9.99502392344497,
+          -47.246698564593316
+        ],
+        "sole": [
+          -3.5276555023923355,
+          50.54775119617225
+        ]
+      },
+      "headHeightDisplayPx": 60.754066985645935,
+      "eyeFromWaistDisplayPx": [
+        21.949856459330146,
+        -51.34698564593301
+      ]
+    },
+    {
+      "id": "contact_b",
+      "group": "new",
+      "source": "references/silverwolf/review/right_run_rebuild_20260913_v1/contact_b/candidate.png",
+      "crown": [
+        755,
+        198
+      ],
+      "chin": [
+        850,
+        515
+      ],
+      "eye": [
+        837,
+        439
+      ],
+      "waist": [
+        725,
+        700
+      ],
+      "sole": [
+        866,
+        1178
+      ],
+      "sourceSha256": "a712ab8f1deff2a420fd7431263fb64c2025f170835b6daec8887cd98185da6f",
+      "sourceMode": "RGB",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "originIn768Units": [
+        469.1291866028708,
+        566.555023923445
+      ],
+      "displayPoints": {
+        "crown": [
+          -2.155789473684217,
+          -142.4933971291866
+        ],
+        "chin": [
+          16.462392344497623,
+          -80.36746411483254
+        ],
+        "eye": [
+          13.914641148325373,
+          -95.26200956937801
+        ],
+        "waist": [
+          -8.035215311004777,
+          -44.111004784689015
+        ],
+        "sole": [
+          19.598086124401906,
+          49.56784688995213
+        ]
+      },
+      "headHeightDisplayPx": 62.12593301435407,
+      "eyeFromWaistDisplayPx": [
+        21.949856459330146,
+        -51.15100478468899
+      ]
+    },
+    {
+      "id": "passing_b",
+      "group": "new",
+      "source": "references/silverwolf/review/right_run_rebuild_20260913_v1/passing_b/candidate.png",
+      "crown": [
+        759,
+        198
+      ],
+      "chin": [
+        854,
+        515
+      ],
+      "eye": [
+        841,
+        438
+      ],
+      "waist": [
+        740,
+        690
+      ],
+      "sole": [
+        690,
+        1190
+      ],
+      "sourceSha256": "f39cd4c8da828998290e385c8ab767bcfbc606715a5e333281fbaf76e3e50d02",
+      "sourceMode": "RGB",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "originIn768Units": [
+        469.1291866028708,
+        566.555023923445
+      ],
+      "displayPoints": {
+        "crown": [
+          -1.3718660287081366,
+          -142.4933971291866
+        ],
+        "chin": [
+          17.246315789473684,
+          -80.36746411483254
+        ],
+        "eye": [
+          14.698564593301436,
+          -95.45799043062202
+        ],
+        "waist": [
+          -5.095502392344497,
+          -46.07081339712921
+        ],
+        "sole": [
+          -14.89454545454546,
+          51.91961722488038
+        ]
+      },
+      "headHeightDisplayPx": 62.12593301435407,
+      "eyeFromWaistDisplayPx": [
+        19.794066985645934,
+        -49.38717703349282
+      ]
+    }
+  ],
+  "summary": {
+    "neutral": {
+      "headHeightRangeDisplayPx": [
+        61.537990430622,
+        61.537990430622
+      ],
+      "eyeSpreadDisplayPx": [
+        0.0,
+        0.0
+      ]
+    },
+    "old": {
+      "headHeightRangeDisplayPx": [
+        63.04,
+        65.28
+      ],
+      "eyeSpreadDisplayPx": [
+        8.320000000000004,
+        5.439999999999998
+      ]
+    },
+    "new": {
+      "headHeightRangeDisplayPx": [
+        60.754066985645935,
+        62.12593301435407
+      ],
+      "eyeSpreadDisplayPx": [
+        2.743732057416274,
+        3.527655502392335
+      ]
+    }
+  },
+  "trace": [
+    {
+      "timeMs": 0,
+      "old": "neutral",
+      "new": "neutral"
+    },
+    {
+      "timeMs": 40,
+      "old": "neutral",
+      "new": "neutral"
+    },
+    {
+      "timeMs": 80,
+      "old": "neutral",
+      "new": "neutral"
+    },
+    {
+      "timeMs": 120,
+      "old": "neutral",
+      "new": "neutral"
+    },
+    {
+      "timeMs": 160,
+      "old": "neutral",
+      "new": "neutral"
+    },
+    {
+      "timeMs": 200,
+      "old": "neutral",
+      "new": "neutral"
+    },
+    {
+      "timeMs": 240,
+      "old": "neutral",
+      "new": "neutral"
+    },
+    {
+      "timeMs": 280,
+      "old": "neutral",
+      "new": "neutral"
+    },
+    {
+      "timeMs": 320,
+      "old": "neutral",
+      "new": "neutral"
+    },
+    {
+      "timeMs": 360,
+      "old": "neutral",
+      "new": "neutral"
+    },
+    {
+      "timeMs": 400,
+      "old": "old_0",
+      "new": "contact_a"
+    },
+    {
+      "timeMs": 440,
+      "old": "old_0",
+      "new": "contact_a"
+    },
+    {
+      "timeMs": 480,
+      "old": "old_0",
+      "new": "contact_a"
+    },
+    {
+      "timeMs": 520,
+      "old": "old_0",
+      "new": "passing_a"
+    },
+    {
+      "timeMs": 560,
+      "old": "old_1",
+      "new": "passing_a"
+    },
+    {
+      "timeMs": 600,
+      "old": "old_1",
+      "new": "passing_a"
+    },
+    {
+      "timeMs": 640,
+      "old": "old_1",
+      "new": "contact_b"
+    },
+    {
+      "timeMs": 680,
+      "old": "old_2",
+      "new": "contact_b"
+    },
+    {
+      "timeMs": 720,
+      "old": "old_2",
+      "new": "contact_b"
+    },
+    {
+      "timeMs": 760,
+      "old": "old_2",
+      "new": "passing_b"
+    },
+    {
+      "timeMs": 800,
+      "old": "old_3",
+      "new": "passing_b"
+    },
+    {
+      "timeMs": 840,
+      "old": "old_3",
+      "new": "passing_b"
+    },
+    {
+      "timeMs": 880,
+      "old": "old_0",
+      "new": "contact_a"
+    },
+    {
+      "timeMs": 920,
+      "old": "old_0",
+      "new": "contact_a"
+    },
+    {
+      "timeMs": 960,
+      "old": "old_0",
+      "new": "contact_a"
+    },
+    {
+      "timeMs": 1000,
+      "old": "old_0",
+      "new": "passing_a"
+    },
+    {
+      "timeMs": 1040,
+      "old": "old_1",
+      "new": "passing_a"
+    },
+    {
+      "timeMs": 1080,
+      "old": "old_1",
+      "new": "passing_a"
+    },
+    {
+      "timeMs": 1120,
+      "old": "old_1",
+      "new": "contact_b"
+    },
+    {
+      "timeMs": 1160,
+      "old": "old_2",
+      "new": "contact_b"
+    },
+    {
+      "timeMs": 1200,
+      "old": "old_2",
+      "new": "contact_b"
+    },
+    {
+      "timeMs": 1240,
+      "old": "old_2",
+      "new": "passing_b"
+    },
+    {
+      "timeMs": 1280,
+      "old": "old_3",
+      "new": "passing_b"
+    },
+    {
+      "timeMs": 1320,
+      "old": "old_3",
+      "new": "passing_b"
+    },
+    {
+      "timeMs": 1360,
+      "old": "neutral",
+      "new": "neutral"
+    },
+    {
+      "timeMs": 1400,
+      "old": "neutral",
+      "new": "neutral"
+    },
+    {
+      "timeMs": 1440,
+      "old": "neutral",
+      "new": "neutral"
+    },
+    {
+      "timeMs": 1480,
+      "old": "neutral",
+      "new": "neutral"
+    },
+    {
+      "timeMs": 1520,
+      "old": "neutral",
+      "new": "neutral"
+    },
+    {
+      "timeMs": 1560,
+      "old": "neutral",
+      "new": "neutral"
+    },
+    {
+      "timeMs": 1600,
+      "old": "neutral",
+      "new": "neutral"
+    },
+    {
+      "timeMs": 1640,
+      "old": "neutral",
+      "new": "neutral"
+    },
+    {
+      "timeMs": 1680,
+      "old": "neutral",
+      "new": "neutral"
+    },
+    {
+      "timeMs": 1720,
+      "old": "neutral",
+      "new": "neutral"
+    },
+    {
+      "timeMs": 1760,
+      "old": "neutral",
+      "new": "neutral"
+    },
+    {
+      "timeMs": 1800,
+      "old": "neutral",
+      "new": "neutral"
+    },
+    {
+      "timeMs": 1840,
+      "old": "neutral",
+      "new": "neutral"
+    },
+    {
+      "timeMs": 1880,
+      "old": "neutral",
+      "new": "neutral"
+    },
+    {
+      "timeMs": 1920,
+      "old": "neutral",
+      "new": "neutral"
+    },
+    {
+      "timeMs": 1960,
+      "old": "neutral",
+      "new": "neutral"
+    }
+  ],
+  "durationMs": 2000,
+  "sampleStepMs": 40,
+  "newCycleMs": 480,
+  "newFrames": 4,
+  "limitations": "Raw RGB checkerboards deliberately remain visible. New frames use one neutral origin, no per-frame fitting. Manual marks have stated uncertainty. Similar head position is not proof of anatomy or gait. Equal 120-ms phases are illustrative, not runtime rules. No contact/collision/weapon/live-browser acceptance."
+}

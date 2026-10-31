@@ -1,0 +1,782 @@
+[
+  {
+    "path": "public/README.md",
+    "bytes": 7228,
+    "sha256": "16c95e9ac9199b2fc0258bf0fcece92c01f11bf3f8729c187383331a4dc7ae47"
+  },
+  {
+    "path": "public/action-lab.js",
+    "bytes": 6803,
+    "sha256": "b6d729b116af2490e98a59b5956ee59e44a0d22af62696154830001fb2cfb774"
+  },
+  {
+    "path": "public/action-rules.js",
+    "bytes": 1081,
+    "sha256": "48c1de16386c797827be389ad8ca12ae0f8e4c6f4cf8b15a63438bcc2b260aa9"
+  },
+  {
+    "path": "public/action-timeline.js",
+    "bytes": 3019,
+    "sha256": "0a2326148b1279cdcb590975f22b6842c59181b3cedfcab81bab8b398f043985"
+  },
+  {
+    "path": "public/assets/backgrounds/starfield.png",
+    "bytes": 2304466,
+    "sha256": "7ed77960ad450d3774f33cf957f75bcbe600ddd1ff2d585420cac9f307458265"
+  },
+  {
+    "path": "public/assets/data/silverwolf_action_manifest_v1.json",
+    "bytes": 15581,
+    "sha256": "7ea0a6a56a640d5782992db1b1fffbcefb08635b9781a68c5e543e08401a64fb"
+  },
+  {
+    "path": "public/assets/data/silverwolf_runtime_v1.js",
+    "bytes": 20232,
+    "sha256": "226814d5cdc112837f735820fab3d1294e936929d554d23497d61281508ac98b"
+  },
+  {
+    "path": "public/assets/data/silverwolf_runtime_v1.json",
+    "bytes": 19965,
+    "sha256": "fcef958627e4eacf954b6d1d9d7772d7d67abaafa9b38407e04ad61b4b4d766f"
+  },
+  {
+    "path": "public/assets/data/weapon_rig_manifest_v1.json",
+    "bytes": 7425,
+    "sha256": "a7842782cbe50588b918299374c32d565e364f497d86f60722e9ae20ff7e96d6"
+  },
+  {
+    "path": "public/assets/source/generated-sprite-atlas-alpha.png",
+    "bytes": 896491,
+    "sha256": "21c0341664cb5c47989c7161027194d87a6511f2b9696ea4684cfb017e8a6917"
+  },
+  {
+    "path": "public/assets/source/generated-sprite-atlas.png",
+    "bytes": 1580160,
+    "sha256": "8ff612826bff6f0a58c843c191326e59e9138feb39f45d1aea688f105766f8c4"
+  },
+  {
+    "path": "public/assets/sprites/march7th/run/march7th_run_down_00_v1.png",
+    "bytes": 323786,
+    "sha256": "79bc0ed8382ed33d8ea88cef9a74a674929c6a0b23b6738394f9347d092fafd6"
+  },
+  {
+    "path": "public/assets/sprites/march7th/run/march7th_run_down_01_v1.png",
+    "bytes": 321840,
+    "sha256": "3addcda5b62d46830821a861e7a850b620bf5e3d8f2f2b810797bba049c7092a"
+  },
+  {
+    "path": "public/assets/sprites/march7th/run/march7th_run_down_02_v1.png",
+    "bytes": 322552,
+    "sha256": "78df32d9861d6667c587b316d84adf9421db27d24d5e34fd77d8b66bbe76ec62"
+  },
+  {
+    "path": "public/assets/sprites/march7th/run/march7th_run_down_03_v1.png",
+    "bytes": 315742,
+    "sha256": "02ff52bb472cbcd81634c4ce60d596772dac513b509332376f096f08d9a26404"
+  },
+  {
+    "path": "public/assets/sprites/march7th/run/march7th_run_down_left_00_v1.png",
+    "bytes": 344663,
+    "sha256": "4c7477c0a5bd30101018f5d66dbef8411aeadcd688e0473711e674bd65875935"
+  },
+  {
+    "path": "public/assets/sprites/march7th/run/march7th_run_down_left_01_v1.png",
+    "bytes": 343769,
+    "sha256": "496eb8f290e4b0bd8995688d7af515b83c0fd5ab3e4ef6334913f6935e92346f"
+  },
+  {
+    "path": "public/assets/sprites/march7th/run/march7th_run_down_left_02_v1.png",
+    "bytes": 341636,
+    "sha256": "9fbc8f7016f30c4998a159892aeae2dd70f78d5304cc934f7fcc7ae0087ccaea"
+  },
+  {
+    "path": "public/assets/sprites/march7th/run/march7th_run_down_left_03_v1.png",
+    "bytes": 340110,
+    "sha256": "4fefccfeac66ecb0c04bd795d78f0fc65b35b27297f22490d5880b2152f9d698"
+  },
+  {
+    "path": "public/assets/sprites/march7th/run/march7th_run_down_right_00_v1.png",
+    "bytes": 346173,
+    "sha256": "5b2ec7cb2c5e2bdf94e98a8064bfd3da003d752b64968dd492bd324b4351de55"
+  },
+  {
+    "path": "public/assets/sprites/march7th/run/march7th_run_down_right_01_v1.png",
+    "bytes": 345081,
+    "sha256": "2574ca38a22ba2a829fbb6d3974ff27edcd133b3ff0861895807f8c7bde41d34"
+  },
+  {
+    "path": "public/assets/sprites/march7th/run/march7th_run_down_right_02_v1.png",
+    "bytes": 342417,
+    "sha256": "1432232d9808eca78a969eab0ae13faf0dcf3ba332cbcee1f348952a81614caa"
+  },
+  {
+    "path": "public/assets/sprites/march7th/run/march7th_run_down_right_03_v1.png",
+    "bytes": 340740,
+    "sha256": "40f14df6861ed2db1f5d369cffe89c0d7a43cb1da65c04e68e6a065f17f035e3"
+  },
+  {
+    "path": "public/assets/sprites/march7th/run/march7th_run_left_00_v1.png",
+    "bytes": 367824,
+    "sha256": "53c28396e5820c25277cf6d4dda032f21b4ef09ac0eabc371ca28edcfd88634e"
+  },
+  {
+    "path": "public/assets/sprites/march7th/run/march7th_run_left_01_v1.png",
+    "bytes": 353604,
+    "sha256": "f83fcb266bbe1b849dd61d5540207632b99fd93ea128ad2c6ee049ce6825aec4"
+  },
+  {
+    "path": "public/assets/sprites/march7th/run/march7th_run_left_02_v1.png",
+    "bytes": 363934,
+    "sha256": "cd2d24b9bc75366f43b3a798b96766ba3f23de1d80d59f2dffbb8ad5b1c25556"
+  },
+  {
+    "path": "public/assets/sprites/march7th/run/march7th_run_left_03_v1.png",
+    "bytes": 349629,
+    "sha256": "35722bd73b6498e62ddd1bd5819b13579a57a8662f75b3d1ff7dbffb2d343c85"
+  },
+  {
+    "path": "public/assets/sprites/march7th/run/march7th_run_right_00_v1.png",
+    "bytes": 366990,
+    "sha256": "f936afa911301bc60952e8f7278655cf827b0d7259fe3c7344bfcb66daccd00d"
+  },
+  {
+    "path": "public/assets/sprites/march7th/run/march7th_run_right_01_v1.png",
+    "bytes": 353528,
+    "sha256": "e8e0c16637082695c968f739bfb2af6863ca353627a6edfd023aac2aaafbfef5"
+  },
+  {
+    "path": "public/assets/sprites/march7th/run/march7th_run_right_02_v1.png",
+    "bytes": 363915,
+    "sha256": "c21ef1df6ebdeeff4553eecbee2898580137cfe3809f7868cd04675582228e91"
+  },
+  {
+    "path": "public/assets/sprites/march7th/run/march7th_run_right_03_v1.png",
+    "bytes": 349415,
+    "sha256": "6bd5d61d7e606e5894dcbf7ff680fc255b92d25acea00f72d9976e76d32a9c57"
+  },
+  {
+    "path": "public/assets/sprites/march7th/run/march7th_run_up_00_v1.png",
+    "bytes": 278405,
+    "sha256": "3b73beafafb61024f24e05bdd8ef0f18a030b4c66b0df5fe6eedcde21f696aa2"
+  },
+  {
+    "path": "public/assets/sprites/march7th/run/march7th_run_up_01_v1.png",
+    "bytes": 283924,
+    "sha256": "6ac9ac2ad56ed46e2ec5197c255adda61ef6862e2015fd24e3b97364a62cf4de"
+  },
+  {
+    "path": "public/assets/sprites/march7th/run/march7th_run_up_02_v1.png",
+    "bytes": 285750,
+    "sha256": "4206a1771b3308f09fefd14924f6251561760f944faa8cd3c654ed18e8266ca5"
+  },
+  {
+    "path": "public/assets/sprites/march7th/run/march7th_run_up_03_v1.png",
+    "bytes": 282575,
+    "sha256": "a8b28c7e5c29974ba87aa972b8fb7cb7d51c12eecc868f6cfa3512280880749d"
+  },
+  {
+    "path": "public/assets/sprites/march7th/run/march7th_run_up_left_00_v1.png",
+    "bytes": 303068,
+    "sha256": "355b2cc9f09caeeb07b6140afe8767841e55509ee1c4d53e0c0faf975c2aeb9e"
+  },
+  {
+    "path": "public/assets/sprites/march7th/run/march7th_run_up_left_01_v1.png",
+    "bytes": 295050,
+    "sha256": "16f4f576c5a0072a33f7124920ce61ad0e3ad22b34b266cfc8c2027ef96b9044"
+  },
+  {
+    "path": "public/assets/sprites/march7th/run/march7th_run_up_left_02_v1.png",
+    "bytes": 300479,
+    "sha256": "3e732bc409429b78eb377eab373055d971acf23e0be22df05e1a64d1e12fcd54"
+  },
+  {
+    "path": "public/assets/sprites/march7th/run/march7th_run_up_left_03_v1.png",
+    "bytes": 295890,
+    "sha256": "bb762bd28bf74e51396b9ad6497bae7611c841abedd1eb927175448881e446fb"
+  },
+  {
+    "path": "public/assets/sprites/march7th/run/march7th_run_up_right_00_v1.png",
+    "bytes": 302965,
+    "sha256": "65a386144fb01999af7aeb6edff450f4d4e073c8dfc18e4c91f223f35a8f2c54"
+  },
+  {
+    "path": "public/assets/sprites/march7th/run/march7th_run_up_right_01_v1.png",
+    "bytes": 295016,
+    "sha256": "2b97f8cfa6815815d71c3db769709bc26d53b5bb677c6cb960e176c5285e58cb"
+  },
+  {
+    "path": "public/assets/sprites/march7th/run/march7th_run_up_right_02_v1.png",
+    "bytes": 300763,
+    "sha256": "a78105c96dffcc9cdf5b8872b9ed30961659c89ebea9509c7a09f15252747c9e"
+  },
+  {
+    "path": "public/assets/sprites/march7th/run/march7th_run_up_right_03_v1.png",
+    "bytes": 296059,
+    "sha256": "9e9b2ed4e57ef46889afba42791a4b9c2c611a9c0030c0a235875d4d0c5168b7"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_down_00_v1.png",
+    "bytes": 316904,
+    "sha256": "b2f5b9cdb52d83c776cec3c2a562e08138ab0c8fb531a53757914f2a2715dc5b"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_down_01_v1.png",
+    "bytes": 308928,
+    "sha256": "b7f52b04aacbd66bac66eb0590951c53f75699beef44f99006123577dd52107d"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_down_02_v1.png",
+    "bytes": 308400,
+    "sha256": "09a876c4a8d79d1e30996232d97354bf3d34c801507b6f23a4c194f4467d3abb"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_down_03_v1.png",
+    "bytes": 311776,
+    "sha256": "16c04316e53ea179393d592e1ff3fbc23ca47f918a37b1c544bbc1e6b44d742c"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_down_left_00_v1.png",
+    "bytes": 349510,
+    "sha256": "03f9f2036209ecc7e1d93fe6cceaaa78faa6fb99ffda989e4fab2ab9ef1658ec"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_down_left_01_v1.png",
+    "bytes": 345314,
+    "sha256": "ad0632579d8ad73d95d203d078c499ed49ca8ecbd4d83246b112049d296b6346"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_down_left_02_v1.png",
+    "bytes": 343069,
+    "sha256": "6853d2ecb6a1aa04905d94a3c628601ed7641aa7471c2eb702b6b05a58aba87d"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_down_left_03_v1.png",
+    "bytes": 357312,
+    "sha256": "6a184eb8c161c1f926897b71bea5e690504795de3677987c265b368c4dbf968a"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_down_right_00_v1.png",
+    "bytes": 362340,
+    "sha256": "ec1e066d59b30466b6e41a5648eb5853fca3741570cc3f6aeea31f0e7f9d7a9a"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_down_right_00_v2.png",
+    "bytes": 331275,
+    "sha256": "b52c370eff5c04481f8166a21d0a87516e046a3aeb37661db39ab0899396bd62"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_down_right_01_v1.png",
+    "bytes": 347115,
+    "sha256": "d7065fb25a55aafa1c99642c8bc9a379461c90596584f61918d5297c973b4225"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_down_right_01_v2.png",
+    "bytes": 317128,
+    "sha256": "a909f8573b12effba19292de87e95b308212c0ecaa06d8e368d5a0deda0801ca"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_down_right_02_v1.png",
+    "bytes": 344694,
+    "sha256": "b9d550265c9537e810542fdd1de9a373c9c72f27b17ce3569e5da72b55c89879"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_down_right_02_v2.png",
+    "bytes": 315713,
+    "sha256": "3e6982551654646b35faad594ed8716ef468398519c06f20a04943afec10da0a"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_down_right_03_v1.png",
+    "bytes": 334665,
+    "sha256": "92311277ad6d971d5e05acede24cb0b6a0512674fd022333d5558998b5c29750"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_down_right_03_v2.png",
+    "bytes": 309254,
+    "sha256": "97dd70a81d25b0dd997aff260981a25182b2575297a50d1dd2996bf3d147aa85"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_down_right_04_v2.png",
+    "bytes": 302165,
+    "sha256": "7962aee9438c23a8d9c22e49201257e9f76e814de1e4a7ac13077a37429a1e11"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_down_right_05_v2.png",
+    "bytes": 300327,
+    "sha256": "a82faaa254d41c0fe8e83b6f377d81615688b402ec6db4410e7ef0fa1b46206b"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_left_00_v1.png",
+    "bytes": 314090,
+    "sha256": "a8260a1e4e8941c2f67dc31abe9462fc19b78345e57c119359fb2751800cbbe9"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_left_01_v1.png",
+    "bytes": 308024,
+    "sha256": "87b7824b11228682fa5f2484a40ebed03639e84c0cb9cde44691c14b0d422d2a"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_left_02_v1.png",
+    "bytes": 316985,
+    "sha256": "124fa760dc56ffa71fb822600deda95313b2127680175be0335aad87b266e607"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_left_03_v1.png",
+    "bytes": 322902,
+    "sha256": "097f3f729dfb600b93724c1cd9f4b550a8a175293e17898a031fc1b76a468ff0"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_right_00_v1.png",
+    "bytes": 317675,
+    "sha256": "b1ac93744af19dc09735a8a9e996f2186d98bf78d6819d6a4e13f2c8b48d0a0b"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_right_01_v1.png",
+    "bytes": 315524,
+    "sha256": "f5168d5489c0d38cb3e8abed2e7a737667a562cfc81d29379fbc276f09bca167"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_right_02_v1.png",
+    "bytes": 321402,
+    "sha256": "3c3b00183089eb30a659dc774daafa451f18b0b22a1eec238c137787d2d6c7ea"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_right_03_v1.png",
+    "bytes": 301515,
+    "sha256": "52b29ef861bb3f2c25a319b162e81fe45edea5b5d170d79cb046f1f3ca2f34eb"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_up_00_v1.png",
+    "bytes": 287891,
+    "sha256": "1999ae1a12cc18002640b3170cf9ef681ccb89152c922c1b811a2476cd49a7da"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_up_01_v1.png",
+    "bytes": 281746,
+    "sha256": "46cdde4684035119296acbb0333871af68b80c538042a7f003b9bb009453ffc6"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_up_02_v1.png",
+    "bytes": 295006,
+    "sha256": "0266b5f31d8d394ec1b77ce82b5ae8eb68d6ec401f32cb24c881bb87152863b9"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_up_03_v1.png",
+    "bytes": 278614,
+    "sha256": "d706bd3abdf808e7a7aa8b3fbe7eec1415ed9271a8defc89cf1f47c4f2d9013e"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_up_left_00_v1.png",
+    "bytes": 338893,
+    "sha256": "a6173834b17720da79a54f0ef999b09550b95be06a6dc90955f472a6597ccad2"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_up_left_01_v1.png",
+    "bytes": 350094,
+    "sha256": "d21d0bb943e65f294ca8993a18367539736d2d064fbc01291100482e2346c486"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_up_left_02_v1.png",
+    "bytes": 335900,
+    "sha256": "761d08b6780c0e4226bea8226eb5064979cf86259982f1153374fcdb2e245879"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_up_left_03_v1.png",
+    "bytes": 337311,
+    "sha256": "7174c202f00355edaadaa0510f02f96fb78a7c0b662e6ec0e351773dd5787e8b"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_up_right_00_v1.png",
+    "bytes": 330361,
+    "sha256": "93d16e49dd052fa38bb94bc5b042977e1b71433b148c91ce61d25ff1a74e821a"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_up_right_01_v1.png",
+    "bytes": 342999,
+    "sha256": "ef2f4ef716333380de6c11409511671e1b6d96141fbedf1b246838a699504b4b"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_up_right_02_v1.png",
+    "bytes": 344552,
+    "sha256": "caf2b0b19820f1396c825822f02203fe27274a09923a375856939edb96b37701"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/run/silverwolf_run_up_right_03_v1.png",
+    "bytes": 330009,
+    "sha256": "cdaacfd89e584074239aff2c896e0f67016588238b49088b1197af50b6834223"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/shoot/manifest.json",
+    "bytes": 1168,
+    "sha256": "b9b0129d0cee445cda25a20af0adb6a9db3b6ff29371a0c96baca80238be2524"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_00_v1.png",
+    "bytes": 304466,
+    "sha256": "6f19f52b14b13d6fbdee0518df01a0a6a3f89bea59ae59ac1aec2e61d8434363"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_01_v1.png",
+    "bytes": 336400,
+    "sha256": "f6a92d36a7cc3f32d36a11061d1ffa0d4698d2232d609bd9e7431a7433c422e4"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_02_v1.png",
+    "bytes": 304974,
+    "sha256": "4d3400203d1cfc11a1b622e8db148c9c071abaa6d8f41a60c38b40e5f1920d32"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_left_00_v1.png",
+    "bytes": 394843,
+    "sha256": "2c96ccb27a30589aa4c95f67ecdc2f217a4f9db30025f1dfdd21f0abf4c264d8"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_left_01_v1.png",
+    "bytes": 428868,
+    "sha256": "3498455dd324bacf523b79b5c5951a463b328d3356d899eca39c6d18d24f9fc8"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_left_02_v1.png",
+    "bytes": 394859,
+    "sha256": "5d88803a536a0bc5ceb85834d0474706ab1769e2acf595bba8c77a3be5177be8"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_right_00_v1.png",
+    "bytes": 396157,
+    "sha256": "2e44f91a6b1dd4011df181e06f15e4a680ac1ea6214c1bf3fd5718d2fdc576b5"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_right_00_v2.png",
+    "bytes": 366811,
+    "sha256": "99596a3d9b314477c5ef8036eff98d72ec97e321eddcc6c781c42b535f21b20d"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_right_01_v1.png",
+    "bytes": 461756,
+    "sha256": "c60a2786e9a175c4447496f3b54ff414342a18f1a721499b8b147f3b7150fb0b"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_right_01_v2.png",
+    "bytes": 358879,
+    "sha256": "82f5455e6bb6934b7bab102bf3a92c5539c4f7d7355d8a7978cd44bb3773081f"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_right_02_v1.png",
+    "bytes": 390757,
+    "sha256": "c9c7fb051da9659405920b8f732e30b920c495c23e5281aa1abb735c1373ce73"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_right_02_v2.png",
+    "bytes": 442987,
+    "sha256": "d48a74e8164b6b9577c50001cb2def0d6cded5f5a15e553daf703eeded9de8ad"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_right_03_v2.png",
+    "bytes": 358489,
+    "sha256": "052f19efd9bfb7c0d65cb63c209f939fa817c841ec9d852a7a20abfaf248e81d"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_down_right_04_v2.png",
+    "bytes": 356007,
+    "sha256": "907de01eeb16161de9b7fa6020ed5fca9d8d29121aa88e991b6de6d4ff85c1ac"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_left_00_v1.png",
+    "bytes": 349392,
+    "sha256": "a4258181f7b723c25bbf6d192bd1d9e6838df5613481820dd70a6223cec576f4"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_left_01_v1.png",
+    "bytes": 370648,
+    "sha256": "49f98914e93a575f79cdf94536c39e98eaa2febdfc7e4ec49c562f74be4ab80b"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_left_02_v1.png",
+    "bytes": 354354,
+    "sha256": "da64d754c57fc6b3ea226d23cc0fce4d3c7624655699cc9ff4e4c7cefa2c8889"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_right_00_v1.png",
+    "bytes": 354784,
+    "sha256": "ceb0f980fae145ac0a4bef6c92247e772589e07a4dbe6b7d3dcd8f82aafde1be"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_right_01_v1.png",
+    "bytes": 380216,
+    "sha256": "10afce97955335500df84b5bb92f92e068344e5ccc33ef5918942dbe7d36445f"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_right_02_v1.png",
+    "bytes": 345138,
+    "sha256": "f7e66f10faba3f4ef0fa5f3c625f132571112d9f304239991ccedc6ead5b45ef"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_up_00_v1.png",
+    "bytes": 239923,
+    "sha256": "89b75b1edde99b4166c659378f3a2a352d3719afa1e92b67b091c492ff875d41"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_up_01_v1.png",
+    "bytes": 273095,
+    "sha256": "d3de69d9fba04f910c2b78bd957a26b21d32c7ce7e3cac557ab30d1bf648c02c"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_up_02_v1.png",
+    "bytes": 239804,
+    "sha256": "2030f79b1c9e4c22bbcf21db2ebea607c0fa594b4e85781825116d999b7132ff"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_up_left_00_v1.png",
+    "bytes": 325787,
+    "sha256": "d16bbdd4c8a2d50465232e9398de207393575ef2000d6c62a63e8f3595dcd3bf"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_up_left_01_v1.png",
+    "bytes": 342762,
+    "sha256": "8a5bfd0cd6fc767eb2d4cc8e4ea9047217f5957c5e481716df4dd5986f6b9f87"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_up_left_02_v1.png",
+    "bytes": 325948,
+    "sha256": "d0702b271eb48d8b2d14e4e44d915696828a77c928f5a4f82da41f7631e09290"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_up_right_00_v1.png",
+    "bytes": 362420,
+    "sha256": "436dab0c57b2baef5945c5a0640d941a9c3c334b61f3d0176553f4c8aa1b0f6a"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_up_right_01_v1.png",
+    "bytes": 405469,
+    "sha256": "1dc98dc4e7449508a8351f967f641a4ca283a337037c47484fe23f56e3f1334a"
+  },
+  {
+    "path": "public/assets/sprites/silverwolf/shoot/silverwolf_shoot_up_right_02_v1.png",
+    "bytes": 381142,
+    "sha256": "03850bbbf586580bf90eae6d5868c251b16a042e6a1c223208b9f1bb9403a409"
+  },
+  {
+    "path": "public/assets/sprites/weapons/universal_set_v1/universal_melee_combat_knife_right_v1.png",
+    "bytes": 106940,
+    "sha256": "2c330fe043d8bf38ba3dddb1dc4a11f3c2508bd0d07593490548d47f2b19519a"
+  },
+  {
+    "path": "public/assets/sprites/weapons/universal_set_v1/universal_primary_compact_rifle_right_v1.png",
+    "bytes": 225357,
+    "sha256": "cf97a0db971fb6b913d9ca4f7143b608aba959b91eb6ce31a3370b95c69a1174"
+  },
+  {
+    "path": "public/assets/sprites/weapons/universal_set_v1/universal_secondary_tactical_pistol_right_v1.png",
+    "bytes": 186555,
+    "sha256": "6863d2197aadc0a387361d808024d6105921f8f602a5d1050665d30c9c8c06b1"
+  },
+  {
+    "path": "public/game.js",
+    "bytes": 62232,
+    "sha256": "99f8aac60f9502f7360cf27cc33eb3236ce884591a0160b3ed5acf5b34cce356"
+  },
+  {
+    "path": "public/index.html",
+    "bytes": 3577,
+    "sha256": "b33a992cf9bc8b7fb056772b0ae679f0b051e7fae832a8300ad053e3dfbd127e"
+  },
+  {
+    "path": "public/replay-rules.js",
+    "bytes": 2480,
+    "sha256": "b4c02a2daea05437a45aac3a5737c8a7714be87a8a74a7eae88b92d898aa84dd"
+  },
+  {
+    "path": "public/styles.css",
+    "bytes": 4128,
+    "sha256": "652685c29adf539dfbe8a0a44acd449a0ce006051e2a97fac164c513550661b7"
+  },
+  {
+    "path": "public/vendor/phaser.min.js",
+    "bytes": 1196122,
+    "sha256": "e92ddef111ba42e92d316979c732311757093688ea1810591cb7aa2858eba7a7"
+  },
+  {
+    "path": "docs/PROJECT_STATUS_AND_ASSET_WORKFLOW.md",
+    "bytes": 8731,
+    "sha256": "9e2d797450e55e339986d5d4182b634ae681fbb79a99a15304f74f04e46b653e"
+  },
+  {
+    "path": "docs/SILVERWOLF_ACTION_SYSTEM_DELIVERY.md",
+    "bytes": 3664,
+    "sha256": "ba0f9c720ff53442144db4e9afeda0ff6cd46decf29ba681bff6f0e452536a6b"
+  },
+  {
+    "path": "docs/SILVERWOLF_ACTION_SYSTEM_SPEC.md",
+    "bytes": 13992,
+    "sha256": "208992ced9a707d6ebdcf9c1564b5a9732a061203a28e81898012703c8a15471"
+  },
+  {
+    "path": "docs/SILVERWOLF_DEVELOPMENT_PLAN.md",
+    "bytes": 8782,
+    "sha256": "3f11a4e4c8aaaa3ba2f9955db31ec5d057bd0b84302c1f6894323bead430e074"
+  },
+  {
+    "path": "docs/SILVERWOLF_FIRST_BATCH_REPORT.md",
+    "bytes": 5510,
+    "sha256": "cd42b3726335df38932ef4cbf74fdc77e2309c790578f86880813f2319ebca0d"
+  },
+  {
+    "path": "docs/SILVERWOLF_POLISH_EXECUTION_PLAN.md",
+    "bytes": 16142,
+    "sha256": "234118fd2a629c6b0ade0d0fa72ed988719a612554133f546ff0f173884f352b"
+  },
+  {
+    "path": "docs/SILVERWOLF_SECOND_BATCH_REPORT.md",
+    "bytes": 6616,
+    "sha256": "1ddb4086818787ea6e21d470db2c6fdb91c99e69170c2294a1116ea88015128e"
+  },
+  {
+    "path": "docs/SILVERWOLF_THIRD_BATCH_REPORT.md",
+    "bytes": 4772,
+    "sha256": "1b2a7e361420a1c4847d7f5eb34a2181f9cb5f417aeb24343447f408aa27e38c"
+  },
+  {
+    "path": "docs/plans/2026-09-06-action-events-design.md",
+    "bytes": 2449,
+    "sha256": "a7c5c98455adedd9cf17a962ecebd2935544d5a7d730f424c71c26322a38ba6b"
+  },
+  {
+    "path": "tools/build_action_coverage.cjs",
+    "bytes": 4168,
+    "sha256": "3e9f224138502627fe060945a21ec110de82fac93e18ac1e169f9e341c7d9f6d"
+  },
+  {
+    "path": "tools/build_character_reference_sheet.py",
+    "bytes": 2453,
+    "sha256": "caf1b07730f9f03c1a1f925621b16170c48b1cfbd784bca433fa0838a29cd72a"
+  },
+  {
+    "path": "tools/build_gemini_review_package.py",
+    "bytes": 21651,
+    "sha256": "79bee552f35baffd2e868bf2bfcae04e2e7c2a9dc3f943f710693073a3ed11b4"
+  },
+  {
+    "path": "tools/build_runtime_config.cjs",
+    "bytes": 4599,
+    "sha256": "5dcd0dfef73755d2ab22077c4d7b28de12da8fca5283b4cd467877c6505b8364"
+  },
+  {
+    "path": "tools/build_silverwolf_audit_package.py",
+    "bytes": 11672,
+    "sha256": "e100c2025021d51ef78bacbe1100a1b04db8fc04be7f598c0107b7043969f44e"
+  },
+  {
+    "path": "tools/capture_chatgpt_outputs.cjs",
+    "bytes": 3836,
+    "sha256": "e6108ee3bbdaac30eb20b2186e8076f52bc009a70f861b7f090a477913544e8c"
+  },
+  {
+    "path": "tools/capture_silverwolf_baseline.cjs",
+    "bytes": 27916,
+    "sha256": "fa57df1181c69c53208a159e49a918591270190ae462d94bf343c61687ed81fb"
+  },
+  {
+    "path": "tools/cdp_action_system_smoke.cjs",
+    "bytes": 4273,
+    "sha256": "db82c53ab6f32698217ee6a2bdeeca82f12df62a8cf333e3416ca2641eddcf10"
+  },
+  {
+    "path": "tools/cdp_game_smoke.cjs",
+    "bytes": 11094,
+    "sha256": "6d0aff6a3cded11f7da93b84cc55c776d4492b9c0ab2a827b475cdcbe3390456"
+  },
+  {
+    "path": "tools/create_silverwolf_weapons.py",
+    "bytes": 6866,
+    "sha256": "293c4de59996b15d909d243de7c0f83e56a3701d2763be0e54e5996a7c315aed"
+  },
+  {
+    "path": "tools/download_chatgpt_generated_images.cjs",
+    "bytes": 3447,
+    "sha256": "6eb4d50ca93bc9ce40d4a783664c4d21dc5a8e94ac343784008b786f140fc097"
+  },
+  {
+    "path": "tools/make_run_circle_demo.py",
+    "bytes": 10783,
+    "sha256": "7bc99f7cb798b0eb78e7f6f4eb491fca665a31010f72361563962b219c1de293"
+  },
+  {
+    "path": "tools/normalize_silverwolf_action_frames.py",
+    "bytes": 5513,
+    "sha256": "32a4574e435a23535f4314e944cbaff5d5c9c938593ef156b935f0ae611f1164"
+  },
+  {
+    "path": "tools/process_march7th_master_directions_v4.py",
+    "bytes": 10991,
+    "sha256": "14c9f665299867bc6a9e59db1097d9eef73606b75ab56725d66b3030f0fb2624"
+  },
+  {
+    "path": "tools/process_march7th_run_sheet.py",
+    "bytes": 9437,
+    "sha256": "37b47659cf17fc7c7cb0d9b1c1d625e9a0630e879bbb0d6abb2da87df6cfb434"
+  },
+  {
+    "path": "tools/process_silverwolf_action_v2_down_right.py",
+    "bytes": 8087,
+    "sha256": "ea25a39db8bd33fea9c65e3821438acc692075b219b1c596ba0fcd9bd55a732d"
+  },
+  {
+    "path": "tools/process_universal_weapon_sheet.py",
+    "bytes": 6343,
+    "sha256": "886832cc43806bf27a62488ad3b1e53d6ea52ab8fee11e052b44f00ca9cdcdb7"
+  },
+  {
+    "path": "tools/send_chatgpt_image2_prompt.cjs",
+    "bytes": 4502,
+    "sha256": "f5a268e09a16ed67814efa103c06205f9ec9c45d7017fb91291edc4318aea4da"
+  },
+  {
+    "path": "tools/send_chatgpt_text.cjs",
+    "bytes": 2593,
+    "sha256": "3cc0d1c7761f8b6ceac053b40379c4cc9bf6767223fc3a7ab7a2a68e8a170983"
+  },
+  {
+    "path": "tools/snapshot_chatgpt_state.cjs",
+    "bytes": 2508,
+    "sha256": "d41468b37b96a146266c96b2de766903d46dc7ffe4b58aea6bdb1575db8c212c"
+  },
+  {
+    "path": "tools/split_core_directions.py",
+    "bytes": 5198,
+    "sha256": "dd446571afc8f97c218cc32932d2226174a044f52b5736aa907afddfa5270744"
+  },
+  {
+    "path": "tools/split_walk_sheet.py",
+    "bytes": 10348,
+    "sha256": "f0d4af932e2a02d5f4c34ca2a77174522a71ed35a72439dcc29b783effc3a875"
+  },
+  {
+    "path": "tools/test_action_events_browser.cjs",
+    "bytes": 11231,
+    "sha256": "1cc9b62ab2e042c078ff644e6b89d53eedb2e3e4ea3f8ceb9c05014d9e8f31fe"
+  },
+  {
+    "path": "tools/test_action_lab_browser.cjs",
+    "bytes": 11670,
+    "sha256": "70f91faa6dd6788209995a702a69f08950e309e16932145fd4c4a625b80f338c"
+  },
+  {
+    "path": "tools/test_action_timeline.cjs",
+    "bytes": 3930,
+    "sha256": "7a780f07db1fa7d920614c63a23653e66de506c833c205964c5c25b124ad0454"
+  },
+  {
+    "path": "tools/test_audit_package.py",
+    "bytes": 2644,
+    "sha256": "44ea336d5daf00d5a82c620a092e117fc6f7ee623e8460fe72635154dc8ede33"
+  },
+  {
+    "path": "tools/test_replay_rules.cjs",
+    "bytes": 2181,
+    "sha256": "ac9a03858ce6aafe478c78691ab0618db486f6ef065c6dfcfc1b908a2fce4214"
+  },
+  {
+    "path": "tools/test_runtime_rules.cjs",
+    "bytes": 2598,
+    "sha256": "3fc46c21b34767b5d4eb0a5dfbc17792cf80458111934858d37196d378396aa6"
+  }
+]

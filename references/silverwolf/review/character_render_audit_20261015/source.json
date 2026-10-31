@@ -1,0 +1,1660 @@
+{
+  "source": "references\\silverwolf\\model3d\\character_aim_study_v1\\silverwolf_idle_aim.blend",
+  "blender": "5.2.2 LTS",
+  "meshes": [
+    {
+      "name": "银狼_mesh",
+      "vertices": 25838,
+      "polygons": 32070,
+      "triangles": 32070,
+      "shapeKeys": 67,
+      "materials": 34,
+      "maxWeights": 6
+    }
+  ],
+  "bones": 488,
+  "deformBones": 440,
+  "view": {
+    "transform": "Standard",
+    "look": "None",
+    "exposure": 0.0,
+    "gamma": 1.0
+  },
+  "render": {
+    "engine": "BLENDER_EEVEE",
+    "resolution": [
+      768,
+      768
+    ],
+    "motionBlur": false,
+    "eeveeMotionBlur": null
+  },
+  "materials": [
+    {
+      "name": "头发",
+      "nodes": [
+        "ShaderNodeTexImage",
+        "ShaderNodeBsdfDiffuse",
+        "ShaderNodeShaderToRGB",
+        "ShaderNodeValToRGB",
+        "ShaderNodeMixRGB",
+        "ShaderNodeEmission",
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeMath",
+        "ShaderNodeMixShader",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [
+        {
+          "name": "头发.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "colorSpace": "sRGB",
+          "interpolation": "Linear",
+          "packed": true
+        }
+      ],
+      "ramps": [
+        [
+          {
+            "position": 0.25,
+            "color": [
+              0.6399999856948853,
+              0.6000000238418579,
+              0.7599999904632568,
+              1.0
+            ]
+          },
+          {
+            "position": 0.5799999833106995,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "外套",
+      "nodes": [
+        "ShaderNodeTexImage",
+        "ShaderNodeBsdfDiffuse",
+        "ShaderNodeShaderToRGB",
+        "ShaderNodeValToRGB",
+        "ShaderNodeMixRGB",
+        "ShaderNodeEmission",
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeMath",
+        "ShaderNodeMixShader",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [
+        {
+          "name": "衣服.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "colorSpace": "sRGB",
+          "interpolation": "Linear",
+          "packed": true
+        }
+      ],
+      "ramps": [
+        [
+          {
+            "position": 0.25,
+            "color": [
+              0.6399999856948853,
+              0.6000000238418579,
+              0.7599999904632568,
+              1.0
+            ]
+          },
+          {
+            "position": 0.5799999833106995,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "外套金属",
+      "nodes": [
+        "ShaderNodeTexImage",
+        "ShaderNodeBsdfDiffuse",
+        "ShaderNodeShaderToRGB",
+        "ShaderNodeValToRGB",
+        "ShaderNodeMixRGB",
+        "ShaderNodeEmission",
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeMath",
+        "ShaderNodeMixShader",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [
+        {
+          "name": "衣服.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "colorSpace": "sRGB",
+          "interpolation": "Linear",
+          "packed": true
+        }
+      ],
+      "ramps": [
+        [
+          {
+            "position": 0.25,
+            "color": [
+              0.6399999856948853,
+              0.6000000238418579,
+              0.7599999904632568,
+              1.0
+            ]
+          },
+          {
+            "position": 0.5799999833106995,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "衣服",
+      "nodes": [
+        "ShaderNodeTexImage",
+        "ShaderNodeBsdfDiffuse",
+        "ShaderNodeShaderToRGB",
+        "ShaderNodeValToRGB",
+        "ShaderNodeMixRGB",
+        "ShaderNodeEmission",
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeMath",
+        "ShaderNodeMixShader",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [
+        {
+          "name": "衣服.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "colorSpace": "sRGB",
+          "interpolation": "Linear",
+          "packed": true
+        }
+      ],
+      "ramps": [
+        [
+          {
+            "position": 0.25,
+            "color": [
+              0.6399999856948853,
+              0.6000000238418579,
+              0.7599999904632568,
+              1.0
+            ]
+          },
+          {
+            "position": 0.5799999833106995,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "手套",
+      "nodes": [
+        "ShaderNodeTexImage",
+        "ShaderNodeBsdfDiffuse",
+        "ShaderNodeShaderToRGB",
+        "ShaderNodeValToRGB",
+        "ShaderNodeMixRGB",
+        "ShaderNodeEmission",
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeMath",
+        "ShaderNodeMixShader",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [
+        {
+          "name": "衣服.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "colorSpace": "sRGB",
+          "interpolation": "Linear",
+          "packed": true
+        }
+      ],
+      "ramps": [
+        [
+          {
+            "position": 0.25,
+            "color": [
+              0.6399999856948853,
+              0.6000000238418579,
+              0.7599999904632568,
+              1.0
+            ]
+          },
+          {
+            "position": 0.5799999833106995,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "手套铁",
+      "nodes": [
+        "ShaderNodeTexImage",
+        "ShaderNodeBsdfDiffuse",
+        "ShaderNodeShaderToRGB",
+        "ShaderNodeValToRGB",
+        "ShaderNodeMixRGB",
+        "ShaderNodeEmission",
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeMath",
+        "ShaderNodeMixShader",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [
+        {
+          "name": "衣服.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "colorSpace": "sRGB",
+          "interpolation": "Linear",
+          "packed": true
+        }
+      ],
+      "ramps": [
+        [
+          {
+            "position": 0.25,
+            "color": [
+              0.6399999856948853,
+              0.6000000238418579,
+              0.7599999904632568,
+              1.0
+            ]
+          },
+          {
+            "position": 0.5799999833106995,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "腿环",
+      "nodes": [
+        "ShaderNodeTexImage",
+        "ShaderNodeBsdfDiffuse",
+        "ShaderNodeShaderToRGB",
+        "ShaderNodeValToRGB",
+        "ShaderNodeMixRGB",
+        "ShaderNodeEmission",
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeMath",
+        "ShaderNodeMixShader",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [
+        {
+          "name": "衣服.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "colorSpace": "sRGB",
+          "interpolation": "Linear",
+          "packed": true
+        }
+      ],
+      "ramps": [
+        [
+          {
+            "position": 0.25,
+            "color": [
+              0.6399999856948853,
+              0.6000000238418579,
+              0.7599999904632568,
+              1.0
+            ]
+          },
+          {
+            "position": 0.5799999833106995,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "头饰",
+      "nodes": [
+        "ShaderNodeTexImage",
+        "ShaderNodeBsdfDiffuse",
+        "ShaderNodeShaderToRGB",
+        "ShaderNodeValToRGB",
+        "ShaderNodeMixRGB",
+        "ShaderNodeEmission",
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeMath",
+        "ShaderNodeMixShader",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [
+        {
+          "name": "衣服.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "colorSpace": "sRGB",
+          "interpolation": "Linear",
+          "packed": true
+        }
+      ],
+      "ramps": [
+        [
+          {
+            "position": 0.25,
+            "color": [
+              0.6399999856948853,
+              0.6000000238418579,
+              0.7599999904632568,
+              1.0
+            ]
+          },
+          {
+            "position": 0.5799999833106995,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "头饰铁",
+      "nodes": [
+        "ShaderNodeTexImage",
+        "ShaderNodeBsdfDiffuse",
+        "ShaderNodeShaderToRGB",
+        "ShaderNodeValToRGB",
+        "ShaderNodeMixRGB",
+        "ShaderNodeEmission",
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeMath",
+        "ShaderNodeMixShader",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [
+        {
+          "name": "衣服.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "colorSpace": "sRGB",
+          "interpolation": "Linear",
+          "packed": true
+        }
+      ],
+      "ramps": [
+        [
+          {
+            "position": 0.25,
+            "color": [
+              0.6399999856948853,
+              0.6000000238418579,
+              0.7599999904632568,
+              1.0
+            ]
+          },
+          {
+            "position": 0.5799999833106995,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "裤子",
+      "nodes": [
+        "ShaderNodeTexImage",
+        "ShaderNodeBsdfDiffuse",
+        "ShaderNodeShaderToRGB",
+        "ShaderNodeValToRGB",
+        "ShaderNodeMixRGB",
+        "ShaderNodeEmission",
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeMath",
+        "ShaderNodeMixShader",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [
+        {
+          "name": "衣服.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "colorSpace": "sRGB",
+          "interpolation": "Linear",
+          "packed": true
+        }
+      ],
+      "ramps": [
+        [
+          {
+            "position": 0.25,
+            "color": [
+              0.6399999856948853,
+              0.6000000238418579,
+              0.7599999904632568,
+              1.0
+            ]
+          },
+          {
+            "position": 0.5799999833106995,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "腿皮肤",
+      "nodes": [
+        "ShaderNodeTexImage",
+        "ShaderNodeBsdfDiffuse",
+        "ShaderNodeShaderToRGB",
+        "ShaderNodeValToRGB",
+        "ShaderNodeMixRGB",
+        "ShaderNodeEmission",
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeMath",
+        "ShaderNodeMixShader",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [
+        {
+          "name": "衣服.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "colorSpace": "sRGB",
+          "interpolation": "Linear",
+          "packed": true
+        }
+      ],
+      "ramps": [
+        [
+          {
+            "position": 0.25,
+            "color": [
+              0.6399999856948853,
+              0.6000000238418579,
+              0.7599999904632568,
+              1.0
+            ]
+          },
+          {
+            "position": 0.5799999833106995,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "腰饰",
+      "nodes": [
+        "ShaderNodeTexImage",
+        "ShaderNodeBsdfDiffuse",
+        "ShaderNodeShaderToRGB",
+        "ShaderNodeValToRGB",
+        "ShaderNodeMixRGB",
+        "ShaderNodeEmission",
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeMath",
+        "ShaderNodeMixShader",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [
+        {
+          "name": "外套.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "colorSpace": "sRGB",
+          "interpolation": "Linear",
+          "packed": true
+        }
+      ],
+      "ramps": [
+        [
+          {
+            "position": 0.25,
+            "color": [
+              0.6399999856948853,
+              0.6000000238418579,
+              0.7599999904632568,
+              1.0
+            ]
+          },
+          {
+            "position": 0.5799999833106995,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "腰带",
+      "nodes": [
+        "ShaderNodeTexImage",
+        "ShaderNodeBsdfDiffuse",
+        "ShaderNodeShaderToRGB",
+        "ShaderNodeValToRGB",
+        "ShaderNodeMixRGB",
+        "ShaderNodeEmission",
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeMath",
+        "ShaderNodeMixShader",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [
+        {
+          "name": "外套.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "colorSpace": "sRGB",
+          "interpolation": "Linear",
+          "packed": true
+        }
+      ],
+      "ramps": [
+        [
+          {
+            "position": 0.25,
+            "color": [
+              0.6399999856948853,
+              0.6000000238418579,
+              0.7599999904632568,
+              1.0
+            ]
+          },
+          {
+            "position": 0.5799999833106995,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "腰布",
+      "nodes": [
+        "ShaderNodeTexImage",
+        "ShaderNodeBsdfDiffuse",
+        "ShaderNodeShaderToRGB",
+        "ShaderNodeValToRGB",
+        "ShaderNodeMixRGB",
+        "ShaderNodeEmission",
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeMath",
+        "ShaderNodeMixShader",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [
+        {
+          "name": "外套.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "colorSpace": "sRGB",
+          "interpolation": "Linear",
+          "packed": true
+        }
+      ],
+      "ramps": [
+        [
+          {
+            "position": 0.25,
+            "color": [
+              0.6399999856948853,
+              0.6000000238418579,
+              0.7599999904632568,
+              1.0
+            ]
+          },
+          {
+            "position": 0.5799999833106995,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "腰布+",
+      "nodes": [
+        "ShaderNodeTexImage",
+        "ShaderNodeBsdfDiffuse",
+        "ShaderNodeShaderToRGB",
+        "ShaderNodeValToRGB",
+        "ShaderNodeMixRGB",
+        "ShaderNodeEmission",
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeMath",
+        "ShaderNodeMixShader",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [
+        {
+          "name": "外套.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "colorSpace": "sRGB",
+          "interpolation": "Linear",
+          "packed": true
+        }
+      ],
+      "ramps": [
+        [
+          {
+            "position": 0.25,
+            "color": [
+              0.6399999856948853,
+              0.6000000238418579,
+              0.7599999904632568,
+              1.0
+            ]
+          },
+          {
+            "position": 0.5799999833106995,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "匕首",
+      "nodes": [
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [],
+      "ramps": []
+    },
+    {
+      "name": "鞋子",
+      "nodes": [
+        "ShaderNodeTexImage",
+        "ShaderNodeBsdfDiffuse",
+        "ShaderNodeShaderToRGB",
+        "ShaderNodeValToRGB",
+        "ShaderNodeMixRGB",
+        "ShaderNodeEmission",
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeMath",
+        "ShaderNodeMixShader",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [
+        {
+          "name": "外套.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "colorSpace": "sRGB",
+          "interpolation": "Linear",
+          "packed": true
+        }
+      ],
+      "ramps": [
+        [
+          {
+            "position": 0.25,
+            "color": [
+              0.6399999856948853,
+              0.6000000238418579,
+              0.7599999904632568,
+              1.0
+            ]
+          },
+          {
+            "position": 0.5799999833106995,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "鞋子铁",
+      "nodes": [
+        "ShaderNodeTexImage",
+        "ShaderNodeBsdfDiffuse",
+        "ShaderNodeShaderToRGB",
+        "ShaderNodeValToRGB",
+        "ShaderNodeMixRGB",
+        "ShaderNodeEmission",
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeMath",
+        "ShaderNodeMixShader",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [
+        {
+          "name": "外套.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "colorSpace": "sRGB",
+          "interpolation": "Linear",
+          "packed": true
+        }
+      ],
+      "ramps": [
+        [
+          {
+            "position": 0.25,
+            "color": [
+              0.6399999856948853,
+              0.6000000238418579,
+              0.7599999904632568,
+              1.0
+            ]
+          },
+          {
+            "position": 0.5799999833106995,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "腿饰",
+      "nodes": [
+        "ShaderNodeTexImage",
+        "ShaderNodeBsdfDiffuse",
+        "ShaderNodeShaderToRGB",
+        "ShaderNodeValToRGB",
+        "ShaderNodeMixRGB",
+        "ShaderNodeEmission",
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeMath",
+        "ShaderNodeMixShader",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [
+        {
+          "name": "外套.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "colorSpace": "sRGB",
+          "interpolation": "Linear",
+          "packed": true
+        }
+      ],
+      "ramps": [
+        [
+          {
+            "position": 0.25,
+            "color": [
+              0.6399999856948853,
+              0.6000000238418579,
+              0.7599999904632568,
+              1.0
+            ]
+          },
+          {
+            "position": 0.5799999833106995,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "绒毛",
+      "nodes": [
+        "ShaderNodeTexImage",
+        "ShaderNodeBsdfDiffuse",
+        "ShaderNodeShaderToRGB",
+        "ShaderNodeValToRGB",
+        "ShaderNodeMixRGB",
+        "ShaderNodeEmission",
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeMath",
+        "ShaderNodeMixShader",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [
+        {
+          "name": "外套.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "colorSpace": "sRGB",
+          "interpolation": "Linear",
+          "packed": true
+        }
+      ],
+      "ramps": [
+        [
+          {
+            "position": 0.25,
+            "color": [
+              0.6399999856948853,
+              0.6000000238418579,
+              0.7599999904632568,
+              1.0
+            ]
+          },
+          {
+            "position": 0.5799999833106995,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "脖饰",
+      "nodes": [
+        "ShaderNodeTexImage",
+        "ShaderNodeBsdfDiffuse",
+        "ShaderNodeShaderToRGB",
+        "ShaderNodeValToRGB",
+        "ShaderNodeMixRGB",
+        "ShaderNodeEmission",
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeMath",
+        "ShaderNodeMixShader",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [
+        {
+          "name": "外套.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "colorSpace": "sRGB",
+          "interpolation": "Linear",
+          "packed": true
+        }
+      ],
+      "ramps": [
+        [
+          {
+            "position": 0.25,
+            "color": [
+              0.6399999856948853,
+              0.6000000238418579,
+              0.7599999904632568,
+              1.0
+            ]
+          },
+          {
+            "position": 0.5799999833106995,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "发饰",
+      "nodes": [
+        "ShaderNodeTexImage",
+        "ShaderNodeBsdfDiffuse",
+        "ShaderNodeShaderToRGB",
+        "ShaderNodeValToRGB",
+        "ShaderNodeMixRGB",
+        "ShaderNodeEmission",
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeMath",
+        "ShaderNodeMixShader",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [
+        {
+          "name": "外套.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "colorSpace": "sRGB",
+          "interpolation": "Linear",
+          "packed": true
+        }
+      ],
+      "ramps": [
+        [
+          {
+            "position": 0.25,
+            "color": [
+              0.6399999856948853,
+              0.6000000238418579,
+              0.7599999904632568,
+              1.0
+            ]
+          },
+          {
+            "position": 0.5799999833106995,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "皮肤",
+      "nodes": [
+        "ShaderNodeTexImage",
+        "ShaderNodeBsdfDiffuse",
+        "ShaderNodeShaderToRGB",
+        "ShaderNodeValToRGB",
+        "ShaderNodeMixRGB",
+        "ShaderNodeEmission",
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeMath",
+        "ShaderNodeMixShader",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [
+        {
+          "name": "衣服.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "colorSpace": "sRGB",
+          "interpolation": "Linear",
+          "packed": true
+        }
+      ],
+      "ramps": [
+        [
+          {
+            "position": 0.25,
+            "color": [
+              0.6399999856948853,
+              0.6000000238418579,
+              0.7599999904632568,
+              1.0
+            ]
+          },
+          {
+            "position": 0.5799999833106995,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "脸",
+      "nodes": [
+        "ShaderNodeTexImage",
+        "ShaderNodeBsdfDiffuse",
+        "ShaderNodeShaderToRGB",
+        "ShaderNodeValToRGB",
+        "ShaderNodeMixRGB",
+        "ShaderNodeEmission",
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeMath",
+        "ShaderNodeMixShader",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [
+        {
+          "name": "脸.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "colorSpace": "sRGB",
+          "interpolation": "Linear",
+          "packed": true
+        }
+      ],
+      "ramps": [
+        [
+          {
+            "position": 0.25,
+            "color": [
+              0.6399999856948853,
+              0.6000000238418579,
+              0.7599999904632568,
+              1.0
+            ]
+          },
+          {
+            "position": 0.5799999833106995,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "眉毛",
+      "nodes": [
+        "ShaderNodeTexImage",
+        "ShaderNodeBsdfDiffuse",
+        "ShaderNodeShaderToRGB",
+        "ShaderNodeValToRGB",
+        "ShaderNodeMixRGB",
+        "ShaderNodeEmission",
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeMath",
+        "ShaderNodeMixShader",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [
+        {
+          "name": "脸.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "colorSpace": "sRGB",
+          "interpolation": "Linear",
+          "packed": true
+        }
+      ],
+      "ramps": [
+        [
+          {
+            "position": 0.25,
+            "color": [
+              0.6399999856948853,
+              0.6000000238418579,
+              0.7599999904632568,
+              1.0
+            ]
+          },
+          {
+            "position": 0.5799999833106995,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "牙齿",
+      "nodes": [
+        "ShaderNodeTexImage",
+        "ShaderNodeBsdfDiffuse",
+        "ShaderNodeShaderToRGB",
+        "ShaderNodeValToRGB",
+        "ShaderNodeMixRGB",
+        "ShaderNodeEmission",
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeMath",
+        "ShaderNodeMixShader",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [
+        {
+          "name": "脸.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "colorSpace": "sRGB",
+          "interpolation": "Linear",
+          "packed": true
+        }
+      ],
+      "ramps": [
+        [
+          {
+            "position": 0.25,
+            "color": [
+              0.6399999856948853,
+              0.6000000238418579,
+              0.7599999904632568,
+              1.0
+            ]
+          },
+          {
+            "position": 0.5799999833106995,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "舌头",
+      "nodes": [
+        "ShaderNodeTexImage",
+        "ShaderNodeBsdfDiffuse",
+        "ShaderNodeShaderToRGB",
+        "ShaderNodeValToRGB",
+        "ShaderNodeMixRGB",
+        "ShaderNodeEmission",
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeMath",
+        "ShaderNodeMixShader",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [
+        {
+          "name": "脸.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "colorSpace": "sRGB",
+          "interpolation": "Linear",
+          "packed": true
+        }
+      ],
+      "ramps": [
+        [
+          {
+            "position": 0.25,
+            "color": [
+              0.6399999856948853,
+              0.6000000238418579,
+              0.7599999904632568,
+              1.0
+            ]
+          },
+          {
+            "position": 0.5799999833106995,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "口腔",
+      "nodes": [
+        "ShaderNodeTexImage",
+        "ShaderNodeBsdfDiffuse",
+        "ShaderNodeShaderToRGB",
+        "ShaderNodeValToRGB",
+        "ShaderNodeMixRGB",
+        "ShaderNodeEmission",
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeMath",
+        "ShaderNodeMixShader",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [
+        {
+          "name": "脸.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "colorSpace": "sRGB",
+          "interpolation": "Linear",
+          "packed": true
+        }
+      ],
+      "ramps": [
+        [
+          {
+            "position": 0.25,
+            "color": [
+              0.6399999856948853,
+              0.6000000238418579,
+              0.7599999904632568,
+              1.0
+            ]
+          },
+          {
+            "position": 0.5799999833106995,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "眼白",
+      "nodes": [
+        "ShaderNodeTexImage",
+        "ShaderNodeBsdfDiffuse",
+        "ShaderNodeShaderToRGB",
+        "ShaderNodeValToRGB",
+        "ShaderNodeMixRGB",
+        "ShaderNodeEmission",
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeMath",
+        "ShaderNodeMixShader",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [
+        {
+          "name": "脸.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "colorSpace": "sRGB",
+          "interpolation": "Linear",
+          "packed": true
+        }
+      ],
+      "ramps": [
+        [
+          {
+            "position": 0.25,
+            "color": [
+              0.6399999856948853,
+              0.6000000238418579,
+              0.7599999904632568,
+              1.0
+            ]
+          },
+          {
+            "position": 0.5799999833106995,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "眼睛",
+      "nodes": [
+        "ShaderNodeTexImage",
+        "ShaderNodeBsdfDiffuse",
+        "ShaderNodeShaderToRGB",
+        "ShaderNodeValToRGB",
+        "ShaderNodeMixRGB",
+        "ShaderNodeEmission",
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeMath",
+        "ShaderNodeMixShader",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [
+        {
+          "name": "脸.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "colorSpace": "sRGB",
+          "interpolation": "Linear",
+          "packed": true
+        }
+      ],
+      "ramps": [
+        [
+          {
+            "position": 0.25,
+            "color": [
+              0.6399999856948853,
+              0.6000000238418579,
+              0.7599999904632568,
+              1.0
+            ]
+          },
+          {
+            "position": 0.5799999833106995,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "眼睛1",
+      "nodes": [
+        "ShaderNodeTexImage",
+        "ShaderNodeBsdfDiffuse",
+        "ShaderNodeShaderToRGB",
+        "ShaderNodeValToRGB",
+        "ShaderNodeMixRGB",
+        "ShaderNodeEmission",
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeMath",
+        "ShaderNodeMixShader",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [
+        {
+          "name": "脸.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "colorSpace": "sRGB",
+          "interpolation": "Linear",
+          "packed": true
+        }
+      ],
+      "ramps": [
+        [
+          {
+            "position": 0.25,
+            "color": [
+              0.6399999856948853,
+              0.6000000238418579,
+              0.7599999904632568,
+              1.0
+            ]
+          },
+          {
+            "position": 0.5799999833106995,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "表情",
+      "nodes": [
+        "ShaderNodeTexImage",
+        "ShaderNodeBsdfDiffuse",
+        "ShaderNodeShaderToRGB",
+        "ShaderNodeValToRGB",
+        "ShaderNodeMixRGB",
+        "ShaderNodeEmission",
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeMath",
+        "ShaderNodeMixShader",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [
+        {
+          "name": "表情.png",
+          "size": [
+            1181,
+            1181
+          ],
+          "colorSpace": "sRGB",
+          "interpolation": "Linear",
+          "packed": true
+        }
+      ],
+      "ramps": [
+        [
+          {
+            "position": 0.25,
+            "color": [
+              0.6399999856948853,
+              0.6000000238418579,
+              0.7599999904632568,
+              1.0
+            ]
+          },
+          {
+            "position": 0.5799999833106995,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "墨镜",
+      "nodes": [
+        "ShaderNodeTexImage",
+        "ShaderNodeBsdfDiffuse",
+        "ShaderNodeShaderToRGB",
+        "ShaderNodeValToRGB",
+        "ShaderNodeMixRGB",
+        "ShaderNodeEmission",
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeMath",
+        "ShaderNodeMixShader",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [
+        {
+          "name": "外套.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "colorSpace": "sRGB",
+          "interpolation": "Linear",
+          "packed": true
+        }
+      ],
+      "ramps": [
+        [
+          {
+            "position": 0.25,
+            "color": [
+              0.6399999856948853,
+              0.6000000238418579,
+              0.7599999904632568,
+              1.0
+            ]
+          },
+          {
+            "position": 0.5799999833106995,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "墨镜1",
+      "nodes": [
+        "ShaderNodeTexImage",
+        "ShaderNodeBsdfDiffuse",
+        "ShaderNodeShaderToRGB",
+        "ShaderNodeValToRGB",
+        "ShaderNodeMixRGB",
+        "ShaderNodeEmission",
+        "ShaderNodeBsdfTransparent",
+        "ShaderNodeMath",
+        "ShaderNodeMixShader",
+        "ShaderNodeOutputMaterial"
+      ],
+      "textures": [
+        {
+          "name": "外套.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "colorSpace": "sRGB",
+          "interpolation": "Linear",
+          "packed": true
+        }
+      ],
+      "ramps": [
+        [
+          {
+            "position": 0.25,
+            "color": [
+              0.6399999856948853,
+              0.6000000238418579,
+              0.7599999904632568,
+              1.0
+            ]
+          },
+          {
+            "position": 0.5799999833106995,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      ]
+    }
+  ]
+}

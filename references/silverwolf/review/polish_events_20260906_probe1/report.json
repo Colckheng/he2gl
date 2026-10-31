@@ -1,0 +1,1376 @@
+{
+  "createdAt": "2026-09-06T11:56:56.558Z",
+  "source": "D:\\github\\he2gl\\public",
+  "sourceHashes": {
+    "index.html": "b33a992cf9bc8b7fb056772b0ae679f0b051e7fae832a8300ad053e3dfbd127e",
+    "game.js": "768a94379bd66fe0e66f69de77b8a4f9354f756ab1122fcda2201b72aeea7a4d",
+    "action-timeline.js": "0a2326148b1279cdcb590975f22b6842c59181b3cedfcab81bab8b398f043985",
+    "action-rules.js": "c296225ca18856c5dde333e4eb9b841126f0fcfb2f521a0c8e6cd1912e01bee4",
+    "action-lab.js": "6fb2a777a1236a873b54323d220e9d780b22ec8c27b66f475c43c4ce9af29494",
+    "replay-rules.js": "b4c02a2daea05437a45aac3a5737c8a7714be87a8a74a7eae88b92d898aa84dd",
+    "assets/data/silverwolf_runtime_v1.js": "226814d5cdc112837f735820fab3d1294e936929d554d23497d61281508ac98b"
+  },
+  "protocols": [
+    {
+      "protocol": "file",
+      "checks": [
+        {
+          "id": "charge_hit_boundary_799",
+          "pass": true,
+          "evidence": {
+            "accepted": true,
+            "events": [
+              {
+                "sequence": 2,
+                "instanceId": 1,
+                "actionId": "charged_shot_primary",
+                "type": "cancel",
+                "at": 799,
+                "phaseMs": 799,
+                "reason": "interrupted",
+                "nextActionId": "hit_light",
+                "processedAt": 799
+              },
+              {
+                "sequence": 4,
+                "instanceId": 2,
+                "actionId": "hit_light",
+                "type": "complete",
+                "phaseMs": 210,
+                "at": 1009,
+                "processedAt": 1799
+              }
+            ],
+            "shots": 0
+          }
+        },
+        {
+          "id": "charge_hit_boundary_800",
+          "pass": true,
+          "evidence": {
+            "accepted": true,
+            "events": [
+              {
+                "sequence": 2,
+                "instanceId": 1,
+                "actionId": "charged_shot_primary",
+                "type": "fire",
+                "phaseMs": 800,
+                "at": 800,
+                "weaponId": "compact_rifle",
+                "direction": "right",
+                "muzzle": {
+                  "x": 1392.71,
+                  "y": 837.34
+                },
+                "vector": {
+                  "x": 1,
+                  "y": 0
+                },
+                "processedAt": 800
+              },
+              {
+                "sequence": 3,
+                "instanceId": 1,
+                "actionId": "charged_shot_primary",
+                "type": "complete",
+                "phaseMs": 800,
+                "at": 800,
+                "processedAt": 800
+              },
+              {
+                "sequence": 5,
+                "instanceId": 2,
+                "actionId": "hit_light",
+                "type": "complete",
+                "phaseMs": 210,
+                "at": 1010,
+                "processedAt": 1800
+              }
+            ],
+            "shots": 1
+          }
+        },
+        {
+          "id": "charge_hit_boundary_801",
+          "pass": true,
+          "evidence": {
+            "accepted": true,
+            "events": [
+              {
+                "sequence": 2,
+                "instanceId": 1,
+                "actionId": "charged_shot_primary",
+                "type": "fire",
+                "phaseMs": 800,
+                "at": 800,
+                "weaponId": "compact_rifle",
+                "direction": "right",
+                "muzzle": {
+                  "x": 1392.71,
+                  "y": 837.34
+                },
+                "vector": {
+                  "x": 1,
+                  "y": 0
+                },
+                "processedAt": 801
+              },
+              {
+                "sequence": 3,
+                "instanceId": 1,
+                "actionId": "charged_shot_primary",
+                "type": "complete",
+                "phaseMs": 800,
+                "at": 800,
+                "processedAt": 801
+              },
+              {
+                "sequence": 5,
+                "instanceId": 2,
+                "actionId": "hit_light",
+                "type": "complete",
+                "phaseMs": 210,
+                "at": 1011,
+                "processedAt": 1801
+              }
+            ],
+            "shots": 1
+          }
+        },
+        {
+          "id": "charge_completes_before_same_tick_weapon_switch",
+          "pass": true,
+          "evidence": {
+            "rejected": true,
+            "accepted": true,
+            "weapon": "tactical_pistol",
+            "bullet": {
+              "weapon": "compact_rifle",
+              "spawn": {
+                "x": 1284.34,
+                "y": 775.29
+              },
+              "vx": 0,
+              "vy": -820
+            },
+            "error": 0,
+            "events": [
+              {
+                "sequence": 2,
+                "instanceId": 1,
+                "actionId": "charged_shot_primary",
+                "type": "fire",
+                "phaseMs": 800,
+                "at": 800,
+                "weaponId": "compact_rifle",
+                "direction": "up",
+                "muzzle": {
+                  "x": 1284.34,
+                  "y": 775.29
+                },
+                "vector": {
+                  "x": 0,
+                  "y": -1
+                },
+                "processedAt": 800
+              },
+              {
+                "sequence": 3,
+                "instanceId": 1,
+                "actionId": "charged_shot_primary",
+                "type": "complete",
+                "phaseMs": 800,
+                "at": 800,
+                "processedAt": 800
+              }
+            ]
+          }
+        },
+        {
+          "id": "charge_uses_current_aim_and_refreshed_old_weapon_muzzle",
+          "pass": true,
+          "evidence": {
+            "rejected": true,
+            "accepted": true,
+            "weapon": "tactical_pistol",
+            "bullet": {
+              "weapon": "compact_rifle",
+              "spawn": {
+                "x": 1284.34,
+                "y": 775.29
+              },
+              "vx": 0,
+              "vy": -820
+            },
+            "error": 0,
+            "events": [
+              {
+                "sequence": 2,
+                "instanceId": 1,
+                "actionId": "charged_shot_primary",
+                "type": "fire",
+                "phaseMs": 800,
+                "at": 800,
+                "weaponId": "compact_rifle",
+                "direction": "up",
+                "muzzle": {
+                  "x": 1284.34,
+                  "y": 775.29
+                },
+                "vector": {
+                  "x": 0,
+                  "y": -1
+                },
+                "processedAt": 800
+              },
+              {
+                "sequence": 3,
+                "instanceId": 1,
+                "actionId": "charged_shot_primary",
+                "type": "complete",
+                "phaseMs": 800,
+                "at": 800,
+                "processedAt": 800
+              }
+            ]
+          }
+        },
+        {
+          "id": "death_completes_without_unlocking_dead_player",
+          "pass": true,
+          "evidence": {
+            "terminal": true,
+            "rejected": true,
+            "protectedState": true,
+            "alive": true,
+            "events": [
+              {
+                "sequence": 2,
+                "instanceId": 1,
+                "actionId": "death",
+                "type": "complete",
+                "phaseMs": 900,
+                "at": 900,
+                "processedAt": 900
+              },
+              {
+                "sequence": 4,
+                "instanceId": 2,
+                "actionId": "revive",
+                "type": "revive",
+                "phaseMs": 720,
+                "at": 1620,
+                "processedAt": 1620
+              },
+              {
+                "sequence": 5,
+                "instanceId": 2,
+                "actionId": "revive",
+                "type": "complete",
+                "phaseMs": 720,
+                "at": 1620,
+                "processedAt": 1620
+              }
+            ]
+          }
+        },
+        {
+          "id": "revive_restores_control_once_at_configured_time",
+          "pass": true,
+          "evidence": {
+            "terminal": true,
+            "rejected": true,
+            "protectedState": true,
+            "alive": true,
+            "events": [
+              {
+                "sequence": 2,
+                "instanceId": 1,
+                "actionId": "death",
+                "type": "complete",
+                "phaseMs": 900,
+                "at": 900,
+                "processedAt": 900
+              },
+              {
+                "sequence": 4,
+                "instanceId": 2,
+                "actionId": "revive",
+                "type": "revive",
+                "phaseMs": 720,
+                "at": 1620,
+                "processedAt": 1620
+              },
+              {
+                "sequence": 5,
+                "instanceId": 2,
+                "actionId": "revive",
+                "type": "complete",
+                "phaseMs": 720,
+                "at": 1620,
+                "processedAt": 1620
+              }
+            ]
+          }
+        },
+        {
+          "id": "melee_has_startup_active_window_and_recovery",
+          "pass": true,
+          "evidence": {
+            "early": 0,
+            "first": 1,
+            "repeated": 1,
+            "entrant": 2,
+            "closed": 2,
+            "visible": true,
+            "finished": 2,
+            "hidden": true,
+            "events": [
+              {
+                "sequence": 3,
+                "instanceId": 1,
+                "actionId": "melee_slash_1",
+                "type": "hit",
+                "phaseMs": 90,
+                "at": 90,
+                "targetId": 0,
+                "processedAt": 90
+              },
+              {
+                "sequence": 4,
+                "instanceId": 1,
+                "actionId": "melee_slash_1",
+                "type": "hit",
+                "phaseMs": 130,
+                "at": 130,
+                "targetId": 1,
+                "processedAt": 130
+              },
+              {
+                "sequence": 6,
+                "instanceId": 1,
+                "actionId": "melee_slash_1",
+                "type": "complete",
+                "phaseMs": 310,
+                "at": 310,
+                "processedAt": 310
+              }
+            ]
+          }
+        },
+        {
+          "id": "melee_deduplicates_targets_but_allows_new_entrants",
+          "pass": true,
+          "evidence": {
+            "early": 0,
+            "first": 1,
+            "repeated": 1,
+            "entrant": 2,
+            "closed": 2,
+            "visible": true,
+            "finished": 2,
+            "hidden": true,
+            "events": [
+              {
+                "sequence": 3,
+                "instanceId": 1,
+                "actionId": "melee_slash_1",
+                "type": "hit",
+                "phaseMs": 90,
+                "at": 90,
+                "targetId": 0,
+                "processedAt": 90
+              },
+              {
+                "sequence": 4,
+                "instanceId": 1,
+                "actionId": "melee_slash_1",
+                "type": "hit",
+                "phaseMs": 130,
+                "at": 130,
+                "targetId": 1,
+                "processedAt": 130
+              },
+              {
+                "sequence": 6,
+                "instanceId": 1,
+                "actionId": "melee_slash_1",
+                "type": "complete",
+                "phaseMs": 310,
+                "at": 310,
+                "processedAt": 310
+              }
+            ]
+          }
+        },
+        {
+          "id": "slash_visual_uses_the_same_active_window",
+          "pass": true,
+          "evidence": {
+            "early": 0,
+            "first": 1,
+            "repeated": 1,
+            "entrant": 2,
+            "closed": 2,
+            "visible": true,
+            "finished": 2,
+            "hidden": true,
+            "events": [
+              {
+                "sequence": 3,
+                "instanceId": 1,
+                "actionId": "melee_slash_1",
+                "type": "hit",
+                "phaseMs": 90,
+                "at": 90,
+                "targetId": 0,
+                "processedAt": 90
+              },
+              {
+                "sequence": 4,
+                "instanceId": 1,
+                "actionId": "melee_slash_1",
+                "type": "hit",
+                "phaseMs": 130,
+                "at": 130,
+                "targetId": 1,
+                "processedAt": 130
+              },
+              {
+                "sequence": 6,
+                "instanceId": 1,
+                "actionId": "melee_slash_1",
+                "type": "complete",
+                "phaseMs": 310,
+                "at": 310,
+                "processedAt": 310
+              }
+            ]
+          }
+        },
+        {
+          "id": "melee_interrupt_89_suppresses_future_hits",
+          "pass": true,
+          "evidence": {
+            "before": 0,
+            "after": 0,
+            "events": [
+              {
+                "sequence": 2,
+                "instanceId": 1,
+                "actionId": "melee_slash_1",
+                "type": "cancel",
+                "at": 89,
+                "phaseMs": 89,
+                "reason": "interrupted",
+                "nextActionId": "hit_heavy",
+                "processedAt": 89
+              },
+              {
+                "sequence": 4,
+                "instanceId": 2,
+                "actionId": "hit_heavy",
+                "type": "complete",
+                "phaseMs": 390,
+                "at": 479,
+                "processedAt": 589
+              }
+            ]
+          }
+        },
+        {
+          "id": "melee_interrupt_120_suppresses_future_hits",
+          "pass": true,
+          "evidence": {
+            "before": 1,
+            "after": 1,
+            "events": [
+              {
+                "sequence": 3,
+                "instanceId": 1,
+                "actionId": "melee_slash_1",
+                "type": "hit",
+                "phaseMs": 120,
+                "at": 120,
+                "targetId": 0,
+                "processedAt": 120
+              },
+              {
+                "sequence": 4,
+                "instanceId": 1,
+                "actionId": "melee_slash_1",
+                "type": "cancel",
+                "at": 120,
+                "phaseMs": 120,
+                "reason": "interrupted",
+                "nextActionId": "hit_heavy",
+                "processedAt": 120
+              },
+              {
+                "sequence": 6,
+                "instanceId": 2,
+                "actionId": "hit_heavy",
+                "type": "complete",
+                "phaseMs": 390,
+                "at": 510,
+                "processedAt": 620
+              }
+            ]
+          }
+        },
+        {
+          "id": "coarse_frame_does_not_skip_or_duplicate_melee_window",
+          "pass": true,
+          "evidence": {
+            "hits": 1,
+            "events": [
+              {
+                "sequence": 3,
+                "instanceId": 1,
+                "actionId": "melee_slash_1",
+                "type": "hit",
+                "phaseMs": 140,
+                "at": 140,
+                "targetId": 0,
+                "processedAt": 500
+              },
+              {
+                "sequence": 5,
+                "instanceId": 1,
+                "actionId": "melee_slash_1",
+                "type": "complete",
+                "phaseMs": 310,
+                "at": 310,
+                "processedAt": 500
+              }
+            ]
+          }
+        },
+        {
+          "id": "held_melee_uses_full_action_cycles",
+          "pass": true,
+          "evidence": {
+            "early": 0,
+            "first": 1,
+            "second": 2,
+            "instances": 2,
+            "events": [
+              {
+                "sequence": 3,
+                "instanceId": 1,
+                "actionId": "melee_slash_1",
+                "type": "hit",
+                "phaseMs": 90,
+                "at": 91,
+                "targetId": 0,
+                "processedAt": 91
+              },
+              {
+                "sequence": 5,
+                "instanceId": 1,
+                "actionId": "melee_slash_1",
+                "type": "complete",
+                "phaseMs": 310,
+                "at": 311,
+                "processedAt": 311
+              },
+              {
+                "sequence": 8,
+                "instanceId": 2,
+                "actionId": "melee_slash_1",
+                "type": "hit",
+                "phaseMs": 90,
+                "at": 401,
+                "targetId": 0,
+                "processedAt": 401
+              }
+            ]
+          }
+        },
+        {
+          "id": "rejected_combo_input_does_not_advance_sequence",
+          "pass": true,
+          "evidence": {
+            "rejected": 0,
+            "accepted": 1,
+            "action": "melee_slash_1"
+          }
+        },
+        {
+          "id": "preview_and_live_share_event_phases",
+          "pass": true,
+          "evidence": {
+            "live": [
+              {
+                "type": "melee_open",
+                "phaseMs": 90
+              },
+              {
+                "type": "hit",
+                "phaseMs": 90
+              },
+              {
+                "type": "melee_close",
+                "phaseMs": 190
+              },
+              {
+                "type": "complete",
+                "phaseMs": 310
+              }
+            ],
+            "preview": [
+              {
+                "type": "melee_open",
+                "phaseMs": 90
+              },
+              {
+                "type": "hit",
+                "phaseMs": 90
+              },
+              {
+                "type": "melee_close",
+                "phaseMs": 190
+              },
+              {
+                "type": "complete",
+                "phaseMs": 310
+              }
+            ]
+          }
+        },
+        {
+          "id": "paused_charge_fires_only_after_step_crosses_event",
+          "pass": true,
+          "evidence": {
+            "stable": true,
+            "shots": 1
+          }
+        },
+        {
+          "id": "leaving_preview_cancels_pending_event_once",
+          "pass": true,
+          "evidence": [
+            {
+              "sequence": 13,
+              "instanceId": 4,
+              "actionId": "charged_shot_primary",
+              "type": "enter",
+              "at": 1240,
+              "phaseMs": 0,
+              "processedAt": 1240
+            },
+            {
+              "sequence": 14,
+              "instanceId": 4,
+              "actionId": "charged_shot_primary",
+              "type": "cancel",
+              "at": 1240,
+              "phaseMs": 0,
+              "reason": "preview_stopped",
+              "nextActionId": null,
+              "processedAt": 1240
+            }
+          ]
+        },
+        {
+          "id": "event_history_is_bounded",
+          "pass": true,
+          "evidence": {
+            "length": 256,
+            "sequence": 599
+          }
+        },
+        {
+          "id": "no_browser_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "protocol": "http",
+      "checks": [
+        {
+          "id": "charge_hit_boundary_799",
+          "pass": true,
+          "evidence": {
+            "accepted": true,
+            "events": [
+              {
+                "sequence": 2,
+                "instanceId": 1,
+                "actionId": "charged_shot_primary",
+                "type": "cancel",
+                "at": 799,
+                "phaseMs": 799,
+                "reason": "interrupted",
+                "nextActionId": "hit_light",
+                "processedAt": 799
+              },
+              {
+                "sequence": 4,
+                "instanceId": 2,
+                "actionId": "hit_light",
+                "type": "complete",
+                "phaseMs": 210,
+                "at": 1009,
+                "processedAt": 1799
+              }
+            ],
+            "shots": 0
+          }
+        },
+        {
+          "id": "charge_hit_boundary_800",
+          "pass": true,
+          "evidence": {
+            "accepted": true,
+            "events": [
+              {
+                "sequence": 2,
+                "instanceId": 1,
+                "actionId": "charged_shot_primary",
+                "type": "fire",
+                "phaseMs": 800,
+                "at": 800,
+                "weaponId": "compact_rifle",
+                "direction": "right",
+                "muzzle": {
+                  "x": 1392.71,
+                  "y": 837.34
+                },
+                "vector": {
+                  "x": 1,
+                  "y": 0
+                },
+                "processedAt": 800
+              },
+              {
+                "sequence": 3,
+                "instanceId": 1,
+                "actionId": "charged_shot_primary",
+                "type": "complete",
+                "phaseMs": 800,
+                "at": 800,
+                "processedAt": 800
+              },
+              {
+                "sequence": 5,
+                "instanceId": 2,
+                "actionId": "hit_light",
+                "type": "complete",
+                "phaseMs": 210,
+                "at": 1010,
+                "processedAt": 1800
+              }
+            ],
+            "shots": 1
+          }
+        },
+        {
+          "id": "charge_hit_boundary_801",
+          "pass": true,
+          "evidence": {
+            "accepted": true,
+            "events": [
+              {
+                "sequence": 2,
+                "instanceId": 1,
+                "actionId": "charged_shot_primary",
+                "type": "fire",
+                "phaseMs": 800,
+                "at": 800,
+                "weaponId": "compact_rifle",
+                "direction": "right",
+                "muzzle": {
+                  "x": 1392.71,
+                  "y": 837.34
+                },
+                "vector": {
+                  "x": 1,
+                  "y": 0
+                },
+                "processedAt": 801
+              },
+              {
+                "sequence": 3,
+                "instanceId": 1,
+                "actionId": "charged_shot_primary",
+                "type": "complete",
+                "phaseMs": 800,
+                "at": 800,
+                "processedAt": 801
+              },
+              {
+                "sequence": 5,
+                "instanceId": 2,
+                "actionId": "hit_light",
+                "type": "complete",
+                "phaseMs": 210,
+                "at": 1011,
+                "processedAt": 1801
+              }
+            ],
+            "shots": 1
+          }
+        },
+        {
+          "id": "charge_completes_before_same_tick_weapon_switch",
+          "pass": true,
+          "evidence": {
+            "rejected": true,
+            "accepted": true,
+            "weapon": "tactical_pistol",
+            "bullet": {
+              "weapon": "compact_rifle",
+              "spawn": {
+                "x": 1284.34,
+                "y": 775.29
+              },
+              "vx": 0,
+              "vy": -820
+            },
+            "error": 0,
+            "events": [
+              {
+                "sequence": 2,
+                "instanceId": 1,
+                "actionId": "charged_shot_primary",
+                "type": "fire",
+                "phaseMs": 800,
+                "at": 800,
+                "weaponId": "compact_rifle",
+                "direction": "up",
+                "muzzle": {
+                  "x": 1284.34,
+                  "y": 775.29
+                },
+                "vector": {
+                  "x": 0,
+                  "y": -1
+                },
+                "processedAt": 800
+              },
+              {
+                "sequence": 3,
+                "instanceId": 1,
+                "actionId": "charged_shot_primary",
+                "type": "complete",
+                "phaseMs": 800,
+                "at": 800,
+                "processedAt": 800
+              }
+            ]
+          }
+        },
+        {
+          "id": "charge_uses_current_aim_and_refreshed_old_weapon_muzzle",
+          "pass": true,
+          "evidence": {
+            "rejected": true,
+            "accepted": true,
+            "weapon": "tactical_pistol",
+            "bullet": {
+              "weapon": "compact_rifle",
+              "spawn": {
+                "x": 1284.34,
+                "y": 775.29
+              },
+              "vx": 0,
+              "vy": -820
+            },
+            "error": 0,
+            "events": [
+              {
+                "sequence": 2,
+                "instanceId": 1,
+                "actionId": "charged_shot_primary",
+                "type": "fire",
+                "phaseMs": 800,
+                "at": 800,
+                "weaponId": "compact_rifle",
+                "direction": "up",
+                "muzzle": {
+                  "x": 1284.34,
+                  "y": 775.29
+                },
+                "vector": {
+                  "x": 0,
+                  "y": -1
+                },
+                "processedAt": 800
+              },
+              {
+                "sequence": 3,
+                "instanceId": 1,
+                "actionId": "charged_shot_primary",
+                "type": "complete",
+                "phaseMs": 800,
+                "at": 800,
+                "processedAt": 800
+              }
+            ]
+          }
+        },
+        {
+          "id": "death_completes_without_unlocking_dead_player",
+          "pass": true,
+          "evidence": {
+            "terminal": true,
+            "rejected": true,
+            "protectedState": true,
+            "alive": true,
+            "events": [
+              {
+                "sequence": 2,
+                "instanceId": 1,
+                "actionId": "death",
+                "type": "complete",
+                "phaseMs": 900,
+                "at": 900,
+                "processedAt": 900
+              },
+              {
+                "sequence": 4,
+                "instanceId": 2,
+                "actionId": "revive",
+                "type": "revive",
+                "phaseMs": 720,
+                "at": 1620,
+                "processedAt": 1620
+              },
+              {
+                "sequence": 5,
+                "instanceId": 2,
+                "actionId": "revive",
+                "type": "complete",
+                "phaseMs": 720,
+                "at": 1620,
+                "processedAt": 1620
+              }
+            ]
+          }
+        },
+        {
+          "id": "revive_restores_control_once_at_configured_time",
+          "pass": true,
+          "evidence": {
+            "terminal": true,
+            "rejected": true,
+            "protectedState": true,
+            "alive": true,
+            "events": [
+              {
+                "sequence": 2,
+                "instanceId": 1,
+                "actionId": "death",
+                "type": "complete",
+                "phaseMs": 900,
+                "at": 900,
+                "processedAt": 900
+              },
+              {
+                "sequence": 4,
+                "instanceId": 2,
+                "actionId": "revive",
+                "type": "revive",
+                "phaseMs": 720,
+                "at": 1620,
+                "processedAt": 1620
+              },
+              {
+                "sequence": 5,
+                "instanceId": 2,
+                "actionId": "revive",
+                "type": "complete",
+                "phaseMs": 720,
+                "at": 1620,
+                "processedAt": 1620
+              }
+            ]
+          }
+        },
+        {
+          "id": "melee_has_startup_active_window_and_recovery",
+          "pass": true,
+          "evidence": {
+            "early": 0,
+            "first": 1,
+            "repeated": 1,
+            "entrant": 2,
+            "closed": 2,
+            "visible": true,
+            "finished": 2,
+            "hidden": true,
+            "events": [
+              {
+                "sequence": 3,
+                "instanceId": 1,
+                "actionId": "melee_slash_1",
+                "type": "hit",
+                "phaseMs": 90,
+                "at": 90,
+                "targetId": 0,
+                "processedAt": 90
+              },
+              {
+                "sequence": 4,
+                "instanceId": 1,
+                "actionId": "melee_slash_1",
+                "type": "hit",
+                "phaseMs": 130,
+                "at": 130,
+                "targetId": 1,
+                "processedAt": 130
+              },
+              {
+                "sequence": 6,
+                "instanceId": 1,
+                "actionId": "melee_slash_1",
+                "type": "complete",
+                "phaseMs": 310,
+                "at": 310,
+                "processedAt": 310
+              }
+            ]
+          }
+        },
+        {
+          "id": "melee_deduplicates_targets_but_allows_new_entrants",
+          "pass": true,
+          "evidence": {
+            "early": 0,
+            "first": 1,
+            "repeated": 1,
+            "entrant": 2,
+            "closed": 2,
+            "visible": true,
+            "finished": 2,
+            "hidden": true,
+            "events": [
+              {
+                "sequence": 3,
+                "instanceId": 1,
+                "actionId": "melee_slash_1",
+                "type": "hit",
+                "phaseMs": 90,
+                "at": 90,
+                "targetId": 0,
+                "processedAt": 90
+              },
+              {
+                "sequence": 4,
+                "instanceId": 1,
+                "actionId": "melee_slash_1",
+                "type": "hit",
+                "phaseMs": 130,
+                "at": 130,
+                "targetId": 1,
+                "processedAt": 130
+              },
+              {
+                "sequence": 6,
+                "instanceId": 1,
+                "actionId": "melee_slash_1",
+                "type": "complete",
+                "phaseMs": 310,
+                "at": 310,
+                "processedAt": 310
+              }
+            ]
+          }
+        },
+        {
+          "id": "slash_visual_uses_the_same_active_window",
+          "pass": true,
+          "evidence": {
+            "early": 0,
+            "first": 1,
+            "repeated": 1,
+            "entrant": 2,
+            "closed": 2,
+            "visible": true,
+            "finished": 2,
+            "hidden": true,
+            "events": [
+              {
+                "sequence": 3,
+                "instanceId": 1,
+                "actionId": "melee_slash_1",
+                "type": "hit",
+                "phaseMs": 90,
+                "at": 90,
+                "targetId": 0,
+                "processedAt": 90
+              },
+              {
+                "sequence": 4,
+                "instanceId": 1,
+                "actionId": "melee_slash_1",
+                "type": "hit",
+                "phaseMs": 130,
+                "at": 130,
+                "targetId": 1,
+                "processedAt": 130
+              },
+              {
+                "sequence": 6,
+                "instanceId": 1,
+                "actionId": "melee_slash_1",
+                "type": "complete",
+                "phaseMs": 310,
+                "at": 310,
+                "processedAt": 310
+              }
+            ]
+          }
+        },
+        {
+          "id": "melee_interrupt_89_suppresses_future_hits",
+          "pass": true,
+          "evidence": {
+            "before": 0,
+            "after": 0,
+            "events": [
+              {
+                "sequence": 2,
+                "instanceId": 1,
+                "actionId": "melee_slash_1",
+                "type": "cancel",
+                "at": 89,
+                "phaseMs": 89,
+                "reason": "interrupted",
+                "nextActionId": "hit_heavy",
+                "processedAt": 89
+              },
+              {
+                "sequence": 4,
+                "instanceId": 2,
+                "actionId": "hit_heavy",
+                "type": "complete",
+                "phaseMs": 390,
+                "at": 479,
+                "processedAt": 589
+              }
+            ]
+          }
+        },
+        {
+          "id": "melee_interrupt_120_suppresses_future_hits",
+          "pass": true,
+          "evidence": {
+            "before": 1,
+            "after": 1,
+            "events": [
+              {
+                "sequence": 3,
+                "instanceId": 1,
+                "actionId": "melee_slash_1",
+                "type": "hit",
+                "phaseMs": 120,
+                "at": 120,
+                "targetId": 0,
+                "processedAt": 120
+              },
+              {
+                "sequence": 4,
+                "instanceId": 1,
+                "actionId": "melee_slash_1",
+                "type": "cancel",
+                "at": 120,
+                "phaseMs": 120,
+                "reason": "interrupted",
+                "nextActionId": "hit_heavy",
+                "processedAt": 120
+              },
+              {
+                "sequence": 6,
+                "instanceId": 2,
+                "actionId": "hit_heavy",
+                "type": "complete",
+                "phaseMs": 390,
+                "at": 510,
+                "processedAt": 620
+              }
+            ]
+          }
+        },
+        {
+          "id": "coarse_frame_does_not_skip_or_duplicate_melee_window",
+          "pass": true,
+          "evidence": {
+            "hits": 1,
+            "events": [
+              {
+                "sequence": 3,
+                "instanceId": 1,
+                "actionId": "melee_slash_1",
+                "type": "hit",
+                "phaseMs": 140,
+                "at": 140,
+                "targetId": 0,
+                "processedAt": 500
+              },
+              {
+                "sequence": 5,
+                "instanceId": 1,
+                "actionId": "melee_slash_1",
+                "type": "complete",
+                "phaseMs": 310,
+                "at": 310,
+                "processedAt": 500
+              }
+            ]
+          }
+        },
+        {
+          "id": "held_melee_uses_full_action_cycles",
+          "pass": true,
+          "evidence": {
+            "early": 0,
+            "first": 1,
+            "second": 2,
+            "instances": 2,
+            "events": [
+              {
+                "sequence": 3,
+                "instanceId": 1,
+                "actionId": "melee_slash_1",
+                "type": "hit",
+                "phaseMs": 90,
+                "at": 91,
+                "targetId": 0,
+                "processedAt": 91
+              },
+              {
+                "sequence": 5,
+                "instanceId": 1,
+                "actionId": "melee_slash_1",
+                "type": "complete",
+                "phaseMs": 310,
+                "at": 311,
+                "processedAt": 311
+              },
+              {
+                "sequence": 8,
+                "instanceId": 2,
+                "actionId": "melee_slash_1",
+                "type": "hit",
+                "phaseMs": 90,
+                "at": 401,
+                "targetId": 0,
+                "processedAt": 401
+              }
+            ]
+          }
+        },
+        {
+          "id": "rejected_combo_input_does_not_advance_sequence",
+          "pass": true,
+          "evidence": {
+            "rejected": 0,
+            "accepted": 1,
+            "action": "melee_slash_1"
+          }
+        },
+        {
+          "id": "preview_and_live_share_event_phases",
+          "pass": true,
+          "evidence": {
+            "live": [
+              {
+                "type": "melee_open",
+                "phaseMs": 90
+              },
+              {
+                "type": "hit",
+                "phaseMs": 90
+              },
+              {
+                "type": "melee_close",
+                "phaseMs": 190
+              },
+              {
+                "type": "complete",
+                "phaseMs": 310
+              }
+            ],
+            "preview": [
+              {
+                "type": "melee_open",
+                "phaseMs": 90
+              },
+              {
+                "type": "hit",
+                "phaseMs": 90
+              },
+              {
+                "type": "melee_close",
+                "phaseMs": 190
+              },
+              {
+                "type": "complete",
+                "phaseMs": 310
+              }
+            ]
+          }
+        },
+        {
+          "id": "paused_charge_fires_only_after_step_crosses_event",
+          "pass": true,
+          "evidence": {
+            "stable": true,
+            "shots": 1
+          }
+        },
+        {
+          "id": "leaving_preview_cancels_pending_event_once",
+          "pass": true,
+          "evidence": [
+            {
+              "sequence": 13,
+              "instanceId": 4,
+              "actionId": "charged_shot_primary",
+              "type": "enter",
+              "at": 1240,
+              "phaseMs": 0,
+              "processedAt": 1240
+            },
+            {
+              "sequence": 14,
+              "instanceId": 4,
+              "actionId": "charged_shot_primary",
+              "type": "cancel",
+              "at": 1240,
+              "phaseMs": 0,
+              "reason": "preview_stopped",
+              "nextActionId": null,
+              "processedAt": 1240
+            }
+          ]
+        },
+        {
+          "id": "event_history_is_bounded",
+          "pass": true,
+          "evidence": {
+            "length": 256,
+            "sequence": 599
+          }
+        },
+        {
+          "id": "no_browser_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "testScriptSha256": "b460e3cb95ae470fa4260ad80311584275ac926bcfe62535bef5b85cca33899f",
+  "summary": {
+    "checks": 40,
+    "failed": []
+  }
+}

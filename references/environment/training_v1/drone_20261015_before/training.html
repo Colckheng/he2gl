@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>银狼 · 训练基地</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./combat-feedback.css" />
+    <link rel="stylesheet" href="./training-session.css" />
+  </head>
+  <body>
+    <main id="shell">
+      <div id="game-root" tabindex="-1" aria-label="银狼训练场，使用 WASD 移动、鼠标瞄准、左键射击"></div>
+      <header id="player-header" data-game-ui>
+        <div><span class="eyebrow">SILVER WOLF / SECTOR 01</span><h1>银狼 · 训练基地</h1></div>
+        <div class="player-toolbar"><span id="mode-label">自由试玩</span><button id="return-play" type="button" hidden>返回试玩</button>
+          <a class="motion-review-link" href="./index.html">返回正式任务 ↗</a><button id="lab-toggle" type="button" aria-expanded="false" aria-controls="action-console">动作实验室</button></div>
+      </header>
+      <section id="player-status" aria-label="角色状态">
+        <span>生命 <strong id="player-hp">100</strong></span><span>武器 <strong id="player-weapon">步枪</strong></span>
+        <span>动作 <strong id="player-action">站立</strong></span><span>命中 <strong id="player-hits">0</strong></span>
+      </section>
+      <section id="training-controls" data-game-ui aria-label="训练控制">
+        <nav aria-label="训练模式"><button id="training-free" type="button" aria-pressed="true">自由练习</button><button id="training-challenge" type="button" aria-pressed="false">60 秒挑战</button></nav>
+        <strong id="training-phase">自由练习</strong>
+        <p id="training-rules" hidden>60 秒内尽量击破更多靶子。固定步枪、无限弹药；三处靶位各需命中 3 次，击破后原位恢复。移动、射击和冲刺可用，换枪及演示动作关闭。开始前倒计时 3 秒，暂停不扣时间。</p>
+        <output id="training-stats">0 秒 · 发射 0 · 命中 0 · 命中率 0% · 击破 0</output>
+        <div><button id="training-start" type="button" hidden>开始挑战</button><button id="training-pause" type="button">暂停</button>
+        <button id="training-retry" type="button">重新开始</button>
+        <button id="training-end" type="button">结束本轮</button></div>
+        <p id="training-message"></p>
+      </section>
+      <aside id="player-help" data-game-ui>
+        <button id="guide-toggle" type="button" aria-expanded="false" aria-controls="play-guide">按键帮助</button>
+        <div id="play-guide" hidden>
+          <h2>绕过掩体，试试墙边射击</h2>
+          <div class="key-guide"><span><kbd>W A S D</kbd> / 方向键 · 移动</span><span><kbd>鼠标</kbd> · 瞄准</span>
+            <span><kbd>左键</kbd> / <kbd>空格</kbd> · 攻击</span><span><kbd>1</kbd> 步枪 · <kbd>2</kbd> 手枪 · <kbd>3</kbd> 刀</span>
+            <span><kbd>Shift</kbd> 冲刺 · <kbd>F</kbd> 近战</span><span><kbd>X</kbd> 收起武器 · <kbd>R</kbd> 换弹演示</span></div>
+          <details><summary>更多按键与试玩说明</summary><p><kbd>Q</kbd> 轮换武器 · <kbd>C</kbd> 蓄力射击 · <kbd>H</kbd> / <kbd>J</kbd> 模拟受击<br>
+            <kbd>K</kbd> 模拟死亡 · <kbd>L</kbd> 复活 · <kbd>Esc</kbd> 退出动作实验室</p>
+            <p>这是角色动作训练场，还不是完整关卡。换弹暂不消耗弹匣，技能与交互有占位演示。更多动作可在“动作实验室”单独查看。</p></details>
+        </div>
+        <p id="player-notice">向圆形训练靶射击，观察命中反馈。当前为角色动作原型，部分技能仅作演示。</p>
+      </aside>
+      <details id="feedback-training-settings" class="feedback-settings" data-feedback-panel data-game-ui>
+        <summary>声音与画面</summary>
+        <div class="feedback-content">
+          <div class="feedback-grid">
+            <label class="feedback-slider" for="feedback-volume">音量<output id="feedback-volume-value" for="feedback-volume">45%</output><input id="feedback-volume" data-feedback-setting="volume" type="range" min="0" max="100" step="1" value="45"></label>
+            <label class="feedback-slider" for="feedback-intensity">反馈强度<output id="feedback-intensity-value" for="feedback-intensity">55%</output><input id="feedback-intensity" data-feedback-setting="intensity" type="range" min="0" max="100" step="1" value="55"></label>
+            <label class="feedback-check"><input id="feedback-muted" data-feedback-setting="muted" type="checkbox">静音</label>
+            <label class="feedback-check"><input id="feedback-shake" data-feedback-setting="shake" type="checkbox">画面轻震</label>
+          </div>
+          <p class="feedback-note">设置自动保存，调整后点击场地继续。</p>
+        </div>
+      </details>
+      <section id="hud" aria-label="开发状态信息" aria-live="off" hidden>
+        <div class="hud-row">
+          <span class="hud-label">HP</span>
+          <span id="hud-hp" class="hud-value">100</span>
+        </div>
+        <div class="hud-row">
+          <span class="hud-label">ACTION</span>
+          <span id="hud-action" class="hud-value">IDLE_UNARMED</span>
+        </div>
+        <div class="hud-row">
+          <span class="hud-label">STANCE</span>
+          <span id="hud-stance" class="hud-value">PRIMARY</span>
+        </div>
+        <div class="hud-row">
+          <span class="hud-label">DIR</span>
+          <span id="hud-dir" class="hud-value">DOWN</span>
+        </div>
+        <div class="hud-row">
+          <span class="hud-label">WEAPON</span>
+          <span id="hud-weapon" class="hud-value">RIFLE</span>
+        </div>
+        <div class="hud-row">
+          <span class="hud-label">FRAME</span>
+          <span id="hud-frame" class="hud-value">00 / 60</span>
+        </div>
+        <div class="hud-row">
+          <span class="hud-label">FPS</span>
+          <span id="hud-fps" class="hud-value">120 TARGET</span>
+        </div>
+        <div class="hud-row">
+          <span class="hud-label">RIG</span>
+          <span id="hud-debug" class="hud-value">OFF</span>
+        </div>
+        <div class="hud-row">
+          <span class="hud-label">HITS</span>
+          <span id="hud-hits" class="hud-value">0</span>
+        </div>
+      </section>
+      <section id="action-console" data-game-ui aria-label="动作实验室，仅用于单独预览动作" hidden>
+        <div class="lab-heading"><label for="action-select">动作实验室 · 开发预览</label><button id="lab-close" type="button">返回试玩并收起</button></div>
+        <p class="lab-explainer">选择一个动作单独播放。预览时实战暂停；松开移动键不会停止预览。</p>
+        <div class="motion-controls" aria-label="3D角色动作">
+          <button type="button" data-chibi-action="idle_unarmed">待机</button>
+          <button type="button" data-chibi-action="run_unarmed">跑步</button>
+        </div>
+        <p class="lab-explainer">全部动作使用同一 3D 模型，可切换八个方向。动作首次载入后开始播放。</p>
+        <output id="character-asset-status" aria-live="polite">正在载入角色…</output>
+        <div class="action-controls">
+          <select id="action-select"></select>
+          <button id="action-play" type="button">播放</button>
+          <button id="action-auto" type="button">轮播</button>
+        </div>
+        <div class="action-options">
+          <select id="action-direction" aria-label="预览朝向"></select>
+          <select id="action-speed" aria-label="播放速度">
+            <option value="1">1×</option><option value="0.5">0.5×</option><option value="0.25">0.25×</option>
+          </select>
+          <button id="action-pause" type="button">暂停</button>
+          <button id="action-step" type="button" title="前进 1/60 秒">单步</button>
+          <button id="action-stop" type="button">回实战</button>
+        </div>
+        <div class="motion-controls">
+          <select id="action-motion" aria-label="预览位移方式">
+            <option value="in_place">原地预览</option><option value="travel">实际位移</option>
+          </select>
+          <button id="action-origin" type="button" title="回到实验室起点并重播，保留当前暂停状态" disabled>回起点</button>
+          <output id="motion-status" aria-live="off">仅实验室 · 名义直线模型</output>
+        </div>
+        <div class="replay-controls">
+          <button id="action-replay" type="button" title="按固定 1/60 秒步长回放内置动作脚本">脚本回放</button>
+          <button id="action-export" type="button">导出记录</button>
+          <a class="motion-review-link" href="./motion-review.html" target="_blank" rel="noopener">跑步素材对照 ↗</a>
+          <span id="replay-status">固定脚本 · 60 Hz 逻辑采样</span>
+        </div>
+        <output id="action-status" aria-live="off">正在试玩 · 选择动作后点击播放</output>
+      </section>
+    </main>
+    <script src="./vendor/phaser.min.js"></script>
+    <script src="./assets/data/silverwolf_runtime_v1.js"></script>
+    <script src="./assets/data/silverwolf_3d_actions.js"></script>
+    <script src="./assets/data/silverwolf_relative_gaits.js"></script>
+    <script src="./character-3d.js"></script>
+    <script src="./action-rules.js"></script>
+    <script src="./aim-input.js"></script>
+    <script src="./body-animation.js"></script>
+    <script src="./action-timeline.js"></script>
+    <script src="./replay-rules.js"></script>
+    <script src="./lab-motion.js"></script>
+    <script src="./player-ui.js"></script>
+    <script src="./action-lab.js"></script>
+    <script src="./combat-feedback.js"></script>
+    <script src="./assets/world/training-v1/manifest.js"></script>
+    <script src="./training-environment.js"></script>
+    <script src="./training-session.js"></script>
+    <script src="./game.js"></script>
+  </body>
+</html>

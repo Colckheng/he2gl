@@ -1,0 +1,38 @@
+[
+  {
+    "path": "public/aim-input.js",
+    "sha256": "ee673eea1deda4eca1969e27a7824228cd0a0b39f79126ad6c4266dcd921139a"
+  },
+  {
+    "path": "public/game.js",
+    "sha256": "6d12d759914a4f3dbb634897c29ffecd325200245d9f9ee048648b3a0a4fc5ba"
+  },
+  {
+    "path": "public/player-ui.js",
+    "sha256": "78d6978acbe45b0f3f1274d805d10ce9c757d43ccc58bb52951cfb86bb9ffe05"
+  },
+  {
+    "path": "public/relay-ui.js",
+    "sha256": "be38cd384ca32ef6fdac35c3963c82e910173dc7546339aa62293805e8eaa684"
+  },
+  {
+    "path": "public/relay-scene.js",
+    "sha256": "2abf169f8ea101d31485510f9d4312c29ddb2528df36ab303763515fec2e50c4"
+  },
+  {
+    "path": "public/index.html",
+    "sha256": "563186cbc09f993527a8e186dd458c2e9513bc3ef2b14340be74d961286eb8f4"
+  },
+  {
+    "path": "public/training.html",
+    "sha256": "8a686612fb55597e8497ed76715de0a6ec2b33b283d7fbde9f0f8a60b88c0be4"
+  },
+  {
+    "path": "tools/test_aim_input.cjs",
+    "sha256": "7ad8b112a31e3d2f3bd6456e353030f207d333435db16f66665a7191c2527045"
+  },
+  {
+    "path": "tools/test_aim_input_browser.cjs",
+    "sha256": "90475407ebbd9bda188bbcf5aa5cd2b5fe38632e25c367729a6a8672372dd1d4"
+  }
+]

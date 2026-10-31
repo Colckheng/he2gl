@@ -1,0 +1,5 @@
+Use case: precise-object-edit
+Input image: Image 1 is the running sprite to edit.
+Change ONLY this costume-marking error: Remove the small BLUE CIRCULAR mark from the exposed FRONT/RIGHT thigh. That thigh is the near leg and must retain its existing black/purple thigh strap, with natural plain skin below the strap. Do not add any replacement decoration. The circular mark belongs to the other, far trailing leg; it can be occluded in this view, so do not force it to be visible.
+Preserve every other aspect of Image 1: exact running pose, limb positions, hand/arm swing, feet, boots, face, head proportions and position, hair, goggles, collar, jacket, sleeve patch, belt, hanging pouch, thigh strap, framing, camera, shading and linework. Do NOT swap legs, redraw the pose or alter character scale. One localized marking correction only.
+Return one full-body sprite with genuine transparent alpha background, preserving all light hair, skin, collar and soles. No painted checkerboard, floor, shadow, text, additional objects, blurring or ghost overlays.

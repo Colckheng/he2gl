@@ -1,0 +1,334 @@
+{
+  "scope": "Static posture fixture in paused real training scene. Candidate is not installed. Movement baseline uses actual key events.",
+  "shots": [
+    {
+      "name": "baseline_idle_armed_primary_down",
+      "x": 1321,
+      "y": 1130.75,
+      "scale": 0.5463414634146342,
+      "origin": [
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "name": "candidate_idle_armed_primary_down",
+      "x": 1321,
+      "y": 1130.75,
+      "scale": 0.5463414634146342,
+      "origin": [
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "name": "baseline_idle_armed_primary_right",
+      "x": 1321,
+      "y": 1130.75,
+      "scale": 0.5463414634146342,
+      "origin": [
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "name": "candidate_idle_armed_primary_right",
+      "x": 1321,
+      "y": 1130.75,
+      "scale": 0.5463414634146342,
+      "origin": [
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "name": "baseline_idle_armed_primary_down_right",
+      "x": 1321,
+      "y": 1130.75,
+      "scale": 0.5463414634146342,
+      "origin": [
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "name": "candidate_idle_armed_primary_down_right",
+      "x": 1321,
+      "y": 1130.75,
+      "scale": 0.5463414634146342,
+      "origin": [
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "name": "baseline_idle_armed_primary_up",
+      "x": 1321,
+      "y": 1130.75,
+      "scale": 0.5463414634146342,
+      "origin": [
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "name": "candidate_idle_armed_primary_up",
+      "x": 1321,
+      "y": 1130.75,
+      "scale": 0.5463414634146342,
+      "origin": [
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "name": "baseline_aim_hold_primary_down",
+      "x": 1321,
+      "y": 1130.75,
+      "scale": 0.5463414634146342,
+      "origin": [
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "name": "candidate_aim_hold_primary_down",
+      "x": 1321,
+      "y": 1130.75,
+      "scale": 0.5463414634146342,
+      "origin": [
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "name": "baseline_aim_hold_primary_right",
+      "x": 1321,
+      "y": 1130.75,
+      "scale": 0.5463414634146342,
+      "origin": [
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "name": "candidate_aim_hold_primary_right",
+      "x": 1321,
+      "y": 1130.75,
+      "scale": 0.5463414634146342,
+      "origin": [
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "name": "baseline_aim_hold_primary_down_right",
+      "x": 1321,
+      "y": 1130.75,
+      "scale": 0.5463414634146342,
+      "origin": [
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "name": "candidate_aim_hold_primary_down_right",
+      "x": 1321,
+      "y": 1130.75,
+      "scale": 0.5463414634146342,
+      "origin": [
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "name": "baseline_aim_hold_primary_up",
+      "x": 1321,
+      "y": 1130.75,
+      "scale": 0.5463414634146342,
+      "origin": [
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "name": "candidate_aim_hold_primary_up",
+      "x": 1321,
+      "y": 1130.75,
+      "scale": 0.5463414634146342,
+      "origin": [
+        0.5,
+        0.7
+      ]
+    }
+  ],
+  "baselineFrames": [
+    {
+      "name": "movement_d_0",
+      "time": 1792054907483,
+      "state": {
+        "x": 1336.75,
+        "y": 1094,
+        "action": "run_armed_primary",
+        "frame": 3
+      }
+    },
+    {
+      "name": "movement_d_1",
+      "time": 1792054907771,
+      "state": {
+        "x": 1426,
+        "y": 1094,
+        "action": "run_armed_primary",
+        "frame": 13
+      }
+    },
+    {
+      "name": "movement_d_2",
+      "time": 1792054908059,
+      "state": {
+        "x": 1520.5,
+        "y": 1094,
+        "action": "run_armed_primary",
+        "frame": 22
+      }
+    },
+    {
+      "name": "movement_d_3",
+      "time": 1792054908358,
+      "state": {
+        "x": 1609.75,
+        "y": 1094,
+        "action": "run_armed_primary",
+        "frame": 8
+      }
+    },
+    {
+      "name": "movement_s_0",
+      "time": 1792054908841,
+      "state": {
+        "x": 1615,
+        "y": 1183.25,
+        "action": "run_armed_primary",
+        "frame": 2
+      }
+    },
+    {
+      "name": "movement_s_1",
+      "time": 1792054909127,
+      "state": {
+        "x": 1615,
+        "y": 1272.5,
+        "action": "run_armed_primary",
+        "frame": 21
+      }
+    },
+    {
+      "name": "movement_s_2",
+      "time": 1792054909386,
+      "state": {
+        "x": 1615,
+        "y": 1356.5,
+        "action": "run_armed_primary",
+        "frame": 14
+      }
+    },
+    {
+      "name": "movement_s_3",
+      "time": 1792054909651,
+      "state": {
+        "x": 1615,
+        "y": 1435.25,
+        "action": "run_armed_primary",
+        "frame": 7
+      }
+    },
+    {
+      "name": "movement_a_0",
+      "time": 1792054910180,
+      "state": {
+        "x": 1578.25,
+        "y": 1440.5,
+        "action": "run_armed_primary",
+        "frame": 11
+      }
+    },
+    {
+      "name": "movement_a_1",
+      "time": 1792054910438,
+      "state": {
+        "x": 1489,
+        "y": 1440.5,
+        "action": "run_armed_primary",
+        "frame": 21
+      }
+    },
+    {
+      "name": "movement_a_2",
+      "time": 1792054910705,
+      "state": {
+        "x": 1405,
+        "y": 1440.5,
+        "action": "run_armed_primary",
+        "frame": 6
+      }
+    },
+    {
+      "name": "movement_a_3",
+      "time": 1792054910974,
+      "state": {
+        "x": 1321,
+        "y": 1440.5,
+        "action": "run_armed_primary",
+        "frame": 15
+      }
+    },
+    {
+      "name": "movement_w_0",
+      "time": 1792054911474,
+      "state": {
+        "x": 1321,
+        "y": 1356.5,
+        "action": "run_armed_primary",
+        "frame": 8
+      }
+    },
+    {
+      "name": "movement_w_1",
+      "time": 1792054911714,
+      "state": {
+        "x": 1321,
+        "y": 1277.75,
+        "action": "run_armed_primary",
+        "frame": 23
+      }
+    },
+    {
+      "name": "movement_w_2",
+      "time": 1792054911974,
+      "state": {
+        "x": 1321,
+        "y": 1209.5,
+        "action": "run_armed_primary",
+        "frame": 14
+      }
+    },
+    {
+      "name": "movement_w_3",
+      "time": 1792054912225,
+      "state": {
+        "x": 1321,
+        "y": 1130.75,
+        "action": "run_armed_primary",
+        "frame": 6
+      }
+    }
+  ],
+  "errors": [],
+  "checks": {
+    "samePosition": true,
+    "sameScale": true,
+    "all16Shots": true,
+    "noBrowserErrors": true
+  }
+}

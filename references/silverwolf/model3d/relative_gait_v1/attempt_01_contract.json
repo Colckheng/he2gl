@@ -1,0 +1,98 @@
+{
+  "frameSize": 768,
+  "displayScale": 0.5463414634146342,
+  "origin": {
+    "x": 0.5,
+    "y": 0.7
+  },
+  "speed": 315,
+  "count": 24,
+  "facing": "right",
+  "gaits": {
+    "forward": {
+      "movement": [
+        1,
+        0
+      ],
+      "halfStep": 0.28716,
+      "contact": 0.36,
+      "lift": 0.19,
+      "lean": 10,
+      "sideLean": 0,
+      "stagger": 0,
+      "crouch": -0.095,
+      "backAxis": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "cycleMs": 607.1530840978057,
+      "stridePixels": 191.2532214908088,
+      "groundMetresPerSecond": 2.627563583414727
+    },
+    "backward": {
+      "movement": [
+        -1,
+        0
+      ],
+      "halfStep": 0.245,
+      "contact": 0.42,
+      "lift": 0.125,
+      "lean": -2,
+      "sideLean": 0,
+      "stagger": 0,
+      "crouch": -0.09,
+      "backAxis": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "cycleMs": 444.01082205230244,
+      "stridePixels": 139.8634089464753,
+      "groundMetresPerSecond": 2.627563583414727
+    },
+    "strafe_left": {
+      "movement": [
+        0,
+        -1
+      ],
+      "halfStep": 0.34,
+      "contact": 0.38,
+      "lift": 0.18,
+      "lean": 5,
+      "sideLean": -5,
+      "stagger": 0.07,
+      "crouch": -0.105,
+      "backAxis": [
+        -1.0,
+        -0.0,
+        -0.0
+      ],
+      "cycleMs": 340.5195778145478,
+      "stridePixels": 107.26366701158256,
+      "groundMetresPerSecond": 5.255127166829454
+    },
+    "strafe_right": {
+      "movement": [
+        0,
+        1
+      ],
+      "halfStep": 0.34,
+      "contact": 0.38,
+      "lift": 0.18,
+      "lean": 5,
+      "sideLean": 5,
+      "stagger": -0.07,
+      "crouch": -0.105,
+      "backAxis": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "cycleMs": 340.5195778145478,
+      "stridePixels": 107.26366701158256,
+      "groundMetresPerSecond": 5.255127166829454
+    }
+  },
+  "fingerprint": "51d4693ebe59e6e54167fcc40018f3764e808f58da59e65b6fdb96ec9a6e7ca5"
+}

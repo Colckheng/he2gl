@@ -1,0 +1,139 @@
+{
+  "scope": "Preview controls and isolated atlas playback. No candidate gameplay integration.",
+  "checks": [
+    {
+      "id": "file_down_all_frames",
+      "pass": true,
+      "data": {
+        "frame": 40,
+        "loaded": true,
+        "width": 768
+      }
+    },
+    {
+      "id": "file_right_all_frames",
+      "pass": true,
+      "data": {
+        "frame": 40,
+        "loaded": true,
+        "width": 768
+      }
+    },
+    {
+      "id": "file_down_right_all_frames",
+      "pass": true,
+      "data": {
+        "frame": 40,
+        "loaded": true,
+        "width": 768
+      }
+    },
+    {
+      "id": "file_up_all_frames",
+      "pass": true,
+      "data": {
+        "frame": 40,
+        "loaded": true,
+        "width": 768
+      }
+    },
+    {
+      "id": "file_scrub",
+      "pass": true
+    },
+    {
+      "id": "file_step",
+      "pass": true
+    },
+    {
+      "id": "file_play",
+      "pass": true
+    },
+    {
+      "id": "http_down_all_frames",
+      "pass": true,
+      "data": {
+        "frame": 40,
+        "loaded": true,
+        "width": 768
+      }
+    },
+    {
+      "id": "http_right_all_frames",
+      "pass": true,
+      "data": {
+        "frame": 40,
+        "loaded": true,
+        "width": 768
+      }
+    },
+    {
+      "id": "http_down_right_all_frames",
+      "pass": true,
+      "data": {
+        "frame": 40,
+        "loaded": true,
+        "width": 768
+      }
+    },
+    {
+      "id": "http_up_all_frames",
+      "pass": true,
+      "data": {
+        "frame": 40,
+        "loaded": true,
+        "width": 768
+      }
+    },
+    {
+      "id": "http_scrub",
+      "pass": true
+    },
+    {
+      "id": "http_step",
+      "pass": true
+    },
+    {
+      "id": "http_play",
+      "pass": true
+    },
+    {
+      "id": "training_down_frame_registration",
+      "pass": true
+    },
+    {
+      "id": "training_down_playback",
+      "pass": true
+    },
+    {
+      "id": "training_right_frame_registration",
+      "pass": true
+    },
+    {
+      "id": "training_right_playback",
+      "pass": true
+    },
+    {
+      "id": "training_down_right_frame_registration",
+      "pass": true
+    },
+    {
+      "id": "training_down_right_playback",
+      "pass": true
+    },
+    {
+      "id": "training_up_frame_registration",
+      "pass": true
+    },
+    {
+      "id": "training_up_playback",
+      "pass": true
+    },
+    {
+      "id": "no_browser_errors",
+      "pass": true,
+      "data": []
+    }
+  ],
+  "errors": []
+}

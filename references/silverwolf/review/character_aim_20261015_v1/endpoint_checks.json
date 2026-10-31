@@ -1,0 +1,46 @@
+[
+  {
+    "view": "down",
+    "boundsEqual": true,
+    "visibleBoundsMeanAbsoluteRGBA0to255": [
+      0.0,
+      0.0,
+      4.5433893684688776e-05,
+      0.0
+    ],
+    "maxSocketEndpointDifference": 0.0
+  },
+  {
+    "view": "right",
+    "boundsEqual": true,
+    "visibleBoundsMeanAbsoluteRGBA0to255": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "maxSocketEndpointDifference": 9.999999997489795e-05
+  },
+  {
+    "view": "down_right",
+    "boundsEqual": true,
+    "visibleBoundsMeanAbsoluteRGBA0to255": [
+      0.0,
+      2.0328508700601725e-05,
+      0.0,
+      0.0
+    ],
+    "maxSocketEndpointDifference": 0.0
+  },
+  {
+    "view": "up",
+    "boundsEqual": true,
+    "visibleBoundsMeanAbsoluteRGBA0to255": [
+      0.0,
+      2.560163850486431e-05,
+      2.560163850486431e-05,
+      0.00035842293906810036
+    ],
+    "maxSocketEndpointDifference": 0.0
+  }
+]

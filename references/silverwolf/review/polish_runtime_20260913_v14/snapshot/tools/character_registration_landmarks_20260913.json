@@ -1,0 +1,13 @@
+{
+  "method": "manual-mid-waist-horizontal-registration",
+  "note": "Manually inspected exposed waist/belt midline, not silhouette bounds. y is a review marker only; runtime y and sprite dimensions never change. Target offsets preserve directional stance lean. Down-right v2 is not changed.",
+  "directions": {
+    "right": {"targetOffsetX": 20, "points": [[492,465],[482,458],[445,466],[354,453]]},
+    "up_right": {"targetOffsetX": 12, "points": [[477,467],[485,453],[438,444],[395,451]]},
+    "up": {"targetOffsetX": 0, "points": [[467,451],[430,452],[382,457],[320,456]]},
+    "up_left": {"targetOffsetX": -12, "points": [[382,445],[418,462],[411,458],[370,450]]},
+    "left": {"targetOffsetX": -30, "points": [[414,465],[385,455],[365,465],[278,452]]},
+    "down_left": {"targetOffsetX": 0, "points": [[367,477],[397,480],[375,467],[347,461]]},
+    "down": {"targetOffsetX": 0, "points": [[465,484],[455,484],[412,477],[320,480]]}
+  }
+}

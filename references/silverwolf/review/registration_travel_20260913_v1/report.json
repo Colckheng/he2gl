@@ -1,0 +1,2218 @@
+{
+  "createdAt": "2026-09-13T08:13:29.351Z",
+  "source": "D:\\github\\he2gl\\public",
+  "sourceHashes": {
+    "index.html": "be74a0ea820eb0cc2bd581c9c7bcbd40f3d1a00c96c92302cd067928fe5bd1c5",
+    "styles.css": "baa5d44078044f140f14ce4552dc6415b2daffab60536c96defd2eada6c4cb40",
+    "game.js": "671a26551766637508b82739379dc6833798ce51912e1062dfb269591f9ce024",
+    "lab-motion.js": "b021eba912aae4b1fc33d27b29321e3c5493cf44d8f03ac643c8f6486360c688",
+    "action-lab.js": "509a421143cda5c860f188517dfa241d1ee8a1d4e0083c2d421f77c28f4a4d12",
+    "replay-rules.js": "a26dc8a6e0b24ac1e6bfa8587cf4211c8f229e01f0ae3c1cb42875130970064a",
+    "body-animation.js": "22b01db4fa7b0d794f3526898b976547806acc9fb8de1fb09551bfc9823e844a",
+    "action-timeline.js": "0a2326148b1279cdcb590975f22b6842c59181b3cedfcab81bab8b398f043985",
+    "action-rules.js": "48c1de16386c797827be389ad8ca12ae0f8e4c6f4cf8b15a63438bcc2b260aa9",
+    "assets/data/silverwolf_runtime_v1.js": "1b75c020b4ee3da0c48ef09d8cf5751ce0bf4cdbf3869901949a97642a7542ac"
+  },
+  "protocols": [
+    {
+      "protocol": "file",
+      "checks": [
+        {
+          "id": "default_in_place_and_reset_disabled_in_live",
+          "pass": true
+        },
+        {
+          "id": "live_mode_selection_changes_preference_only",
+          "pass": true
+        },
+        {
+          "id": "run_315_world_pixels_in_one_second_all_eight_directions",
+          "pass": true,
+          "evidence": [
+            {
+              "direction": "right",
+              "mode": "travel",
+              "model": "lab-linear-v1",
+              "origin": {
+                "x": 1300,
+                "y": 900
+              },
+              "position": {
+                "x": 1615,
+                "y": 900
+              },
+              "distance": 315,
+              "displacement": {
+                "x": 315,
+                "y": 0
+              },
+              "blocked": false,
+              "tracePoints": 61,
+              "traceTruncated": false
+            },
+            {
+              "direction": "up_right",
+              "mode": "travel",
+              "model": "lab-linear-v1",
+              "origin": {
+                "x": 1300,
+                "y": 900
+              },
+              "position": {
+                "x": 1522.7386360737592,
+                "y": 677.2613639262391
+              },
+              "distance": 314.9999999999966,
+              "displacement": {
+                "x": 222.73863607375915,
+                "y": -222.73863607376086
+              },
+              "blocked": false,
+              "tracePoints": 61,
+              "traceTruncated": false
+            },
+            {
+              "direction": "up",
+              "mode": "travel",
+              "model": "lab-linear-v1",
+              "origin": {
+                "x": 1300,
+                "y": 900
+              },
+              "position": {
+                "x": 1300,
+                "y": 585
+              },
+              "distance": 315,
+              "displacement": {
+                "x": 0,
+                "y": -315
+              },
+              "blocked": false,
+              "tracePoints": 61,
+              "traceTruncated": false
+            },
+            {
+              "direction": "up_left",
+              "mode": "travel",
+              "model": "lab-linear-v1",
+              "origin": {
+                "x": 1300,
+                "y": 900
+              },
+              "position": {
+                "x": 1077.2613639262408,
+                "y": 677.2613639262391
+              },
+              "distance": 314.9999999999966,
+              "displacement": {
+                "x": -222.73863607375915,
+                "y": -222.73863607376086
+              },
+              "blocked": false,
+              "tracePoints": 61,
+              "traceTruncated": false
+            },
+            {
+              "direction": "left",
+              "mode": "travel",
+              "model": "lab-linear-v1",
+              "origin": {
+                "x": 1300,
+                "y": 900
+              },
+              "position": {
+                "x": 985,
+                "y": 900
+              },
+              "distance": 315,
+              "displacement": {
+                "x": -315,
+                "y": 0
+              },
+              "blocked": false,
+              "tracePoints": 61,
+              "traceTruncated": false
+            },
+            {
+              "direction": "down_left",
+              "mode": "travel",
+              "model": "lab-linear-v1",
+              "origin": {
+                "x": 1300,
+                "y": 900
+              },
+              "position": {
+                "x": 1077.2613639262408,
+                "y": 1122.738636073761
+              },
+              "distance": 314.99999999999665,
+              "displacement": {
+                "x": -222.73863607375915,
+                "y": 222.73863607376097
+              },
+              "blocked": false,
+              "tracePoints": 61,
+              "traceTruncated": false
+            },
+            {
+              "direction": "down",
+              "mode": "travel",
+              "model": "lab-linear-v1",
+              "origin": {
+                "x": 1300,
+                "y": 900
+              },
+              "position": {
+                "x": 1300,
+                "y": 1215
+              },
+              "distance": 315,
+              "displacement": {
+                "x": 0,
+                "y": 315
+              },
+              "blocked": false,
+              "tracePoints": 61,
+              "traceTruncated": false
+            },
+            {
+              "direction": "down_right",
+              "mode": "travel",
+              "model": "lab-linear-v1",
+              "origin": {
+                "x": 1300,
+                "y": 900
+              },
+              "position": {
+                "x": 1522.7386360737592,
+                "y": 1122.738636073761
+              },
+              "distance": 314.99999999999665,
+              "displacement": {
+                "x": 222.73863607375915,
+                "y": 222.73863607376097
+              },
+              "blocked": false,
+              "tracePoints": 61,
+              "traceTruncated": false
+            }
+          ]
+        },
+        {
+          "id": "quarter_speed_scales_time_and_distance",
+          "pass": true,
+          "evidence": {
+            "a": {
+              "elapsed": 249.99999999999977,
+              "distance": 78.75
+            },
+            "after": 84,
+            "stepElapsed": 16.666666666666686
+          }
+        },
+        {
+          "id": "step_is_one_sixtieth_not_multiplied_by_speed",
+          "pass": true,
+          "evidence": {
+            "a": {
+              "elapsed": 249.99999999999977,
+              "distance": 78.75
+            },
+            "after": 84,
+            "stepElapsed": 16.666666666666686
+          }
+        },
+        {
+          "id": "dash_and_melee_dash_stop_at_configured_end",
+          "pass": true,
+          "evidence": [
+            {
+              "id": "dash",
+              "ms": 250,
+              "before": 214.13999999999987,
+              "end": 214.99999999999977,
+              "later": 214.99999999999977,
+              "completed": true
+            },
+            {
+              "id": "melee_dash_slash",
+              "ms": 420,
+              "before": 360.3399999999999,
+              "end": 361.1999999999998,
+              "later": 361.1999999999998,
+              "completed": true
+            }
+          ]
+        },
+        {
+          "id": "completed_travel_dash_holds_body_and_stops_spawning_ghosts",
+          "pass": true,
+          "evidence": [
+            {
+              "id": "dash",
+              "phase": 250,
+              "after": 250,
+              "textureSame": true,
+              "fx": 0,
+              "status": "路程 215.0 px · Δ(215.0, 0.0) · 动作结束"
+            },
+            {
+              "id": "melee_dash_slash",
+              "phase": 420,
+              "after": 420,
+              "textureSame": true,
+              "fx": 0,
+              "status": "路程 361.2 px · Δ(361.2, 0.0) · 动作结束"
+            }
+          ]
+        },
+        {
+          "id": "pause_freezes_world_pose_camera_motion_and_effects",
+          "pass": true,
+          "evidence": {
+            "sample": {
+              "actionId": "dash",
+              "direction": "right",
+              "elapsedMs": 100,
+              "runPhase": 100,
+              "texture": "run_right_0",
+              "player": {
+                "x": 1386,
+                "y": 900,
+                "scaleX": 0.354112,
+                "scaleY": 0.28656,
+                "rotation": 0.091591
+              },
+              "motion": {
+                "mode": "travel",
+                "model": "lab-linear-v1",
+                "distance": 86,
+                "displacement": {
+                  "x": 86,
+                  "y": 0
+                },
+                "origin": {
+                  "x": 1300,
+                  "y": 900
+                },
+                "blocked": false
+              },
+              "weapon": {
+                "id": "combat_knife",
+                "rotation": 0,
+                "muzzle": {
+                  "x": 1503.5,
+                  "y": 848.712518
+                }
+              },
+              "bullets": [
+                {
+                  "x": 1503.5,
+                  "y": 848.712518,
+                  "life": 620,
+                  "vx": 760,
+                  "vy": 0
+                }
+              ],
+              "targets": [
+                {
+                  "x": 880,
+                  "y": 603.667023,
+                  "scaleX": 1.12,
+                  "scaleY": 1.12,
+                  "rotation": 0.059036,
+                  "hp": 2
+                },
+                {
+                  "x": 1680,
+                  "y": 644.979749,
+                  "scaleX": 1,
+                  "scaleY": 1,
+                  "rotation": -0.023228,
+                  "hp": 3
+                },
+                {
+                  "x": 720,
+                  "y": 1122.800554,
+                  "scaleX": 1,
+                  "scaleY": 1,
+                  "rotation": 0.069001,
+                  "hp": 3
+                },
+                {
+                  "x": 1520,
+                  "y": 1175.769236,
+                  "scaleX": 1,
+                  "scaleY": 1,
+                  "rotation": -0.049468,
+                  "hp": 3
+                },
+                {
+                  "x": 2020,
+                  "y": 940.274859,
+                  "scaleX": 1,
+                  "scaleY": 1,
+                  "rotation": 0.079982,
+                  "hp": 3
+                }
+              ],
+              "hits": 1,
+              "hp": 100,
+              "eventSequence": 65,
+              "fx": [
+                {
+                  "x": 1386,
+                  "y": 900,
+                  "scaleX": 0.354112,
+                  "scaleY": 0.28656,
+                  "rotation": 0.091591,
+                  "life": 170,
+                  "alpha": 0.22
+                },
+                {
+                  "x": 0,
+                  "y": 0,
+                  "scaleX": 1,
+                  "scaleY": 1,
+                  "rotation": 0,
+                  "life": 95,
+                  "alpha": 1
+                },
+                {
+                  "x": 0,
+                  "y": 0,
+                  "scaleX": 1,
+                  "scaleY": 1,
+                  "rotation": 0,
+                  "life": 70,
+                  "alpha": 1
+                },
+                {
+                  "x": 880,
+                  "y": 603.667023,
+                  "scaleX": 1,
+                  "scaleY": 1,
+                  "rotation": 0,
+                  "life": 130,
+                  "alpha": 1
+                }
+              ]
+            },
+            "motion": {
+              "mode": "travel",
+              "model": "lab-linear-v1",
+              "origin": {
+                "x": 1300,
+                "y": 900
+              },
+              "position": {
+                "x": 1386,
+                "y": 900
+              },
+              "distance": 86,
+              "displacement": {
+                "x": 86,
+                "y": 0
+              },
+              "blocked": false,
+              "tracePoints": 2,
+              "traceTruncated": false
+            },
+            "camera": [
+              746,
+              540
+            ],
+            "body": [
+              1233.6500298413287,
+              731.3038469715542,
+              38.95232000000001,
+              37.25280000000001
+            ],
+            "clock": 13708.666666666728
+          }
+        },
+        {
+          "id": "physics_world_stays_paused_no_double_integration",
+          "pass": true
+        },
+        {
+          "id": "action_switch_keeps_position_and_idle_stops",
+          "pass": true,
+          "evidence": {
+            "position": {
+              "x": 1457.5,
+              "y": 900
+            },
+            "distance": 157.5,
+            "idle": {
+              "x": 1457.5,
+              "y": 900,
+              "distance": 157.5
+            },
+            "end": {
+              "mode": "travel",
+              "model": "lab-linear-v1",
+              "origin": {
+                "x": 1300,
+                "y": 900
+              },
+              "position": {
+                "x": 1457.5,
+                "y": 1057.5
+              },
+              "distance": 315,
+              "displacement": {
+                "x": 157.5,
+                "y": 157.5
+              },
+              "blocked": false,
+              "tracePoints": 3,
+              "traceTruncated": false
+            }
+          }
+        },
+        {
+          "id": "direction_switch_extends_actual_path_without_reset",
+          "pass": true,
+          "evidence": {
+            "mode": "travel",
+            "model": "lab-linear-v1",
+            "origin": {
+              "x": 1300,
+              "y": 900
+            },
+            "position": {
+              "x": 1457.5,
+              "y": 1057.5
+            },
+            "distance": 315,
+            "displacement": {
+              "x": 157.5,
+              "y": 157.5
+            },
+            "blocked": false,
+            "tracePoints": 3,
+            "traceTruncated": false
+          }
+        },
+        {
+          "id": "reset_button_restarts_once_clears_transients_and_keeps_pause",
+          "pass": true,
+          "evidence": {
+            "motion": {
+              "mode": "travel",
+              "model": "lab-linear-v1",
+              "origin": {
+                "x": 1300,
+                "y": 900
+              },
+              "position": {
+                "x": 1300,
+                "y": 900
+              },
+              "distance": 0,
+              "displacement": {
+                "x": 0,
+                "y": 0
+              },
+              "blocked": false,
+              "tracePoints": 1,
+              "traceTruncated": false
+            },
+            "elapsed": 0,
+            "paused": true,
+            "fx": 0,
+            "bullets": 0,
+            "instanceDelta": 1,
+            "hpSame": true,
+            "auto": false
+          }
+        },
+        {
+          "id": "mode_switch_returns_to_origin_and_in_place_never_moves",
+          "pass": true,
+          "evidence": {
+            "motion": {
+              "mode": "in_place",
+              "model": "lab-linear-v1",
+              "origin": {
+                "x": 1300,
+                "y": 900
+              },
+              "position": {
+                "x": 1300,
+                "y": 900
+              },
+              "distance": 0,
+              "displacement": {
+                "x": 0,
+                "y": 0
+              },
+              "blocked": false,
+              "tracePoints": 1,
+              "traceTruncated": false
+            },
+            "elapsed": 1000,
+            "paused": true
+          }
+        },
+        {
+          "id": "unknown_mode_has_no_side_effects",
+          "pass": true
+        },
+        {
+          "id": "world_boundary_stops_no_wrap_or_extra_distance",
+          "pass": true,
+          "evidence": {
+            "a": {
+              "mode": "travel",
+              "model": "lab-linear-v1",
+              "origin": {
+                "x": 1300,
+                "y": 900
+              },
+              "position": {
+                "x": 2190.272,
+                "y": 1790.272
+              },
+              "distance": 1259.03473660102,
+              "displacement": {
+                "x": 890.2719999999999,
+                "y": 890.2719999999999
+              },
+              "blocked": true,
+              "tracePoints": 2,
+              "traceTruncated": false
+            },
+            "b": {
+              "mode": "travel",
+              "model": "lab-linear-v1",
+              "origin": {
+                "x": 1300,
+                "y": 900
+              },
+              "position": {
+                "x": 2190.272,
+                "y": 1790.272
+              },
+              "distance": 1259.03473660102,
+              "displacement": {
+                "x": 890.2719999999999,
+                "y": 890.2719999999999
+              },
+              "blocked": true,
+              "tracePoints": 2,
+              "traceTruncated": false
+            },
+            "away": {
+              "mode": "travel",
+              "model": "lab-linear-v1",
+              "origin": {
+                "x": 1300,
+                "y": 900
+              },
+              "position": {
+                "x": 2190.272,
+                "y": 1758.772
+              },
+              "distance": 1290.53473660102,
+              "displacement": {
+                "x": 890.2719999999999,
+                "y": 858.7719999999999
+              },
+              "blocked": false,
+              "tracePoints": 3,
+              "traceTruncated": false
+            },
+            "bounds": {
+              "minX": 17.6,
+              "minY": 31.87199999999997,
+              "maxX": 2582.4,
+              "maxY": 1790.272
+            }
+          }
+        },
+        {
+          "id": "can_leave_boundary_in_another_direction",
+          "pass": true,
+          "evidence": {
+            "mode": "travel",
+            "model": "lab-linear-v1",
+            "origin": {
+              "x": 1300,
+              "y": 900
+            },
+            "position": {
+              "x": 2190.272,
+              "y": 1758.772
+            },
+            "distance": 1290.53473660102,
+            "displacement": {
+              "x": 890.2719999999999,
+              "y": 858.7719999999999
+            },
+            "blocked": false,
+            "tracePoints": 3,
+            "traceTruncated": false
+          }
+        },
+        {
+          "id": "trace_is_bounded_but_distance_is_not_truncated",
+          "pass": true,
+          "evidence": {
+            "mode": "travel",
+            "model": "lab-linear-v1",
+            "origin": {
+              "x": 1300,
+              "y": 900
+            },
+            "position": {
+              "x": 1300,
+              "y": 900
+            },
+            "distance": 1575,
+            "displacement": {
+              "x": 0,
+              "y": 0
+            },
+            "blocked": false,
+            "tracePoints": 240,
+            "traceTruncated": true
+          }
+        },
+        {
+          "id": "coarse_dash_melee_event_samples_along_path_not_at_end",
+          "pass": true,
+          "evidence": {
+            "sampled": {
+              "phase": 200,
+              "x": 1472,
+              "y": 900
+            },
+            "end": {
+              "x": 1661.2,
+              "y": 900
+            },
+            "start": {
+              "x": 1300,
+              "y": 900
+            },
+            "hp": 2,
+            "hits": 1
+          }
+        },
+        {
+          "id": "body_shadow_and_muzzle_move_with_player",
+          "pass": true,
+          "evidence": {
+            "blendDistance": 0,
+            "shadow": [
+              0,
+              48
+            ],
+            "muzzleError": 2.5421149729252077e-13,
+            "bullet": {
+              "x": 1380.1731219678093,
+              "y": 902.3060406247239
+            },
+            "muzzle": {
+              "x": 1380.1731219678093,
+              "y": 902.3060406247239
+            }
+          }
+        },
+        {
+          "id": "travel_and_reset_leave_live_pose_lock_camera_and_effects_unchanged",
+          "pass": true,
+          "evidence": {
+            "same": true,
+            "returned": true,
+            "active": true,
+            "originDisabled": true
+          }
+        },
+        {
+          "id": "travel_replay_is_repeatable_and_exports_model",
+          "pass": true,
+          "evidence": {
+            "last": {
+              "stepIndex": 2,
+              "frame": 29,
+              "actionId": "idle_unarmed",
+              "direction": "down_right",
+              "elapsedMs": 500,
+              "runPhase": 0,
+              "texture": "idle_unarmed_down_right_0",
+              "player": {
+                "x": 1767.027958,
+                "y": 1052.027958,
+                "scaleX": 0.32,
+                "scaleY": 0.32,
+                "rotation": 0
+              },
+              "motion": {
+                "mode": "travel",
+                "model": "lab-linear-v1",
+                "distance": 530,
+                "displacement": {
+                  "x": 467.027958,
+                  "y": 152.027958
+                },
+                "origin": {
+                  "x": 1300,
+                  "y": 900
+                },
+                "blocked": false
+              },
+              "weapon": {
+                "id": "compact_rifle",
+                "rotation": 0,
+                "muzzle": null
+              },
+              "bullets": [],
+              "targets": [
+                {
+                  "x": 880,
+                  "y": 603.405571,
+                  "scaleX": 1,
+                  "scaleY": 1,
+                  "rotation": 0.076513,
+                  "hp": 3
+                },
+                {
+                  "x": 1680,
+                  "y": 642.79732,
+                  "scaleX": 1,
+                  "scaleY": 1,
+                  "rotation": 0.011944,
+                  "hp": 3
+                },
+                {
+                  "x": 720,
+                  "y": 1123.023528,
+                  "scaleX": 1,
+                  "scaleY": 1,
+                  "rotation": 0.079703,
+                  "hp": 3
+                },
+                {
+                  "x": 1520,
+                  "y": 1176.400376,
+                  "scaleX": 1,
+                  "scaleY": 1,
+                  "rotation": -0.071695,
+                  "hp": 3
+                },
+                {
+                  "x": 2020,
+                  "y": 941.590609,
+                  "scaleX": 1,
+                  "scaleY": 1,
+                  "rotation": 0.072934,
+                  "hp": 3
+                }
+              ],
+              "hits": 0,
+              "hp": 100,
+              "eventSequence": 7,
+              "fx": []
+            },
+            "frames": 120
+          }
+        },
+        {
+          "id": "invalid_replay_mode_rejected_before_scene_changes",
+          "pass": true
+        },
+        {
+          "id": "legacy_replay_defaults_in_place_despite_panel_preference",
+          "pass": true,
+          "evidence": {
+            "mode": "in_place",
+            "allStill": true
+          }
+        },
+        {
+          "id": "real_render_loop_moves_by_scaled_simulation_time",
+          "pass": true,
+          "evidence": {
+            "elapsed": 77.52583333333338,
+            "distance": 24.420637499999202
+          }
+        },
+        {
+          "id": "real_pause_stops_camera_and_position",
+          "pass": true,
+          "evidence": {
+            "before": {
+              "sample": {
+                "actionId": "run_unarmed",
+                "direction": "right",
+                "elapsedMs": 77.525833,
+                "runPhase": 77.525833,
+                "texture": "run_right_0",
+                "player": {
+                  "x": 1324.420637,
+                  "y": 900,
+                  "scaleX": 0.323443,
+                  "scaleY": 0.317131,
+                  "rotation": 0.010193
+                },
+                "motion": {
+                  "mode": "travel",
+                  "model": "lab-linear-v1",
+                  "distance": 24.420637,
+                  "displacement": {
+                    "x": 24.420637,
+                    "y": 0
+                  },
+                  "origin": {
+                    "x": 1300,
+                    "y": 900
+                  },
+                  "blocked": false
+                },
+                "weapon": {
+                  "id": "compact_rifle",
+                  "rotation": 0,
+                  "muzzle": null
+                },
+                "bullets": [],
+                "targets": [
+                  {
+                    "x": 880,
+                    "y": 603.574313,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": 0.05767,
+                    "hp": 3
+                  },
+                  {
+                    "x": 1680,
+                    "y": 642.73922,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": -0.025132,
+                    "hp": 3
+                  },
+                  {
+                    "x": 720,
+                    "y": 1123.218836,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": 0.067969,
+                    "hp": 3
+                  },
+                  {
+                    "x": 1520,
+                    "y": 1176.257486,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": -0.047883,
+                    "hp": 3
+                  },
+                  {
+                    "x": 2020,
+                    "y": 941.813163,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": 0.079915,
+                    "hp": 3
+                  }
+                ],
+                "hits": 0,
+                "hp": 100,
+                "eventSequence": 13,
+                "fx": []
+              },
+              "motion": {
+                "mode": "travel",
+                "model": "lab-linear-v1",
+                "origin": {
+                  "x": 1300,
+                  "y": 900
+                },
+                "position": {
+                  "x": 1324.4206374999992,
+                  "y": 900
+                },
+                "distance": 24.420637499999202,
+                "displacement": {
+                  "x": 24.420637499999202,
+                  "y": 0
+                },
+                "blocked": false,
+                "tracePoints": 45,
+                "traceTruncated": false
+              },
+              "camera": [
+                684.4206374999992,
+                540
+              ],
+              "body": [
+                1173.5012430209604,
+                727.9632273066343,
+                35.57871260835299,
+                41.22702546147055
+              ],
+              "clock": 2077.525833333337
+            },
+            "after": {
+              "sample": {
+                "actionId": "run_unarmed",
+                "direction": "right",
+                "elapsedMs": 77.525833,
+                "runPhase": 77.525833,
+                "texture": "run_right_0",
+                "player": {
+                  "x": 1324.420637,
+                  "y": 900,
+                  "scaleX": 0.323443,
+                  "scaleY": 0.317131,
+                  "rotation": 0.010193
+                },
+                "motion": {
+                  "mode": "travel",
+                  "model": "lab-linear-v1",
+                  "distance": 24.420637,
+                  "displacement": {
+                    "x": 24.420637,
+                    "y": 0
+                  },
+                  "origin": {
+                    "x": 1300,
+                    "y": 900
+                  },
+                  "blocked": false
+                },
+                "weapon": {
+                  "id": "compact_rifle",
+                  "rotation": 0,
+                  "muzzle": null
+                },
+                "bullets": [],
+                "targets": [
+                  {
+                    "x": 880,
+                    "y": 603.574313,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": 0.05767,
+                    "hp": 3
+                  },
+                  {
+                    "x": 1680,
+                    "y": 642.73922,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": -0.025132,
+                    "hp": 3
+                  },
+                  {
+                    "x": 720,
+                    "y": 1123.218836,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": 0.067969,
+                    "hp": 3
+                  },
+                  {
+                    "x": 1520,
+                    "y": 1176.257486,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": -0.047883,
+                    "hp": 3
+                  },
+                  {
+                    "x": 2020,
+                    "y": 941.813163,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": 0.079915,
+                    "hp": 3
+                  }
+                ],
+                "hits": 0,
+                "hp": 100,
+                "eventSequence": 13,
+                "fx": []
+              },
+              "motion": {
+                "mode": "travel",
+                "model": "lab-linear-v1",
+                "origin": {
+                  "x": 1300,
+                  "y": 900
+                },
+                "position": {
+                  "x": 1324.4206374999992,
+                  "y": 900
+                },
+                "distance": 24.420637499999202,
+                "displacement": {
+                  "x": 24.420637499999202,
+                  "y": 0
+                },
+                "blocked": false,
+                "tracePoints": 45,
+                "traceTruncated": false
+              },
+              "camera": [
+                684.4206374999992,
+                540
+              ],
+              "body": [
+                1173.5012430209604,
+                727.9632273066343,
+                35.57871260835299,
+                41.22702546147055
+              ],
+              "clock": 2077.525833333337
+            }
+          }
+        },
+        {
+          "id": "real_step_button_moves_exactly_5_25_pixels_once",
+          "pass": true
+        },
+        {
+          "id": "reentry_keeps_preference_resets_position_and_binds_reset_once",
+          "pass": true,
+          "evidence": {
+            "scenes": 2,
+            "mode": "travel",
+            "distance": 0,
+            "instances": 1,
+            "options": 2
+          }
+        },
+        {
+          "id": "live_restart_resets_mode_and_keeps_two_scenes",
+          "pass": true
+        },
+        {
+          "id": "mode_change_listener_not_duplicated_after_restart",
+          "pass": true,
+          "evidence": {
+            "cameraUnchanged": true,
+            "resetOnce": true
+          }
+        },
+        {
+          "id": "restarted_step_moves_once_and_live_camera_is_unchanged",
+          "pass": true
+        },
+        {
+          "id": "no_browser_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "protocol": "http",
+      "checks": [
+        {
+          "id": "default_in_place_and_reset_disabled_in_live",
+          "pass": true
+        },
+        {
+          "id": "live_mode_selection_changes_preference_only",
+          "pass": true
+        },
+        {
+          "id": "run_315_world_pixels_in_one_second_all_eight_directions",
+          "pass": true,
+          "evidence": [
+            {
+              "direction": "right",
+              "mode": "travel",
+              "model": "lab-linear-v1",
+              "origin": {
+                "x": 1300,
+                "y": 900
+              },
+              "position": {
+                "x": 1615,
+                "y": 900
+              },
+              "distance": 315,
+              "displacement": {
+                "x": 315,
+                "y": 0
+              },
+              "blocked": false,
+              "tracePoints": 61,
+              "traceTruncated": false
+            },
+            {
+              "direction": "up_right",
+              "mode": "travel",
+              "model": "lab-linear-v1",
+              "origin": {
+                "x": 1300,
+                "y": 900
+              },
+              "position": {
+                "x": 1522.7386360737592,
+                "y": 677.2613639262391
+              },
+              "distance": 314.9999999999966,
+              "displacement": {
+                "x": 222.73863607375915,
+                "y": -222.73863607376086
+              },
+              "blocked": false,
+              "tracePoints": 61,
+              "traceTruncated": false
+            },
+            {
+              "direction": "up",
+              "mode": "travel",
+              "model": "lab-linear-v1",
+              "origin": {
+                "x": 1300,
+                "y": 900
+              },
+              "position": {
+                "x": 1300,
+                "y": 585
+              },
+              "distance": 315,
+              "displacement": {
+                "x": 0,
+                "y": -315
+              },
+              "blocked": false,
+              "tracePoints": 61,
+              "traceTruncated": false
+            },
+            {
+              "direction": "up_left",
+              "mode": "travel",
+              "model": "lab-linear-v1",
+              "origin": {
+                "x": 1300,
+                "y": 900
+              },
+              "position": {
+                "x": 1077.2613639262408,
+                "y": 677.2613639262391
+              },
+              "distance": 314.9999999999966,
+              "displacement": {
+                "x": -222.73863607375915,
+                "y": -222.73863607376086
+              },
+              "blocked": false,
+              "tracePoints": 61,
+              "traceTruncated": false
+            },
+            {
+              "direction": "left",
+              "mode": "travel",
+              "model": "lab-linear-v1",
+              "origin": {
+                "x": 1300,
+                "y": 900
+              },
+              "position": {
+                "x": 985,
+                "y": 900
+              },
+              "distance": 315,
+              "displacement": {
+                "x": -315,
+                "y": 0
+              },
+              "blocked": false,
+              "tracePoints": 61,
+              "traceTruncated": false
+            },
+            {
+              "direction": "down_left",
+              "mode": "travel",
+              "model": "lab-linear-v1",
+              "origin": {
+                "x": 1300,
+                "y": 900
+              },
+              "position": {
+                "x": 1077.2613639262408,
+                "y": 1122.738636073761
+              },
+              "distance": 314.99999999999665,
+              "displacement": {
+                "x": -222.73863607375915,
+                "y": 222.73863607376097
+              },
+              "blocked": false,
+              "tracePoints": 61,
+              "traceTruncated": false
+            },
+            {
+              "direction": "down",
+              "mode": "travel",
+              "model": "lab-linear-v1",
+              "origin": {
+                "x": 1300,
+                "y": 900
+              },
+              "position": {
+                "x": 1300,
+                "y": 1215
+              },
+              "distance": 315,
+              "displacement": {
+                "x": 0,
+                "y": 315
+              },
+              "blocked": false,
+              "tracePoints": 61,
+              "traceTruncated": false
+            },
+            {
+              "direction": "down_right",
+              "mode": "travel",
+              "model": "lab-linear-v1",
+              "origin": {
+                "x": 1300,
+                "y": 900
+              },
+              "position": {
+                "x": 1522.7386360737592,
+                "y": 1122.738636073761
+              },
+              "distance": 314.99999999999665,
+              "displacement": {
+                "x": 222.73863607375915,
+                "y": 222.73863607376097
+              },
+              "blocked": false,
+              "tracePoints": 61,
+              "traceTruncated": false
+            }
+          ]
+        },
+        {
+          "id": "quarter_speed_scales_time_and_distance",
+          "pass": true,
+          "evidence": {
+            "a": {
+              "elapsed": 249.99999999999977,
+              "distance": 78.75
+            },
+            "after": 84,
+            "stepElapsed": 16.666666666666686
+          }
+        },
+        {
+          "id": "step_is_one_sixtieth_not_multiplied_by_speed",
+          "pass": true,
+          "evidence": {
+            "a": {
+              "elapsed": 249.99999999999977,
+              "distance": 78.75
+            },
+            "after": 84,
+            "stepElapsed": 16.666666666666686
+          }
+        },
+        {
+          "id": "dash_and_melee_dash_stop_at_configured_end",
+          "pass": true,
+          "evidence": [
+            {
+              "id": "dash",
+              "ms": 250,
+              "before": 214.13999999999987,
+              "end": 214.99999999999977,
+              "later": 214.99999999999977,
+              "completed": true
+            },
+            {
+              "id": "melee_dash_slash",
+              "ms": 420,
+              "before": 360.3399999999999,
+              "end": 361.1999999999998,
+              "later": 361.1999999999998,
+              "completed": true
+            }
+          ]
+        },
+        {
+          "id": "completed_travel_dash_holds_body_and_stops_spawning_ghosts",
+          "pass": true,
+          "evidence": [
+            {
+              "id": "dash",
+              "phase": 250,
+              "after": 250,
+              "textureSame": true,
+              "fx": 0,
+              "status": "路程 215.0 px · Δ(215.0, 0.0) · 动作结束"
+            },
+            {
+              "id": "melee_dash_slash",
+              "phase": 420,
+              "after": 420,
+              "textureSame": true,
+              "fx": 0,
+              "status": "路程 361.2 px · Δ(361.2, 0.0) · 动作结束"
+            }
+          ]
+        },
+        {
+          "id": "pause_freezes_world_pose_camera_motion_and_effects",
+          "pass": true,
+          "evidence": {
+            "sample": {
+              "actionId": "dash",
+              "direction": "right",
+              "elapsedMs": 100,
+              "runPhase": 100,
+              "texture": "run_right_0",
+              "player": {
+                "x": 1386,
+                "y": 900,
+                "scaleX": 0.354112,
+                "scaleY": 0.28656,
+                "rotation": 0.091591
+              },
+              "motion": {
+                "mode": "travel",
+                "model": "lab-linear-v1",
+                "distance": 86,
+                "displacement": {
+                  "x": 86,
+                  "y": 0
+                },
+                "origin": {
+                  "x": 1300,
+                  "y": 900
+                },
+                "blocked": false
+              },
+              "weapon": {
+                "id": "combat_knife",
+                "rotation": 0,
+                "muzzle": {
+                  "x": 1503.5,
+                  "y": 848.712518
+                }
+              },
+              "bullets": [
+                {
+                  "x": 1503.5,
+                  "y": 848.712518,
+                  "life": 620,
+                  "vx": 760,
+                  "vy": 0
+                }
+              ],
+              "targets": [
+                {
+                  "x": 880,
+                  "y": 603.667023,
+                  "scaleX": 1.12,
+                  "scaleY": 1.12,
+                  "rotation": 0.059036,
+                  "hp": 2
+                },
+                {
+                  "x": 1680,
+                  "y": 644.979749,
+                  "scaleX": 1,
+                  "scaleY": 1,
+                  "rotation": -0.023228,
+                  "hp": 3
+                },
+                {
+                  "x": 720,
+                  "y": 1122.800554,
+                  "scaleX": 1,
+                  "scaleY": 1,
+                  "rotation": 0.069001,
+                  "hp": 3
+                },
+                {
+                  "x": 1520,
+                  "y": 1175.769236,
+                  "scaleX": 1,
+                  "scaleY": 1,
+                  "rotation": -0.049468,
+                  "hp": 3
+                },
+                {
+                  "x": 2020,
+                  "y": 940.274859,
+                  "scaleX": 1,
+                  "scaleY": 1,
+                  "rotation": 0.079982,
+                  "hp": 3
+                }
+              ],
+              "hits": 1,
+              "hp": 100,
+              "eventSequence": 65,
+              "fx": [
+                {
+                  "x": 1386,
+                  "y": 900,
+                  "scaleX": 0.354112,
+                  "scaleY": 0.28656,
+                  "rotation": 0.091591,
+                  "life": 170,
+                  "alpha": 0.22
+                },
+                {
+                  "x": 0,
+                  "y": 0,
+                  "scaleX": 1,
+                  "scaleY": 1,
+                  "rotation": 0,
+                  "life": 95,
+                  "alpha": 1
+                },
+                {
+                  "x": 0,
+                  "y": 0,
+                  "scaleX": 1,
+                  "scaleY": 1,
+                  "rotation": 0,
+                  "life": 70,
+                  "alpha": 1
+                },
+                {
+                  "x": 880,
+                  "y": 603.667023,
+                  "scaleX": 1,
+                  "scaleY": 1,
+                  "rotation": 0,
+                  "life": 130,
+                  "alpha": 1
+                }
+              ]
+            },
+            "motion": {
+              "mode": "travel",
+              "model": "lab-linear-v1",
+              "origin": {
+                "x": 1300,
+                "y": 900
+              },
+              "position": {
+                "x": 1386,
+                "y": 900
+              },
+              "distance": 86,
+              "displacement": {
+                "x": 86,
+                "y": 0
+              },
+              "blocked": false,
+              "tracePoints": 2,
+              "traceTruncated": false
+            },
+            "camera": [
+              746,
+              540
+            ],
+            "body": [
+              1233.6500298413287,
+              731.3038469715542,
+              38.95232000000001,
+              37.25280000000001
+            ],
+            "clock": 13708.666666666728
+          }
+        },
+        {
+          "id": "physics_world_stays_paused_no_double_integration",
+          "pass": true
+        },
+        {
+          "id": "action_switch_keeps_position_and_idle_stops",
+          "pass": true,
+          "evidence": {
+            "position": {
+              "x": 1457.5,
+              "y": 900
+            },
+            "distance": 157.5,
+            "idle": {
+              "x": 1457.5,
+              "y": 900,
+              "distance": 157.5
+            },
+            "end": {
+              "mode": "travel",
+              "model": "lab-linear-v1",
+              "origin": {
+                "x": 1300,
+                "y": 900
+              },
+              "position": {
+                "x": 1457.5,
+                "y": 1057.5
+              },
+              "distance": 315,
+              "displacement": {
+                "x": 157.5,
+                "y": 157.5
+              },
+              "blocked": false,
+              "tracePoints": 3,
+              "traceTruncated": false
+            }
+          }
+        },
+        {
+          "id": "direction_switch_extends_actual_path_without_reset",
+          "pass": true,
+          "evidence": {
+            "mode": "travel",
+            "model": "lab-linear-v1",
+            "origin": {
+              "x": 1300,
+              "y": 900
+            },
+            "position": {
+              "x": 1457.5,
+              "y": 1057.5
+            },
+            "distance": 315,
+            "displacement": {
+              "x": 157.5,
+              "y": 157.5
+            },
+            "blocked": false,
+            "tracePoints": 3,
+            "traceTruncated": false
+          }
+        },
+        {
+          "id": "reset_button_restarts_once_clears_transients_and_keeps_pause",
+          "pass": true,
+          "evidence": {
+            "motion": {
+              "mode": "travel",
+              "model": "lab-linear-v1",
+              "origin": {
+                "x": 1300,
+                "y": 900
+              },
+              "position": {
+                "x": 1300,
+                "y": 900
+              },
+              "distance": 0,
+              "displacement": {
+                "x": 0,
+                "y": 0
+              },
+              "blocked": false,
+              "tracePoints": 1,
+              "traceTruncated": false
+            },
+            "elapsed": 0,
+            "paused": true,
+            "fx": 0,
+            "bullets": 0,
+            "instanceDelta": 1,
+            "hpSame": true,
+            "auto": false
+          }
+        },
+        {
+          "id": "mode_switch_returns_to_origin_and_in_place_never_moves",
+          "pass": true,
+          "evidence": {
+            "motion": {
+              "mode": "in_place",
+              "model": "lab-linear-v1",
+              "origin": {
+                "x": 1300,
+                "y": 900
+              },
+              "position": {
+                "x": 1300,
+                "y": 900
+              },
+              "distance": 0,
+              "displacement": {
+                "x": 0,
+                "y": 0
+              },
+              "blocked": false,
+              "tracePoints": 1,
+              "traceTruncated": false
+            },
+            "elapsed": 1000,
+            "paused": true
+          }
+        },
+        {
+          "id": "unknown_mode_has_no_side_effects",
+          "pass": true
+        },
+        {
+          "id": "world_boundary_stops_no_wrap_or_extra_distance",
+          "pass": true,
+          "evidence": {
+            "a": {
+              "mode": "travel",
+              "model": "lab-linear-v1",
+              "origin": {
+                "x": 1300,
+                "y": 900
+              },
+              "position": {
+                "x": 2190.272,
+                "y": 1790.272
+              },
+              "distance": 1259.03473660102,
+              "displacement": {
+                "x": 890.2719999999999,
+                "y": 890.2719999999999
+              },
+              "blocked": true,
+              "tracePoints": 2,
+              "traceTruncated": false
+            },
+            "b": {
+              "mode": "travel",
+              "model": "lab-linear-v1",
+              "origin": {
+                "x": 1300,
+                "y": 900
+              },
+              "position": {
+                "x": 2190.272,
+                "y": 1790.272
+              },
+              "distance": 1259.03473660102,
+              "displacement": {
+                "x": 890.2719999999999,
+                "y": 890.2719999999999
+              },
+              "blocked": true,
+              "tracePoints": 2,
+              "traceTruncated": false
+            },
+            "away": {
+              "mode": "travel",
+              "model": "lab-linear-v1",
+              "origin": {
+                "x": 1300,
+                "y": 900
+              },
+              "position": {
+                "x": 2190.272,
+                "y": 1758.772
+              },
+              "distance": 1290.53473660102,
+              "displacement": {
+                "x": 890.2719999999999,
+                "y": 858.7719999999999
+              },
+              "blocked": false,
+              "tracePoints": 3,
+              "traceTruncated": false
+            },
+            "bounds": {
+              "minX": 17.6,
+              "minY": 31.87199999999997,
+              "maxX": 2582.4,
+              "maxY": 1790.272
+            }
+          }
+        },
+        {
+          "id": "can_leave_boundary_in_another_direction",
+          "pass": true,
+          "evidence": {
+            "mode": "travel",
+            "model": "lab-linear-v1",
+            "origin": {
+              "x": 1300,
+              "y": 900
+            },
+            "position": {
+              "x": 2190.272,
+              "y": 1758.772
+            },
+            "distance": 1290.53473660102,
+            "displacement": {
+              "x": 890.2719999999999,
+              "y": 858.7719999999999
+            },
+            "blocked": false,
+            "tracePoints": 3,
+            "traceTruncated": false
+          }
+        },
+        {
+          "id": "trace_is_bounded_but_distance_is_not_truncated",
+          "pass": true,
+          "evidence": {
+            "mode": "travel",
+            "model": "lab-linear-v1",
+            "origin": {
+              "x": 1300,
+              "y": 900
+            },
+            "position": {
+              "x": 1300,
+              "y": 900
+            },
+            "distance": 1575,
+            "displacement": {
+              "x": 0,
+              "y": 0
+            },
+            "blocked": false,
+            "tracePoints": 240,
+            "traceTruncated": true
+          }
+        },
+        {
+          "id": "coarse_dash_melee_event_samples_along_path_not_at_end",
+          "pass": true,
+          "evidence": {
+            "sampled": {
+              "phase": 200,
+              "x": 1472,
+              "y": 900
+            },
+            "end": {
+              "x": 1661.2,
+              "y": 900
+            },
+            "start": {
+              "x": 1300,
+              "y": 900
+            },
+            "hp": 2,
+            "hits": 1
+          }
+        },
+        {
+          "id": "body_shadow_and_muzzle_move_with_player",
+          "pass": true,
+          "evidence": {
+            "blendDistance": 0,
+            "shadow": [
+              0,
+              48
+            ],
+            "muzzleError": 2.5421149729252077e-13,
+            "bullet": {
+              "x": 1380.1731219678093,
+              "y": 902.3060406247239
+            },
+            "muzzle": {
+              "x": 1380.1731219678093,
+              "y": 902.3060406247239
+            }
+          }
+        },
+        {
+          "id": "travel_and_reset_leave_live_pose_lock_camera_and_effects_unchanged",
+          "pass": true,
+          "evidence": {
+            "same": true,
+            "returned": true,
+            "active": true,
+            "originDisabled": true
+          }
+        },
+        {
+          "id": "travel_replay_is_repeatable_and_exports_model",
+          "pass": true,
+          "evidence": {
+            "last": {
+              "stepIndex": 2,
+              "frame": 29,
+              "actionId": "idle_unarmed",
+              "direction": "down_right",
+              "elapsedMs": 500,
+              "runPhase": 0,
+              "texture": "idle_unarmed_down_right_0",
+              "player": {
+                "x": 1767.027958,
+                "y": 1052.027958,
+                "scaleX": 0.32,
+                "scaleY": 0.32,
+                "rotation": 0
+              },
+              "motion": {
+                "mode": "travel",
+                "model": "lab-linear-v1",
+                "distance": 530,
+                "displacement": {
+                  "x": 467.027958,
+                  "y": 152.027958
+                },
+                "origin": {
+                  "x": 1300,
+                  "y": 900
+                },
+                "blocked": false
+              },
+              "weapon": {
+                "id": "compact_rifle",
+                "rotation": 0,
+                "muzzle": null
+              },
+              "bullets": [],
+              "targets": [
+                {
+                  "x": 880,
+                  "y": 603.405571,
+                  "scaleX": 1,
+                  "scaleY": 1,
+                  "rotation": 0.076513,
+                  "hp": 3
+                },
+                {
+                  "x": 1680,
+                  "y": 642.79732,
+                  "scaleX": 1,
+                  "scaleY": 1,
+                  "rotation": 0.011944,
+                  "hp": 3
+                },
+                {
+                  "x": 720,
+                  "y": 1123.023528,
+                  "scaleX": 1,
+                  "scaleY": 1,
+                  "rotation": 0.079703,
+                  "hp": 3
+                },
+                {
+                  "x": 1520,
+                  "y": 1176.400376,
+                  "scaleX": 1,
+                  "scaleY": 1,
+                  "rotation": -0.071695,
+                  "hp": 3
+                },
+                {
+                  "x": 2020,
+                  "y": 941.590609,
+                  "scaleX": 1,
+                  "scaleY": 1,
+                  "rotation": 0.072934,
+                  "hp": 3
+                }
+              ],
+              "hits": 0,
+              "hp": 100,
+              "eventSequence": 7,
+              "fx": []
+            },
+            "frames": 120
+          }
+        },
+        {
+          "id": "invalid_replay_mode_rejected_before_scene_changes",
+          "pass": true
+        },
+        {
+          "id": "legacy_replay_defaults_in_place_despite_panel_preference",
+          "pass": true,
+          "evidence": {
+            "mode": "in_place",
+            "allStill": true
+          }
+        },
+        {
+          "id": "real_render_loop_moves_by_scaled_simulation_time",
+          "pass": true,
+          "evidence": {
+            "elapsed": 81.325,
+            "distance": 25.61737500000072
+          }
+        },
+        {
+          "id": "real_pause_stops_camera_and_position",
+          "pass": true,
+          "evidence": {
+            "before": {
+              "sample": {
+                "actionId": "run_unarmed",
+                "direction": "right",
+                "elapsedMs": 81.325,
+                "runPhase": 81.325,
+                "texture": "run_right_0",
+                "player": {
+                  "x": 1325.617375,
+                  "y": 900,
+                  "scaleX": 0.323257,
+                  "scaleY": 0.317286,
+                  "rotation": 0.010495
+                },
+                "motion": {
+                  "mode": "travel",
+                  "model": "lab-linear-v1",
+                  "distance": 25.617375,
+                  "displacement": {
+                    "x": 25.617375,
+                    "y": 0
+                  },
+                  "origin": {
+                    "x": 1300,
+                    "y": 900
+                  },
+                  "blocked": false
+                },
+                "weapon": {
+                  "id": "compact_rifle",
+                  "rotation": 0,
+                  "muzzle": null
+                },
+                "bullets": [],
+                "targets": [
+                  {
+                    "x": 880,
+                    "y": 603.583363,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": 0.057903,
+                    "hp": 3
+                  },
+                  {
+                    "x": 1680,
+                    "y": 642.737633,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": -0.024811,
+                    "hp": 3
+                  },
+                  {
+                    "x": 720,
+                    "y": 1123.228956,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": 0.068146,
+                    "hp": 3
+                  },
+                  {
+                    "x": 1520,
+                    "y": 1176.249547,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": -0.048153,
+                    "hp": 3
+                  },
+                  {
+                    "x": 2020,
+                    "y": 941.823981,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": 0.07993,
+                    "hp": 3
+                  }
+                ],
+                "hits": 0,
+                "hp": 100,
+                "eventSequence": 13,
+                "fx": []
+              },
+              "motion": {
+                "mode": "travel",
+                "model": "lab-linear-v1",
+                "origin": {
+                  "x": 1300,
+                  "y": 900
+                },
+                "position": {
+                  "x": 1325.6173750000007,
+                  "y": 900
+                },
+                "distance": 25.61737500000072,
+                "displacement": {
+                  "x": 25.61737500000072,
+                  "y": 0
+                },
+                "blocked": false,
+                "tracePoints": 82,
+                "traceTruncated": false
+              },
+              "camera": [
+                685.6173750000007,
+                540
+              ],
+              "body": [
+                1174.8385934839582,
+                727.8352674723014,
+                35.558264341144906,
+                41.2471639064482
+              ],
+              "clock": 2081.3250000000025
+            },
+            "after": {
+              "sample": {
+                "actionId": "run_unarmed",
+                "direction": "right",
+                "elapsedMs": 81.325,
+                "runPhase": 81.325,
+                "texture": "run_right_0",
+                "player": {
+                  "x": 1325.617375,
+                  "y": 900,
+                  "scaleX": 0.323257,
+                  "scaleY": 0.317286,
+                  "rotation": 0.010495
+                },
+                "motion": {
+                  "mode": "travel",
+                  "model": "lab-linear-v1",
+                  "distance": 25.617375,
+                  "displacement": {
+                    "x": 25.617375,
+                    "y": 0
+                  },
+                  "origin": {
+                    "x": 1300,
+                    "y": 900
+                  },
+                  "blocked": false
+                },
+                "weapon": {
+                  "id": "compact_rifle",
+                  "rotation": 0,
+                  "muzzle": null
+                },
+                "bullets": [],
+                "targets": [
+                  {
+                    "x": 880,
+                    "y": 603.583363,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": 0.057903,
+                    "hp": 3
+                  },
+                  {
+                    "x": 1680,
+                    "y": 642.737633,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": -0.024811,
+                    "hp": 3
+                  },
+                  {
+                    "x": 720,
+                    "y": 1123.228956,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": 0.068146,
+                    "hp": 3
+                  },
+                  {
+                    "x": 1520,
+                    "y": 1176.249547,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": -0.048153,
+                    "hp": 3
+                  },
+                  {
+                    "x": 2020,
+                    "y": 941.823981,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "rotation": 0.07993,
+                    "hp": 3
+                  }
+                ],
+                "hits": 0,
+                "hp": 100,
+                "eventSequence": 13,
+                "fx": []
+              },
+              "motion": {
+                "mode": "travel",
+                "model": "lab-linear-v1",
+                "origin": {
+                  "x": 1300,
+                  "y": 900
+                },
+                "position": {
+                  "x": 1325.6173750000007,
+                  "y": 900
+                },
+                "distance": 25.61737500000072,
+                "displacement": {
+                  "x": 25.61737500000072,
+                  "y": 0
+                },
+                "blocked": false,
+                "tracePoints": 82,
+                "traceTruncated": false
+              },
+              "camera": [
+                685.6173750000007,
+                540
+              ],
+              "body": [
+                1174.8385934839582,
+                727.8352674723014,
+                35.558264341144906,
+                41.2471639064482
+              ],
+              "clock": 2081.3250000000025
+            }
+          }
+        },
+        {
+          "id": "real_step_button_moves_exactly_5_25_pixels_once",
+          "pass": true
+        },
+        {
+          "id": "reentry_keeps_preference_resets_position_and_binds_reset_once",
+          "pass": true,
+          "evidence": {
+            "scenes": 2,
+            "mode": "travel",
+            "distance": 0,
+            "instances": 1,
+            "options": 2
+          }
+        },
+        {
+          "id": "live_restart_resets_mode_and_keeps_two_scenes",
+          "pass": true
+        },
+        {
+          "id": "mode_change_listener_not_duplicated_after_restart",
+          "pass": true,
+          "evidence": {
+            "cameraUnchanged": true,
+            "resetOnce": true
+          }
+        },
+        {
+          "id": "restarted_step_moves_once_and_live_camera_is_unchanged",
+          "pass": true
+        },
+        {
+          "id": "no_browser_errors",
+          "pass": true,
+          "evidence": []
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "summary": {
+    "checks": 62,
+    "failed": []
+  }
+}

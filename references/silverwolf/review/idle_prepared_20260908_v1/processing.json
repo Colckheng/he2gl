@@ -1,0 +1,107 @@
+{
+  "authorization": "User explicitly approved limited transparent-noise cleanup and uniform 768x768 canvas conversion",
+  "source": {
+    "path": "references/silverwolf/review/idle_candidate_20260908_v4/silverwolf_idle_down_right_candidate_v4.png",
+    "sha256": "524c93c73d30c5572e3b369e5516548a700e7508cca70fa136e21c37b90c192f",
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "transparent_fraction": 0.8113984213833119,
+    "alpha_bboxes": {
+      "1": [
+        41,
+        21,
+        1194,
+        1198
+      ],
+      "16": [
+        345,
+        261,
+        976,
+        1192
+      ],
+      "128": [
+        346,
+        262,
+        975,
+        1192
+      ],
+      "255": [
+        349,
+        265,
+        974,
+        1191
+      ]
+    }
+  },
+  "output": {
+    "path": "references/silverwolf/review/idle_prepared_20260908_v1/silverwolf_idle_down_right_00_v1.png",
+    "sha256": "17221cb698116909e3bf00c7afc63b0074b47d264cb40055592e1a043acff266",
+    "size": [
+      768,
+      768
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "transparent_fraction": 0.8113386366102431,
+    "alpha_bboxes": {
+      "1": [
+        209,
+        158,
+        600,
+        733
+      ],
+      "16": [
+        211,
+        160,
+        598,
+        730
+      ],
+      "128": [
+        212,
+        160,
+        597,
+        730
+      ],
+      "255": [
+        214,
+        161,
+        596,
+        729
+      ]
+    }
+  },
+  "parameters": {
+    "source_size": [
+      1254,
+      1254
+    ],
+    "output_size": [
+      768,
+      768
+    ],
+    "uniform_scale": 0.6124401913875598,
+    "crop": null,
+    "translation": [
+      0,
+      0
+    ],
+    "core_alpha": 16,
+    "edge_radius_source_px": 2,
+    "removed_faint_pixels": 2603,
+    "largest_removed_alpha": 5,
+    "resampling": "whole canvas, premultiplied-alpha Lanczos",
+    "scope": "No repainting, contour fitting, nonuniform scaling or RGB background extraction"
+  },
+  "tool_sha256": "6f90dbf03b4007ca9a8d69e0336196e59ea04fc78f3c6f27b2a6e776eeb101f5",
+  "visualAccepted": false
+}
