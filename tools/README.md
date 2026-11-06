@@ -11,7 +11,7 @@ Windows + Git Bash；Node ≥ 20（`npm test`）；Python 脚本依附 Blender�
 
 ## 分桶
 
-| 目录 | 内容 | 约数 |
+| 目录 | 内容 | 文件数 |
 | --- | --- | --- |
 | `harness/` | 浏览器验证公共夹具：Chrome 启动、CDP 封装、静态服务器、键鼠辅助 | 2 |
 | `build/` | 资产构建与导出：打包图集、生成清单、导出 GLB、运行时配置、环境与武器构建 | 25 |
@@ -20,6 +20,7 @@ Windows + Git Bash；Node ≥ 20（`npm test`）；Python 脚本依附 Blender�
 | `blender/` | Blender 动作库与脚本：`silverwolf_3d_library`、手势、道具、步态契约 | 10 |
 | `data/` | 掩码、地标、序列规则等 JSON 数据 | 22 |
 | `external/` | 桌面控制与 ChatGPT 采集脚本（成品外发流程） | 8 |
+| `idle_pose_review/` | 待机候选逐帧审查页（静态页，非脚本） | 2 |
 
 ## 运行方式
 
